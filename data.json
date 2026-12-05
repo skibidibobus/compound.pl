@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.339",
-    "last_updated": "2026-12-05 09:29",
+    "last_updated": "2026-12-05 18:19",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$44,581",
-      "change": "-12.38%",
+      "price": "$44,164",
+      "change": "-11.03%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,393",
-      "change": "-9.88%",
+      "price": "$1,344",
+      "change": "-12.99%",
       "is_positive": false
     },
     {
@@ -910,7 +910,43 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-765fc9",
+      "id": "rynki-2-73bf61",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 3,5 miliarda dolarów, 9,6 miliarda dolarów, 70%) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "3,5 miliarda dolarów",
+        "9,6 miliarda dolarów",
+        "70%"
+      ],
+      "title": "Trump właśnie podpisał ustawę przyspieszającą projekty energetyczne. Co to oznacza dla konsumentów i przedsiębiorstw",
+      "original_title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:58",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Nowy środek podpisany przez prezydenta Donalda Trumpa może przyspieszyć harmonogram wydawania pozwoleń przez władze federalne.",
+        "Te grupy prawdopodobnie na tym skorzystają.",
+        "W marcu ubiegłego roku Rio Tinto otrzymało ostateczną zgodę środowiskową dla swojej kopalni Revolution Copper w Arizonie – 13 lat po złożeniu dokumentów."
+      ],
+      "extended_paragraphs": [
+        "Nowy środek podpisany przez prezydenta Donalda Trumpa może przyspieszyć harmonogram wydawania pozwoleń przez władze federalne. Te grupy prawdopodobnie na tym skorzystają.",
+        "W marcu ubiegłego roku Rio Tinto otrzymało ostateczną zgodę środowiskową dla swojej kopalni Revolution Copper w Arizonie – 13 lat po złożeniu dokumentów. Budowa linii przesyłowej SunZia trwała trzy lata, ale pozwolenie na jej budowę zajęło prawie dwie dekady. Rurociąg Mountain Valley miał zostać oddany do użytku pod koniec 2018 r., ale opóźniono go do czerwca 2024 r. Koszt gazociągu wzrósł po drodze z 3,5 miliarda dolarów do 9,6 miliarda dolarów.",
+        "To tylko trzy przykłady projektów, które zostały opóźnione – a w niektórych przypadkach anulowane – ze względu na – zdaniem wielu przedstawicieli branży energetycznej – warunki sprzyjające nadmiernej biurokracji, niepewnym harmonogramom i rosnącym wydatkom. Chociaż toczy się zacięta debata na temat tego, jak powinna wyglądać przyszłość amerykańskiego kompleksu energetycznego, wielu zgadza się, że potrzebne było zezwolenie na reformę.",
+        "Dwupartyjna amerykańska ustawa o przystępności cenowej i zatrudnieniu, znana jako BAAJA, jest najszerszą od dziesięcioleci zmianą federalnego prawa dotyczącego pozwoleń i następuje po latach wysiłków Kongresu, aby doprowadzić ustawodawstwo dotyczące pozwoleń do końca. Ustawa, którą w czwartek podpisał prezydent Donald Trump, ma na celu przyspieszenie harmonogramu wydawania pozwoleń federalnych poprzez zmianę procesu przeglądu środowiskowego. Środek ten znacznie ogranicza również zdolność Waszyngtonu do cofania wydanych pozwoleń, zawęża zakres niektórych przeglądów środowiskowych i skraca okres, w którym strony mogą wnosić pozwy o zablokowanie projektów. W istocie chodzi o szybsze budowanie i zapewnienie, że pozwolenia federalne pozostaną ważne po rozpoczęciu budowy.",
+        "Ustawa ma swoich krytyków, w tym grupy ekologiczne, które twierdzą, że zwiększy zanieczyszczenie i zablokuje projekty związane z paliwami kopalnymi. Klub Sierra nazwał to rozwiązanie „głęboko wadliwym” i stwierdził, że Kongres przeforsował go w pośpiechu. Narodowy Kongres Indian Amerykańskich stwierdził, że zmniejszy to uczestnictwo plemion i zagrozi świętym miejscom."
+      ]
+    },
+    {
+      "id": "rynki-4-765fc9",
       "entity_tag": "NVIDIA (NASDAQ: NVDA)",
       "sector": "Półprzewodniki & AI",
       "market_impact": "HIGH",
@@ -931,7 +967,7 @@
       "source_url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Huang stanął w obliczu trudnych pytań z obu stron na temat swoich relacji z byłą dyrektor Megaspeed Alice Huang.",
         "Traderzy na rynkach prognostycznych dostrzegają rosnące prawdopodobieństwo, że powrót Jensena Huanga do Nvidii będzie tymczasowy po tym, jak w czwartek podczas przesłuchania w Kongresie stanął przed trudnym przesłuchaniem.",
@@ -946,7 +982,7 @@
       ]
     },
     {
-      "id": "rynki-4-8977c0",
+      "id": "rynki-6-8977c0",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "HIGH",
@@ -974,7 +1010,7 @@
         "PEKIN — Pola golfowe w całych Chinach są zamykane, w tym obiekty zaprojektowane kilkadziesiąt lat temu przez znanych architektów i inne, w których odbywały się duże turnieje.",
         "„To był mały szok” – powiedział Spencer C. Robinson, rzecznik Azjatyckiej Federacji Przemysłu Golfowego i od 40 lat obserwator sportu w regionie.",
         "„W Chinach zdarzały się już ograniczenia na polach golfowych. ... Jednak myślę, że dzieje się to prawdopodobnie na największą skalę” – powiedział w poniedziałek.",
-        "Robinson spodziewa się, że poza 18 klubami, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
+        "Robinson spodziewa się, że oprócz 18 klubów, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
       ]
     },
     {
@@ -1129,46 +1165,11 @@
         "Grupa Energa wybuduje hybrydowe instalacje OZE z magazynami energii. Generalnym wykonawcą projektów została firma Electrum - podała Energa w komunikacie.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
-    },
-    {
-      "id": "rynki-6-e1b92a",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 4,6 mln dolarów, 4,6 miliona dolarów) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "4,6 mln dolarów",
-        "4,6 miliona dolarów"
-      ],
-      "title": "Dyrektor generalny Fundacji startupów robotów zwalnia współzałożyciela Mike'a LeBlanca po sporze dotyczącym pożyczki w wysokości 4,6 mln dolarów",
-      "original_title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "02:13",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108564245-1796343276543-Foundation.jpg?v=1796350333&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Dyrektor generalny fundacji Sankaet Pathak zwolnił współzałożyciela Mike'a LeBlanca po tym, jak LeBlanc nalegał, aby spłacił pożyczkę w wysokości 4,6 miliona dolarów, którą startup udzielił Pathakowi, podają źródła CNBC.",
-        "Według osób posiadających bezpośrednią wiedzę w tej sprawie dyrektor generalny Foundation Future Industries, Sankaet Pathak, zwolnił w zeszłym tygodniu swojego współzałożyciela Mike'a LeBlanca w wyniku sporu dotyczącego pożyczki o wartości 4,6 miliona dolarów, którą firma udzieliła Pathakowi.",
-        "Pathak zwolnił LeBlanc 25 listopada, a w poniedziałek zwolnił czterech innych pracowników w biurze w Los Angeles, twierdząc, że konsoliduje działalność w siedzibie startupu w San Francisco, twierdzą osoby, które prosiły o zachowanie anonimowości w celu swobodnego wypowiadania się na temat twórcy humanoidalnych robotów."
-      ],
-      "extended_paragraphs": [
-        "Dyrektor generalny fundacji Sankaet Pathak zwolnił współzałożyciela Mike'a LeBlanca po tym, jak LeBlanc nalegał, aby spłacił pożyczkę w wysokości 4,6 miliona dolarów, którą startup udzielił Pathakowi, podają źródła CNBC.",
-        "Według osób posiadających bezpośrednią wiedzę w tej sprawie dyrektor generalny Foundation Future Industries, Sankaet Pathak, zwolnił w zeszłym tygodniu swojego współzałożyciela Mike'a LeBlanca w wyniku sporu dotyczącego pożyczki o wartości 4,6 miliona dolarów, którą firma udzieliła Pathakowi.",
-        "Pathak zwolnił LeBlanc 25 listopada, a w poniedziałek zwolnił czterech innych pracowników w biurze w Los Angeles, twierdząc, że konsoliduje działalność w siedzibie startupu w San Francisco, twierdzą osoby, które prosiły o zachowanie anonimowości w celu swobodnego wypowiadania się na temat twórcy humanoidalnych robotów.",
-        "Jednak posunięcie to było następstwem nacisków ze strony LeBlanc, aby zmusić Pathaka do spłaty pożyczki zaciągniętej w 2025 r. na zakup domu w Sausalito w Kalifornii za 4,6 miliona dolarów, aby pomóc złagodzić kryzys finansowy Fundacji – twierdzą ludzie. LeBlanc również starała się o dokumentację dotyczącą pożyczki, zanim została zwolniona – powiedzieli ludzie.",
-        "LeBlanc złożyła w czwartek w Sądzie Najwyższym w Los Angeles pozew o bezprawne rozwiązanie umowy, oskarżając Pathaka o bycie „seryjnym oszustem”, który składał inwestorom fałszywe oświadczenia na temat pożyczki. Powiedział również, że Pathak zwolnił go pod fałszywym pretekstem."
-      ]
     }
   ],
   "makro": [
     {
-      "id": "makro-1-67adc3",
+      "id": "makro-3-67adc3",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1204,42 +1205,6 @@
       ]
     },
     {
-      "id": "makro-5-037f80",
-      "entity_tag": "GUS / Makro Polska",
-      "sector": "Makroekonomia",
-      "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 18,1 proc., 6,1 proc., 2,5 proc.) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "18,1 proc.",
-        "6,1 proc.",
-        "2,5 proc."
-      ],
-      "title": "Ile naprawdę zarabia przeciętny Polak? GUS podał dane o medianie zarobków",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:01",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-04/ile-naprawde-zarabia-przecietny-polak-gus-podal-nowe-dane/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/7q/7q5zhdmivgy48bh9smq3pu3eousyqvhs.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto - poinformował w grudniu Główny Urząd Statystyczny.",
-        "Jednocześnie była ona o 18,1 proc. niższa od średniego krajowego wynagrodzenia, które osiągnęło poziom 9247,52 zł brutto.",
-        "Wyjaśniamy skąd ta różnica i dlaczego warto zwracać uwagę na ten pierwszy wskaźnik."
-      ],
-      "extended_paragraphs": [
-        "Mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto - poinformował w grudniu Główny Urząd Statystyczny. Jednocześnie była ona o 18,1 proc. niższa od średniego krajowego wynagrodzenia, które osiągnęło poziom 9247,52 zł brutto. Wyjaśniamy skąd ta różnica i dlaczego warto zwracać uwagę na ten pierwszy wskaźnik.",
-        "Mediana wynagrodzeń pokazuje w sposób bardziej wiarygodny, ile zarabia przeciętny Polak , niż pokazuje to średnia krajowa . Ten drugi wskaźnik wylicza się na podstawie wszystkich pensji i premii wypłacanych w Polsce, a więc także tych najlepiej zarabiających osób. To sprawia, że jest ona zdecydowanie wyższa niż mediana. Ten drugi wskaźnik ustala się dzieląc zatrudnionych na połowę. Jedna dostaje pensję nie wyższą niż ta kwota, a druga połowa pensję nie niższą.",
-        "W porównaniu z czerwcem ubiegłego roku mediana wzrosła o 6,1 proc. Wtedy wynosiła 7138,25 zł brutto, więc w ciągu roku zwiększyła się o ponad 430 zł. Część tej podwyżki zjadła jednak inflacja, która w czerwcu wyniosła 2,5 proc. Po jej uwzględnieniu mediana poszła w górę o około 3,5 proc., czyli o około 250 zł brutto. Przy umowie o pracę to około 170 zł więcej na rękę.",
-        "W czerwcu średnie wynagrodzenie wzrosło rok do roku o 5,5 proc., czyli wolniej niż mediana. Mimo to różnica między nimi nadal jest duża i wynosi 1672,76 zł brutto. Skąd tak duża rozbieżność? Średnia krajowa uwzględnia wszystkie pensje, także osób na wysokich stanowiskach, które potrafią zarabiać tyle, co kilku ich podwładnych. To one podnoszą jej wartość.",
-        "Najnowsze dane GUS pokazują również różnice w zarobkach między płciami. W czerwcu mediana wyniosła:"
-      ]
-    },
-    {
       "id": "makro-6-699d64",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
@@ -1271,6 +1236,41 @@
         "Eksperci stwierdzili, że dane ukazały skomplikowany obraz amerykańskiej gospodarki przed przyszłotygodniowym posiedzeniem Rezerwy Federalnej.",
         "Powszechnie oczekuje się, że Fed podniesie stopy procentowe, po tym jak w zeszłym miesiącu pozostały na niezmienionym poziomie pomimo wysokiej inflacji.",
         "W listopadzie ogółem przybyły miejsca pracy w służbie zdrowia i przemyśle, natomiast zmniejszono miejsca pracy w transporcie, magazynowaniu i handlu detalicznym."
+      ]
+    },
+    {
+      "id": "makro-1-fd6523",
+      "entity_tag": "Rynek Krypto",
+      "sector": "Aktywa Cyfrowe",
+      "market_impact": "MEDIUM",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Aktywa Cyfrowe” (kluczowe liczby: 50 tys. dolarów, 4 proc.) — istotne dla ochrony realnej wartości kapitału.",
+      "key_metrics": [
+        "50 tys. dolarów",
+        "4 proc."
+      ],
+      "title": "Złamana psychologiczna bariera. Panika wybuchła na rynku kryptowalut",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "11:31",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-05/zlamana-psychologiczna-bariera-panika-wybuchla-na-rynku-kryptowalut/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/u3/u32cdtzpiyvk85actf6feuz3532tijrr.png",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": false,
+      "summary_points": [
+        "Bitcoin i większość innych kryptowalut notują kolejne spadki.",
+        "Za panikę na rynkach po części odpowiedzialne są obawy o bezpieczeństwo systemów kryptograficznych, którym ma zagrażać sztuczna inteligencja.",
+        "W piątek kurs bitcoina - po raz pierwszy od ponad dwóch lat - spadł poniżej 50 tys. dolarów."
+      ],
+      "extended_paragraphs": [
+        "Bitcoin i większość innych kryptowalut notują kolejne spadki. Za panikę na rynkach po części odpowiedzialne są obawy o bezpieczeństwo systemów kryptograficznych, którym ma zagrażać sztuczna inteligencja. W piątek kurs bitcoina - po raz pierwszy od ponad dwóch lat - spadł poniżej 50 tys. dolarów.",
+        "Po kilkunastoprocentowym spadku w ciągu ostatniego tygodnia, kurs bitcoina, największej kryptowaluty na rynku , zanurkował poniżej psychologicznej bariery 50 tys. dolarów - przekazał portal \"Financial Times\".",
+        "Podobne spadki dotknęły innych walut cyfrowych; według CoinMarketCap cały rynek stracił na wartości ponad 4 proc., do 1,82 bln dolarów. Dla bitcoina jest to najgorszy wynik od 2024 r.",
+        "Według \"Wall Street Journal\" powodem są dalsze obawy o to, że rozwój sztucznej inteligencji i przełomy dokonywane przez modele AI w łamaniu szyfrów mogą stanowić \"egzystencjalne\" zagrożenie dla systemów kryptograficznych, na których oparte są kryptowaluty.",
+        "Spadki wywołały także ostrzeżenia władz USA oraz największych firm z branży sztucznej inteligencji (AI) i cyberbezpieczeństwa o nieujawnionym odkryciu dokonanym przez czołowe modele sztucznej inteligencji."
       ]
     },
     {
@@ -1310,7 +1310,7 @@
       ]
     },
     {
-      "id": "makro-3-52e570",
+      "id": "makro-5-52e570",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1398,318 +1398,342 @@
       "summary_points": [
         "Prezydent USA nazwał chipy „najpotężniejszą bronią na świecie” i stwierdził, że Huanga należy chronić.",
         "Prezydent USA Donald Trump stanowczo bronił Jensena Huanga następnego ranka po tym, jak kilku prawodawców w Kongresie zarzucało mu atak na szefa Nvidii.",
-        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodając: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”."
+        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodał: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”."
       ],
       "extended_paragraphs": [
         "Prezydent USA nazwał chipy „najpotężniejszą bronią na świecie” i stwierdził, że Huanga należy chronić.",
         "Prezydent USA Donald Trump stanowczo bronił Jensena Huanga następnego ranka po tym, jak kilku prawodawców w Kongresie zarzucało mu atak na szefa Nvidii.",
-        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodając: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”.",
-        "Prezydent wygłosił te uwagi przed Białym Domem w drodze do Arizony, aby odwiedzić fabrykę produkującą chipy, którą nazwał „najpotężniejszą bronią świata”.",
+        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodał: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”.",
+        "Trump wypowiadał się przed Białym Domem w drodze do Arizony, aby odwiedzić fabrykę produkującą chipy, które nazwał „najpotężniejszą bronią na świecie”.",
         "Jego poparcie dla Huanga koliduje z krytyką ze strony prawodawców na Kapitolu, gdzie senatorowie z drugiej strony oskarżyli szefa technologii o lekkomyślne narażanie bezpieczeństwa narodowego."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-1-92a1f0",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-1-9e8464",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Miedź (LME) (Surowce Przemysłowe) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Astronomowie stworzyli mapę przestrzeni między gwiazdami, która ujawniła sekrety kosmicznych obłoków",
+      "title": "Miedź do kosza? Amerykanie mają sposób na bardziej energooszczędne chipy",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "07:55",
+      "time": "17:51",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/sekrety-kosmicznych-oblokow-mapa-przestrzeni",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/mglawica-koniczyna.jpg",
+      "source_url": "https://www.chip.pl/2026/12/miedz-nowa-alternatywa-produkcja-chipow",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/nanoskala-material.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": true,
       "summary_points": [
-        "Przestrzeń między gwiazdami wcale nie jest pusta.",
-        "Kryją się w niej ogromne obłoki gazu i pyłu, które decydują o narodzinach oraz ewolucji kolejnych pokoleń gwiazd.",
-        "Astronomowie udostępnili właśnie nową, niezwykle szczegółową mapę tych struktur."
+        "Im mniejsze są przewody wewnątrz procesorów, tym gorzej radzi sobie z nimi tradycyjna miedź.",
+        "To jeden z problemów ograniczających dalszy rozwój coraz wydajniejszych układów elektronicznych.",
+        "Naukowcy z Uniwersytetu Stanforda przetestowali jednak materiał, który zachowuje się odwrotnie: im cieńszy staje się wykonany z niego przewód, tym mniejszy stawia opór przepływającemu prądowi."
       ],
       "extended_paragraphs": [
-        "Przestrzeń między gwiazdami wcale nie jest pusta. Kryją się w niej ogromne obłoki gazu i pyłu, które decydują o narodzinach oraz ewolucji kolejnych pokoleń gwiazd. Astronomowie udostępnili właśnie nową, niezwykle szczegółową mapę tych struktur. Wiąże się to z szeregiem dość istotnych konsekwencji. Nowa mapa powstała dzięki instrumentowi Local Volume Mapper, działającemu na pustyni w Chile […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Astronomowie stworzyli mapę przestrzeni między gwiazdami, która ujawniła sekrety kosmicznych obłoków \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Nowa mapa powstała dzięki instrumentowi Local Volume Mapper, działającemu na pustyni w Chile w ramach piątej edycji przeglądu nieba Sloan Digital Sky Survey. Przedsięwzięcie to pozwala obserwować zarówno wygląd mgławic, jak i właściwości fizyczne tworzącego je gazu. To wielki skok w zrozumieniu tego, jak młode i masywne gwiazdy zmieniają swoje najbliższe otoczenie.",
-        "Czytaj też: Kosmiczny świat rodem z horroru. Na tej planecie padają deszcze stopionych minerałów",
-        "Jednym z największych atutów instrumentu LVM jest sposób zbierania danych. System wykorzystuje teleskopy wyposażone w zwierciadła o średnicy zaledwie 16 centymetrów, lecz ich szerokie pole widzenia pozwala objąć obszar nieba porównywalny z rozmiarem tarczy Księżyca. Światło docierające z różnych fragmentów obserwowanych obiektów trafia za pośrednictwem specjalnych wiązek światłowodów do spektrografów. Dzięki temu astronomowie otrzymują informacje nie tylko o jasności i kolorze danego obszaru, lecz również o składzie chemicznym, temperaturze, gęstości oraz ruchu gazu.",
-        "Kluczowe znaczenie mają w tym przypadku linie widmowe zjonizowanej siarki, wodoru oraz podwójnie zjonizowanego tlenu. Ich analiza pozwala odtworzyć warunki panujące w odległych obłokach międzygwiazdowych. Pierwsze wyniki przeprowadzonych obserwacji obejmują chociażby Mgławicę Trójlistną Koniczynę oraz Mgławicę Rozeta. Obie dostarczają astronomom cennych informacji o oddziaływaniu gwiazd na otaczającą je materię."
+        "Im mniejsze są przewody wewnątrz procesorów, tym gorzej radzi sobie z nimi tradycyjna miedź. To jeden z problemów ograniczających dalszy rozwój coraz wydajniejszych układów elektronicznych. Naukowcy z Uniwersytetu Stanforda przetestowali jednak materiał, który zachowuje się odwrotnie: im cieńszy staje się wykonany z niego przewód, tym mniejszy stawia opór przepływającemu prądowi. Problem, z którym mierzą się […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Miedź do kosza? Amerykanie mają sposób na bardziej energooszczędne chipy \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Problem, z którym mierzą się producenci procesorów, wynika z fizycznych właściwości przewodników. Miedź od dziesięcioleci stanowi podstawowy materiał wykorzystywany do tworzenia połączeń elektrycznych wewnątrz układów scalonych. Doskonale sprawdza się w tradycyjnych zastosowaniach, lecz jej właściwości pogarszają się wraz ze zmniejszaniem średnicy przewodów.",
+        "Czytaj też: Grzyb z Czarnobyla może teraz chronić ludzi. Powstaje nowatorski materiał",
+        "W coraz mniejszych strukturach elektronicznych elektrony częściej oddziałują z powierzchnią przewodnika. Zjawisko to powoduje wzrost oporu elektrycznego, a w konsekwencji większe straty energii i wydzielanie ciepła. Skala wyzwania okazuje się ogromna. W pojedynczym chipie, którego rozmiary nie przekraczają zwykle znaczka pocztowego, może znajdować się nawet 100 kilometrów miedzianych połączeń. Łączą one miliardy tranzystorów i innych elementów odpowiedzialnych za wykonywanie obliczeń.",
+        "Wraz z rozwojem sztucznej inteligencji problem staje się coraz bardziej istotny. Nowoczesne procesory muszą obsługiwać rosnącą liczbę operacji, a ich konstrukcja wymaga upakowania jeszcze większej liczby elementów na niewielkiej powierzchni. Alternatywą może okazać się fosforek niobu (NbP), czyli materiał zaliczany do grupy półmetali topologicznych. To właśnie jego niezwykłe właściwości zainteresowały zespół badawczy z Uniwersytetu Stanforda."
       ]
     },
     {
-      "id": "tech-4-e42dcc",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 50 miliardów dolarów, 40%, 25%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "50 miliardów dolarów",
-        "40%",
-        "25%"
-      ],
-      "title": "Według doniesień roczne przychody OpenAI kształtują się na poziomie 50 miliardów dolarów",
-      "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "id": "tech-8-8ef557",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
+      "market_impact": "MEDIUM",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Miedź (LME) (Surowce Przemysłowe) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Jak TikTok zmienia niepewność nastolatków w algorytmiczną króliczą norę",
+      "original_title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "is_foreign": true,
       "lang": "EN",
-      "time": "00:14",
+      "time": "12:00",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+      "image_source": "Fot. / Źródło: Ars Technica",
+      "lead_story": false,
+      "summary_points": [
+        "Badacze twierdzą, że co czwarty polecany film narusza zasady bezpieczeństwa TikToka.",
+        "Lookmaxxing, trend internetowy powiązany z ogromnym zaangażowaniem młodych mężczyzn w samodoskonalenie fizyczne, zachęca mężczyzn do podejmowania radykalnych przemian, które obejmują wszystko, od wstrzykiwania peptydów miedzi i rygorystycznej diety po zażywanie nieuregulowanych narkotyków.",
+        "Jednak zalecenia te często wiążą się z poważnym ryzykiem dla zdrowia fizycznego i psychicznego oraz niewielkimi korzyściami."
+      ],
+      "extended_paragraphs": [
+        "Badacze twierdzą, że co czwarty polecany film narusza zasady bezpieczeństwa TikToka.",
+        "Lookmaxxing, trend internetowy powiązany z ogromnym zaangażowaniem młodych mężczyzn w samodoskonalenie fizyczne, zachęca mężczyzn do podejmowania radykalnych przemian, które obejmują wszystko, od wstrzykiwania peptydów miedzi i rygorystycznej diety po zażywanie nieuregulowanych narkotyków. Jednak zalecenia te często wiążą się z poważnym ryzykiem dla zdrowia fizycznego i psychicznego oraz niewielkimi korzyściami.",
+        "Nowy raport „The Looking Trap” obwinia nie najgłośniejszych przedstawicieli tego trendu, takich jak Clavcular, ale stojące za nimi platformy. Badacze CCDH sugerują, że TikTok dzięki „nieustannej promocji treści zawierających obrazy ciała” pozwolił na pozostawienie bez kontroli szkodliwych treści wśród nastoletnich chłopców, co doprowadziło do „nowego poziomu intensywności i ryzyka”.",
+        "„Algorytm TikTok aktywnie kształtuje kulturę, z którą spotykają się młodzi chłopcy, promując wpływowe osoby promujące niebezpieczne praktyki i sprawiając, że dla niektórych najbardziej bezbronnych użytkowników prawie niemożliwe jest uniknięcie szkodliwych treści” – zauważyli autorzy raportu opublikowanego w listopadzie.",
+        "Na potrzeby badania badacze utworzyli sześć kont zarejestrowanych jako 13-latkowie w USA, Wielkiej Brytanii i Irlandii. Symulowali nastoletnich chłopców cierpiących na stany lękowe, przewijając kanał Dla Ciebie, zatrzymując się i polubiając posty w czterech zdefiniowanych kategoriach."
+      ]
+    },
+    {
+      "id": "tech-2-923496",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Recenzja projektora XGIMI Elfin Flip 4K: Imponująca jakość obrazu w kompaktowej obudowie",
+      "original_title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:00",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "source_url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Według doniesień przychody w tym kwartale utrzymywały się na stałym poziomie, ale firma miała również problemy z rozliczeniami w związku z dwoma nowymi modelami frontierowymi, a przychody z reklam mogą się poprawiać.",
-        "Według źródeł „Wall Street Journal” roczne przychody OpenAI oscylują wokół 50 miliardów dolarów.",
-        "Julie Bort 16:14 PST · 4 grudnia 2026 r. OpenAI osiągnęło do końca listopada roczne przychody wynoszące około 50 miliardów dolarów."
+        "Elfin Flip 4K jest tańszy niż większość potrójnych projektorów laserowych 4K, co moim zdaniem czyni go świetną opcją dla osób dopiero rozpoczynających przygodę z projektorami laserowymi.",
+        "Recenzja projektora XGIMI Elfin Flip 4K: Imponująca jakość obrazu w kompaktowym opakowaniu Aisha Malik 9:00 PST · 5 grudnia 2026 r. Jako osoba, która nie korzystała z projektora od ponad dziesięciu lat, byłem zaintrygowany, gdy XGIMI skontaktowała się z nami i zapytała, czy byłbym zainteresowany przetestowaniem ich nowego projektora laserowego Elfin Flip 4K za 999 USD.",
+        "Ze względu na rozmieszczenie drzwi i okien moja sypialnia nie jest dokładnie zaprojektowana w sposób umożliwiający zamontowanie telewizora, dlatego chciałem doświadczyć oglądania na dużym ekranie podczas wylegiwania się w łóżku."
       ],
       "extended_paragraphs": [
-        "Według doniesień przychody w tym kwartale utrzymywały się na stałym poziomie, ale firma miała również problemy z rozliczeniami w związku z dwoma nowymi modelami frontierowymi, a przychody z reklam mogą się poprawiać.",
-        "Według źródeł „Wall Street Journal” roczne przychody OpenAI oscylują wokół 50 miliardów dolarów. Julie Bort 16:14 PST · 4 grudnia 2026 r. OpenAI osiągnęło do końca listopada roczne przychody wynoszące około 50 miliardów dolarów.",
-        "Liczba ta pozostała w dużej mierze niezmieniona w porównaniu z dwoma miesiącami wcześniej, co oznacza, że ​​wzrost przychodów OpenAI był niższy od prognoz na ten kwartał, podają źródła WSJ. (OpenAI nie odpowiedziało natychmiast na naszą prośbę o komentarz.)",
-        "Co ciekawe, 17 listopada OpenAI wprowadziło także nowe wersje swoich flagowych modeli. Brak natychmiastowego wzrostu przychodów może sugerować, że nowe modele nie zyskały popularności tak szybko, jak liczyło laboratorium AI.",
-        "Sprawę komplikuje fakt, że obecni subskrybenci skorzystali z tego, co Tibo Sottiaux z OpenAI opisał na X jako problem z rozliczeniami z modelami."
+        "Elfin Flip 4K jest tańszy niż większość potrójnych projektorów laserowych 4K, co moim zdaniem czyni go świetną opcją dla osób dopiero rozpoczynających przygodę z projektorami laserowymi.",
+        "Recenzja projektora XGIMI Elfin Flip 4K: Imponująca jakość obrazu w kompaktowym opakowaniu Aisha Malik 9:00 PST · 5 grudnia 2026 r. Jako osoba, która nie korzystała z projektora od ponad dziesięciu lat, byłem zaintrygowany, gdy XGIMI skontaktowała się z nami i zapytała, czy byłbym zainteresowany przetestowaniem ich nowego projektora laserowego Elfin Flip 4K za 999 USD.",
+        "Ze względu na rozmieszczenie drzwi i okien moja sypialnia nie jest dokładnie zaprojektowana w sposób umożliwiający zamontowanie telewizora, dlatego chciałem doświadczyć oglądania na dużym ekranie podczas wylegiwania się w łóżku. Pomyślałem, że to świetna okazja, aby ponownie przyjrzeć się technologii projektorów i przekonać się, jak daleko zaszła.",
+        "Kiedy wracam pamięcią do projektorów, z których korzystałem, pamiętam ziarnisty obraz i niezbyt dobrą jakość obrazu. Ale po kilku miesiącach testowania Elfin Flip 4K mogę szczerze powiedzieć, że mnie zaskoczył i pokazał, jak daleko zaawansowana jest technologia. Byłem pod wielkim wrażeniem tego, jak ostry i żywy był obraz.",
+        "XGIMI Elfin Flip 4K to przenośny projektor laserowy 4K o kompaktowej i lekkiej konstrukcji, który ułatwia przenoszenie z pokoju do pokoju, umożliwiając oglądanie obrazu na dużym ekranie, gdziekolwiek chcesz. Łączy w sobie rozdzielczość 4K, wbudowany głośnik Harman-Kardon, technologię potrójnego lasera RGB, Google TV i wbudowaną regulowaną podstawkę w gadżet ważący zaledwie 3,4 funta."
       ]
     },
     {
-      "id": "tech-5-55114a",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "HIGH",
+      "id": "tech-3-ebb073",
+      "entity_tag": "Złoto (XAU/USD)",
+      "sector": "Surowce Szlachetne",
+      "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Armia USA ma nową zabawkę. Piechota dostała własne miniaturowe bombowce",
+      "title": "Timex i J.Crew wracają do kompaktowej klasyki vintage. W końcu coś na mniejsze nadgarstki",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "05:00",
+      "time": "17:00",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/armia-usa-drony-miniaturowe-bombowce",
-      "image_url": "https://konto.chip.pl/uploads/2026/11/armia-usa-drony-miniaturowe-bombowce.jpg",
+      "source_url": "https://www.chip.pl/2026/12/timex-i-j-crew-wracaja-do-kompaktowej-klasyki-vintage-w-koncu-cos-na-mniejsze-nadgarstki",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/j-crew-x-timex-cavatina-19mm-5.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "O ile przez ostatnie lata opisywałem całe zatrzęsienie dronów kamikadze, o tyle znacznie ciekawszy wydaje mi się rozwój niewielkich bezzałogowców wielokrotnego użytku o charakterze bojowym.",
-        "Ich obecność na polu bitwy zaczyna bowiem podważać tradycyjny podział obowiązków między piechotą a lotnictwem.",
-        "Tym razem do rozszerzenia możliwości bojowych ich piechoty przyczyniła się… drukarka 3D."
+        "Wśród zegarkowych nowości zwykle na pierwszy plan wysuwają się masywne, ponad czterdziestomilimetrowe modele.",
+        "Cóż, takich powstaje najwięcej i są zwykle najlepiej wyposażone, ale to wcale nie oznacza, że zgrabniejszych nowości wcale nie ma.",
+        "Po prostu nie pojawiają się one aż tak często (a szkoda)."
       ],
       "extended_paragraphs": [
-        "O ile przez ostatnie lata opisywałem całe zatrzęsienie dronów kamikadze, o tyle znacznie ciekawszy wydaje mi się rozwój niewielkich bezzałogowców wielokrotnego użytku o charakterze bojowym. Ich obecność na polu bitwy zaczyna bowiem podważać tradycyjny podział obowiązków między piechotą a lotnictwem. Wszystko to w czasach, kiedy np. sami Amerykanie wydają całe miliardy dolarów na rozwój lotnictwa […]",
-        "Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Najnowsze poczynania Amerykanów pokazują, że wcale nie trzeba projektować kolejnych dronów od podstaw, aby potencjalnie zrewolucjonizować swoje wojsko już na poziomie oddziału. Tym razem do rozszerzenia możliwości bojowych ich piechoty przyczyniła się… drukarka 3D. Na dodatek wszystko zaczęło się w Polsce, gdzie żołnierze 101. Dywizji Powietrznodesantowej Armii USA postanowili zrobić ze swoich bezzałogowców coś więcej niż tylko latające kamery.",
-        "W dniach 2-8 listopada 2026 roku żołnierze wielozadaniowej kompanii Delta ze 101. Dywizji Powietrznodesantowej przeprowadzili w Fort Campbell ćwiczenia z wykorzystaniem dwóch nowych rozwiązań o nazwach DARK (Drone Agnostic Release Kit) oraz BLADE (Broad Lethality Air Deployed Effects). Ich wspólnym mianownikiem jest rozszerzenie możliwości bojowych niewielkich bezzałogowców, ale każde z nich pełni zupełnie inną funkcję.",
-        "Czytaj też: Pocisk poleci dalej i to bez silnika rakietowego. USA inwestują w niezwykły dopalacz artylerii",
-        "Za DARK odpowiada firma Orbital Research, która postawiła na modułowy system zrzucania ładunków, przystosowany do różnych platform latających. Jedną z nich jest rozpoznawczy Ghost-X firmy Anduril. Z kolei BLADE to eksperymentalna amunicja, która od podstaw powstała z myślą o bezzałogowcach. Według amerykańskiej armii ma ona zapewniać efekty porównywalne z konwencjonalną amunicją wojskową, choć szczegółowe parametry oraz wyniki prób pozostają na tę chwilę nieznane."
+        "Wśród zegarkowych nowości zwykle na pierwszy plan wysuwają się masywne, ponad czterdziestomilimetrowe modele. Cóż, takich powstaje najwięcej i są zwykle najlepiej wyposażone, ale to wcale nie oznacza, że zgrabniejszych nowości wcale nie ma. Po prostu nie pojawiają się one aż tak często (a szkoda). Na szczęście, jeśli szukaliście właśnie czegoś małego i eleganckiego, to Timex […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Timex i J.Crew wracają do kompaktowej klasyki vintage. W końcu coś na mniejsze nadgarstki \" ? Dodaj CHIP.pl do preferowanych źródeł w Google W ramach ten współpracy do oferty trafiły trzy nowe zegarki w stylu vintage, w tym zupełnie nowy projekt Roundabout oraz odświeżona odsłona filigranowego modelu Cavatina.",
+        "Główną nowością w całym zestawieniu jest Timex Roundabout, zaprojektowany od podstaw w wyjątkowo kompaktowym formacie. Zamiast klasycznego okręgu producent postawił tu na kształt określany mianem superelipsy, czyli harmonijne połączenie koła i kwadratu, które nadaje kopercie charakterystyczny, retro sznyt. Obudowa ze stali nierdzewnej ma zaledwie 31 mm średnicy i 6,5 mm grubości, a rozstaw lug to lug wynosi 18 mm, co czyni ten model niezwykle uniwersalnym niezależnie od szerokości nadgarstka.",
+        "Nowość przygotowano w dwóch spójnych wariantach stylistycznych, wycenionych identycznie na 198 dolarów (około 790–810 złotych). Pierwszy z nich (TW6A38100) łączy polerowaną kopertę i szczotkowaną tarczę w odcieniu złota z klasycznym, czarnym skórzanym paskiem. Drugi wariant (TW6A38200) stawia na chłodniejszą elegancję, gdzie mamy srebrną obudowę, srebrzystobiałą tarczę oraz brązowy pasek ze skóry.",
+        "W obu wersjach postawiono na pełne cyfry arabskie, kontrastowe czarne wskazówki zapewniające świetną czytelność oraz płaskie szkło mineralne. Dużym ułatwieniem w codziennym użytkowaniu są także teleskopy szybkiego wypinania, dzięki którym można zmienić pasek na inny w kilka sekund bez użycia jakichkolwiek narzędzi."
       ]
     },
     {
-      "id": "tech-6-bb32ae",
-      "entity_tag": "Sport Światowy",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sport Światowy (Wydarzenia Sportowe) (kluczowe liczby: 10%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "10%"
-      ],
-      "title": "Yo powraca, aby przypomnieć nam czasy, kiedy internet był fajny",
-      "original_title": "Yo is back to remind us of a time when the internet was fun",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:22",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Hej, niegdyś wirusowy, jednowyrazowy komunikator z 2014 roku, doczekał się nowoczesnego restartu z kompleksowym szyfrowaniem, widżetami i nie tylko.",
-        "Yo powraca, aby przypomnieć nam czasy, kiedy internet był fajny Sarah Perez 14:22 PST · 4 grudnia 2026 W prostszych czasach, już w 2014 roku, startup o nazwie Yo zebrał ponad milion dolarów za swojego mobilnego komunikatora, który wysyłał „yo” do Twoich znajomych.",
-        "Aplikacja właśnie wysłała Twojemu znajomemu alert z informacją „yo”."
-      ],
-      "extended_paragraphs": [
-        "Hej, niegdyś wirusowy, jednowyrazowy komunikator z 2014 roku, doczekał się nowoczesnego restartu z kompleksowym szyfrowaniem, widżetami i nie tylko.",
-        "Yo powraca, aby przypomnieć nam czasy, kiedy internet był fajny Sarah Perez 14:22 PST · 4 grudnia 2026 W prostszych czasach, już w 2014 roku, startup o nazwie Yo zebrał ponad milion dolarów za swojego mobilnego komunikatora, który wysyłał „yo” do Twoich znajomych. To wszystko. Aplikacja właśnie wysłała Twojemu znajomemu alert z informacją „yo”. Następnie możesz kliknąć imię znajomego i odesłać „yo”. Niektórzy twierdzili, że może to być kolejny pomysł wart miliard dolarów. Niestety, tak nie było.",
-        "Jednak w swoim czasie Yo był sensacją wirusową, ponieważ regularnie pojawiał się w aktualizacjach, które zawierały takie dodatki, jak obsługa linków i hashtagów oraz interfejs API. Utworzono sklep Yo Store, aby oferować bezpłatne powiadomienia od około 150 dostawców usług, w tym BuzzFeed, NBA, Coinbase, TechCrunch, MTV i innych. Oznaczało to, że możesz uzyskać „jo” na przykład, gdy paczka została dostarczona, pojawiły się nowe wiadomości lub cena Bitcoina zmieniła się o ponad 10%.",
-        "Ostatecznie jednak nawet crowdfunding nie był w stanie uratować startupu, a jego pracownicy przenieśli się do innych projektów.",
-        "Teraz Yo powraca, najwyraźniej z błogosławieństwem swojego pierwotnego twórcy – twierdzi witryna. Pod nową marką YoAgain programista Christopher Eller udostępnił w sklepach z aplikacjami ponownie uruchomioną wersję YoAgain po wcześniejszych testach na iOS i Androidzie. (Wersja na Androida jest w fazie beta.)"
-      ]
-    },
-    {
-      "id": "tech-2-5cdf14",
+      "id": "tech-4-726272",
       "entity_tag": "NVIDIA (NASDAQ: NVDA)",
       "sector": "Półprzewodniki & AI",
-      "market_impact": "MEDIUM",
+      "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "W nowym zgłoszeniu do SEC Nvidia zarzuca swoim szefom, że śledztwo w sprawie Huanga trwa",
-      "original_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "title": "Jensen Huang nie pamięta",
+      "original_title": "Jensen Huang does not recall",
       "is_foreign": true,
       "lang": "EN",
-      "time": "01:29",
+      "time": "16:45",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Wyjaśniając, dlaczego raport kwartalny jest spóźniony, spółka wskazała na problem z „tonem na górze”.",
-        "W nowym zgłoszeniu do SEC Nvidia obwinia swoich własnych szefów, podczas gdy dochodzenie w sprawie Huanga trwa.",
-        "Julie Bort 17:29 PST · 4 grudnia 2026 r. W piątek Nvidia oficjalnie nie dotrzymała rutynowego terminu na złożenie 10-Q, kwartalnego raportu finansowego składanego przez spółki publiczne SEC."
+        "Dyrektor generalny Nvidii, Jensen Huang, podczas swoich zeznań w Kongresie za zamkniętymi drzwiami powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
+        "Jak wynika z nowego oświadczenia komisji, Jensen Huang nie pamięta Anthony’ego Ha 8:45 AM PST · 5 grudnia 2026 r. Dyrektor generalny Nvidii Jensen Huang podczas swoich zeznań za zamkniętymi drzwiami przed Komisją Spraw Zagranicznych Izby Reprezentantów powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
+        "Po wtorkowych zeznaniach Huanga przewodniczący komisji Brian Mast (republikanin) skrytykował znajdującego się w trudnej sytuacji dyrektora wykonawczego za „umyślną ślepotę” i stwierdził, że Huang wielokrotnie zapewniał o niewiedzy, gdy zadawał mu podstawowe pytania."
       ],
       "extended_paragraphs": [
-        "Wyjaśniając, dlaczego raport kwartalny jest spóźniony, spółka wskazała na problem z „tonem na górze”.",
-        "W nowym zgłoszeniu do SEC Nvidia obwinia swoich własnych szefów, podczas gdy dochodzenie w sprawie Huanga trwa. Julie Bort 17:29 PST · 4 grudnia 2026 r. W piątek Nvidia oficjalnie nie dotrzymała rutynowego terminu na złożenie 10-Q, kwartalnego raportu finansowego składanego przez spółki publiczne SEC. W przeciwieństwie do raportu rocznego, raport 10-Q nie podlega audytowi. Zamiast tego dyrektor finansowa Nvidii Colette Kress złożyła „powiadomienie o spóźnionym złożeniu wniosku”, prosząc o więcej czasu.",
-        "Opóźnienie nie powinno zszokować nikogo w społeczności finansowej, ale to, co napisano w zawiadomieniu, może. Nie wywierało to żadnego wpływu i nie zadowalało się niejasnymi odniesieniami korporacyjnymi do skandalów firmy.",
-        "Przeciwnie, stwierdzono, że zarząd Nvidii nadal prowadzi dochodzenie w sprawie romansu dyrektora generalnego Jensena Huanga z byłym dyrektorem Megaspeed, klientem Nvidii z Singapuru podejrzanym o przemyt chipów firmy do Chin. Huang przyznał się do tej sprawy i złożył rezygnację w listopadzie, ale później został przywrócony na stanowisko i w czwartek zeznawał przed Kongresem. Nvidia oświadczyła również, że bada, „czy taka relacja spowodowała jakiekolwiek naruszenie amerykańskiego prawa lub jego zasad”.",
-        "Następnie napisano, że bada także byłego szefa sprzedaży Nvidii, Ajaya Puri, w związku z jego „związkami z byłym liderem sprzedaży w Super Micro Computer, Inc”. Jeden ze współzałożycieli Super Micro wraz z innymi osobami powiązanymi z tą firmą również został na początku tego roku oskarżony o przemyt chipów do Chin."
+        "Dyrektor generalny Nvidii, Jensen Huang, podczas swoich zeznań w Kongresie za zamkniętymi drzwiami powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
+        "Jak wynika z nowego oświadczenia komisji, Jensen Huang nie pamięta Anthony’ego Ha 8:45 AM PST · 5 grudnia 2026 r. Dyrektor generalny Nvidii Jensen Huang podczas swoich zeznań za zamkniętymi drzwiami przed Komisją Spraw Zagranicznych Izby Reprezentantów powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
+        "Po wtorkowych zeznaniach Huanga przewodniczący komisji Brian Mast (republikanin) skrytykował znajdującego się w trudnej sytuacji dyrektora wykonawczego za „umyślną ślepotę” i stwierdził, że Huang wielokrotnie zapewniał o niewiedzy, gdy zadawał mu podstawowe pytania. Teraz pełny zapis jest dostępny dla publiczności do samodzielnego przeczytania.",
+        "Podczas jednej z rozmów John Moolenaar (republikański przewodniczący komisji specjalnej Izby Reprezentantów ds. Komunistycznej Partii Chin) zapytał Huanga, czy posiada on poświadczenie bezpieczeństwa narodowego, na co odpowiedział: „Od czasu do czasu, proszę pana”.",
+        "Kiedy Mast zapytał o konkretne zezwolenie, jakie posiada Huang, dyrektor odpowiedział: „Nie jestem pewien, proszę pana”. Następnie Mast wspomniał o konkretnych poziomach zezwolenia, a Huang za każdym razem odpowiadał: „Nie wiem”, „Nie znam tych” lub „Nie pamiętam”."
       ]
     },
     {
-      "id": "tech-3-f535db",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Fiszki i quizy z PDF-u bez ręcznego przepisywania. Sprawdziłam Lynote AI",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/fiszki-i-quizy-z-pdf-u-bez-recznego-przepisywania-sprawdzilam-lynote-ai",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/lynote-ai-chip-biblioteka-import-pdf.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Korepetytor ma o tyle niewdzięczne zadanie, że po jego pierwszym wyjaśnieniu można bez końca pytać: ale właściwie dlaczego?",
-        "Przy nauce to rozsądny odruch, choć nie każdy ma ochotę omawiać z nami po raz piąty tę samą definicję.",
-        "Lynote AI proponuje do takiej pracy własnego asystenta, dostępnego tuż obok notatki z czytanego materiału."
-      ],
-      "extended_paragraphs": [
-        "Korepetytor ma o tyle niewdzięczne zadanie, że po jego pierwszym wyjaśnieniu można bez końca pytać: ale właściwie dlaczego? Przy nauce to rozsądny odruch, choć nie każdy ma ochotę omawiać z nami po raz piąty tę samą definicję. Lynote AI proponuje do takiej pracy własnego asystenta, dostępnego tuż obok notatki z czytanego materiału. Pomysł opiera się […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Import własnego PDF-u i pole do dodania linku do filmu w bibliotece materiałów. Zrzut ekranu: Lynote AI.",
-        "Pomysł opiera się na dokumentach, które sami dostarczymy aplikacji. Mogą to być materiały z kursu, slajdy prowadzącego albo wykład na YouTube. Lynote AI ma je opracować i pomóc w dalszej nauce, dzięki czemu po wygenerowaniu notatki pozostaje jeszcze coś do zrobienia z jej treścią. To sensowna obietnica, szczególnie jeśli dotąd po zapisaniu pliku traciliśmy go z oczu aż do wieczoru przed egzaminem. Chciałam sprawdzić, jak wygląda taka praca z bliska, więc przygotowałam krótki polski PDF o DNS.",
-        "Zaczęłam od biblioteki notatnika Lynote AI , do której można dodać dokument, prezentację, PDF lub link do filmu. Po przetworzeniu mojego pliku aplikacja przygotowała trzy sekcje i trzy kluczowe zagadnienia. Mogłam wybrać naukę sekcja po sekcji, określić cel i wskazać termin albo pozostawić go nieokreślonym. Podoba mi się taki początek, bo materiał otrzymuje kolejność, a ja nie muszę zastanawiać się, jakim rozbudowanym poleceniem uruchomić rozmowę. Od razu miałam przed sobą fragment dotyczący funkcji DNS i mogłam porównać go z własnym dokumentem.",
-        "Do nauki można wykorzystać również film, co sprawdziłam na wykładzie o usługach sieciowych z kanału Grow with Google. Moduł transkrypcji pokazał tekst obok odtwarzacza i dodał znaczniki czasu. To pomaga wrócić do jednego wyjaśnienia bez ponownego oglądania wszystkiego od początku. Przy dłuższym kursie łatwo docenić taki dostęp, szczególnie gdy pamiętamy ogólny sens wypowiedzi, ale potrzebujemy sprawdzić konkretny termin. Moduł korzysta z napisów dostępnych w YouTube, więc ich brak może uniemożliwić uzyskanie transkrypcji. Do schematu na tablicy nadal najlepiej wrócić w nagraniu."
-      ]
-    },
-    {
-      "id": "tech-8-f23110",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 500 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "500 milionów dolarów"
-      ],
-      "title": "Kalifornia do klientów zmęczonych chatbotem: od 2027 r. będzie można wymagać ludzkiego agenta",
-      "original_title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:52",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
-      "image_source": "Fot. / Źródło: Ars Technica",
-      "lead_story": false,
-      "summary_points": [
-        "Duże firmy muszą zaoferować prawdziwą osobę w ciągu 15 minut lub umówić się na rozmowę.",
-        "Nowe prawo, które dotyczy wyłącznie dużych firm – definiowanych jako te, które osiągają co najmniej 500 milionów dolarów rocznych przychodów – pozwala mieszkańcom Golden State ominąć chatboty wykorzystujące wyłącznie sztuczną inteligencję.",
-        "Ponadto prawo stanowi, że firmy działające w Kalifornii nie mogą „prezentować, że chatbot obsługi klienta jest człowiekiem”, a chatboty muszą „jasno i wyraźnie ujawniać, że chatbot obsługi klienta został sztucznie wygenerowany”."
-      ],
-      "extended_paragraphs": [
-        "Duże firmy muszą zaoferować prawdziwą osobę w ciągu 15 minut lub umówić się na rozmowę.",
-        "Nowe prawo, które dotyczy wyłącznie dużych firm – definiowanych jako te, które osiągają co najmniej 500 milionów dolarów rocznych przychodów – pozwala mieszkańcom Golden State ominąć chatboty wykorzystujące wyłącznie sztuczną inteligencję.",
-        "Ponadto prawo stanowi, że firmy działające w Kalifornii nie mogą „prezentować, że chatbot obsługi klienta jest człowiekiem”, a chatboty muszą „jasno i wyraźnie ujawniać, że chatbot obsługi klienta został sztucznie wygenerowany”.",
-        "Autorem projektu ustawy, który został podpisany pod koniec września przez ustępującego gubernatora Gavina Newsoma, był członek Zgromadzenia Rick Chavez Zbur. Ustawodawca reprezentuje obszar zachodniego hrabstwa Los Angeles, rozciągający się od Santa Monica po Hollywood.",
-        "\"Muszę ci powiedzieć, że to prawdopodobnie najpopularniejszy projekt ustawy, jaki miałem w zeszłym cyklu! Wystarczy, że porozmawiasz o platformach obsługi klienta, dowolnym miejscu pracy, każdej imprezie - a wszyscy będą narzekać na niemożność rozwiązania prostych potrzeb za pośrednictwem platform obsługi klienta. \""
-      ]
-    },
-    {
-      "id": "tech-7-7a6852",
+      "id": "tech-5-e05ffa",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Pamiętasz te wielkie wieże stereo? Stały w polskich salonach, a potem nagle zniknęły",
+      "title": "Poza podziałem na bozony i fermiony. Kwantowy symulator z MIT rejestruje pierwsze takie paracząstki",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "09:00",
+      "time": "15:38",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/poza-podzialem-na-bozony-i-fermiony-kwantowy-symulator-z-mit-rejestruje-pierwsze-takie-paraczastki",
+      "image_url": "https://konto.chip.pl/uploads/2021/12/bozon-higgsa-cern.png",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Rzeczywistość kwantowa wciąż kryje fundamentalne pytania, na które klasyczne superkomputery nie są w stanie odpowiedzieć.",
+        "Jak zauważa Max Hays z Massachusetts Institute of Technology (MIT), o ile w konwencjonalnej maszynie symulacja pozostaje jedynie abstrakcyjnym ciągiem instrukcji w kodzie, o tyle w symulatorze kwantowym badane obiekty wyłaniają się fizycznie w ściśle określonym punkcie przestrzeni mikrofalowej.",
+        "Wraz […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Poza podziałem na bozony i fermiony."
+      ],
+      "extended_paragraphs": [
+        "Rzeczywistość kwantowa wciąż kryje fundamentalne pytania, na które klasyczne superkomputery nie są w stanie odpowiedzieć. Jak zauważa Max Hays z Massachusetts Institute of Technology (MIT), o ile w konwencjonalnej maszynie symulacja pozostaje jedynie abstrakcyjnym ciągiem instrukcji w kodzie, o tyle w symulatorze kwantowym badane obiekty wyłaniają się fizycznie w ściśle określonym punkcie przestrzeni mikrofalowej. Wraz […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Poza podziałem na bozony i fermiony. Kwantowy symulator z MIT rejestruje pierwsze takie paracząstki \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Według Zhiyuana Wanga z Perimeter Institute w Kanadzie eksperyment ten wyznacza zaledwie początek nowej drogi, przełamującej utrwalony od niemal stulecia dychotomiczny podział świata cząstek na dwie ściśle zdefiniowane kategorie.",
+        "Podstawowy podział cząstek elementarnych opiera się na ich statystyce kwantowej – czyli na zachowaniu układu podczas zamiany miejscami dwóch identycznych obiektów oraz limicie dopuszczalnych obsadzeń tego samego stanu kwantowego. Bozony cechują się symetryczną funkcją falową, dzięki czemu ich przestawienie nie nakłada żadnej kary fazowej, a w jednym stanie kwantowym może gromadzić się nieskończenie wiele cząstek.",
+        "Z kolei fermiony stanowią ich dokładne przeciwieństwo: zamiana miejsc generuje zmianę znaku funkcji falowej (antysymetrię), a reguła Pauliego wyklucza obecność więcej niż jednego fermionu w identycznym stanie kwantowym. Choć już w latach 50. XX wieku fizycy teoretyczni sformułowali hipotezę istnienia trzeciej, pośredniej klasy stanów – nazwanych paracząstkami ( paraparticles ) – przez kolejne dekady panowało przekonanie, że ich laboratoryjne odróżnienie od standardowych fermionów i bozonów jest z zasady niemożliwe.",
+        "Przełom teoretyczny nastąpił w 2025 roku, gdy Kaden Hazzard z Rice University w Teksasie oraz wspomniany Zhiyuan Wang udowodnili matematycznie, że ograniczenie to da się obejść, wskazując konkretne cechy mierzalne pozwalające zidentyfikować obecność paracząstek w układach laboratoryjnych."
+      ]
+    },
+    {
+      "id": "tech-6-3eced2",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Pierścień Pebble za 75 dolarów sprawia, że agenci AI są na wyciągnięcie ręki",
+      "original_title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:15",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Pebble's Index 01 może robić dobre notatki i przypomnienia, nawet jeśli nie korzystasz ze sztucznej inteligencji.",
+        "Pierścień Pebble za 75 dolarów sprawia, że ​​agenci AI są na wyciągnięcie ręki Ivan Mehta 8:15 PST · 5 grudnia 2026 r. Sztuczna inteligencja tchnęła nowe życie w różnego rodzaju gadżety na całym świecie.",
+        "Widzieliśmy nowe formy i funkcje w przypadku Rabbit R1, Humane Pin, notatnika Plaud AI, zawieszki Friend, kontrolera agenta OpenAI i pierścienia Sandbar's Stream."
+      ],
+      "extended_paragraphs": [
+        "Pebble's Index 01 może robić dobre notatki i przypomnienia, nawet jeśli nie korzystasz ze sztucznej inteligencji.",
+        "Pierścień Pebble za 75 dolarów sprawia, że ​​agenci AI są na wyciągnięcie ręki Ivan Mehta 8:15 PST · 5 grudnia 2026 r. Sztuczna inteligencja tchnęła nowe życie w różnego rodzaju gadżety na całym świecie. Widzieliśmy nowe formy i funkcje w przypadku Rabbit R1, Humane Pin, notatnika Plaud AI, zawieszki Friend, kontrolera agenta OpenAI i pierścienia Sandbar's Stream. Wiele z nich ma związek z kontrolowaniem agentów lub zachęcaniem sztucznej inteligencji do utworzenia zadania.",
+        "Pierścień Pebble Index 01 eliminuje większość tej złożoności i skupia się na zaledwie kilku zadaniach. Posiada przycisk umożliwiający rozpoczęcie nagrywania, mikrofon do przechwytywania głosu i to wszystko. Nie ma nawet pinu ładującego, portu ani obudowy.",
+        "Pierścionka noszę od kilku miesięcy i podoba mi się jego minimalistyczny krój. W przeciwieństwie do niektórych gadżetów nastawionych na słuchanie muzyki w otoczeniu, nie trzeba ich nosić przez cały czas, aby rejestrować notatki. Nie muszę myśleć o tym, jak mogę później wykorzystać sztuczną inteligencję do przetwarzania moich nagrań ani martwić się, że w pierścieniu wyczerpie się bateria. Działa zgodnie z reklamą.",
+        "Pierścionek jest lekki i waży około 5 gramów, więc ledwo czuję jego ciężar. Na pierścieniu nie ma czujników do śledzenia, ale jest gumowy przycisk, lampka kontrolna i mikrofon. Zachowaj przycisk wyglądający jak naukowiec; urządzenie jest gładkie."
+      ]
+    },
+    {
+      "id": "tech-7-3d457e",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Świąteczne zakupy i zwroty. Kiedy sprzedawca musi oddać pieniądze?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/wieze-stereo-z-lat-90",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/wieze-stereo-z-lat-90-6.jpeg",
+      "source_url": "https://antyweb.pl/swiateczne-zakupy-i-zwroty-kiedy-sprzedawca-musi-oddac-pieniadze",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/172681188_S.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "wielkie wieże stereo Sony, Aiwa, Technics czy Philips były marzeniem wielu Polaków.",
-        "Magnetofony, zmieniarki płyt, korektory graficzne i migające wyświetlacze robiły naprawdę duże wrażenie.",
-        "Powspominajmy te czasy i weźmy pod lupę sprzęt, który dziś nie jest już raczej standardem w naszych domach."
+        "Nie każdy zakup można zwrócić bez podania przyczyny, a popularne przekonanie o 14 dniach na odzyskanie pieniędzy nie dotyczy wszystkich sklepów i produktów.",
+        "O czym jeszcze warto wiedzieć?",
+        "Czarny piątek, czyli pierwszą fazę zakupowego szaleństwa, mamy już za sobą, jednak prawdziwa gorączka zaczyna się dopiero teraz."
       ],
       "extended_paragraphs": [
-        "W latach 90. wielkie wieże stereo Sony, Aiwa, Technics czy Philips były marzeniem wielu Polaków. Magnetofony, zmieniarki płyt, korektory graficzne i migające wyświetlacze robiły naprawdę duże wrażenie. Powspominajmy te czasy i weźmy pod lupę sprzęt, który dziś nie jest już raczej standardem w naszych domach.",
-        "W latach 90. wieża stereo była niemal tak ważnym elementem nowoczesnego domu, jak kolorowy telewizor. Wszędzie tam, gdzie muzyka była czymś więcej niż tłem puszczanym z radia, marzyło się o takim sprzęcie. Kilka segmentów ustawionych jeden na drugim, dziesiątki przycisków, a często również migające wskaźniki – tak wyglądało domowe centrum muzycznej rozrywki.",
-        "Zanim muzyka przeniosła się do serwisów streamingowych i smartfonów, domowe zestawy audio były jednym z podstawowych sposobów słuchania ulubionych wykonawców. Wieże stereo pozwalały odtwarzać kasety magnetofonowe, płyty CD i audycje radiowe. Niektóre zestawy obejmowały również gramofon, choć w latach 90. winyle nie miały chyba najlepszego czasu.",
-        "Z tamtych czasów pamiętam urządzenia takich marek jak Sony, Aiwa, Technics, Pioneer, JVC, Philips, Sharp i Panasonic. Centralną część zestawu tworzyło kilka modułowych sprzętów ustawionych jeden na drugim (później były to jednoelementowe urządzenia imitujące piętrową konstrukcję), a po bokach znajdowały się często pokaźnych rozmiarów kolumny głośnikowe.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Producenci prześcigali się w liczbie funkcji, przycisków i efektów wizualnych. Podświetlane wyświetlacze, ruchome wskaźniki poziomu dźwięku i duże pokrętła miały robić wrażenie. Często równie ważne jak brzmienie było to, jak sprzęt prezentował się w pokoju."
+        "Nie każdy zakup można zwrócić bez podania przyczyny, a popularne przekonanie o 14 dniach na odzyskanie pieniędzy nie dotyczy wszystkich sklepów i produktów. O czym jeszcze warto wiedzieć?",
+        "Czarny piątek, czyli pierwszą fazę zakupowego szaleństwa, mamy już za sobą, jednak prawdziwa gorączka zaczyna się dopiero teraz. Najpierw bowiem prezenty na Mikołaja, a później już zasadnicze zakupy przedświąteczne. Polacy – według Barometru Providenta – chcą na tegoroczne święta przeznaczyć średnio 1410 zł. Będziemy kupować online, będziemy kupować stacjonarnie i będziemy też zapewne aktywnie zwracać zakupione towary, bo prezenty nie zawsze bywają udane. Warto więc przypomnieć sobie, kiedy sklep ma obowiązek uznać zwrot i oddać pieniądze, a kiedy ma prawo tego odmówić.",
+        "Mawiają, że kto w handlu bezpośrednim pracował, ten w cyrku się nie śmieje – a na pewno do śmiechu mu nie jest, gdy w świątecznym szale zakupowym trafia na konsumenta, nieznającego swoich praw i obowiązków. Wiele osób jest przekonanych, że zakupy zrobione w stacjonarnej placówce można zwracać do woli, ale to nieprawda. Warto zapamiętać jedną zasadę – zwrot pełnowartościowego towaru to dobra wola sklepu. Prawo nie wymaga od sprzedawcy przyjęcia zwrotu sprawnego towaru tylko dlatego, że klient się rozmyślił lub prezent okazał się nietrafiony.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Jakie sklepy kierują się zasadą dobrej woli? Najczęściej to sklepy odzieżowe, które zgadzają się na zwroty towaru pod warunkiem, że ten nie jest znoszony lub uszkodzony, czasem tylko wtedy, gdy na produkcie wciąż znajduje się metka.",
+        "A co z elektroniką? Sklepy takie jak MediaMarkt czy RTV EURO AGD przyjmują zwroty nierozpakowanych towarów – warto to zapamiętać, bo sklepy w okresie świątecznym komunikują taką możliwość, ale nie dodają, że zdjęta folia czy zdarte z opakowania plomby mogą wystarczyć do odmowy zwrotu pieniędzy. Tu jednak znów może pojawić się alternatywa w postaci zwrotu, ale na kartę podarunkową – pieniądze trzeba więc ponownie wydać w tym samym miejscu."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-2-07de23",
-      "entity_tag": "GPW w Warszawie",
-      "sector": "Rynek Kapitałowy",
+      "id": "swiat-1-99de50",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Rynek Kapitałowy” (GPW w Warszawie) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Huang powiedział „nie pamiętam” i „nie wiem” ponad 250 razy podczas zeznań za zamkniętymi drzwiami",
-      "original_title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "03:44",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
+      "title": "Kreml szykuje się do konfrontacji z NATO. Władimir Putin podpisał dekret",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:01",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-05/kreml-szykuje-sie-do-konfrontacji-z-nato-putin-podpisal-dekret-dotyczacy-arktyki/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/5h/5h2725zg3jbwzg8jed681xdxrg34n9ov.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": true,
       "summary_points": [
-        "Z nowo opublikowanych transkrypcji wynika, że w ciągu prawie 12 godzin zeznań szef Nvidii powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
-        "Przewodniczący komisji, które w piątek opublikowały protokół i protokół przesłuchania, stwierdziły w oświadczeniu, że Huang „umyślnie nie dostrzegał swojej roli w naszym bezpieczeństwie narodowym i mamy poważne obawy, że nie potrafi przypomnieć sobie podstawowych faktów”.",
-        "Ustawodawcy obu partii zaatakowali Huanga za jego niedawne wystąpienia na Kapitolu, podczas których zapytano go o jego relacje z podejrzanym chińskim szpiegiem i możliwy przemyt chipów Nvidia."
+        "Prezydent Rosji Władimir Putin zatwierdził nową Strategię Rozwoju Arktyki do 2050 roku.",
+        "Przewiduje ona przygotowanie regionów arktycznych do wojny z NATO - twierdzi niezależny serwis The Moscow Times.",
+        "\" NATO postrzega Arktykę jako potencjalny teatr działań wojskowych i ćwiczy użycie sił zbrojnych w warunkach arktycznych, w tym możliwość użycia broni jądrowe j\" - napisano w dokumencie podpisanym przez rosyjskiego przywódcę, który cytuje \"The Moscow Times\"."
       ],
       "extended_paragraphs": [
-        "Z nowo opublikowanych transkrypcji wynika, że w ciągu prawie 12 godzin zeznań szef Nvidii powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
-        "Przewodniczący komisji, które w piątek opublikowały protokół i protokół przesłuchania, stwierdziły w oświadczeniu, że Huang „umyślnie nie dostrzegał swojej roli w naszym bezpieczeństwie narodowym i mamy poważne obawy, że nie potrafi przypomnieć sobie podstawowych faktów”.",
-        "Ustawodawcy obu partii zaatakowali Huanga za jego niedawne wystąpienia na Kapitolu, podczas których zapytano go o jego relacje z podejrzanym chińskim szpiegiem i możliwy przemyt chipów Nvidia.",
-        "W piątek prezydent Donald Trump wezwał do zakończenia przesłuchań w Kongresie, aby Huang mógł wrócić do pracy.",
-        "Nvidia również w piątek poinformowała, że ​​opóźnia przesłanie kwartalnego raportu finansowego do Komisji Papierów Wartościowych i Giełd i dokonuje przeglądu ujawnień ujawnionych inwestorom po przesłuchaniach Huanga, podczas których zapytano go o wcześniejsze oświadczenia i działalność drugiej najcenniejszej firmy na świecie, której kieruje od ponad trzech dekad."
+        "Prezydent Rosji Władimir Putin zatwierdził nową Strategię Rozwoju Arktyki do 2050 roku. Przewiduje ona przygotowanie regionów arktycznych do wojny z NATO - twierdzi niezależny serwis The Moscow Times.",
+        "\" NATO postrzega Arktykę jako potencjalny teatr działań wojskowych i ćwiczy użycie sił zbrojnych w warunkach arktycznych, w tym możliwość użycia broni jądrowe j\" - napisano w dokumencie podpisanym przez rosyjskiego przywódcę, który cytuje \"The Moscow Times\".",
+        "Z dokumentu wynika, że Rosja obawia się rosnącego zainteresowania Wielkiej Brytanii Arktyką . Przekroczeniem Rubikonu było też wejście do NATO dwóch nowych członków: Finlandii i Szwecji, które również mają swoje interesy na dalekiej północy.",
+        "Co konkretnie wynika z dokumentu? Władimir Putin zdecydował się wzmocnić obecność wojskową w regionie, a także wydał polecenie przeszkolenia lokalnej ludności na wypadek konfliktu.",
+        "Zaplanowano także remont części baz wojskowych na dalekiej północy Rosji, które pamiętają jeszcze czasy ZSRR. Zdaniem \"Newsweeka\" kilka takich obiektów oddano do użytku po inwazji na Ukrainę."
       ]
     },
     {
-      "id": "swiat-1-0f193d",
+      "id": "swiat-2-c27683",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Surowce Przemysłowe” (Miedź (LME)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Trzej obcokrajowcy spośród ośmiu zabitych w ataku bojowników na pakistańską kopalnię",
+      "original_title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:08",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Dziesiątki kolejnych osób zostało zakładnikami w wyniku ataku na projekt wydobywczy Reko Diq w Beludżystanie.",
+        "Źródło obrazu, Barrick Mining Corporation Tytuł zdjęcia: Atak miał miejsce na terenie projektu Reko Diq w Beludżystanie Rząd twierdzi, że w ataku bojowników na projekt wydobywczy w pakistańskim regionie Beludżystan zginęło trzech cudzoziemców i pięciu Pakistańczyków.",
+        "Ministerstwo spraw zagranicznych Pakistanu podało, że wśród ofiar śmiertelnych jest jeden Australijczyk i dwóch obywateli Republiki Południowej Afryki."
+      ],
+      "extended_paragraphs": [
+        "Dziesiątki kolejnych osób zostało zakładnikami w wyniku ataku na projekt wydobywczy Reko Diq w Beludżystanie.",
+        "Źródło obrazu, Barrick Mining Corporation Tytuł zdjęcia: Atak miał miejsce na terenie projektu Reko Diq w Beludżystanie",
+        "Rząd twierdzi, że w ataku bojowników na projekt wydobywczy w pakistańskim regionie Beludżystan zginęło trzech cudzoziemców i pięciu Pakistańczyków.",
+        "Ministerstwo spraw zagranicznych Pakistanu podało, że wśród ofiar śmiertelnych jest jeden Australijczyk i dwóch obywateli Republiki Południowej Afryki. Zamordowanych nie udało się zidentyfikować.",
+        "Władze podały, że inni zostali wzięci jako zakładnicy, a kolejnych 14 zostało rannych w ataku. Rząd podał, że podczas akcji ratowania zakładników zginęło siedmiu napastników."
+      ]
+    },
+    {
+      "id": "swiat-3-0f193d",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1741,7 +1765,39 @@
       ]
     },
     {
-      "id": "swiat-3-c164b7",
+      "id": "swiat-4-2231ab",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Od „Signalgate” do sekretarza prasowego Białego Domu: kim jest nowy rzecznik Trumpa Mike Waltz?",
+      "original_title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "10:04",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Waltz ma przejąć obowiązki w styczniu, po tym jak stanowisko to pozostało nieobsadzone po pięciodniowej kadencji Katie Zacharia w październiku.",
+        "Źródło zdjęcia, Reuters Autor: Freya Scott-Turner Opublikowano 8 godzin temu Ambasador USA przy ONZ Mike Waltz został mianowany nowym sekretarzem prasowym Białego Domu Donalda Trumpa.",
+        "Oświadczenie amerykańskiego prezydenta w piątek następuje siedem tygodni po rezygnacji konserwatywnej komentatorki Katie Zacharia po pięciodniowym sprawowaniu tej funkcji."
+      ],
+      "extended_paragraphs": [
+        "Waltz ma przejąć obowiązki w styczniu, po tym jak stanowisko to pozostało nieobsadzone po pięciodniowej kadencji Katie Zacharia w październiku.",
+        "Źródło zdjęcia, Reuters Autor: Freya Scott-Turner Opublikowano 8 godzin temu Ambasador USA przy ONZ Mike Waltz został mianowany nowym sekretarzem prasowym Białego Domu Donalda Trumpa.",
+        "Oświadczenie amerykańskiego prezydenta w piątek następuje siedem tygodni po rezygnacji konserwatywnej komentatorki Katie Zacharia po pięciodniowym sprawowaniu tej funkcji.",
+        "Waltz (52 l.) jest emerytowanym pułkownikiem wojskowym i byłym republikańskim kongresmenem na Florydzie, ale być może najbardziej znany jest z pięciu miesięcy, które pełnił jako doradca Trumpa ds. bezpieczeństwa narodowego w 2025 r.",
+        "Został usunięty ze stanowiska po omyłkowym dodaniu dziennikarza do czatu grupowego na platformie komunikacyjnej Signal, gdzie wysocy rangą urzędnicy ds. bezpieczeństwa omawiali wrażliwe plany wojskowe w Jemenie."
+      ]
+    },
+    {
+      "id": "swiat-5-c164b7",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1773,70 +1829,6 @@
       ]
     },
     {
-      "id": "swiat-4-7d1fdc",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Ambasador USA przy ONZ Mike Waltz nowym sekretarzem prasowym Białego Domu",
-      "original_title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "05:25",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Waltz wcześniej pełnił funkcję doradcy ds.",
-        "bezpieczeństwa narodowego, ale opuścił to stanowisko po tym, jak przez pomyłkę dodał dziennikarza do poufnego czatu w Signal.",
-        "Źródło zdjęcia, EPA Autor: Helen Sullivan BBC News Opublikowano 4 godziny temu Donald Trump mianował ambasadora USA przy ONZ Mike'a Waltza na nowego sekretarza prasowego Białego Domu."
-      ],
-      "extended_paragraphs": [
-        "Waltz wcześniej pełnił funkcję doradcy ds. bezpieczeństwa narodowego, ale opuścił to stanowisko po tym, jak przez pomyłkę dodał dziennikarza do poufnego czatu w Signal.",
-        "Źródło zdjęcia, EPA Autor: Helen Sullivan BBC News Opublikowano 4 godziny temu Donald Trump mianował ambasadora USA przy ONZ Mike'a Waltza na nowego sekretarza prasowego Białego Domu.",
-        "Trump ogłosił tę nominację na swojej platformie Truth Social późnym wieczorem w piątkowy wieczór, siedem tygodni po rezygnacji Katie Zacharia ze stanowiska. Jej kadencja trwała pięć dni.",
-        "Powiedział, że Walc zacznie się 1 stycznia. Do tego czasu nie było jasne, kto będzie pełnił funkcję sekretarza prasowego.",
-        "Przed przydzieleniem go do ONZ Waltz był doradcą Trumpa ds. bezpieczeństwa narodowego. Odszedł ze stanowiska po tym, jak przez pomyłkę dodał dziennikarza do czatu Signal z wysokimi rangą urzędnikami bezpieczeństwa, którzy omawiali wrażliwe plany wojskowe w Jemenie."
-      ]
-    },
-    {
-      "id": "swiat-5-c3b029",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Rynki Globalne” (Wall Street (USA)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Katastrofa amerykańskiego F-16. Trump: Może został trafiony",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "08:09",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-05/katastrofa-amerykanskiego-f-16-trump-moze-zostal-trafiony/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4z/4z65ii8npmtpozv1v5z4bn1a46tshd5i.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Amerykański myśliwiec F-16 rozbił się w piątek w pobliżu cieśniny Ormuz, a pilot został uratowany - potwierdził prezydent USA Donald Trump.",
-        "Dowództwo Centralne Stanów Zjednoczonych przekazało, że przyczyny zdarzenia wyjaśni śledztwo.",
-        "Dowództwo Centralne Stanów Zjednoczonych wydało komunikat w którym potwierdziło, że pilot F-16 Sił Powietrznych USA został uratowany po awaryjnym katapultowaniu się w pobliżu wybrzeży Omanu."
-      ],
-      "extended_paragraphs": [
-        "Amerykański myśliwiec F-16 rozbił się w piątek w pobliżu cieśniny Ormuz, a pilot został uratowany - potwierdził prezydent USA Donald Trump. Dowództwo Centralne Stanów Zjednoczonych przekazało, że przyczyny zdarzenia wyjaśni śledztwo.",
-        "Dowództwo Centralne Stanów Zjednoczonych wydało komunikat w którym potwierdziło, że pilot F-16 Sił Powietrznych USA został uratowany po awaryjnym katapultowaniu się w pobliżu wybrzeży Omanu. \"Dokładna przyczyna incydentu jest przedmiotem dochodzenia. Pilot jest w dobrym stanie \" - przekazano.",
-        "- Być może (myśliwiec - red.) został trafiony, a może była to jakaś usterka samego samolotu - powiedział dziennikarzom Donald Trump, cytowany przez agencję Reutera. - Ale może jednak został trafiony - dodał amerykański prezydent.",
-        "- Wszystko z nim w porządku. Mają go - stwierdził Trump, pytany przez Fox News o losy pilota amerykańskich sił powietrznych w Zatoce Perskiej. Jak dodał prezydent, \" nikt dokładnie nie wie , co stało się z samolotem F-16\". Według informacji przekazanych przez \"Wall Street Journal\", pilot został uratowany z pomocą drona.",
-        "Jedno ze źródeł przekazało stacji CNN, że bezzałogowa jednostka nawodna udzieliła pomocy pilotowi, który po katapultowaniu się wylądował w wodach cieśniny Ormuz. Następnie pilota przejęła specjalna grupa ratownictwa sił powietrznych USA."
-      ]
-    },
-    {
       "id": "swiat-6-fe7cce",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
@@ -1851,7 +1843,7 @@
       "original_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "is_foreign": true,
       "lang": "EN",
-      "time": "08:40",
+      "time": "12:28",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
@@ -1859,88 +1851,53 @@
       "lead_story": false,
       "summary_points": [
         "Donald Trump twierdzi, że pilot „jest w świetnej formie” i „nikt nie wie dokładnie, co stało się z samolotem”.",
-        "Amerykański myśliwiec F-16 rozbił się w piątek w Cieśninie Ormuz, a jego pilot został uratowany przez amerykański dron.",
-        "Prezydent USA Donald Trump powiedział, że pilot „jest w świetnej formie”, ale „nikt nie wie dokładnie, co stało się z samolotem”."
+        "Amerykański myśliwiec F-16 rozbił się w Cieśninie Ormuz, a jego pilot został uratowany przez amerykański dron.",
+        "Prezydent USA Donald Trump powiedział, że pilot jest „w świetnej formie”, ale „nikt nie wie dokładnie, co stało się z samolotem”."
       ],
       "extended_paragraphs": [
         "Donald Trump twierdzi, że pilot „jest w świetnej formie” i „nikt nie wie dokładnie, co stało się z samolotem”.",
-        "Amerykański myśliwiec F-16 rozbił się w piątek w Cieśninie Ormuz, a jego pilot został uratowany przez amerykański dron.",
-        "Prezydent USA Donald Trump powiedział, że pilot „jest w świetnej formie”, ale „nikt nie wie dokładnie, co stało się z samolotem”.",
-        "Uważa się, że odrzutowiec został zestrzelony przez rakietę ziemia-powietrze – powiedział amerykański urzędnik CBS News, amerykańskiemu partnerowi BBC.",
+        "Amerykański myśliwiec F-16 rozbił się w Cieśninie Ormuz, a jego pilot został uratowany przez amerykański dron.",
+        "Prezydent USA Donald Trump powiedział, że pilot jest „w świetnej formie”, ale „nikt nie wie dokładnie, co stało się z samolotem”.",
+        "Uważa się, że odrzutowiec został zestrzelony w piątek przez rakietę ziemia-powietrze – powiedział amerykański urzędnik CBS News, amerykańskiemu partnerowi BBC.",
         "Centralne Dowództwo Sił Powietrznych Stanów Zjednoczonych (Centcom) podało w oświadczeniu, że pilot F-16 Sił Powietrznych Stanów Zjednoczonych został pomyślnie uratowany „w wyniku awaryjnego wyrzucenia w pobliżu wybrzeża Omanu” oraz że „dokładna przyczyna incydentu jest przedmiotem dochodzenia”."
       ]
     },
     {
-      "id": "swiat-7-8cf9bd",
+      "id": "swiat-7-ebaf2c",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 2,25 miliona dolarów, 1,73 miliona funtów) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "2,25 miliona dolarów",
-        "1,73 miliona funtów"
-      ],
-      "title": "Były doradca Trumpa John Bolton skazany na więzienie za niewłaściwe obchodzenie się z tajnymi materiałami",
-      "original_title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Media państwowe podają, że w pożarze tunelu autostradowego w Chinach zginęło 26 osób",
+      "original_title": "Highway tunnel fire in China kills 26, state media reports",
       "is_foreign": true,
       "lang": "EN",
-      "time": "03:48",
+      "time": "06:05",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "bezpieczeństwa narodowego zostaje skazany na sześć miesięcy za udostępnianie wpisów w dzienniku obejmujących odprawy na wysokim szczeblu i spotkania z rodziną.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Bolton powiedział przed sądem, że „głęboko żałuje” swoich czynów i „przeprasza” Były sojusznik Trumpa, który stał się krytykiem, John Bolton, został skazany na sześć miesięcy więzienia za nielegalne przechowywanie informacji niejawnych.",
-        "Bolton (78 l.), który podczas pierwszej kadencji prezydenta Donalda Trumpa był doradcą ds."
+        "Media państwowe podają, że w tunelu autostradowym w południowej prowincji Chin zapaliła się ciężarówka.",
+        "Ogień wytworzył gęsty dym, który uwięził pojazdy i ludzi za ciężarówką w tunelu Jikeng w prowincji Fujian.",
+        "Służby potwierdziły, że na miejscu zginęły 22 osoby."
       ],
       "extended_paragraphs": [
-        "Były doradca Trumpa ds. bezpieczeństwa narodowego zostaje skazany na sześć miesięcy za udostępnianie wpisów w dzienniku obejmujących odprawy na wysokim szczeblu i spotkania z rodziną.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Bolton powiedział przed sądem, że „głęboko żałuje” swoich czynów i „przeprasza”",
-        "Były sojusznik Trumpa, który stał się krytykiem, John Bolton, został skazany na sześć miesięcy więzienia za nielegalne przechowywanie informacji niejawnych.",
-        "Bolton (78 l.), który podczas pierwszej kadencji prezydenta Donalda Trumpa był doradcą ds. bezpieczeństwa narodowego, ale został zwolniony w 2019 r., w czerwcu przyznał się do winy w ramach porozumienia z prokuratorami. Wyrok ten stanowi uzupełnienie wcześniej uzgodnionej grzywny w wysokości 2,25 miliona dolarów (1,73 miliona funtów).",
-        "Boltona oskarżono o wysyłanie żonie i córce zapisków w formie pamiętnika z pobytu w Białym Domu, zawierających ściśle tajne informacje, za pośrednictwem kont pozarządowych. Aktorzy powiązani z Iranem włamali się później na konta Boltona."
+        "Media państwowe podają, że w tunelu autostradowym w południowej prowincji Chin zapaliła się ciężarówka.",
+        "Ogień wytworzył gęsty dym, który uwięził pojazdy i ludzi za ciężarówką w tunelu Jikeng w prowincji Fujian.",
+        "Służby potwierdziły, że na miejscu zginęły 22 osoby. Cztery inne osoby, które przewieziono do szpitala, zmarły później.",
+        "Władze lokalne w pobliżu miasta Fuding w prowincji Fujian badają przyczynę zdarzenia. Państwowe media podają, że kierowca ciężarówki w Chinach został zatrzymany.",
+        "Według doniesień mediów państwowych, gdy opony przyczepy zapaliły się około 600 m od wyjazdu z tunelu Jikeng w południowej prowincji Fujian, kierowca odłączył ją i odjechał, pozostawiając płonącą przyczepę."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-2-fe7143",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Z Anfield do Harvardu: Origi o Liverpoolu i życiu po piłce nożnej",
-      "original_title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "06:47",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": true,
-      "summary_points": [
-        "Divock Origi zamienił futbol na Harvard.",
-        "BBC Sport rozmawia z byłym napastnikiem Liverpoolu.",
-        "Reporter piłkarski Opublikowano 2 godziny temu To było w zeszłym roku o tej porze, kiedy Divock Origi wiedział, że jest gotowy, aby zamknąć rozdział w swojej zawodowej karierze piłkarza."
-      ],
-      "extended_paragraphs": [
-        "Divock Origi zamienił futbol na Harvard. BBC Sport rozmawia z byłym napastnikiem Liverpoolu.",
-        "Reporter piłkarski Opublikowano 2 godziny temu To było w zeszłym roku o tej porze, kiedy Divock Origi wiedział, że jest gotowy, aby zamknąć rozdział w swojej zawodowej karierze piłkarza.",
-        "W grudniu 2025 roku rozwiązał kontrakt z AC Milan, a pod koniec ubiegłego sezonu były napastnik Liverpoolu ogłosił odejście.",
-        "Origi ma dopiero 31 lat, ale chłopak, który dorastał w Belgii, spełnił wiele dziecięcych marzeń, od strzelenia gola dla swojego kraju na Mistrzostwach Świata po wygranie Premier League i Ligi Mistrzów z Liverpoolem.",
-        "„Nigdy nie przestałem kochać tej gry, ale zawodowo obraz był już gotowy i miałem poczucie spełnienia dzięki historii, którą udało mi się napisać."
-      ]
-    },
-    {
-      "id": "sport-8-bfae18",
+      "id": "sport-3-fb4da6",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1948,95 +1905,63 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Trump pokonuje O'Sullivana i dociera do półfinału w Wielkiej Brytanii",
-      "original_title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:05",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Judd Trump pokonuje Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podpis pod rysunkiem: Trump trzyma nerwy na wodzy, by pokonać O'Sullivana i dotrzeć do półfinału mistrzostw Wielkiej Brytanii Judd Trump pokonał Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podczas gdy O'Sullivan w drugiej kwarcie znakomicie przełamał na 125, Trump w dużej mierze kontrolował mecz i umiejętnie przełamał na 77 i 66, prowadząc do przerwy 3:1."
-      ],
-      "extended_paragraphs": [
-        "Judd Trump pokonuje Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podpis pod rysunkiem: Trump trzyma nerwy na wodzy, by pokonać O'Sullivana i dotrzeć do półfinału mistrzostw Wielkiej Brytanii",
-        "Judd Trump pokonał Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podczas gdy O'Sullivan w drugiej kwarcie znakomicie przełamał na 125, Trump w dużej mierze kontrolował mecz i umiejętnie przełamał na 77 i 66, prowadząc do przerwy 3:1.",
-        "Po wznowieniu gry powiększył tę przewagę, ale spudłowanie na różowo pozwoliło O'Sullivanowi ukraść fatalną szóstą bramkę, a 50-latek uderzył następnie po 95 minutach i zmniejszył deficyt do 4-3."
-      ]
-    },
-    {
-      "id": "sport-5-65048e",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
-      "key_metrics": [],
-      "title": "\"To bardzo przykre\". Maciusiak nie owijał w bawełnę",
+      "title": "Semirunnij z medalem. Rywal pobił rekord świata",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "09:19",
+      "time": "18:07",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1287681/to-bardzo-przykre-maciusiak-nie-owijal-w-bawelne",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b13d6dfe1c177_65496666.jpg",
+      "source_url": "https://sportowefakty.wp.pl/lyzwiarstwo-szybkie/1287752/semirunnij-z-medalem-rywal-pobil-rekord-swiata",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b144de31b9895_67943234.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Reprezentanci Polski bardzo źle zaprezentowali się w kwalifikacjach w Wiśle.",
-        "- Jak coś się trochę sypie w technice, nie ma czasu i trzeba to korygować w samych zawodach, to wtedy pojawia się problem - tłumaczy trener Maciej Maciusiak.",
-        "Skomentuj Reprezentanci Polski bardzo źle zaprezentowali się w kwalifikacjach w Wiśle."
+        "Władimir Semirunnij zajął drugie miejsce w sobotnim biegu na 10 000 metrów podczas Pucharu Świata w łyżwiarstwie szybkim w Heerenveen.",
+        "Dla naszego wicemistrza olimpijskiego na tym dystansie to największy do tej pory sukces w PŚ.",
+        "Skomentuj Władimir Semirunnij zajął drugie miejsce w sobotnim biegu na 10 000 metrów podczas Pucharu Świata w łyżwiarstwie szybkim w Heerenveen."
       ],
       "extended_paragraphs": [
-        "Reprezentanci Polski bardzo źle zaprezentowali się w kwalifikacjach w Wiśle. - Jak coś się trochę sypie w technice, nie ma czasu i trzeba to korygować w samych zawodach, to wtedy pojawia się problem - tłumaczy trener Maciej Maciusiak.",
-        "Skomentuj Reprezentanci Polski bardzo źle zaprezentowali się w kwalifikacjach w Wiśle. - Jak coś się trochę sypie w technice, nie ma czasu i trzeba to korygować w samych zawodach, to wtedy pojawia się problem - tłumaczy trener Maciej Maciusiak.",
-        "Kwalifikacje do sobotniego konkursu Pucharu Świata w skokach narciarskich w Wiśle były dla Polaków smutne. Poza dobrym występem Kacpra Tomasiaka i przyzwoitym Pawła Wąska oglądaliśmy słabe próby. Odpadło aż czterech z dziesięciu Biało-Czerwonych, w tym Piotr Żyła i Dawid Kubacki .",
-        "- Liczyliśmy na to, że zakwalifikuje się dziewięciu, a może nawet cała dziesiątka. Niestety nasza starszyzna, Piotrek Żyła czy Dawid Kubacki, odpadła. To bardzo przykre - mówi Maciej Maciusiak.",
-        "- Nikt się nie spodziewał po tych przygotowaniach i ostatnich treningach przed inauguracją, że ten początek będzie aż tak ciężki. A jak coś się trochę sypie w technice, nie ma czasu i trzeba to korygować w samych zawodach, to wtedy pojawia się problem - dodaje Maciusiak."
+        "Władimir Semirunnij zajął drugie miejsce w sobotnim biegu na 10 000 metrów podczas Pucharu Świata w łyżwiarstwie szybkim w Heerenveen. Dla naszego wicemistrza olimpijskiego na tym dystansie to największy do tej pory sukces w PŚ.",
+        "Skomentuj Władimir Semirunnij zajął drugie miejsce w sobotnim biegu na 10 000 metrów podczas Pucharu Świata w łyżwiarstwie szybkim w Heerenveen. Dla naszego wicemistrza olimpijskiego na tym dystansie to największy do tej pory sukces w PŚ.",
+        "Polscy panczeniści w imponującym stylu zainaugurowali ściganie o pucharowe punkty w Holandii i po raz kolejny przekonali, że na legendarnym torze Thialf radzą sobie więcej niż przyzwoicie.",
+        "Jednym z silnych punktów naszej reprezentacji w Holandii ponownie był Władimir Semirunnij , który na dobre rozwiązał swój worek z medalami PŚ . Dwa tygodnie temu w Obihiro, będąc trzeci na 5000 m, wywalczył swój pierwszy w karierze krążek tej imprezy, a dzień później wspólnie z Mateuszem Śliwką i Szymonem Kwapiszem dołożył brąz w drużynie.",
+        "W sobotę Semirunnij w piątej parze stanął na starcie razem z mistrzem olimpijskim, Metodejem Jilkiem. Obaj od początku biegu na 10 000 m narzucili wysokie tempo, jednak Czech z każdym kolejnym okrążeniem powiększał przewagę nad liderem naszej kadry. Jilek finalnie nie tylko wygrał bieg i całą rywalizację, ale i ustanowił nowy rekord świata (12:23.47)."
       ]
     },
     {
-      "id": "sport-7-1eaafa",
+      "id": "sport-5-c39db2",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Szalony bonus na Barcelona – Celta Vigo: 500 zł za Bet Builder! Promocja STS",
+      "title": "Cała Polska kibicowała Słoweńcowi. \"Mój drugi dom\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "09:10",
+      "time": "17:52",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1287649/szalony-bonus-na-barcelona-celta-vigo-500-zl-za-bet-builder-promocja-sts",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6a0a315df15b47_31471606.jpeg",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1287753/cala-polska-kibicowala-slowencowi-moj-drugi-dom",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b144f0ba4ef68_29343147.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Barcelona jest zdecydowanym faworytem sobotniego meczu z Celtą Vigo.",
-        "Katalończycy wygrali 14 z 15 ligowych spotkań, natomiast ich rywale przegrali cztery kolejne mecze.",
-        "STS przygotował specjalną promocję dla nowych graczy."
+        "- Zawsze odczuwam duże wsparcie w Polsce.",
+        "Za każdym razem jak startuje w Wiśle czy Zakopanem, to jest wspaniałe.",
+        "Ludzie mnie tu naprawdę traktują prawie jak swojego - odpowiada WP Anze Lanisek, który wygrał sobotnie zawody PŚ w Wiśle."
       ],
       "extended_paragraphs": [
-        "Barcelona jest zdecydowanym faworytem sobotniego meczu z Celtą Vigo. Katalończycy wygrali 14 z 15 ligowych spotkań, natomiast ich rywale przegrali cztery kolejne mecze. STS przygotował specjalną promocję dla nowych graczy. Do zgarnięcia jest 500 zł!",
-        "Skomentuj TOP RANKING BUKMACHERÓW 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź 950 zł Sprawdź 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
-        "Promocja STS pozwala otrzymać 500 zł za prawidłowe wytypowanie zdarzeń w jednym kuponie Bet Builder na mecz Barcelona – Celta Vigo. Aby skorzystać z oferty, trzeba wykonać następujące kroki:",
-        "3. Zawrzyj swój pierwszy zakład w STS. Musi to być kupon SOLO lub AKO z oferty przedmeczowej, zbudowany przy użyciu Bet Buildera i obejmujący minimum 3 zdarzenia. Wymagany kurs całkowity to co najmniej 2.00, a stawka minimum 2 zł.",
-        "Warunkiem otrzymania nagrody jest prawidłowe wytypowanie wszystkich zdarzeń objętych kuponem. Po spełnieniu wymagań uczestnik otrzyma 500 zł bonusu."
+        "- Zawsze odczuwam duże wsparcie w Polsce. Za każdym razem jak startuje w Wiśle czy Zakopanem, to jest wspaniałe. Ludzie mnie tu naprawdę traktują prawie jak swojego - odpowiada WP Anze Lanisek, który wygrał sobotnie zawody PŚ w Wiśle.",
+        "Skomentuj - Zawsze odczuwam duże wsparcie w Polsce. Za każdym razem jak startuje w Wiśle czy Zakopanem, to jest wspaniałe. Ludzie mnie tu naprawdę traktują prawie jak swojego - odpowiada WP Anze Lanisek, który wygrał sobotnie zawody PŚ w Wiśle.",
+        "W sobotnim konkursie Pucharu Świata w skokach narciarskich w Wiśle Anze Lanisek po pierwszej serii był czwarty. Wyprzedzało go trio Austriaków: Maximilian Ortner , Jan Hoerl i Stephan Embacher . Jednak Robert Hrgota przed drugim skokiem obniżył belkę swojemu podopiecznemu.",
+        "Okazało się to strzałem w dziesiątkę. Lanisek poleciał na 132,5 metra i uzyskał bardzo dobre noty. Ostatecznie pozwoliło mu to wyprzedzić wszystkich Austriaków i odnieść zwycięstwo.",
+        "Zaskakująca była reakcja publiczności w Wiśle. Widać było, że niemal wszyscy kibicowali Laniskowi. Za każdym razem, gdy spiker ogłaszał, że kolejni Austriacy znajdują się za Słoweńcem, kibice reagowali głośnym aplauzem, prawie tak, jakby to jeden z Biało-Czerwonych walczył o podium."
       ]
     },
     {
-      "id": "sport-1-a616f1",
+      "id": "sport-1-098e9e",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2044,31 +1969,63 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Francja to dopiero początek. Oto co czeka Polki na Euro",
+      "title": "Szalona radość w Dublinie. Mundial dla Polek się oddalił",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "09:21",
+      "time": "18:12",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1287682/francja-to-dopiero-poczatek-oto-co-czeka-polki-na-euro",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/674df8b18935f6_48471546.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1287754/szalona-radosc-w-dublinie-mundial-dla-polek-sie-oddalil",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1453b4472469_24781179.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Francja, Ukraina i Wyspy Owcze staną na drodze Polek podczas mistrzostw Europy.",
-        "Podopieczne Arne Senstada powalczą o awans do kolejnej rundy.",
-        "Zadanie nie będzie proste, a szczególnie wymagająco zapowiada się inauguracja."
+        "Kobieca reprezentacja Polski nieźle rozpoczęła rewanżowy mecz z Irlandią.",
+        "Biało-Czerwone w końcówce pierwszej połowy dały się niestety zaskoczyć rywalkom po stałym fragmencie gry.",
+        "Skomentuj Kobieca reprezentacja Polski nieźle rozpoczęła rewanżowy mecz z Irlandią."
       ],
       "extended_paragraphs": [
-        "Francja, Ukraina i Wyspy Owcze staną na drodze Polek podczas mistrzostw Europy. Podopieczne Arne Senstada powalczą o awans do kolejnej rundy. Zadanie nie będzie proste, a szczególnie wymagająco zapowiada się inauguracja.",
-        "Skomentuj Francja, Ukraina i Wyspy Owcze staną na drodze Polek podczas mistrzostw Europy. Podopieczne Arne Senstada powalczą o awans do kolejnej rundy. Zadanie nie będzie proste, a szczególnie wymagająco zapowiada się inauguracja.",
-        "To będzie wyjątkowy turniej dla polskich piłkarek ręcznych. Biało-Czerwone po raz pierwszy w historii wystąpią na imprezie mistrzowskiej przed własną publicznością. W katowickim Spodku rozegrają trzy mecze grupowe, a do kolejnej rundy awansują tylko dwa najlepsze zespoły.",
-        "Już 5 grudnia Polki zmierzą się z Francją. Trójkolorowe należą do ścisłej światowej czołówki. W 2018 roku zdobyły mistrzostwo Europy, a pięć lat później sięgnęły po złoto mistrzostw świata. Na ostatnim mundialu wywalczyły brązowy medal.",
-        "W składzie rywalek nie brakuje gwiazd. Są w nim między innymi Laura Glauser, Grace Zaadi Deuna i Laura Schneider. Polki boleśnie przekonały się o sile Francuzek podczas dwóch ostatnich wielkich turniejów. Na Euro 2024 przegrały 22:35, a na mundialu w 2025 roku 28:42."
+        "Kobieca reprezentacja Polski nieźle rozpoczęła rewanżowy mecz z Irlandią. Biało-Czerwone w końcówce pierwszej połowy dały się niestety zaskoczyć rywalkom po stałym fragmencie gry.",
+        "Skomentuj Kobieca reprezentacja Polski nieźle rozpoczęła rewanżowy mecz z Irlandią. Biało-Czerwone w końcówce pierwszej połowy dały się niestety zaskoczyć rywalkom po stałym fragmencie gry.",
+        "Zespół prowadzony przez Ninę Patalon był w trudnej sytuacji przed sobotnim meczem, ponieważ musiał odrobić jedną bramkę straty ze spotkania w Gdańsku, by zachować szansę na awans do mistrzostw świata.",
+        "Reprezentacja Polski kobiet solidnie zaczęła rywalizację w rewanżu. Brakowało dogodnych sytuacji, ale pierwsza faza zmagań wyglądała optymistycznie. Niestety Irlandki były konkretniejsze w swoich działaniach.",
+        "Po próbie jednej z nich instynktowną obroną popisała się Kinga Seweryn, który interweniowała nogą. Bramkarka nie zdołała niestety zapobiec trafieniu przeciwniczek z 44. minuty."
       ]
     },
     {
-      "id": "sport-3-6eee85",
+      "id": "sport-2-ad340d",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Letargiczny Liverpool ma trudności z utrzymaniem intensywności Iraoli",
+      "original_title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:39",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/64f9/live/2630b010-f0c3-11f1-9105-71ad8febac3b.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Po tym, jak Liverpool rozegrał najgorszą połowę sezonu w porażce 3:0 z Chelsea, ten tydzień był sprawdzianem rzeczywistości dla „nononożnej” drużyny Andoniego Iraoli.",
+        "Reporter Liverpoolu , Na Stamford Bridge Opublikowano godzinę temu Pod wodzą Andoniego Iraoli Liverpool przyzwyczaił się do gromadzenia się przed meczem w pobliżu podróżujących kibiców, ale na długo przed ostatnim gwizdkiem po porażce 3:0 na Stamford Bridge drużyna gości była pusta.",
+        "Liverpool podszedł do tego meczu przeciwko Chelsea ze świadomością, że żadna drużyna Premier League nie zdobyła w tym sezonie więcej punktów na wyjazdach niż oni."
+      ],
+      "extended_paragraphs": [
+        "Po tym, jak Liverpool rozegrał najgorszą połowę sezonu w porażce 3:0 z Chelsea, ten tydzień był sprawdzianem rzeczywistości dla „nononożnej” drużyny Andoniego Iraoli.",
+        "Reporter Liverpoolu , Na Stamford Bridge Opublikowano godzinę temu Pod wodzą Andoniego Iraoli Liverpool przyzwyczaił się do gromadzenia się przed meczem w pobliżu podróżujących kibiców, ale na długo przed ostatnim gwizdkiem po porażce 3:0 na Stamford Bridge drużyna gości była pusta.",
+        "Liverpool podszedł do tego meczu przeciwko Chelsea ze świadomością, że żadna drużyna Premier League nie zdobyła w tym sezonie więcej punktów na wyjazdach niż oni.",
+        "Tak naprawdę, włączając czas spędzony w Bournemouth, sam menadżer Iraola nie przegrał w lidze wyjazdowej od zeszłego roku.",
+        "Jednak jego zespół spisał się fatalnie w zachodnim Londynie, co było prawdopodobnie ich najgorszym występem, odkąd latem przejął drużynę od Arne Slota."
+      ]
+    },
+    {
+      "id": "sport-4-e0c7b6",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2076,97 +2033,165 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Bonus 300 zł za gola Polek! Promocj STS na mecz z Irlandią | kod SFPROMO",
+      "title": "Trump pokonuje Changa i dociera do trzeciego finału w Wielkiej Brytanii z rzędu",
+      "original_title": "Trump beats Chang to reach third UK final in a row",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:58",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Były numer jeden na świecie Judd Trump pokonuje Chang Bingyu z Chin i trzeci rok z rzędu awansuje do finału mistrzostw Wielkiej Brytanii.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Judd Trump zdobył 31 tytułów rankingowych i pięć wydarzeń Potrójnej Korony (Mistrzostwa Świata, Mistrzostwa Wielkiej Brytanii i Masters) Były numer jeden na świecie Judd Trump pokonał Chińczyka Chang Bingyu i trzeci rok z rzędu awansował do finału Mistrzostw Wielkiej Brytanii.",
+        "37-letni Anglik wygrał 6:4 na York Barbican w pierwszym półfinale w sobotę, a w niedzielnym finale zmierzy się z innym chińskim zawodnikiem, aktualnym mistrzem świata Wu Yize lub Zhangiem Andą."
+      ],
+      "extended_paragraphs": [
+        "Były numer jeden na świecie Judd Trump pokonuje Chang Bingyu z Chin i trzeci rok z rzędu awansuje do finału mistrzostw Wielkiej Brytanii.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Judd Trump zdobył 31 tytułów rankingowych i pięć wydarzeń Potrójnej Korony (Mistrzostwa Świata, Mistrzostwa Wielkiej Brytanii i Masters)",
+        "Były numer jeden na świecie Judd Trump pokonał Chińczyka Chang Bingyu i trzeci rok z rzędu awansował do finału Mistrzostw Wielkiej Brytanii.",
+        "37-letni Anglik wygrał 6:4 na York Barbican w pierwszym półfinale w sobotę, a w niedzielnym finale zmierzy się z innym chińskim zawodnikiem, aktualnym mistrzem świata Wu Yize lub Zhangiem Andą.",
+        "Trump wygrał ten turniej w 2011 i 2024 r. i trzykrotnie zajmował drugie miejsce, przegrywając 10-8 z Markiem Selbym w ostatnich 12 miesiącach."
+      ]
+    },
+    {
+      "id": "sport-6-f8543d",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Gloucester za osiem prób zmiażdży słabe Newcastle",
+      "original_title": "Eight-try Gloucester crush lacklustre Newcastle",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:11",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmglrg612wzko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d353/live/b5f81330-f0ca-11f1-9105-71ad8febac3b.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Gloucester po ośmiu próbach wygra 53:21 ze słabym Newcastle Red Bulls na stadionie Kingsholm.",
+        "Źródło obrazu, Shutterstock Tytuł zdjęcia.",
+        "Próba Willa Josepha w trzeciej minucie wyznaczyła ton meczu Próby: Joseph, Barton, Lake, Loader, C Atkinson, Llewellyn, Robson, Knight Wady: Barton 5 Pióro: Barton Gloucester po ośmiu próbach na Kingsholm zwyciężyło 53:21 ze słabym Newcastle Red Bulls."
+      ],
+      "extended_paragraphs": [
+        "Gloucester po ośmiu próbach wygra 53:21 ze słabym Newcastle Red Bulls na stadionie Kingsholm.",
+        "Źródło obrazu, Shutterstock Tytuł zdjęcia. Próba Willa Josepha w trzeciej minucie wyznaczyła ton meczu",
+        "Próby: Joseph, Barton, Lake, Loader, C Atkinson, Llewellyn, Robson, Knight Wady: Barton 5 Pióro: Barton",
+        "Gloucester po ośmiu próbach na Kingsholm zwyciężyło 53:21 ze słabym Newcastle Red Bulls.",
+        "Zespół Cherry and Whites zapewnił sobie dodatkowy punkt po zdobyciu przyłożenia po 22 minutach, gdy dolna drużyna Prema była zdominowana w ataku i słabo broniła się."
+      ]
+    },
+    {
+      "id": "sport-7-704dea",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "GKS Katowice - Legia Warszawa: transmisja na żywo. Gdzie oglądać w TV i online? (05.12.2026)",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "09:20",
+      "time": "17:52",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1287655/bonus-300-zl-za-gola-polek-promocj-sts-na-mecz-z-irlandia-kod-sfpromo",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6adfd60cbc27e6_59847370.jpg",
+      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1287550/gks-katowice-legia-warszawa-transmisja-na-zywo-gdzie-ogladac-w-tv-i-online-05122",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ad769116dbda0_06651919.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Polki walczą o historyczny awans na mistrzostwa świata w piłce noznej, a STS przygotował specjalną ofertę na rewanż z Irlandią.",
-        "Wystarczy postawić 2 zł na gola naszej reprezentacji, aby zgarnąć 300 zł bonusu!",
-        "Skomentuj TOP RANKING BUKMACHERÓW 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź 950 zł Sprawdź 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów Polki walczą o historyczny awans na mistrzostwa świata w piłce noznej, a STS przygotował specjalną ofertę na rewanż z Irlandią."
+        "GKS Katowice zmierzy się z Legią Warszawa w sobotnim meczu 17.",
+        "Transmisja dostępna będzie w TV i online.",
+        "Wyjaśniamy jak uzyskać dostęp do CANAL+ online na 3 miesiące w prezencie."
       ],
       "extended_paragraphs": [
-        "Polki walczą o historyczny awans na mistrzostwa świata w piłce noznej, a STS przygotował specjalną ofertę na rewanż z Irlandią. Wystarczy postawić 2 zł na gola naszej reprezentacji, aby zgarnąć 300 zł bonusu!",
+        "GKS Katowice zmierzy się z Legią Warszawa w sobotnim meczu 17. kolejki Ekstraklasy. Transmisja dostępna będzie w TV i online. Wyjaśniamy jak uzyskać dostęp do CANAL+ online na 3 miesiące w prezencie.",
         "Skomentuj TOP RANKING BUKMACHERÓW 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź 950 zł Sprawdź 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
-        "Przed reprezentacją Polski kobiet decydujące starcie w walce o awans na mistrzostwa świata. Po porażce 0:1 w pierwszym spotkaniu biało-czerwone muszą odrabiać straty w Dublinie. Polscy kibice szczególnie liczą na Ewę Pajor, jedną z najlepszych piłkarek na świecie. Rewanż z Irlandią odbędzie się w sobotę 5 grudnia 2026 roku o godzinie 18:00.",
-        "Z tej okazji STS uruchomił promocję skierowaną do nowych klientów. Nagrodą jest 300 zł bonusu za poprawne wskazanie, że Polki zdobędą przynajmniej jedną bramkę. Wystarczy zakład za minimum 2 zł na gola naszej reprezentacji.",
-        "3. Postaw zakład przedmeczowy SOLO lub AKO za minimum 2 zł, uwzględniający gola Polski w spotkaniu Irlandia – Polska z 5 grudnia 2026 roku."
+        "Do bardzo ciekawego pojedynku dojdzie w sobotni wieczór. GKS przed własną publicznością zmierzy się z Legią. Gospodarze będą chcieli wykorzystać atut własnego boiska, natomiast Legia liczy na zachowanie miana jedynego niepokonanego na wyjeździe zespołu w tym sezonie.",
+        "Spotkanie rozegrane zostanie w sobotę (5 grudnia) o godzinie 20:15. Transmisja prowadzona będzie zarówno w telewizji, jak i online.",
+        "Transmisja w telewizji z meczu GKS Katowice - Legia dostępna będzie na kanale CANAL+ Sport 3. Drogą internetową rywalizację można śledzić na platformie CANAL+ online, do której dostęp można uzyskać teraz na 3 miesiące w ofercie STS. Poniżej wyjaśniamy jak z niej skorzystać."
       ]
     },
     {
-      "id": "sport-4-1968cf",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-8-b6eb51",
+      "entity_tag": "Formuła 1",
+      "sector": "Motorsport",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Bancroft w rywalizacji testowej pomimo problemów z Cumminsem",
-      "original_title": "Bancroft in Test contention despite Cummins issues",
+      "title": "Hamilton „zachwycony” Hadjarem po gwiezdnym pole position w Abu Zabi",
+      "original_title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "is_foreign": true,
       "lang": "EN",
-      "time": "08:29",
+      "time": "18:09",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f7c1/live/26ed68a0-f07c-11f1-a31c-5500d230bb6a.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Trener Australii Andrew McDonald mówi, że Cameron Bancroft pozostaje brany pod uwagę w ramach serii testów w Nowej Zelandii pomimo jego problemów z Patem Cumminsem w związku ze skandalem z papierem ściernym.",
-        "Australia wybrała 13-osobowy skład na pierwszy test w Perth rozpoczynający się w środę, a po bieżącej rundzie krajowego Sheffield Shield dołączy 14.",
-        "Bancroft (34 l.) nie brał udziału w żadnym teście od 2019 r., ale jest jednym z czołowych strzelców tarczy w tym sezonie po zdobyciu 100 punktów w meczu Australii Zachodniej przeciwko Nowej Południowej Walii w piątek, jego drugim stuleciu w sezonie."
+        "Lewis Hamilton mówi, że jest „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w F1 podczas zamykającego sezon Grand Prix Abu Zabi.",
+        "Korespondent F1 Opublikowano 9 minut temu Lewis Hamilton powiedział, że był „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w Formule 1 podczas zamykającego sezon Grand Prix Abu Zabi.",
+        "Obaj nawiązali bliskie relacje, odkąd Hadjara pocieszył ojciec Hamiltona, Anthony, gdy ten wrócił na padok po wypadnięciu z pierwszego Grand Prix na okrążeniu formującym na początku poprzedniego sezonu."
       ],
       "extended_paragraphs": [
-        "Trener Australii Andrew McDonald mówi, że Cameron Bancroft pozostaje brany pod uwagę w ramach serii testów w Nowej Zelandii pomimo jego problemów z Patem Cumminsem w związku ze skandalem z papierem ściernym.",
-        "Australia wybrała 13-osobowy skład na pierwszy test w Perth rozpoczynający się w środę, a po bieżącej rundzie krajowego Sheffield Shield dołączy 14. zawodnik.",
-        "Bancroft (34 l.) nie brał udziału w żadnym teście od 2019 r., ale jest jednym z czołowych strzelców tarczy w tym sezonie po zdobyciu 100 punktów w meczu Australii Zachodniej przeciwko Nowej Południowej Walii w piątek, jego drugim stuleciu w sezonie.",
-        "„Podejmując decyzje, nie uwzględniamy wszystkiego, co dzieje się poza tym, co robimy” – powiedział McDonald.",
-        "Bancroft, Steve Smith i David Warner zostali wyrzuceni za udział w sadze o manipulowaniu piłkami w 2018 roku w Republice Południowej Afryki."
-      ]
-    },
-    {
-      "id": "sport-6-328bf9",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Zacięta kłótnia w walce w wadze ciężkiej, zanim McKenna obroni tytuł",
-      "original_title": "Biting row in heavyweight bout before McKenna defends title",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:18",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d849/live/cff7e3c0-f02d-11f1-baaf-215dc37ff506.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Władysław Sirenko twierdzi, że podczas walki w Riyadzie został ugryziony przez byłego mistrza wagi ciężkiej Charlesa Martina, podczas gdy Irlandczyk Aaron McKenna broni tytułu mistrza wagi średniej.",
-        "Ukrainiec Sirenko podczas walki doznał czegoś, co wyglądało na ślad po ugryzieniu po lewej stronie klatki piersiowej, co uchwycili fotografowie na arenie.",
-        "31-latek skrzywił się i pokazał znak sędziemu po klinczu przy linach w szóstej rundzie piątkowej walki."
-      ],
-      "extended_paragraphs": [
-        "Władysław Sirenko twierdzi, że podczas walki w Riyadzie został ugryziony przez byłego mistrza wagi ciężkiej Charlesa Martina, podczas gdy Irlandczyk Aaron McKenna broni tytułu mistrza wagi średniej.",
-        "Ukrainiec Sirenko podczas walki doznał czegoś, co wyglądało na ślad po ugryzieniu po lewej stronie klatki piersiowej, co uchwycili fotografowie na arenie.",
-        "31-latek skrzywił się i pokazał znak sędziemu po klinczu przy linach w szóstej rundzie piątkowej walki.",
-        "Sędzia pozwolił jednak na kontynuację walki, a Sirenko wygrał jednogłośną decyzją, obejmując pod koniec walki swojego amerykańskiego przeciwnika.",
-        "Walka w wadze ciężkiej była ważnym elementem udanej obrony tytułu IBF wagi średniej Aarona McKenny przeciwko Jevgenijsowi Aleksejevsowi."
+        "Lewis Hamilton mówi, że jest „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w F1 podczas zamykającego sezon Grand Prix Abu Zabi.",
+        "Korespondent F1 Opublikowano 9 minut temu Lewis Hamilton powiedział, że był „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w Formule 1 podczas zamykającego sezon Grand Prix Abu Zabi.",
+        "Obaj nawiązali bliskie relacje, odkąd Hadjara pocieszył ojciec Hamiltona, Anthony, gdy ten wrócił na padok po wypadnięciu z pierwszego Grand Prix na okrążeniu formującym na początku poprzedniego sezonu.",
+        "Kiedy tego dnia siedział we łzach za barierką Albert Park w Melbourne, czując i być może obawiając się, że jego świat legnie w gruzach, początek kariery Francuza w Grand Prix nie wydawał się zbyt pomyślny.",
+        "Ale 22-letni Hadjar powrócił w wielkim stylu. Następnie nastąpił debiutancki sezon z juniorskim zespołem Red Bulla Racing Bulls, w którym po raz pierwszy stanął na podium podczas Grand Prix Holandii."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-765fc9",
+      "id": "rynki-2-73bf61",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 3,5 miliarda dolarów, 9,6 miliarda dolarów, 70%) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "3,5 miliarda dolarów",
+        "9,6 miliarda dolarów",
+        "70%"
+      ],
+      "title": "Trump właśnie podpisał ustawę przyspieszającą projekty energetyczne. Co to oznacza dla konsumentów i przedsiębiorstw",
+      "original_title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:58",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Nowy środek podpisany przez prezydenta Donalda Trumpa może przyspieszyć harmonogram wydawania pozwoleń przez władze federalne.",
+        "Te grupy prawdopodobnie na tym skorzystają.",
+        "W marcu ubiegłego roku Rio Tinto otrzymało ostateczną zgodę środowiskową dla swojej kopalni Revolution Copper w Arizonie – 13 lat po złożeniu dokumentów."
+      ],
+      "extended_paragraphs": [
+        "Nowy środek podpisany przez prezydenta Donalda Trumpa może przyspieszyć harmonogram wydawania pozwoleń przez władze federalne. Te grupy prawdopodobnie na tym skorzystają.",
+        "W marcu ubiegłego roku Rio Tinto otrzymało ostateczną zgodę środowiskową dla swojej kopalni Revolution Copper w Arizonie – 13 lat po złożeniu dokumentów. Budowa linii przesyłowej SunZia trwała trzy lata, ale pozwolenie na jej budowę zajęło prawie dwie dekady. Rurociąg Mountain Valley miał zostać oddany do użytku pod koniec 2018 r., ale opóźniono go do czerwca 2024 r. Koszt gazociągu wzrósł po drodze z 3,5 miliarda dolarów do 9,6 miliarda dolarów.",
+        "To tylko trzy przykłady projektów, które zostały opóźnione – a w niektórych przypadkach anulowane – ze względu na – zdaniem wielu przedstawicieli branży energetycznej – warunki sprzyjające nadmiernej biurokracji, niepewnym harmonogramom i rosnącym wydatkom. Chociaż toczy się zacięta debata na temat tego, jak powinna wyglądać przyszłość amerykańskiego kompleksu energetycznego, wielu zgadza się, że potrzebne było zezwolenie na reformę.",
+        "Dwupartyjna amerykańska ustawa o przystępności cenowej i zatrudnieniu, znana jako BAAJA, jest najszerszą od dziesięcioleci zmianą federalnego prawa dotyczącego pozwoleń i następuje po latach wysiłków Kongresu, aby doprowadzić ustawodawstwo dotyczące pozwoleń do końca. Ustawa, którą w czwartek podpisał prezydent Donald Trump, ma na celu przyspieszenie harmonogramu wydawania pozwoleń federalnych poprzez zmianę procesu przeglądu środowiskowego. Środek ten znacznie ogranicza również zdolność Waszyngtonu do cofania wydanych pozwoleń, zawęża zakres niektórych przeglądów środowiskowych i skraca okres, w którym strony mogą wnosić pozwy o zablokowanie projektów. W istocie chodzi o szybsze budowanie i zapewnienie, że pozwolenia federalne pozostaną ważne po rozpoczęciu budowy.",
+        "Ustawa ma swoich krytyków, w tym grupy ekologiczne, które twierdzą, że zwiększy zanieczyszczenie i zablokuje projekty związane z paliwami kopalnymi. Klub Sierra nazwał to rozwiązanie „głęboko wadliwym” i stwierdził, że Kongres przeforsował go w pośpiechu. Narodowy Kongres Indian Amerykańskich stwierdził, że zmniejszy to uczestnictwo plemion i zagrozi świętym miejscom."
+      ]
+    },
+    {
+      "id": "rynki-4-765fc9",
       "entity_tag": "NVIDIA (NASDAQ: NVDA)",
       "sector": "Półprzewodniki & AI",
       "market_impact": "HIGH",
@@ -2187,7 +2212,7 @@
       "source_url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Huang stanął w obliczu trudnych pytań z obu stron na temat swoich relacji z byłą dyrektor Megaspeed Alice Huang.",
         "Traderzy na rynkach prognostycznych dostrzegają rosnące prawdopodobieństwo, że powrót Jensena Huanga do Nvidii będzie tymczasowy po tym, jak w czwartek podczas przesłuchania w Kongresie stanął przed trudnym przesłuchaniem.",
@@ -2202,7 +2227,7 @@
       ]
     },
     {
-      "id": "rynki-4-8977c0",
+      "id": "rynki-6-8977c0",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "HIGH",
@@ -2230,7 +2255,7 @@
         "PEKIN — Pola golfowe w całych Chinach są zamykane, w tym obiekty zaprojektowane kilkadziesiąt lat temu przez znanych architektów i inne, w których odbywały się duże turnieje.",
         "„To był mały szok” – powiedział Spencer C. Robinson, rzecznik Azjatyckiej Federacji Przemysłu Golfowego i od 40 lat obserwator sportu w regionie.",
         "„W Chinach zdarzały się już ograniczenia na polach golfowych. ... Jednak myślę, że dzieje się to prawdopodobnie na największą skalę” – powiedział w poniedziałek.",
-        "Robinson spodziewa się, że poza 18 klubami, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
+        "Robinson spodziewa się, że oprócz 18 klubów, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
       ]
     },
     {
@@ -2384,41 +2409,6 @@
       "extended_paragraphs": [
         "Grupa Energa wybuduje hybrydowe instalacje OZE z magazynami energii. Generalnym wykonawcą projektów została firma Electrum - podała Energa w komunikacie.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
-      ]
-    },
-    {
-      "id": "rynki-6-e1b92a",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 4,6 mln dolarów, 4,6 miliona dolarów) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "4,6 mln dolarów",
-        "4,6 miliona dolarów"
-      ],
-      "title": "Dyrektor generalny Fundacji startupów robotów zwalnia współzałożyciela Mike'a LeBlanca po sporze dotyczącym pożyczki w wysokości 4,6 mln dolarów",
-      "original_title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "02:13",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108564245-1796343276543-Foundation.jpg?v=1796350333&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Dyrektor generalny fundacji Sankaet Pathak zwolnił współzałożyciela Mike'a LeBlanca po tym, jak LeBlanc nalegał, aby spłacił pożyczkę w wysokości 4,6 miliona dolarów, którą startup udzielił Pathakowi, podają źródła CNBC.",
-        "Według osób posiadających bezpośrednią wiedzę w tej sprawie dyrektor generalny Foundation Future Industries, Sankaet Pathak, zwolnił w zeszłym tygodniu swojego współzałożyciela Mike'a LeBlanca w wyniku sporu dotyczącego pożyczki o wartości 4,6 miliona dolarów, którą firma udzieliła Pathakowi.",
-        "Pathak zwolnił LeBlanc 25 listopada, a w poniedziałek zwolnił czterech innych pracowników w biurze w Los Angeles, twierdząc, że konsoliduje działalność w siedzibie startupu w San Francisco, twierdzą osoby, które prosiły o zachowanie anonimowości w celu swobodnego wypowiadania się na temat twórcy humanoidalnych robotów."
-      ],
-      "extended_paragraphs": [
-        "Dyrektor generalny fundacji Sankaet Pathak zwolnił współzałożyciela Mike'a LeBlanca po tym, jak LeBlanc nalegał, aby spłacił pożyczkę w wysokości 4,6 miliona dolarów, którą startup udzielił Pathakowi, podają źródła CNBC.",
-        "Według osób posiadających bezpośrednią wiedzę w tej sprawie dyrektor generalny Foundation Future Industries, Sankaet Pathak, zwolnił w zeszłym tygodniu swojego współzałożyciela Mike'a LeBlanca w wyniku sporu dotyczącego pożyczki o wartości 4,6 miliona dolarów, którą firma udzieliła Pathakowi.",
-        "Pathak zwolnił LeBlanc 25 listopada, a w poniedziałek zwolnił czterech innych pracowników w biurze w Los Angeles, twierdząc, że konsoliduje działalność w siedzibie startupu w San Francisco, twierdzą osoby, które prosiły o zachowanie anonimowości w celu swobodnego wypowiadania się na temat twórcy humanoidalnych robotów.",
-        "Jednak posunięcie to było następstwem nacisków ze strony LeBlanc, aby zmusić Pathaka do spłaty pożyczki zaciągniętej w 2025 r. na zakup domu w Sausalito w Kalifornii za 4,6 miliona dolarów, aby pomóc złagodzić kryzys finansowy Fundacji – twierdzą ludzie. LeBlanc również starała się o dokumentację dotyczącą pożyczki, zanim została zwolniona – powiedzieli ludzie.",
-        "LeBlanc złożyła w czwartek w Sądzie Najwyższym w Los Angeles pozew o bezprawne rozwiązanie umowy, oskarżając Pathaka o bycie „seryjnym oszustem”, który składał inwestorom fałszywe oświadczenia na temat pożyczki. Powiedział również, że Pathak zwolnił go pod fałszywym pretekstem."
       ]
     }
   ]

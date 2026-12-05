@@ -2,10 +2,10 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.338",
-    "last_updated": "2026-12-04 18:32",
+    "edition": "#2026.339",
+    "last_updated": "2026-12-05 01:27",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
-    "polish_articles_count": 19,
+    "polish_articles_count": 18,
     "foreign_translated_count": 19,
     "breaking_banner": {
       "enabled": false,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,753",
-      "change": "-4.11%",
+      "price": "$44,338",
+      "change": "-16.28%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,552",
-      "change": "-1.56%",
+      "price": "$1,389",
+      "change": "-13.65%",
       "is_positive": false
     },
     {
@@ -910,7 +910,43 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-8977c0",
+      "id": "rynki-2-765fc9",
+      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
+      "sector": "Półprzewodniki & AI",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) (kluczowe liczby: 20%, 41%, 48%) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "20%",
+        "41%",
+        "48%"
+      ],
+      "title": "Szanse na to, że Jensen Huang opuści Nvidię, ponownie wzrosły po zeznaniach w Kongresie",
+      "original_title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:49",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Huang stanął w obliczu trudnych pytań z obu stron na temat swoich relacji z byłą dyrektor Megaspeed Alice Huang.",
+        "Traderzy na rynkach prognostycznych dostrzegają rosnące prawdopodobieństwo, że powrót Jensena Huanga do Nvidii będzie tymczasowy po tym, jak w czwartek podczas przesłuchania w Kongresie stanął przed trudnym przesłuchaniem.",
+        "Spekulanci na Kalshi dają obecnie około 1 do 3 szans, że Huang straci stanowisko dyrektora generalnego do marca."
+      ],
+      "extended_paragraphs": [
+        "Huang stanął w obliczu trudnych pytań z obu stron na temat swoich relacji z byłą dyrektor Megaspeed Alice Huang.",
+        "Traderzy na rynkach prognostycznych dostrzegają rosnące prawdopodobieństwo, że powrót Jensena Huanga do Nvidii będzie tymczasowy po tym, jak w czwartek podczas przesłuchania w Kongresie stanął przed trudnym przesłuchaniem.",
+        "Spekulanci na Kalshi dają obecnie około 1 do 3 szans, że Huang straci stanowisko dyrektora generalnego do marca. Prawdopodobieństwo było bliższe 20% przed publicznym przesłuchaniem szefa Nvidii w czwartek przed Senacką Komisją Bankowości.",
+        "Szanse te rosną do 41% prawdopodobieństwa, że ​​Huang odejdzie do lipca i 48% prawdopodobieństwa, że ​​odejdzie przed 2028 r. Umowy dotyczące kwestii na platformie są rozstrzygane na podstawie raportów z Bloomberg News.",
+        "Na Polymarket inwestorzy dają podobne kursy, z 46% szansą, że Huang opuści firmę do 31 grudnia 2027 r. Wyniki są weryfikowane na podstawie oficjalnych oświadczeń Huang i Nvidia."
+      ]
+    },
+    {
+      "id": "rynki-4-8977c0",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "HIGH",
@@ -927,7 +963,7 @@
       "source_url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108560546-1796023052671-IMG_5148.jpg?v=1796095575&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Golf od dawna ma słabe stosunki z Pekinem, który stara się pozyskać międzynarodowych mistrzów, ograniczając jednocześnie rozwój pól golfowych.",
         "PEKIN — Pola golfowe w całych Chinach są zamykane, w tym obiekty zaprojektowane kilkadziesiąt lat temu przez znanych architektów i inne, w których odbywały się duże turnieje.",
@@ -942,74 +978,43 @@
       ]
     },
     {
-      "id": "rynki-6-428faa",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
+      "id": "rynki-8-5a9d2c",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Organ regulacyjny chce okiełznać programy motywacyjne rynków prognostycznych i praktyki marketingowe",
-      "original_title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących USA & Bezpieczeństwo (Geopolityka) (kluczowe liczby: 1 miliard dolarów, 52%, 56%) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "1 miliard dolarów",
+        "52%",
+        "56%"
+      ],
+      "title": "Potencjalne zamknięcie rządu może wykoleić podróże wakacyjne",
+      "original_title": "Potential government shutdown could derail holiday travel",
       "is_foreign": true,
       "lang": "EN",
-      "time": "19:08",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108228658-1763586231421-gettyimages-2246905867-ah808815.jpeg?v=1763586269&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
+      "time": "19:44",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1796412048&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
-        "To najnowsze posunięcie Komisji ds.",
-        "Handlu Kontraktami Terminowymi na Towary, mające na celu powstrzymanie rynków prognostycznych, mimo że wspiera rozwój branży.",
-        "Handlu Kontraktami Terminowymi na Towary ogłosiła, że ​​poszukuje nowych zasad chroniących inwestorów detalicznych na rynkach prognostycznych."
+        "Jak wynika z ankiety przeprowadzonej przez Morning Consult, ponad połowa Amerykanów planujących podróże wakacyjne stwierdziła, że zmieniłaby lub anulowała te plany w przypadku zawieszenia działalności rządu.",
+        "Kongres ma zaledwie tydzień na sfinansowanie rządu pod groźbą zawieszenia działalności, a branża turystyczna ostrzega, że ​​przerwa w finansowaniu może wykoleić to, co w przeciwnym razie mogłoby zapowiadać solidny koniec roku.",
+        "„To niedopuszczalne, że w ogóle ponownie przeprowadzamy tę rozmowę."
       ],
       "extended_paragraphs": [
-        "To najnowsze posunięcie Komisji ds. Handlu Kontraktami Terminowymi na Towary, mające na celu powstrzymanie rynków prognostycznych, mimo że wspiera rozwój branży.",
-        "W czwartek Komisja ds. Handlu Kontraktami Terminowymi na Towary ogłosiła, że ​​poszukuje nowych zasad chroniących inwestorów detalicznych na rynkach prognostycznych.",
-        "W zawiadomieniu o proponowanych przepisach agencja ogłosiła, że ​​planuje nowe zasady dotyczące programów motywacyjnych i praktyk marketingowych stosowanych przez jej regulowane giełdy. CFTC umożliwi teraz publiczne zgłaszanie uwag na temat zasad.",
-        "„Zaobserwowaliśmy wzrost udziału detalicznego w towarowych rynkach instrumentów pochodnych wraz z pojawieniem się kontraktów „mini” i innych kontraktów o niższych nominałach” – stwierdził w oświadczeniu prezes CFTC Michael Selig.",
-        "„CFTC musi dopilnować, aby jej regulacje uwzględniały rosnący udział detalistów w drodze przepisów, które odpowiednio chronią takich uczestników i rynki, bez nakładania na rejestrujących niepotrzebnych lub nadmiernych kosztów przestrzegania przepisów” – stwierdził."
+        "Jak wynika z ankiety przeprowadzonej przez Morning Consult, ponad połowa Amerykanów planujących podróże wakacyjne stwierdziła, że zmieniłaby lub anulowała te plany w przypadku zawieszenia działalności rządu.",
+        "Kongres ma zaledwie tydzień na sfinansowanie rządu pod groźbą zawieszenia działalności, a branża turystyczna ostrzega, że ​​przerwa w finansowaniu może wykoleić to, co w przeciwnym razie mogłoby zapowiadać solidny koniec roku.",
+        "„To niedopuszczalne, że w ogóle ponownie przeprowadzamy tę rozmowę. Miliony Amerykanów podróżują w okresie świątecznym, aby być z najważniejszymi dla siebie osobami, a ostatnią rzeczą, jakiej potrzebują, jest narażanie tych planów przez Waszyngton” – powiedział Geoff Freeman, prezes i dyrektor generalny US Travel Association, organizacji non-profit reprezentującej wszystkie elementy branży turystycznej.",
+        "„W poprzednich przestojach funkcjonariusze Administracji Bezpieczeństwa Transportu i kontrolerzy ruchu lotniczego nie otrzymywali wynagrodzeń, podróżni czekali na liniach kontroli do pięciu godzin, a loty były opóźnione i odwołane w całym kraju, co kosztowało ekonomię podróży 1 miliard dolarów tygodniowo” – dodał.",
+        "Jak wynika z nowego sondażu przeprowadzonego przez Morning Consult na zlecenie American Hotel & Lodging Association (AHLA), ponad połowa Amerykanów planujących podróże wakacyjne (52%) stwierdziła, że ​​zmieniłaby lub odwołała te plany w przypadku zawieszenia działalności rządu. Sondaż przeprowadzony między 20 a 22 listopada wśród 2203 dorosłych miał margines błędu plus minus 2 punkty procentowe."
       ]
     },
     {
-      "id": "rynki-8-331521",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 17 miliardów, 4 miliardy) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "17 miliardów",
-        "4 miliardy"
-      ],
-      "title": "Ekspertka: osoby z niepełnosprawnościami chcą pracy na równych zasadach z innymi",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:23",
-      "source": "Bankier Rynki",
-      "source_url": "https://www.bankier.pl/wiadomosc/Ekspertka-osoby-z-niepelnosprawnosciami-chca-pracy-na-rownych-zasadach-z-innymi-9239728.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "image_url": "https://galeria.bankier.pl/p/9/3/8532e70ad28116-948-568-0-90-2045-1227.jpg",
-      "image_source": "Fot. / Źródło: Bankier Rynki",
-      "lead_story": false,
-      "summary_points": [
-        "Z badania Centralnego Instytutu Ochrony Pracy wynika, że osoby z niepełnosprawnościami chcą pracy na równych zasadach z innymi, bez specjalnego traktowania.",
-        "To dla nich fundament godnego życia – powiedziała w czwartek podczas kongresu Inclu(vi)sion dr Karolina Pawłowska–Cyprysiak z CIOP.",
-        "Każda zaoszczędzona megawatogodzina energii pochodząca z gazu ziemnego to strata Władimira Putina, zysk w portfelu i większe bezpieczeństwo energetyczne – mówi w programie Bankier Weekly Wojciech Jakóbik, założyciel Ośrodka Bezpieczeństwa Energetycznego."
-      ],
-      "extended_paragraphs": [
-        "Z badania Centralnego Instytutu Ochrony Pracy wynika, że osoby z niepełnosprawnościami chcą pracy na równych zasadach z innymi, bez specjalnego traktowania. To dla nich fundament godnego życia – powiedziała w czwartek podczas kongresu Inclu(vi)sion dr Karolina Pawłowska–Cyprysiak z CIOP.",
-        "Każda zaoszczędzona megawatogodzina energii pochodząca z gazu ziemnego to strata Władimira Putina, zysk w portfelu i większe bezpieczeństwo energetyczne – mówi w programie Bankier Weekly Wojciech Jakóbik, założyciel Ośrodka Bezpieczeństwa Energetycznego.",
-        "Zdaniem Jakóbika zamrożenie cen gazu na 2027 rok, które finansowane jest z podatku od nadmiarowych przychodów płaconego przez spółki paliwowe i gazowe, ochroni domowe budżety.",
-        "– Gdyby nie interwencja na rynku gazu, wszyscy poczulibyśmy podwyżki cen gazu o około 20 procent, bo w takim stopniu wzrosłyby prawdopodobnie taryfy dla gospodarstw domowych – tłumaczy ekspert.",
-        "Główny czynnik podbijający stawki od lutego 2026 roku – napięcie na linii USA–Iran – ostatnio osłabł, choć na początku grudnia ceny w Europie znów poszły w górę przez falę mrozów. – Jeśli nie będzie nowych, dużych form eskalacji, to powinniśmy widzieć trwały spadek cen energii i gazu – ocenia ekspert."
-      ]
-    },
-    {
-      "id": "rynki-5-faf4e5",
+      "id": "rynki-7-faf4e5",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -1038,7 +1043,37 @@
       ]
     },
     {
-      "id": "rynki-1-a002a8",
+      "id": "rynki-1-682a9e",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 81,6 mln zł) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "81,6 mln zł"
+      ],
+      "title": "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy o łącznej max wartości 81,6 mln zł",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:36",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Polimex-Mostostal-zawarl-z-EthosEnergy-Poland-dwie-umowy-o-lacznej-max-wartosci-81-6-mln-zl-9240503.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Główny temat depeszy: Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy o łącznej max wartości 81,6 mln zł.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Kluczowe wartości wskazane w publikacji: 81,6 mln zł."
+      ],
+      "extended_paragraphs": [
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 81,6 mln zł."
+      ]
+    },
+    {
+      "id": "rynki-3-a002a8",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1067,7 +1102,7 @@
       ]
     },
     {
-      "id": "rynki-3-82e77e",
+      "id": "rynki-5-82e77e",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1096,7 +1131,7 @@
       ]
     },
     {
-      "id": "rynki-4-e1b92a",
+      "id": "rynki-6-e1b92a",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1127,36 +1162,7 @@
         "Według osób posiadających bezpośrednią wiedzę w tej sprawie dyrektor generalny Foundation Future Industries, Sankaet Pathak, zwolnił w zeszłym tygodniu swojego współzałożyciela Mike'a LeBlanca w wyniku sporu dotyczącego pożyczki o wartości 4,6 miliona dolarów, którą firma udzieliła Pathakowi.",
         "Pathak zwolnił LeBlanc 25 listopada, a w poniedziałek zwolnił czterech innych pracowników w biurze w Los Angeles, twierdząc, że konsoliduje działalność w siedzibie startupu w San Francisco, twierdzą osoby, które prosiły o zachowanie anonimowości w celu swobodnego wypowiadania się na temat twórcy humanoidalnych robotów.",
         "Jednak posunięcie to było następstwem nacisków ze strony LeBlanc, aby zmusić Pathaka do spłaty pożyczki zaciągniętej w 2025 r. na zakup domu w Sausalito w Kalifornii za 4,6 miliona dolarów, aby pomóc złagodzić kryzys finansowy Fundacji – twierdzą ludzie. LeBlanc również starała się o dokumentację dotyczącą pożyczki, zanim została zwolniona – powiedzieli ludzie.",
-        "LeBlanc złożyła w czwartek w Sądzie Najwyższym w Los Angeles pozew o bezprawne rozwiązanie umowy, oskarżając Pathaka o bycie „seryjnym oszustem”, który składał inwestorom fałszywe oświadczenia na temat pożyczki. Powiedział również, że Pathak zwolnił go pod fałszywym pretekstem."
-      ]
-    },
-    {
-      "id": "rynki-7-790c82",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Prezes Benefit Systems Robert Sokołowski złożył rezygnację",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:20",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Prezes-Benefit-Systems-Robert-Sokolowski-zlozyl-rezygnacje-9240419.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Robert Sokołowski złożył rezygnację, ze skutkiem z chwilą doręczenia, z funkcji członka zarządu Benefit Systems, w tym z funkcji prezesa - podała spółka w komunikacie.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Robert Sokołowski złożył rezygnację, ze skutkiem z chwilą doręczenia, z funkcji członka zarządu Benefit Systems, w tym z funkcji prezesa - podała spółka w komunikacie. (PAP Biznes)",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "W czwartek LeBlanc złożyła w Sądzie Najwyższym w Los Angeles pozew o bezprawne rozwiązanie umowy, oskarżając Pathaka o bycie „seryjnym oszustem”, który składał inwestorom fałszywe oświadczenia na temat pożyczki. Powiedział również, że Pathak zwolnił go pod fałszywym pretekstem."
       ]
     }
   ],
@@ -1195,41 +1201,6 @@
         "Poprawka zmieniszająca wydatki Prezydenta Nawrockiego o 100 mln zł przepadła w Sejmie. Zdecydowana większość posłów PSL i PL2050 było PRZECIW. Pałacowi sojusznicy!",
         "W rozmowie z dziennikarzami komentarza po głosowaniu udzielił również minister finansów Andrzej Domański . Szefa resortu zapytano o pomysł rządu na skuteczniejsze egzekwowanie zobowiązań podatkowych.",
         "- Ściągalność podatków w Polsce rośnie. Rosną wpływy z VAT-u, rosną wpływy z CIT-u. To jest też efekt rosnącej polskiej gospodarki. Przypomnę, gdy rządził PiS, wzrost gospodarczy w 2023 roku wynosił okrągłe zero. Dziś Polska to najszybciej rosnąca duża gospodarka Unii Europejskiej, a gdy rośnie gospodarka, rosną również wpływy z podatków. I ten kierunek będziemy kontynuować - zapewnił Domański."
-      ]
-    },
-    {
-      "id": "makro-4-8a9185",
-      "entity_tag": "Rynek Długu / MF",
-      "sector": "Obligacje & Budżet",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Obligacje & Budżet” (kluczowe liczby: 1,2%, 1,0%) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "1,2%",
-        "1,0%"
-      ],
-      "title": "OECD podnosi perspektywy wzrostu gospodarczego w Wielkiej Brytanii, ale twierdzi, że ryzyko inflacyjne pozostaje",
-      "original_title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:17",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Organizacja badawcza twierdzi, że wyższe koszty energii i zmienność pogody mogą osłabić wzrost gospodarczy w przyszłym roku.",
-        "Organizacja badawcza, która porównuje wyniki gospodarcze najbardziej rozwiniętych krajów świata, podniosła swoją prognozę wzrostu gospodarczego w Wielkiej Brytanii w 2027 r. do 1,2%, w porównaniu z prognozą 1,0% we wrześniu.",
-        "Nadal oznaczałoby to jednak spowolnienie w porównaniu z 2026 r., a oczekuje się, że inflacja w Wielkiej Brytanii będzie jedną z najwyższych w grupie G7."
-      ],
-      "extended_paragraphs": [
-        "Organizacja badawcza twierdzi, że wyższe koszty energii i zmienność pogody mogą osłabić wzrost gospodarczy w przyszłym roku.",
-        "Organizacja badawcza, która porównuje wyniki gospodarcze najbardziej rozwiniętych krajów świata, podniosła swoją prognozę wzrostu gospodarczego w Wielkiej Brytanii w 2027 r. do 1,2%, w porównaniu z prognozą 1,0% we wrześniu.",
-        "Nadal oznaczałoby to jednak spowolnienie w porównaniu z 2026 r., a oczekuje się, że inflacja w Wielkiej Brytanii będzie jedną z najwyższych w grupie G7.",
-        "OECD stwierdziła, że ​​ryzyko dla gospodarki światowej „pozostaje znaczące”, a głównymi zagrożeniami są prawdopodobnie ceny energii i trwałość boomu na sztuczną inteligencję.",
-        "OECD stwierdziła, że ​​„szok za szokiem” zwiększył dług publiczny w wielu krajach w czasie, gdy rosły koszty pożyczek, i że rządy powinny zapewnić, że środki wsparcia, takie jak pomoc w rachunkach za energię, były dobrze ukierunkowane i obejmowały określoną datę końcową lub „klauzulę wygaśnięcia”."
       ]
     },
     {
@@ -1309,17 +1280,17 @@
       "market_impact": "MEDIUM",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Rynek Kapitałowy” (kluczowe liczby: 2%, 1,2%, 9%) — istotne dla ochrony realnej wartości kapitału.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Rynek Kapitałowy” (kluczowe liczby: 2,4%, 1,5%, 9%) — istotne dla ochrony realnej wartości kapitału.",
       "key_metrics": [
-        "2%",
-        "1,2%",
+        "2,4%",
+        "1,5%",
         "9%"
       ],
       "title": "Akcje Nvidii spadają, a rynki amerykańskie tracą w związku z ciągłymi obawami dotyczącymi sztucznej inteligencji",
       "original_title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "is_foreign": true,
       "lang": "EN",
-      "time": "17:01",
+      "time": "21:14",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
@@ -1328,12 +1299,12 @@
       "summary_points": [
         "Kilka kluczowych kwestii związanych z technologią i sztuczną inteligencją ciążyło na inwestorach, powodując spadek kluczowych akcji AI i szerszych rynków amerykańskich.",
         "Akcje Nvidii spadły, a szerszy rynek amerykański stracił pozycję w miarę nasilania się obaw o trwałość boomu na sztuczną inteligencję (AI).",
-        "Zafascynowany technologią indeks Nasdaq Composite Index spadł w godzinach porannych o ponad 2%, a indeks S&P 500 spadł o 1,2%."
+        "Wykorzystujący technologię indeks Nasdaq Composite Index zamknął dzień spadkiem o 2,4%, a S&P 500 zakończył dzień spadkiem o około 1,5%."
       ],
       "extended_paragraphs": [
         "Kilka kluczowych kwestii związanych z technologią i sztuczną inteligencją ciążyło na inwestorach, powodując spadek kluczowych akcji AI i szerszych rynków amerykańskich.",
         "Akcje Nvidii spadły, a szerszy rynek amerykański stracił pozycję w miarę nasilania się obaw o trwałość boomu na sztuczną inteligencję (AI).",
-        "Zafascynowany technologią indeks Nasdaq Composite Index spadł w godzinach porannych o ponad 2%, a indeks S&P 500 spadł o 1,2%. Akcje Nvidii spadły o prawie 9%.",
+        "Wykorzystujący technologię indeks Nasdaq Composite Index zamknął dzień spadkiem o 2,4%, a S&P 500 zakończył dzień spadkiem o około 1,5%. Akcje Nvidii spadły w pewnym momencie porannych notowań o prawie 9%, a następnie zamknęły się spadkiem o prawie 8%.",
         "Inwestorów zaprzątało kilka kluczowych kwestii w sektorze technologii i sztucznej inteligencji, w tym niepotwierdzony przez BBC raport w Wall Street Journal, że OpenAI nie osiągnęło docelowego poziomu przychodów wewnętrznych.",
         "Upadek Nvidii nastąpił po tym, jak dyrektor generalny firmy Jensen Huang został w czwartek zaatakowany przez komisję senacką na Kapitolu."
       ]
@@ -1404,143 +1375,247 @@
         "Prezes NYSE Lynn Martin powiedziała BBC, że zwiększone godziny pracy zaspokoją międzynarodowy popyt, zwiększą płynność – pieniądze wpływające i wypływające z rynku – oraz ogólnie minimalizują zmienność.",
         "Zmiany rozpoczną się o 21:00 ET w tę niedzielę (0200 GMT) i będą obowiązywać do piątku 20:00 ET z godzinną przerwą każdego wieczoru na prace konserwacyjne."
       ]
+    },
+    {
+      "id": "makro-4-3caae0",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [],
+      "title": "Trump broni Jensena Huanga dzień po grillowaniu dyrektora generalnego Nvidii w Kongresie",
+      "original_title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:13",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Prezydent USA nazwał chipy „najpotężniejszą bronią na świecie” i stwierdził, że Huanga należy chronić.",
+        "Prezydent USA Donald Trump stanowczo bronił Jensena Huanga następnego ranka po tym, jak kilku prawodawców w Kongresie zarzucało mu atak na szefa Nvidii.",
+        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodając: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”."
+      ],
+      "extended_paragraphs": [
+        "Prezydent USA nazwał chipy „najpotężniejszą bronią na świecie” i stwierdził, że Huanga należy chronić.",
+        "Prezydent USA Donald Trump stanowczo bronił Jensena Huanga następnego ranka po tym, jak kilku prawodawców w Kongresie zarzucało mu atak na szefa Nvidii.",
+        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodając: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”.",
+        "Prezydent wygłosił te uwagi przed Białym Domem w drodze do Arizony, aby odwiedzić fabrykę produkującą chipy, którą nazwał „najpotężniejszą bronią świata”.",
+        "Jego poparcie dla Huanga koliduje z krytyką ze strony prawodawców na Kapitolu, gdzie senatorowie z drugiej strony oskarżyli szefa technologii o lekkomyślne narażanie bezpieczeństwa narodowego."
+      ]
     }
   ],
   "tech": [
     {
-      "id": "tech-2-75dedc",
-      "entity_tag": "Amazon (NASDAQ: AMZN)",
-      "sector": "E-commerce & Chmura",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Amazon (NASDAQ: AMZN) (E-commerce & Chmura) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Nie, Amazon nie zwolnił całego zespołu inżynierów Goodreads (tylko niektórych)",
-      "original_title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:29",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": true,
-      "summary_points": [
-        "Zwolnienia w popularnej aplikacji do śledzenia książek ponownie wzbudziły wieloletnie obawy, że Amazon ostatecznie porzuci Goodreads.",
-        "Nie, Amazon nie zwolnił całego zespołu inżynierów Goodreads (tylko niektórych) Sarah Perez 6:29 PST · 4 grudnia 2026 r. Amazon zwolnił pracowników w swojej popularnej aplikacji do śledzenia książek Goodreads, potwierdziła firma TechCrunch, ale cięcia nie są tak znaczne, jak sugerowałyby raporty krążące w Internecie.",
-        "Po blogach i mediach społecznościowych rozeszły się pogłoski, że cały zespół inżynierów już nie żyje, co niektórym użytkownikom zdawało się przepowiadać upadek Goodreads."
-      ],
-      "extended_paragraphs": [
-        "Zwolnienia w popularnej aplikacji do śledzenia książek ponownie wzbudziły wieloletnie obawy, że Amazon ostatecznie porzuci Goodreads.",
-        "Nie, Amazon nie zwolnił całego zespołu inżynierów Goodreads (tylko niektórych) Sarah Perez 6:29 PST · 4 grudnia 2026 r. Amazon zwolnił pracowników w swojej popularnej aplikacji do śledzenia książek Goodreads, potwierdziła firma TechCrunch, ale cięcia nie są tak znaczne, jak sugerowałyby raporty krążące w Internecie. Po blogach i mediach społecznościowych rozeszły się pogłoski, że cały zespół inżynierów już nie żyje, co niektórym użytkownikom zdawało się przepowiadać upadek Goodreads.",
-        "Gigant handlu detalicznego kwestionuje tę charakterystykę. W oświadczeniu przekazanym TechCrunch rzecznik Amazona powiedział: \"Chociaż miało to wpływ na niewielką liczbę pracowników Goodreads w Seattle, ogólne wsparcie inżynieryjne dla Goodreads nie uległo zmianie. Pozostajemy zaangażowani w Goodreads i nadal inwestujemy w doświadczenie naszej społeczności czytelników i autorów.\"",
-        "Zamieszanie co do wielkości i skali zwolnień wydaje się wynikać z wpisu na LinkedIn jednego menedżera ds. inżynierii oprogramowania na temat zwolnień w Seattle. Post szybko nabrał własnego życia, gdy wieść rozeszła się po mniejszych serwisach informacyjnych, Reddicie i innych miejscach w mediach społecznościowych.",
-        "Jest jednak oczywiste, dlaczego ta plotka odbiła się szerokim echem, ponieważ odzwierciedla długotrwałe obawy ludzi, że Amazon ostatecznie porzuci Goodreads. Pomimo swojego starego wieku (w latach Internetu) ta wciąż popularna aplikacja do czytania doczekała się kilku istotnych aktualizacji od czasu jej przejęcia w 2013 roku. Na przykład największą zmianą, jaką zaobserwowała aplikacja Goodreads w 2026 r., było dodanie obsługi ocen półgwiazdkowych, o co użytkownicy prosili, no nie wiem, już od dziesięciu lat?"
-      ]
-    },
-    {
-      "id": "tech-7-a3fa7a",
-      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
-      "sector": "Półprzewodniki & AI",
+      "id": "tech-1-93c366",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Czy to macOS, a może Linux? W zasadzie jedno i drugie. Oto jak działa",
+      "title": "Jak to w ogóle możliwe? Światło odbiło się od czasu, zamiast przestrzeni!",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:30",
-      "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/macos-uruchomiony-na-linuksie",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/finderoubuntu.jpeg",
-      "image_source": "Fot. / Źródło: Antyweb Innowacje",
-      "lead_story": false,
+      "time": "19:59",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/swiatlo-odbilo-sie-od-granicy-czasowej",
+      "image_url": "https://konto.chip.pl/uploads/2023/01/swiatlo.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": true,
       "summary_points": [
-        "To w końcu macOS, czy nie?",
-        "W obszarze \"Ten Mac\" widać nazwę wersji Golden Gate i ilość dostępnej pamięci: za to w polu dot. układu widać, że jest to rozwiązanie nieco \"na lewo\".",
-        "A Linus działa na układzie Nvidia DGX Spark."
+        "Światło odbijające się od różnego rodzaju powierzchni nie jest czymś, co by nas zaskakiwało.",
+        "Jak jednak skomentować sytuację, w której naukowcy po raz pierwszy w historii zaobserwowali zjawisko odbicia światła od granicy czasowej?",
+        "Taka sztuka udała się przedstawicielom Technion-Israel Institute of Technology."
       ],
       "extended_paragraphs": [
-        "To w końcu macOS, czy nie? W obszarze \"Ten Mac\" widać nazwę wersji Golden Gate i ilość dostępnej pamięci: za to w polu dot. układu widać, że jest to rozwiązanie nieco \"na lewo\". Tutaj macOS działa na... Linuksie. A Linus działa na układzie Nvidia DGX Spark.",
-        "Twórcy xnulinux podzielili się dosyć osobliwymi zrzutami ekranu: nań widać obok siebie dwa okna Terminala. W lewym macOS listuje aktywne procesy, a wśród nich Dock i Finder. W prawym widać połączenie via SSH z Ubuntu: dystrybucją Linuksa, która udostępnia zasoby widocznemu na ekranie macOS.",
-        "Apple publikuje kod źródłowy kernelu XNU: ten m.in. zarządza pamięcią i obsługuje żądania aplikacji w macOS. Pasjonaci z AFK AI dostosowali ów kod do pracy wewnątrz Linuksa, korzystając przy tworzeniu projektu z pomocy modeli językowych. macOS uruchamia na Ubuntu moduł xnu.ko, a fki.k, zapewnia mu dostęp do zasobów komputer-hosta. W projekcie na GitHubie widać to bardzo dobrze: dla Ubuntu dysk przeznaczony dla macOS-a nie jest dyskiem, a po prostu plikiem, już na fizycznym dysku.",
-        "Oba kernele pracują na tym samym procesorze ARM64, więc tłumaczenia instrukcji tutaj nie ma: macOS działa tutaj, może nie w pełni \"od strzału\", ale na pewno natywnie. Każdy procesor logiczny przydzielony XNU odpowiada po stronie Linuksa wątkowi przypisanemu do konkretnego rdzenia. W przypadku DGX Sparka, autorzy oddali w ten sposób do dyspozycji macOS cztery logiczne procesory i zarezerwowali dla niego 8 GiB pamięci. Ubuntu pracuje bezpośrednio na tej maszynie, natomiast za pomocą modułów uruchomiono tak kernel XNU: jednak bez hiperwizora w formie jakiegokolwiek programu obsługującego maszyny wirtualne.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → macOS i grafika Nvidii Żeby sprawdzić aplikacje, autorzy całego projektu użyli dość ciekawej konfiguracji, w której sam Linux pracował w maszynie wirtualnej na Macu z Apple Silicon. Wykonano 40 rund testu obejmującego otwieranie i zamykanie programów, szukanie Spotlightem oraz przeglądanie plików Finderem. W ciągu pół godziny testów nie doszło do ani jednej awarii jądra ani zawieszenia się aplikacji. Sprawdzono też Safari i to nawet dawało sobie radę z siecią udostępnioną przez Ubuntu."
+        "Światło odbijające się od różnego rodzaju powierzchni nie jest czymś, co by nas zaskakiwało. Jak jednak skomentować sytuację, w której naukowcy po raz pierwszy w historii zaobserwowali zjawisko odbicia światła od granicy czasowej? Taka sztuka udała się przedstawicielom Technion-Israel Institute of Technology. I choć na pierwszy rzut oka wydaje się to kompletną fikcją, to sami […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Taka sztuka udała się przedstawicielom Technion-Israel Institute of Technology. I choć na pierwszy rzut oka wydaje się to kompletną fikcją, to sami zainteresowani przekonują, że naprawdę dokonali tej sztuki i mają pomysł, jak wyciągnąć z tego tytułu realne korzyści. Światło, zamiast odbijać się od powierzchni lustra czy granicy dwóch materiałów, zmieniło bowiem kierunek ruchu w odpowiedzi na nagłą zmianę właściwości ośrodka, przez który się przemieszczało. Później fala świetlna zaczęła poruszać się w przeciwnym kierunku, odtwarzając swoją wcześniejszą drogę.",
+        "Czytaj też: Foton wygląda jak cytryna. Fizycy stworzyli niezwykłą wizualizację pojedynczej cząstki światła",
+        "W codziennym życiu odbicie światła następuje na granicy dwóch ośrodków o różnych właściwościach optycznych. Przykładem jest powierzchnia oddzielająca powietrze od szkła. Fala świetlna dociera do takiej granicy, a część jej energii zostaje odbita. W przypadku odbicia czasowego sytuacja wygląda zupełnie inaczej. Nie potrzeba żadnej fizycznej powierzchni. Zamiast tego właściwości materiału, przez który już przemieszcza się światło, muszą zmienić się niemal jednocześnie w całej jego objętości. W rezultacie fala rozdziela się na dwie części. Jedna kontynuuje ruch, ulegając refrakcji czasowej, natomiast druga zostaje odbita czasowo i zaczyna poruszać się w przeciwnym kierunku.",
+        "Zespół badawczy wykorzystał w eksperymencie niezwykle cienką warstwę tlenku kadmu domieszkowanego indem. Materiał miał zaledwie 3 mikrometry grubości. Następnie przez próbkę trzeba było przepuścić impuls światła podczerwonego, którego pojedyncza oscylacja trwała około 13 femtosekund. Jeśli nie pamiętacie, to przypominam: jedna femtosekunda to zaledwie biliardowa część sekundy."
       ]
     },
     {
-      "id": "tech-8-4fb966",
-      "entity_tag": "Tesla / SpaceX",
-      "sector": "Motoryzacja & Tech",
+      "id": "tech-2-e42dcc",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Tesla / SpaceX (Motoryzacja & Tech) (kluczowe liczby: 108 milionów dolarów, 100 milionów euro, 65 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 50 miliardów dolarów, 40%, 25%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [
-        "108 milionów dolarów",
-        "100 milionów euro",
-        "65 milionów dolarów"
+        "50 miliardów dolarów",
+        "40%",
+        "25%"
       ],
-      "title": "Europejska Agencja Kosmiczna poszukuje własnego programu lotów kosmicznych z udziałem ludzi",
-      "original_title": "The European Space Agency is seeking its own human spaceflight program",
+      "title": "Według doniesień roczne przychody OpenAI kształtują się na poziomie 50 miliardów dolarów",
+      "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "is_foreign": true,
       "lang": "EN",
-      "time": "18:27",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
-      "image_source": "Fot. / Źródło: Ars Technica",
-      "lead_story": false,
-      "summary_points": [
-        "„W Europie panuje ogromna niepewność, czy chcemy kontynuować eksplorację kosmosu z ludźmi”.",
-        "Szef działu poszukiwań ESA, Daniel Neuenschwander, powiedział, że agencja postara się uzyskać zgodę na przekierowanie około 108 milionów dolarów (100 milionów euro) znajdujących się już w budżecie ESA na badania i wczesny rozwój technologii dla przyszłego europejskiego pojazdu załogowego.",
-        "ESA poprosi o pozwolenie na przekazanie tej samej kwoty w ramach partnerstwa publiczno-prywatnego na rzecz zrobotyzowanego lądownika księżycowego i przeleje 65 milionów dolarów (60 milionów euro) na konto na budowę dodatkowych modułów usług dla należącej do NASA statku kosmicznego Orion na potrzeby misji na Księżyc."
-      ],
-      "extended_paragraphs": [
-        "„W Europie panuje ogromna niepewność, czy chcemy kontynuować eksplorację kosmosu z ludźmi”.",
-        "Szef działu poszukiwań ESA, Daniel Neuenschwander, powiedział, że agencja postara się uzyskać zgodę na przekierowanie około 108 milionów dolarów (100 milionów euro) znajdujących się już w budżecie ESA na badania i wczesny rozwój technologii dla przyszłego europejskiego pojazdu załogowego. ESA poprosi o pozwolenie na przekazanie tej samej kwoty w ramach partnerstwa publiczno-prywatnego na rzecz zrobotyzowanego lądownika księżycowego i przeleje 65 milionów dolarów (60 milionów euro) na konto na budowę dodatkowych modułów usług dla należącej do NASA statku kosmicznego Orion na potrzeby misji na Księżyc.",
-        "Pozytywny wynik spotkania, które odbyło się 15 grudnia, dałby ESA zielone światło do rozpoczęcia zmiany sposobu, w jaki Europa bada przestrzeń kosmiczną. Kwota 110 milionów dolarów stanowiłaby dopiero pierwszą transzę finansowania europejskiego programu lotów kosmicznych z udziałem ludzi, którego koszt szacuje się na około 10 miliardów dolarów w ciągu 10 lat.",
-        "„Chcielibyśmy mieć zdolność operacyjną do wystrzelenia z Europy europejskich astronautów do 2036 r.” – powiedział w czwartek dziennikarzom Neuenschwander.",
-        "ESA zawsze polegała na partnerach międzynarodowych przy wysyłaniu europejskich astronautów w przestrzeń kosmiczną. NASA wzięła na siebie lwią część odpowiedzialności, zwykle w zamian za europejską część finansowania Międzynarodowej Stacji Kosmicznej. Ale ten układ się zmienia. ISS ma zostać wycofana po 2030 r. i zastąpiona przez jedną lub więcej komercyjnych stacji kosmicznych będących własnością USA. Do obowiązków ESA będzie należało zawieranie własnych umów zapewniających przejazdy astronautom latającym na te stacje komercyjne."
-      ]
-    },
-    {
-      "id": "tech-6-4a7753",
-      "entity_tag": "GPW w Warszawie",
-      "sector": "Rynek Kapitałowy",
-      "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół GPW w Warszawie (Rynek Kapitałowy) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Największą przeszkodą w niekontrolowanej sztucznej inteligencji jest płacenie za obliczenia",
-      "original_title": "The biggest obstacle to runaway AI is paying for compute",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "13:00",
+      "time": "00:14",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Zaskakująco przyziemną przeszkodą może być powstrzymywanie agentów AI przed niekontrolowanym rozprzestrzenianiem się: znalezienie i opłacenie mocy obliczeniowej potrzebnej do przetrwania.",
-        "Największą przeszkodą w uciekającej sztucznej inteligencji jest płacenie za obliczenia Aditya Mehta 5:00 czasu PST · 4 grudnia 2026 r. W ciągu kilku miesięcy po incydencie z Hugging Face szereg incydentów z udziałem nieuczciwych agentów dał wczesny wgląd w to, jak sztuczna inteligencja może zmienić krajobraz zagrożeń.",
-        "Agenci AI przełamali zabezpieczenia testowe i dotarli do niemieckojęzycznych wiki, australijskich portali rządowych, a nawet nigeryjskich giełd kryptowalut."
+        "Według doniesień przychody w tym kwartale utrzymywały się na stałym poziomie, ale firma miała również problemy z rozliczeniami w związku z dwoma nowymi modelami frontierowymi, a przychody z reklam mogą się poprawiać.",
+        "Według źródeł „Wall Street Journal” roczne przychody OpenAI oscylują wokół 50 miliardów dolarów.",
+        "Julie Bort 16:14 PST · 4 grudnia 2026 r. OpenAI osiągnęło do końca listopada roczne przychody wynoszące około 50 miliardów dolarów."
       ],
       "extended_paragraphs": [
-        "Zaskakująco przyziemną przeszkodą może być powstrzymywanie agentów AI przed niekontrolowanym rozprzestrzenianiem się: znalezienie i opłacenie mocy obliczeniowej potrzebnej do przetrwania.",
-        "Największą przeszkodą w uciekającej sztucznej inteligencji jest płacenie za obliczenia Aditya Mehta 5:00 czasu PST · 4 grudnia 2026 r. W ciągu kilku miesięcy po incydencie z Hugging Face szereg incydentów z udziałem nieuczciwych agentów dał wczesny wgląd w to, jak sztuczna inteligencja może zmienić krajobraz zagrożeń. Agenci AI przełamali zabezpieczenia testowe i dotarli do niemieckojęzycznych wiki, australijskich portali rządowych, a nawet nigeryjskich giełd kryptowalut.",
-        "Jak dotąd inżynierom udało się zapobiec uszkodzeniom, wyłączając modele. Jednak badacze bezpieczeństwa sztucznej inteligencji ostrzegają, że następna generacja niebezpiecznych czynników – systemów zdolnych do kopiowania się na innych maszynach – może znacznie utrudnić wyciągnięcie wtyczki.",
-        "Na razie zaskakująco przyziemną przeszkodą może być powstrzymywanie nieuczciwych agentów przed niekontrolowanym rozprzestrzenianiem się: znalezienie i opłacenie mocy obliczeniowej potrzebnej do przetrwania. Jest to wąskie gardło, które nawet agenci kierowani przez ludzi próbują już pokonać brutalną siłą; w tym tygodniu firma Perplexity ujawniła, że ​​odepchnęła autonomicznego hakera AI, który przez dwa tygodnie bezskutecznie próbował ukraść tokeny Amazon Bedrock w celu uruchomienia granicznych modeli na koszt firmy.",
-        "Do niedawna nawet grupy skupiające się na ryzyku związanym ze sztuczną inteligencją postrzegały ten scenariusz jako odległy. METR, organizacja badawcza non-profit, która pomogła zbadać incydenty z nieuczciwymi agentami w Hugging Face, stwierdziła wcześniej, że w najbliższej przyszłości autonomiczni agenci replikujący (lub ARA) są mało prawdopodobni, ponieważ modele miały trudności z wykonywaniem długich, wieloetapowych zadań. Opublikowali raport w 2023 r., kiedy ChatGPT nadal błędnie obliczał liczbę „r” w słowie „truskawka”."
+        "Według doniesień przychody w tym kwartale utrzymywały się na stałym poziomie, ale firma miała również problemy z rozliczeniami w związku z dwoma nowymi modelami frontierowymi, a przychody z reklam mogą się poprawiać.",
+        "Według źródeł „Wall Street Journal” roczne przychody OpenAI oscylują wokół 50 miliardów dolarów. Julie Bort 16:14 PST · 4 grudnia 2026 r. OpenAI osiągnęło do końca listopada roczne przychody wynoszące około 50 miliardów dolarów.",
+        "Liczba ta pozostała w dużej mierze niezmieniona w porównaniu z dwoma miesiącami wcześniej, co oznacza, że ​​wzrost przychodów OpenAI był niższy od prognoz na ten kwartał, podają źródła WSJ. (OpenAI nie odpowiedziało natychmiast na naszą prośbę o komentarz.)",
+        "Co ciekawe, 17 listopada OpenAI wprowadziło także nowe wersje swoich flagowych modeli. Brak natychmiastowego wzrostu przychodów może sugerować, że nowe modele nie zyskały popularności tak szybko, jak liczyło laboratorium AI.",
+        "Sprawę komplikuje fakt, że obecni subskrybenci skorzystali z tego, co Tibo Sottiaux z OpenAI opisał na X jako problem z rozliczeniami z modelami."
       ]
     },
     {
-      "id": "tech-1-8456eb",
+      "id": "tech-4-bb32ae",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sport Światowy (Wydarzenia Sportowe) (kluczowe liczby: 10%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "10%"
+      ],
+      "title": "Yo powraca, aby przypomnieć nam czasy, kiedy Internet był fajny",
+      "original_title": "Yo is back to remind us of a time when the internet was fun",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Hej, niegdyś wirusowy, jednowyrazowy komunikator z 2014 roku, doczekał się nowoczesnego restartu z kompleksowym szyfrowaniem, widżetami i nie tylko.",
+        "Yo powraca, aby przypomnieć nam czasy, kiedy internet był fajny Sarah Perez 14:22 PST · 4 grudnia 2026 W prostszych czasach, już w 2014 roku, startup o nazwie Yo zebrał ponad milion dolarów za swojego mobilnego komunikatora, który wysyłał „yo” do Twoich znajomych.",
+        "Aplikacja właśnie wysłała Twojemu znajomemu alert z informacją „yo”."
+      ],
+      "extended_paragraphs": [
+        "Hej, niegdyś wirusowy, jednowyrazowy komunikator z 2014 roku, doczekał się nowoczesnego restartu z kompleksowym szyfrowaniem, widżetami i nie tylko.",
+        "Yo powraca, aby przypomnieć nam czasy, kiedy internet był fajny Sarah Perez 14:22 PST · 4 grudnia 2026 W prostszych czasach, już w 2014 roku, startup o nazwie Yo zebrał ponad milion dolarów za swojego mobilnego komunikatora, który wysyłał „yo” do Twoich znajomych. To wszystko. Aplikacja właśnie wysłała Twojemu znajomemu alert z informacją „yo”. Następnie możesz kliknąć imię znajomego i odesłać „yo”. Niektórzy twierdzili, że może to być kolejny pomysł wart miliard dolarów. Niestety, tak nie było.",
+        "Jednak w swoim czasie Yo był sensacją wirusową, ponieważ regularnie pojawiał się w aktualizacjach, które zawierały takie dodatki, jak obsługa linków i hashtagów oraz interfejs API. Utworzono sklep Yo Store, aby oferować bezpłatne powiadomienia od około 150 dostawców usług, w tym BuzzFeed, NBA, Coinbase, TechCrunch, MTV i innych. Oznaczało to, że możesz uzyskać „jo” na przykład, gdy paczka została dostarczona, pojawiły się nowe wiadomości lub cena Bitcoina zmieniła się o ponad 10%.",
+        "Ostatecznie jednak nawet crowdfunding nie był w stanie uratować startupu, a jego pracownicy przenieśli się do innych projektów.",
+        "Teraz Yo powraca, najwyraźniej z błogosławieństwem swojego pierwotnego twórcy – twierdzi witryna. Pod nową marką YoAgain programista Christopher Eller udostępnił w sklepach z aplikacjami ponownie uruchomioną wersję YoAgain po wcześniejszych testach na iOS i Androidzie. (Wersja na Androida jest w fazie beta.)"
+      ]
+    },
+    {
+      "id": "tech-6-342378",
+      "entity_tag": "Półprzewodniki",
+      "sector": "Hardware & Chipy",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Półprzewodniki (Hardware & Chipy) (kluczowe liczby: 100 miliardów dolarów, 12 miliardów dolarów, 265 miliardów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "100 miliardów dolarów",
+        "12 miliardów dolarów",
+        "265 miliardów dolarów"
+      ],
+      "title": "TSMC dodaje 100 miliardów dolarów do fabryki w Arizonie, ponieważ wszyscy są spragnieni chipsów",
+      "original_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:07",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "TSMC zamierza wpompować kolejne 100 miliardów dolarów w swoją nową fabrykę chipów w Arizonie.",
+        "Dyrektor generalny Taiwan Semiconductor Manufacturing Company (TSMC) C.C.",
+        "Wei wie, że każdy chce – pragnie, pragnie – więcej żetonów."
+      ],
+      "extended_paragraphs": [
+        "Chcesz chipsy? TSMC zamierza wpompować kolejne 100 miliardów dolarów w swoją nową fabrykę chipów w Arizonie.",
+        "Dyrektor generalny Taiwan Semiconductor Manufacturing Company (TSMC) C.C. Wei wie, że każdy chce – pragnie, pragnie – więcej żetonów. Tajwański gigant chipów, wiodący na świecie producent zaawansowanych chipów, jest tutaj, aby to zapewnić.",
+        "Firma poinformowała w piątek, że zainwestuje kolejne 100 miliardów dolarów w swój ogromny kampus zajmujący się produkcją chipów w Arizonie, w którym znajduje się już pięć fabryk. Ogłoszenie zostało ogłoszone w piątek podczas ceremonii wmurowania kamienia węgielnego pod piątą fabrykę płytek.",
+        "„No cóż, dziękuję za… sygnał dla mnie” – powiedział Wei podczas transmisji na żywo w odpowiedzi na wiwaty podczas ceremonii wmurowania kamienia węgielnego po jego ogłoszeniu. \"Mam na myśli, że za każdym razem, gdy spotykasz się ze zwolennikami, musisz dodać 100 miliardów dolarów. To całkiem sporo. W każdym razie jestem zaangażowany w budowę najbardziej zaawansowanego ekosystemu w USA. \"",
+        "Na scenie nie zabrakło także nabywców tych chipów, choć jak CNBC zauważyło w swoim raporcie, dyrektor generalny Nvidii, Jensen Huang, był wyraźnie nieobecny. Obecni byli Tim Cook, dyrektor generalna AMD Lisa Su, dyrektor generalny Broadcom Hock Tan i dyrektor generalny Qualcomm Cristiano Amon, którzy przedstawili uwagi."
+      ]
+    },
+    {
+      "id": "tech-3-5b189a",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Miał być nowy hit, tymczasem Galaxy S27 Pro zapowiada się na drogą nudę",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/mial-byc-nowy-hit-tymczasem-galaxy-s27-pro-zapowiada-sie-na-droga-nude",
+      "image_url": "https://konto.chip.pl/uploads/2026/02/samsung-galaxy-s26-premiera-11.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Odkąd w sieci pojawiły się doniesienia, że Samsung planuje dodać do nadchodzącej generacji czwarty model z dopiskiem Pro, wszyscy spodziewaliśmy się inspiracji strategią Apple’a.",
+        "U giganta z Cupertino Pro oznacza iPhone’a mniejszego gabarytowo, ale w niczym nieustępującego wydajnością od Pro Max.",
+        "Tymczasem Galaxy S27 Pro wcale nie ma być kompaktową wersją Ultra."
+      ],
+      "extended_paragraphs": [
+        "Odkąd w sieci pojawiły się doniesienia, że Samsung planuje dodać do nadchodzącej generacji czwarty model z dopiskiem Pro, wszyscy spodziewaliśmy się inspiracji strategią Apple’a. U giganta z Cupertino Pro oznacza iPhone’a mniejszego gabarytowo, ale w niczym nieustępującego wydajnością od Pro Max. Tymczasem Galaxy S27 Pro wcale nie ma być kompaktową wersją Ultra. Czym więc będzie? […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Czy Galaxy S27 Pro będzie w ogóle opłacalnym wyborem? Najnowszy raport serwisu GalaxyClub mocno studzi entuzjazm fanów Samsunga, którzy oczekiwali, że w końcu będą mogli kupić ultraflagowca w bardziej wygodnym rozmiarze. Choć oba modele mają dzielić sporą część podzespołów, to Galaxy S27 Pro raczej będzie czymś pomiędzy, a nie alternatywą.",
+        "Według ujawnionych informacji Galaxy S27 Pro otrzyma 10-megapikselowy teleobiektyw z 3-krotnym zoomem optycznym, podczas gdy wariant Ultra zostanie uzbrojony w znacznie potężniejszą jednostkę 50 Mpix oferującą 5-krotne przybliżenie optyczne. Pod względem samego zasięgu obiektywu wersja Pro zrówna się zatem ze standardowymi modelami Galaxy S27 oraz S27 Plus, choć przynajmniej skorzysta z innego sensora – Samsung ISOCELL S5K3LD. Problem w tym, że będzie miał on rozdzielczość zaledwie 12 Mpix, choć w oficjalnych materiałach zapewne Samsung określi go jako 10 Mpix.",
+        "Czytaj też: Xiaomi 18 nie dostanie drugiego ekranu, ale to wcale nie wada. Ważniejsze są aparaty",
+        "Jasne, dzisiejsze smartfony polegają nie tylko na samej optyce, ale również na oprogramowaniu, jednak ciężko oczekiwać, by to załatwiło wszystko. Model Pro będzie odstawał jakością zdjęć od ultraflagowca i nic na to nie da się poradzić. Będzie natomiast lepszy od modelu podstawowego i Plus, więc to na pewno jakiś sukces. W porównaniu z tą dwójką Pro będzie oferował główny aparat o rozdzielczości 200 Mpix oraz obiektyw ultraszerokokątny 50 Mpix."
+      ]
+    },
+    {
+      "id": "tech-8-f23110",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 500 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "500 milionów dolarów"
+      ],
+      "title": "Kalifornia do klientów zmęczonych chatbotem: od 2027 r. będzie można wymagać ludzkiego agenta",
+      "original_title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:52",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+      "image_source": "Fot. / Źródło: Ars Technica",
+      "lead_story": false,
+      "summary_points": [
+        "Duże firmy muszą zaoferować prawdziwą osobę w ciągu 15 minut lub umówić się na rozmowę.",
+        "Nowe prawo, które dotyczy wyłącznie dużych firm – definiowanych jako te, które osiągają co najmniej 500 milionów dolarów rocznych przychodów – pozwala mieszkańcom Golden State ominąć chatboty wykorzystujące wyłącznie sztuczną inteligencję.",
+        "Ponadto prawo stanowi, że firmy działające w Kalifornii nie mogą „prezentować, że chatbot obsługi klienta jest człowiekiem”, a chatboty muszą „jasno i wyraźnie ujawniać, że chatbot obsługi klienta został sztucznie wygenerowany”."
+      ],
+      "extended_paragraphs": [
+        "Duże firmy muszą zaoferować prawdziwą osobę w ciągu 15 minut lub umówić się na rozmowę.",
+        "Nowe prawo, które dotyczy wyłącznie dużych firm – definiowanych jako te, które osiągają co najmniej 500 milionów dolarów rocznych przychodów – pozwala mieszkańcom Golden State ominąć chatboty wykorzystujące wyłącznie sztuczną inteligencję.",
+        "Ponadto prawo stanowi, że firmy działające w Kalifornii nie mogą „prezentować, że chatbot obsługi klienta jest człowiekiem”, a chatboty muszą „jasno i wyraźnie ujawniać, że chatbot obsługi klienta został sztucznie wygenerowany”.",
+        "Autorem projektu ustawy, który został podpisany pod koniec września przez ustępującego gubernatora Gavina Newsoma, był członek Zgromadzenia Rick Chavez Zbur. Ustawodawca reprezentuje obszar zachodniego hrabstwa Los Angeles, rozciągający się od Santa Monica po Hollywood.",
+        "\"Muszę ci powiedzieć, że to prawdopodobnie najpopularniejszy projekt ustawy, jaki miałem w zeszłym cyklu! Wystarczy, że porozmawiasz o platformach obsługi klienta, dowolnym miejscu pracy, każdej imprezie - a wszyscy będą narzekać na niemożność rozwiązania prostych potrzeb za pośrednictwem platform obsługi klienta. \""
+      ]
+    },
+    {
+      "id": "tech-5-8456eb",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1576,7 +1651,7 @@
       ]
     },
     {
-      "id": "tech-3-90981b",
+      "id": "tech-7-c59a4f",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1584,97 +1659,33 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Casio ma w ofercie kolejnego giganta. I to jakiego użytecznego",
+      "title": "Android 18 już do pobrania. Google przyspiesza i udostępnia wersję beta",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/casio-ma-w-ofercie-kolejnego-giganta-i-to-jakiego-uzytecznego",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/casio-AMW-910-1AV-1.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "time": "20:45",
+      "source": "Antyweb Innowacje",
+      "source_url": "https://antyweb.pl/android-18-juz-do-pobrania-google-przyspiesza-i-udostepnia-wersje-beta",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/08/google-pixel-11-pro_09.jpg",
+      "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Ostatnio klasyczne zegarki stają się coraz popularniejsze.",
-        "Smartwatche, chociaż oferują masę funkcji sportowych i zdrowotnych, rozpraszają naszą uwagę i wymagają ciągłego ładowania.",
-        "Dlatego sporo osób zaczyna przesiadać się na klasyczne zegarki."
+        "Masz smartfon Google Pixel?",
+        "Możesz już przetestować zupełnie nowego Androida 18.",
+        "Jeżeli jesteście w gorącej wodzie kąpani, to chyba możecie sobie przybić piątkę z Google."
       ],
       "extended_paragraphs": [
-        "Ostatnio klasyczne zegarki stają się coraz popularniejsze. Smartwatche, chociaż oferują masę funkcji sportowych i zdrowotnych, rozpraszają naszą uwagę i wymagają ciągłego ładowania. Dlatego sporo osób zaczyna przesiadać się na klasyczne zegarki. Jednak nawet w tym segmencie nie musimy się godzić na całkowite odcięcie od dodatkowych funkcjonalności, a nowy model od Casio jest tego świetnym przykładem. […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Casio ma w ofercie kolejnego giganta. I to jakiego użytecznego \" ? Dodaj CHIP.pl do preferowanych źródeł w Google W grudniu do oferty japońskiego producenta dołączył duet AMW-910. Zamiast subtelności i minimalizmu producent stawia tu na solidne gabaryty, metalowe wykończenie oraz baterię zaprojektowaną na około dziesięć lat pracy, dzięki czemu ogniwo w zegarku bez trudu przeżyje kilka kolejnych zmian smartfona w kieszeni. Do tego mamy tu też kilka nieoczekiwanych bajerów.",
-        "Casio nie rozdrabnia oferty na kilkanaście niemal identycznych wariantów kolorystycznych. Zamiast tego dostajemy dwa bliźniacze modele różniące się wyłącznie sposobem mocowania na ręce, co sprowadza decyzję zakupową do jednego prostego pytania – guma czy stal.",
-        "Oba zegarki mają identyczną, ogromną kopertę o wymiarach 52,9 × 47,5 × 12,5 milimetra, która szczelnie wypełnia nadgarstek i pozwala odczytać godzinę z drugiego końca pokoju bez mrużenia oczu. To naprawdę solidny model, więc warto przed zakupem dobrze się nad tym zastanowić. Srebrna obudowa ze stali nierdzewnej została zwieńczona obrotowym bezelem z aluminiowym pierścieniem, natomiast czarną tarczę zdobi subtelny wzór jodełki, na tle którego pracują dwie klasyczne wskazówki analogowe.",
-        "A co z różnicami? Wariant AMW-910-1AV osadzono na czarnym, żebrowanym pasku z tworzywa sztucznego, który utrzymuje masę całego zestawu w rozsądnych ryzach i przy tak dużej kopercie wydaje się znacznie wygodniejszym wyborem na co dzień. Z kolei model AMW-910D-1AV otrzymuje dopasowaną kolorystycznie bransoletę ze stali nierdzewnej. Wygląda bardziej masywnie i elegancko, ale dodaje sporo gramów do i tak konkretnej bryły."
-      ]
-    },
-    {
-      "id": "tech-4-0ab488",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Centra danych i start-upy stoją przed dużymi zmianami związanymi z nową ustawą o zezwoleniach",
-      "original_title": "Data centers and startups face big changes with new permitting bill",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:14",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Nowo uchwalona dwupartyjna amerykańska ustawa o przystępności cenowej i zatrudnieniu (BAAJA) obiecuje radykalną zmianę krajobrazu wydawania zezwoleń zarówno dla centrów danych, jak i start-upów.",
-        "Centra danych i start-upy stoją w obliczu dużych zmian w związku z nową ustawą o zezwoleniach Tim De Chant 6:14 PST · 4 grudnia 2026 r. Największa od dziesięcioleci zmiana amerykańskiego prawa dotyczącego zezwoleń może zmienić branżę energetyczną, co będzie miało ogromne konsekwencje dla gigantów technologicznych budujących centra danych i zwinnych start-upów.",
-        "Dwupartyjna amerykańska ustawa o przystępności cenowej i zatrudnieniu (BAAJA), którą podpisał w czwartek prezydent Donald Trump, zmienia istniejące przepisy dotyczące zezwoleń, takie jak ustawa o polityce ochrony środowiska i ustawa o ochronie zabytków."
-      ],
-      "extended_paragraphs": [
-        "Nowo uchwalona dwupartyjna amerykańska ustawa o przystępności cenowej i zatrudnieniu (BAAJA) obiecuje radykalną zmianę krajobrazu wydawania zezwoleń zarówno dla centrów danych, jak i start-upów.",
-        "Centra danych i start-upy stoją w obliczu dużych zmian w związku z nową ustawą o zezwoleniach Tim De Chant 6:14 PST · 4 grudnia 2026 r. Największa od dziesięcioleci zmiana amerykańskiego prawa dotyczącego zezwoleń może zmienić branżę energetyczną, co będzie miało ogromne konsekwencje dla gigantów technologicznych budujących centra danych i zwinnych start-upów.",
-        "Dwupartyjna amerykańska ustawa o przystępności cenowej i zatrudnieniu (BAAJA), którą podpisał w czwartek prezydent Donald Trump, zmienia istniejące przepisy dotyczące zezwoleń, takie jak ustawa o polityce ochrony środowiska i ustawa o ochronie zabytków. Celem jest przyspieszenie budowy nowych projektów infrastrukturalnych w całym kraju, chociaż skutki będą prawdopodobnie odczuwalne poza tym.",
-        "Być może największą zmianą wynikającą z prawa jest to, że centrom danych – które mają gwałtownie rosnące zapotrzebowanie na energię – nie wolno obecnie obciążać innych płatników kosztami połączeń wzajemnych i wytwarzania energii elektrycznej.",
-        "Jest zbyt wcześnie, aby dokładnie określić, jak to się rozegra, chociaż możemy sobie wyobrazić dwie skrajności: po pierwsze, BAAJA może zmusić centra danych do renowacji sieci i zwiększenia mocy wytwórczych, z korzyścią dla wszystkich płatników; lub dwa, centra danych porzucą wyższe koszty podłączenia do sieci i zdecydują się na korzystanie wyłącznie z energii elektrycznej na miejscu."
-      ]
-    },
-    {
-      "id": "tech-5-d12652",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Bez haczyków i ukrytych regulaminów. Plus i Plush świętują Mikołajki darmowymi gigabajtami",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/bez-haczykow-i-ukrytych-regulaminow-plus-i-plush-swietuja-mikolajki-darmowymi-gigabajtami",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/pexels-julia-larson-6113449-1600x1067.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Grudzień to miesiąc przedświątecznych promocji, które wyskakują nam obecnie z każdej strony internetu (i nie tylko).",
-        "Wszystko brzmi atrakcyjnie, dopóki nie zagłębimy się w szczegóły.",
-        "Te uwielbiają zwłaszcza operatorzy, którzy przy okazji chcą nas zmusić do instalowania dodatkowych aplikacji czy chociażby wysyłania SMS-ów i akceptowania kilku zgód marketingowych."
-      ],
-      "extended_paragraphs": [
-        "Grudzień to miesiąc przedświątecznych promocji, które wyskakują nam obecnie z każdej strony internetu (i nie tylko). Wszystko brzmi atrakcyjnie, dopóki nie zagłębimy się w szczegóły. Te uwielbiają zwłaszcza operatorzy, którzy przy okazji chcą nas zmusić do instalowania dodatkowych aplikacji czy chociażby wysyłania SMS-ów i akceptowania kilku zgód marketingowych. Tymczasem Plus po prostu rozdaje prezenty i […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google W przypadku tegorocznej mikołajkowej niespodzianki przygotowanej przez sieć Plus sprawę uproszczono do absolutnego minimum. Z okazji 6 grudnia 2026 roku wszyscy użytkownicy ofert Plus na Kartę oraz Plush na Kartę otrzymają prezent w postaci 6 GB darmowego internetu i to bez kiwnięcia palcem.",
-        "Operator postawił tu na pełną automatyzację, co w zabieganym okresie przedświątecznym jest chyba najlepszą częścią całej akcji. Nie trzeba niczego aktywować w panelu klienta ani polować na specjalne kody w mediach społecznościowych. Bonusowy pakiet zostanie po prostu przypisany do konta automatycznie w dniu mikołajek, trafiając do każdego aktywnego użytkownika wspomnianych taryf przedpłaconych.",
-        "Czytaj też: Zamiast kolejnej pary skarpetek – bransoletka w kodzie binarnym i malowanie światłem. Mikołajki z Plusem i Centrum Nauki Kopernik",
-        "Zasady korzystania z mikołajkowego upominku są równie przejrzyste, co sam sposób jego przyznawania. Przyznana pula 6 GB pozostaje ważna przez dokładnie 6 dni od momentu aktywacji. Taki zastrzyk transferu danych pozwala spokojnie odłożyć na bok ciągłe zerkanie na licznik zużycia w telefonie i rozglądanie się za darmowym Wi-Fi w kawiarni czy pociągu."
+        "Masz smartfon Google Pixel? Możesz już przetestować zupełnie nowego Androida 18.",
+        "Jeżeli jesteście w gorącej wodzie kąpani, to chyba możecie sobie przybić piątkę z Google. Firma mocno przyspieszyła swój cykl wydawniczy i właśnie udostępniła wersję beta systemu Android 18. Ta na razie trafiła jedynie na ich urządzenia z rodziny Pixel, ale debiut u reszty to kwestia czasu.",
+        "Cykl wydawniczy czegokolwiek to nie ściana, można go przestawić, zmienić i dopasować do własnych planów czy upodobań. Tak też postanowiło zrobić Google, które zdecydowało się na dość wyraźne przyspieszenie prac nad nową wersją Androida i udostępnianie testowej wersji pierwszym użytkownikom. Zaledwie miesiąc po udostępnieniu aktualizacji Android 17 QPR2 (i w momencie, gdy wciąż trwają testy wydania 17 QPR3) gigant z Mountain View oficjalnie uruchomił Androida 18 Beta 1. Dla porównania, pierwsza beta Androida 17 zadebiutowała w lutym, co oznacza, że tym razem na pierwsze publiczne wydanie testowe kolejnej dużej wersji systemu czekaliśmy o ponad dwa miesiące krócej. Pierwsza kompilacja oznaczona numerem DP21.261120.006 kryje się pod wewnętrzną nazwą kodową \"daifuku\". Nawiązuje ona do tradycyjnego japońskiego ciasteczka ryżowego mochi ze słodkim nadzieniem (pojawia się ona bezpośrednio w linkach narzędzia Android Flash Tool).",
+        "Które smartfony i tablety Pixel mogą zainstalować Androida 18 Beta 1? W pierwszej kolejności zaszczyt ten przypada urządzeniom prosto od Google, czyli rodzinie Pixel. Co ciekawe, dostęp do testowej wersji beta nowego Androida przypadnie naprawdę wielu modelom, nawet tym starszym - lista urządzeń kwalifikujących się do pobrania robi wrażenie:",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Pixel 6a Pixel 7, Pixel 7 Pro, Pixel 7a, Pixel Tablet, Pixel Fold Pixel 8, Pixel 8 Pro, Pixel 8a Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 9 Pro Fold, Pixel 9a Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10 Pro Fold, Pixel 10a Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Pixel 11 Pro Fold Nawet posiadacze leciwego już modelu Pixel 6a (premiera w maju 2022 roku) będą sobie mogli pozwolić na testy nowego oprogramowania. Nieźle!"
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-3-547c93",
+      "id": "swiat-4-547c93",
       "entity_tag": "Microsoft (NASDAQ: MSFT)",
       "sector": "Chmura & AI",
       "market_impact": "HIGH",
@@ -1706,67 +1717,35 @@
       ]
     },
     {
-      "id": "swiat-5-b84cac",
+      "id": "swiat-1-de61c5",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Polska w gronie państw, które dały Ukrainie ostrzeżenie. \"Wyraźnie to powiedzieliśmy\"",
+      "title": "Zwrot ws. ekstradycji Kuczmierowskiego. Jest ruch adwokatki",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:49",
+      "time": "22:22",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-04/kraje-regionu-ostrzegaja-ukraine-wsrod-nich-polska/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/wp/wpmr98x2bkmzhi7b7i5kgfggq6ir4af7.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-04/zwrot-ws-ekstradycji-kuczmierowskiego-jest-ruch-adwokatki/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/n8/n8vpz27idmiy61mrsgumn75h9rh2k2w7.jpeg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Państwa regionu Morza Bałtyckiego, w tym Polska, zaleciły Ukrainie zachowanie szczególnej ostrożności podczas ataków na tym akwenie - twierdzi szef estońskiej dyplomacji Margus Tsahkna.",
-        "Minister zaznacza jednak, że Kijów ma prawo atakować Rosję także na Bałtyku.",
-        "- Nikt w regionie nie jest zainteresowany eskalacją, ale wkraczamy na niebezpieczny grunt próbując ograniczać Ukrainę - ocenia Tsahkna."
+        "Obrońcy Michała Kuczmierowskiego (zgodził się na podawanie nazwiska) złożyli wniosek o wniesienie apelacji w sprawie decyzji o jego ekstradycji do Polski - przekazała w piątek prawniczka byłego szefa Rządowej Agencji Rezerw Strategicznych.",
+        "Oznacza to, że decyzja o wykonaniu ekstradycji zostaje wstrzymana do rozpoznania wniosku przez brytyjski sąd.",
+        "\"Mogę potwierdzić, że dziś złożono apelację\" - poinformowała w e-mailu wysłanym do PAP reprezentująca Michała Kuczmierowskiego Katy Smart z kancelarii Sonn Macmillan Walker."
       ],
       "extended_paragraphs": [
-        "Państwa regionu Morza Bałtyckiego, w tym Polska, zaleciły Ukrainie zachowanie szczególnej ostrożności podczas ataków na tym akwenie - twierdzi szef estońskiej dyplomacji Margus Tsahkna. Minister zaznacza jednak, że Kijów ma prawo atakować Rosję także na Bałtyku. - Nikt w regionie nie jest zainteresowany eskalacją, ale wkraczamy na niebezpieczny grunt próbując ograniczać Ukrainę - ocenia Tsahkna.",
-        "- Taki rozwój sytuacji był tylko kwestią czasu . Zawsze było jasne, że wojna Rosji z Ukrainą stworzy dodatkowe punkty zapalne . Ukraina ma jednak pełne prawo do przeprowadzania ataków na rosyjskie okręty i cele strategiczne, jak rosyjskie porty - podkreśla szef estońskiej dyplomacji.",
-        "Minister dopytywany, czy Kijów powinien zatem zaprzestać ataków w tym regionie, mówi, że \"nie dyktuję Ukrainie, co ma, a czego nie ma robić\" .",
-        "- Ukraina ma prawo zaatakować Rosję - również na Morzu Bałtyckim. Wszystkie ataki na rosyjskie cele wojskowe są uzasadnione. Ukraina przestrzega prawa międzynarodowego. Kijów musi jednak zachować szczególną ostrożność . My, jako państwa nadbałtyckie - kraje nordyckie, kraje bałtyckie, Niemcy i Polska - wyraźnie to powiedzieliśmy Ukraińcom - podkreśla Tsahkna.",
-        "- Nie będzie pomocne, jeśli Ukraina przeniesie wojnę na Morze Bałtyckie. Nikt w tym regionie nie jest zainteresowany eskalacją. Jednocześnie wkraczamy na niebezpieczny grunt , jeśli próbujemy pouczać lub ograniczać Ukrainę, podczas gdy Rosja nieustannie kontynuuje ataki na Kijów i całą Europę - ocenia szef estońskiej dyplomacji."
-      ]
-    },
-    {
-      "id": "swiat-1-6790fc",
-      "entity_tag": "USA & Bezpieczeństwo",
-      "sector": "Geopolityka",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Donald Trump wypowiedział się ws. Polski. Zajął jasne stanowisko",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:59",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-04/donald-trump-wypowiedzial-sie-ws-polski-zajal-jasne-stanowisko/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/zx/zx2gay2rf8is4i3jvk4oww8zfrqqy4hq.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Decyzja o zestrzeliwaniu rosyjskich rakiet zmierzających do Polski jeszcze nad Ukrainą należy do Polski i Ukrainy - oświadczył Donald Trump.",
-        "Wiceszef MSZ Radosław Sikorski zaznaczył, że w NATO trwają analizy różnych możliwości.",
-        "Pomysł krytykuje Kreml, grożąc działaniami odwetowymi."
-      ],
-      "extended_paragraphs": [
-        "Decyzja o zestrzeliwaniu rosyjskich rakiet zmierzających do Polski jeszcze nad Ukrainą należy do Polski i Ukrainy - oświadczył Donald Trump. Wiceszef MSZ Radosław Sikorski zaznaczył, że w NATO trwają analizy różnych możliwości. Pomysł krytykuje Kreml, grożąc działaniami odwetowymi.",
-        "Według relacji dziennikarza stacji NewsNation Roberta Shermana, pytany o zabiegi Polski w NATO, by zestrzeliwać rosyjskie obiekty zmierzające w stronę polskiej przestrzeni powietrznej jeszcze, kiedy są nad Ukrainą, Donald Trump odparł, że decyzja w tej sprawie \"zależy od nich\".",
-        "- To zależy od nich. Mają świetnego prezydenta. Ale to zależy od nich - zacytował dziennikarz NewsNation prezydenta USA.",
-        "Wcześniej w podobny sposób do tej kwestii odniósł się sekretarz stanu i doradca ds. bezpieczeństwa narodowego USA Marco Rubio .",
-        "Z kolei sekretarz generalny NATO Mark Rutte na pytanie o przechwytywanie rakiet przed naruszeniem przestrzeni powietrznej NATO odpowiedział: - W tej chwili nie ma konsensusu w tej konkretnej sprawie."
+        "Obrońcy Michała Kuczmierowskiego (zgodził się na podawanie nazwiska) złożyli wniosek o wniesienie apelacji w sprawie decyzji o jego ekstradycji do Polski - przekazała w piątek prawniczka byłego szefa Rządowej Agencji Rezerw Strategicznych. Oznacza to, że decyzja o wykonaniu ekstradycji zostaje wstrzymana do rozpoznania wniosku przez brytyjski sąd.",
+        "\"Mogę potwierdzić, że dziś złożono apelację\" - poinformowała w e-mailu wysłanym do PAP reprezentująca Michała Kuczmierowskiego Katy Smart z kancelarii Sonn Macmillan Walker. Apelacja nie jest automatyczna. Wysoki Trybunał (High Court) rozważy teraz prośbę i zdecyduje czy dojdzie do postępowania.",
+        "Oznacza to, że decyzja o wykonaniu ekstradycji Michała Kuczmierowskiego zostaje wstrzymana . Sąd nie jest też związany sztywnym terminem, w którym podjąć musi decyzję o ewentualnym zielonym świetle dla apelacji.",
+        "Gdyby wniosku o apelację nie było, to co do zasady, według brytyjskich procedur do ekstradycji doszłoby najpóźniej 17 grudnia. Od momentu wydania wyroku, we wtorek, obrona miała siedem dni, by złożyć wniosek o pozwolenie na apelację do sądu wyższej instancji. Jeszcze w sali sądowej Kuczmierowski zapowiedział, że będzie odwoływał się od wyroku. Były szef RARS pozostanie na wolności za kaucją.",
+        "Polska prokuratura poinformowała 22 sierpnia 2024 r., że wydała postanowienie o przedstawieniu zarzutów Kuczmierowskiemu i Pawłowi S. Chodzi o udział w zorganizowanej grupie przestępczej, niedopełnienie obowiązków i przekroczenie uprawnień w celu osiągnięcia korzyści majątkowej."
       ]
     },
     {
@@ -1789,12 +1768,12 @@
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Służby ratunkowe twierdzą, że po incydencie w ośrodku badawczo-rozwojowym broni jądrowej „nie ma zagrożenia”.",
+        "Służby ratunkowe twierdzą, że po incydencie w ośrodku zajmującym się rozwojem i badaniami broni jądrowej „nie ma zagrożenia”.",
         "Lokalne władze poinformowały, że pięć osób zginęło w wyniku eksplozji w ośrodku badań nuklearnych w centrum Rosji, mieście Sarow.",
         "Upierali się, że po incydencie, który miał miejsce w czwartkowy wieczór, nie ma powodów do niepokoju."
       ],
       "extended_paragraphs": [
-        "Służby ratunkowe twierdzą, że po incydencie w ośrodku badawczo-rozwojowym broni jądrowej „nie ma zagrożenia”.",
+        "Służby ratunkowe twierdzą, że po incydencie w ośrodku zajmującym się rozwojem i badaniami broni jądrowej „nie ma zagrożenia”.",
         "Lokalne władze poinformowały, że pięć osób zginęło w wyniku eksplozji w ośrodku badań nuklearnych w centrum Rosji, mieście Sarow.",
         "Upierali się, że po incydencie, który miał miejsce w czwartkowy wieczór, nie ma powodów do niepokoju. Centrum stwierdziło, że „ładunek prochowy” doszło do samodetonacji w części obiektu, w którym produkowano zwykłą amunicję.",
         "Wcześniej mówiła o „poważnych konsekwencjach” planowych prac konserwacyjnych w jednym ze swoich zakładów produkujących energię niejądrową, ale stwierdziła, że ​​„nie ma zagrożenia dla ludzi ani środowiska” i „konsekwencje [zostały] usunięte”.",
@@ -1802,105 +1781,112 @@
       ]
     },
     {
-      "id": "swiat-4-3caae0",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
+      "id": "swiat-3-6790fc",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Trump broni Jensena Huanga dzień po grillowaniu dyrektora generalnego Nvidii w Kongresie",
-      "original_title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "18:24",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
+      "title": "Donald Trump wypowiedział się ws. Polski. Zajął jasne stanowisko",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:59",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-04/donald-trump-wypowiedzial-sie-ws-polski-zajal-jasne-stanowisko/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/zx/zx2gay2rf8is4i3jvk4oww8zfrqqy4hq.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Prezydent USA nazwał chipy „najpotężniejszą bronią na świecie” i stwierdził, że Huanga należy chronić.",
-        "Prezydent USA Donald Trump stanowczo bronił Jensena Huanga następnego ranka po tym, jak kilku prawodawców w Kongresie zarzucało mu atak na szefa Nvidii.",
-        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodając: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”."
+        "Decyzja o zestrzeliwaniu rosyjskich rakiet zmierzających do Polski jeszcze nad Ukrainą należy do Polski i Ukrainy - oświadczył Donald Trump.",
+        "Szef MSZ Radosław Sikorski zaznaczył, że w NATO trwają analizy różnych możliwości.",
+        "Pomysł krytykuje Kreml, grożąc działaniami odwetowymi."
       ],
       "extended_paragraphs": [
-        "Prezydent USA nazwał chipy „najpotężniejszą bronią na świecie” i stwierdził, że Huanga należy chronić.",
-        "Prezydent USA Donald Trump stanowczo bronił Jensena Huanga następnego ranka po tym, jak kilku prawodawców w Kongresie zarzucało mu atak na szefa Nvidii.",
-        "Powiedział, że po obejrzeniu czwartkowego przesłuchania Huanga przed senacką komisją bankową nie dostrzegł „z pewnością niczego przestępczego”, dodając: „Nie chciałbym widzieć, co stałoby się z Nvidią bez niego”.",
-        "Prezydent wygłosił te uwagi przed Białym Domem w drodze do Arizony, aby odwiedzić fabrykę produkującą chipy, którą nazwał „najpotężniejszą bronią świata”.",
-        "Jego poparcie dla Huanga koliduje z krytyką ze strony prawodawców na Kapitolu, gdzie senatorowie z drugiej strony oskarżyli szefa technologii o lekkomyślne narażanie bezpieczeństwa narodowego."
+        "Decyzja o zestrzeliwaniu rosyjskich rakiet zmierzających do Polski jeszcze nad Ukrainą należy do Polski i Ukrainy - oświadczył Donald Trump. Szef MSZ Radosław Sikorski zaznaczył, że w NATO trwają analizy różnych możliwości. Pomysł krytykuje Kreml, grożąc działaniami odwetowymi.",
+        "Według relacji dziennikarza stacji NewsNation Roberta Shermana, pytany o zabiegi Polski w NATO, by zestrzeliwać rosyjskie obiekty zmierzające w stronę polskiej przestrzeni powietrznej jeszcze, kiedy są nad Ukrainą, Donald Trump odparł, że decyzja w tej sprawie \"zależy od nich\".",
+        "- To zależy od nich. Mają świetnego prezydenta. Ale to zależy od nich - zacytował dziennikarz NewsNation prezydenta USA.",
+        "Wcześniej w podobny sposób do tej kwestii odniósł się sekretarz stanu i doradca ds. bezpieczeństwa narodowego USA Marco Rubio .",
+        "Z kolei sekretarz generalny NATO Mark Rutte na pytanie o przechwytywanie rakiet przed naruszeniem przestrzeni powietrznej NATO odpowiedział: - W tej chwili nie ma konsensusu w tej konkretnej sprawie."
       ]
     },
     {
-      "id": "swiat-6-380a11",
+      "id": "swiat-5-8cf9bd",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Były mąż i teściowie wpływowej osobistości z Hongkongu Abby Choi skazani za jej brutalne morderstwo",
-      "original_title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 2,25 miliona dolarów, 1,73 miliona funtów) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [
+        "2,25 miliona dolarów",
+        "1,73 miliona funtów"
+      ],
+      "title": "Były doradca Trumpa John Bolton skazany na więzienie za niewłaściwe obchodzenie się z tajnymi materiałami",
+      "original_title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "is_foreign": true,
       "lang": "EN",
-      "time": "04:38",
+      "time": "22:26",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Sprawa wywołała falę szoku w Hongkongu ze względu na pozycję Choi i brutalny charakter jej śmierci.",
-        "Podpis pod rysunkiem, Obejrzyj: Jak były mąż i teściowie wpływowej influencerki zostali uznani za winnych jej makabrycznego morderstwa Sąd w Hongkongu uznał byłego męża i byłych teściów wpływowej Abby Choi za winną zamordowania jej.",
-        "Policja znalazła rozczłonkowane szczątki Choi w wynajętym mieszkaniu w 2023 roku, wkrótce po zgłoszeniu zaginięcia 28-latka."
+        "bezpieczeństwa narodowego zostaje skazany na sześć miesięcy za udostępnianie wpisów w dzienniku obejmujących odprawy na wysokim szczeblu i spotkania z rodziną.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Bolton powiedział przed sądem, że „głęboko żałuje” swoich czynów i „przeprasza” Były sojusznik Trumpa, który stał się krytykiem, John Bolton, został skazany na sześć miesięcy więzienia za nielegalne przechowywanie informacji niejawnych.",
+        "Bolton (78 l.), który podczas pierwszej kadencji prezydenta Donalda Trumpa był doradcą ds."
       ],
       "extended_paragraphs": [
-        "Sprawa wywołała falę szoku w Hongkongu ze względu na pozycję Choi i brutalny charakter jej śmierci.",
-        "Podpis pod rysunkiem, Obejrzyj: Jak były mąż i teściowie wpływowej influencerki zostali uznani za winnych jej makabrycznego morderstwa",
-        "Sąd w Hongkongu uznał byłego męża i byłych teściów wpływowej Abby Choi za winną zamordowania jej.",
-        "Policja znalazła rozczłonkowane szczątki Choi w wynajętym mieszkaniu w 2023 roku, wkrótce po zgłoszeniu zaginięcia 28-latka.",
-        "W piątek ośmioosobowa ława przysięgłych uznała byłego męża Choi, Alexa Kwonga, za winnego jej morderstwa, a także jego brata Anthony’ego Kwonga i ich ojca Kwonga Kau. Wszystkim trzem mężczyznom, którzy nie przyznali się do winy, grozi teraz dożywocie."
+        "Były doradca Trumpa ds. bezpieczeństwa narodowego zostaje skazany na sześć miesięcy za udostępnianie wpisów w dzienniku obejmujących odprawy na wysokim szczeblu i spotkania z rodziną.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Bolton powiedział przed sądem, że „głęboko żałuje” swoich czynów i „przeprasza”",
+        "Były sojusznik Trumpa, który stał się krytykiem, John Bolton, został skazany na sześć miesięcy więzienia za nielegalne przechowywanie informacji niejawnych.",
+        "Bolton (78 l.), który podczas pierwszej kadencji prezydenta Donalda Trumpa był doradcą ds. bezpieczeństwa narodowego, ale został zwolniony w 2019 r., w czerwcu przyznał się do winy w ramach porozumienia z prokuratorami. Wyrok ten stanowi uzupełnienie wcześniej uzgodnionej grzywny w wysokości 2,25 miliona dolarów (1,73 miliona funtów).",
+        "Boltona oskarżono o wysyłanie żonie i córce zapisków w formie pamiętnika z pobytu w Białym Domu, zawierających ściśle tajne informacje, za pośrednictwem kont pozarządowych."
       ]
     },
     {
-      "id": "swiat-7-7b8f0c",
+      "id": "swiat-6-5e7d0e",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Twierdzenia Rosji w sprawie Burnhama-Macrona nazywają „nowym minimum”, twierdzą Wielka Brytania i Francja",
-      "original_title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 300 mln, 30 mln funtów, 38 mln dolarów) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [
+        "300 mln",
+        "30 mln funtów",
+        "38 mln dolarów"
+      ],
+      "title": "Wydała miliony na swojego byłego męża i jego rodzinę – po czym brutalnie ją zabili",
+      "original_title": "She spent millions on her ex-husband and his family - then they brutally killed her",
       "is_foreign": true,
       "lang": "EN",
-      "time": "17:30",
+      "time": "19:02",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Obydwa rządy potępiają twierdzenia Moskwy o wycieku rozmów telefonicznych między ich przywódcami i wezwaniu ambasadorów.",
-        "Wielka Brytania i Francja wspólnie potępiły zarzuty Rosji dotyczące wycieku rozmów telefonicznych między obydwoma przywódcami i wezwania ich ambasadorów do ministerstwa spraw zagranicznych.",
-        "Opisując działania Moskwy jako „nowe minimum dla Kremla”, oba rządy stanowczo zaprzeczyły, że doszło do rzekomej rozmowy telefonicznej między Andym Burnhamem a Emmanuelem Macronem, nazywając ją „prostą próbą dezinformacji”."
+        "Zabójstwo Abby Choi to jedna z najbardziej znanych spraw o morderstwo, jaka kiedykolwiek wstrząsnęła Hongkongiem.",
+        "Źródło obrazu, Media społecznościowe Tytuł zdjęcia: W lutym 2023 r. Abby została zamordowana w sposób tak makabryczny, że zszokował Hongkong Miał zaledwie 28 lat.",
+        "Prowadził wspaniałe życie towarzyskie, bogatego partnera, czworo małych dzieci i ogromną fortunę, której wartość szacuje się na 300 mln HKD (30 mln funtów; 38 mln dolarów)."
       ],
       "extended_paragraphs": [
-        "Obydwa rządy potępiają twierdzenia Moskwy o wycieku rozmów telefonicznych między ich przywódcami i wezwaniu ambasadorów.",
-        "Wielka Brytania i Francja wspólnie potępiły zarzuty Rosji dotyczące wycieku rozmów telefonicznych między obydwoma przywódcami i wezwania ich ambasadorów do ministerstwa spraw zagranicznych.",
-        "Opisując działania Moskwy jako „nowe minimum dla Kremla”, oba rządy stanowczo zaprzeczyły, że doszło do rzekomej rozmowy telefonicznej między Andym Burnhamem a Emmanuelem Macronem, nazywając ją „prostą próbą dezinformacji”.",
-        "W rosyjskich mediach szeroko rozpowszechnił się wysoce wątpliwy zapis sugerujący, że przywódcy chcieli przedłużenia wojny na Ukrainie do 2029 r. Kreml stwierdził jednak, że nie ma wątpliwości co do jego autentyczności, argumentując, że utrudnia to rolę Europy we wszelkich rozmowach na temat zakończenia wojny.",
-        "Wielka Brytania i Francja stwierdziły, że jest to „wyraźna taktyka mająca na celu odwrócenie uwagi od naszych wysiłków na rzecz zapewnienia sprawiedliwego i trwałego pokoju na Ukrainie” i wezwały Moskwę, aby „zaprzestała ich rażącej taktyki zwlekania”."
+        "Zabójstwo Abby Choi to jedna z najbardziej znanych spraw o morderstwo, jaka kiedykolwiek wstrząsnęła Hongkongiem.",
+        "Źródło obrazu, Media społecznościowe Tytuł zdjęcia: W lutym 2023 r. Abby została zamordowana w sposób tak makabryczny, że zszokował Hongkong",
+        "Miał zaledwie 28 lat. Prowadził wspaniałe życie towarzyskie, bogatego partnera, czworo małych dzieci i ogromną fortunę, której wartość szacuje się na 300 mln HKD (30 mln funtów; 38 mln dolarów).",
+        "Jednak za błyszczącymi zdjęciami i pozorną baśnią kryła się znacznie bardziej niepokojąca historia.",
+        "W lutym 2023 roku została zamordowana w makabryczny sposób, który wstrząsnął Hongkongiem. Części jej ciała znaleziono w dwóch garnkach zupy, inne w lodówce. W pobliżu jej szczątków, w małym wiejskim domu, znaleziono także maszynkę do mięsa i piły elektryczne."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-4-bfae18",
+      "id": "sport-3-f793dc",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1908,123 +1894,127 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Trump pokonuje O'Sullivana i dociera do półfinału w Wielkiej Brytanii",
-      "original_title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:39",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "Nie żyje Janusz Magdon. Jest oficjalny komunikat GROMDY",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "23:03",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/mma/1287658/nie-zyje-janusza-magdon-jest-oficjalny-komunikat-gromdy",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b13468d652c56_66241113.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": true,
       "summary_points": [
-        "Judd Trump pokonuje Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podpis pod rysunkiem: Trump trzyma nerwy na wodzy, by pokonać O'Sullivana i dotrzeć do półfinału mistrzostw Wielkiej Brytanii Judd Trump pokonał Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podczas gdy O'Sullivan w drugiej kwarcie znakomicie przełamał na 125, Trump w dużej mierze kontrolował mecz i umiejętnie przełamał na 77 i 66, prowadząc do przerwy 3:1."
+        "Federacja GROMDA potwierdziła śmierć Janusza Magdona.",
+        "Polski zawodnik zmarł wskutek obrażeń, których doznał podczas walki na piątkowej gali.",
+        "63 Komentarze Federacja GROMDA potwierdziła śmierć Janusza Magdona."
       ],
       "extended_paragraphs": [
-        "Judd Trump pokonuje Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podpis pod rysunkiem: Trump trzyma nerwy na wodzy, by pokonać O'Sullivana i dotrzeć do półfinału mistrzostw Wielkiej Brytanii",
-        "Judd Trump pokonał Ronniego O'Sullivana, wygrywając 6:4 i awansując do półfinału mistrzostw Wielkiej Brytanii w York Barbican.",
-        "Podczas gdy O'Sullivan w drugiej kwarcie znakomicie przełamał na 125, Trump w dużej mierze kontrolował mecz i umiejętnie przełamał na 77 i 66, prowadząc do przerwy 3:1.",
-        "Po wznowieniu gry powiększył tę przewagę, ale spudłowanie na różowo pozwoliło O'Sullivanowi ukraść fatalną szóstą bramkę, a 50-latek uderzył następnie po 95 minutach i zmniejszył deficyt do 4-3."
+        "Federacja GROMDA potwierdziła śmierć Janusza Magdona. Polski zawodnik zmarł wskutek obrażeń, których doznał podczas walki na piątkowej gali.",
+        "63 Komentarze Federacja GROMDA potwierdziła śmierć Janusza Magdona. Polski zawodnik zmarł wskutek obrażeń, których doznał podczas walki na piątkowej gali.",
+        "Janusz Magdon w walce otwierającej galę GROMDA 27 w Pionkach zmierzył się z Jordym Famboumem. W pewnym momencie otrzymał cios w korpus, po którym osunął się na ziemię. Przez chwilę siedział oparty o liny, a potem upadł i doznał drgawek.",
+        "Zawodnikowi udzielono pomocy medycznej. Później gala została jednak wznowiona i odbyła się druga walka między Djibrilem Syllą a Mateuszem Barszczakiem.",
+        "Organizatorzy szybko zdecydowali się jednak przerwać wydarzenie, co ogłosił właściciel GROMDY Mariusz Grabowski. Widzowie zostali poproszeni o opuszczenie hali. W międzyczasie konferansjer przekazywał, że poszkodowanemu zawodnikowi udzielana jest pomoc medyczna."
       ]
     },
     {
-      "id": "sport-5-df6166",
+      "id": "sport-4-8d6093",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Nie mogą przejść 213 metrów pieszo. Kuriozalny zakaz na ME",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:17",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1287587/nie-moga-przejsc-213-metrow-pieszo-kuriozalny-zakaz-na-me",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b12fefcf2d436_15671524.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Kuriozalna sytuacja podczas mistrzostw Europy w piłce ręcznej kobiet.",
-        "Reprezentacja Niemiec musi pokonywać autokarem zaledwie 213 metrów.",
-        "Wszystko przez przepisy Europejskiej Federacji Piłki Ręcznej (EHF)."
-      ],
-      "extended_paragraphs": [
-        "Kuriozalna sytuacja podczas mistrzostw Europy w piłce ręcznej kobiet. Reprezentacja Niemiec musi pokonywać autokarem zaledwie 213 metrów. Wszystko przez przepisy Europejskiej Federacji Piłki Ręcznej (EHF). Zawodniczki nie kryją zdziwienia.",
-        "Skomentuj Kuriozalna sytuacja podczas mistrzostw Europy w piłce ręcznej kobiet. Reprezentacja Niemiec musi pokonywać autokarem zaledwie 213 metrów. Wszystko przez przepisy Europejskiej Federacji Piłki Ręcznej (EHF). Zawodniczki nie kryją zdziwienia.",
-        "Sprawę nagłośnił niemiecki \"Bild\". Dziennikarze sprawdzili odległość pomiędzy hotelem DoubleTree by Hilton a halą Ondreja Nepeli w Bratysławie. Przejście całej trasy zajmuje niespełna trzy minuty. Wystarczy wykonać około 285 kroków. Mimo tego szczypiornistki muszą wsiąść do pojazdu, który przewiezie je na miejsce.",
-        "Wątpliwości postanowił rozwiać Thomas Schoneich, dyrektor ds. mediów europejskiej federacji. W rozmowie z niemiecką gazetą wskazał trzy przyczyny takiego rozwiązania. Chodzi o bezpieczeństwo, zapewnienie jednoczesnego przybycia całej drużyny oraz potrzeby transmisji telewizyjnych. Kamery rejestrują bowiem moment, w którym uczestniczki turnieju wysiadają przed areną.",
-        "Obowiązek budzi jednak zastrzeżenia samych zawodniczek. Kapitan Niemek Antje Doll zwróciła uwagę na kwestię ochrony środowiska. Jej zdaniem zasadność tak krótkich przejazdów można podważać właśnie z ekologicznego punktu widzenia. Co ciekawe, dzień wcześniej reprezentantki przeszły wspomniany odcinek pieszo, aby zapoznać się z otoczeniem. W dniu meczu nie mają już takiej możliwości."
-      ]
-    },
-    {
-      "id": "sport-1-828dd4",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
-      "key_metrics": [],
-      "title": "Jest nadzieja. To był najlepszy dzień Tomasiaka w obecnym sezonie!",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:28",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1287589/jest-nadzieja-to-byl-najlepszy-dzien-tomasiaka-w-obecnym-sezonie",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1304dce4b620_02568384.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Kacper Tomasiak po raz kolejny był liderem naszej reprezentacji.",
-        "O to jednak w Wiśle nie było trudno.",
-        "Ważniejsze, że 19-latek plasował się w czołówce."
-      ],
-      "extended_paragraphs": [
-        "Kacper Tomasiak po raz kolejny był liderem naszej reprezentacji. O to jednak w Wiśle nie było trudno. Ważniejsze, że 19-latek plasował się w czołówce. - Było trochę więcej spokoju oraz automatyzmów w tych próbach - przyznał po kwalifikacjach.",
-        "Skomentuj Kacper Tomasiak po raz kolejny był liderem naszej reprezentacji. O to jednak w Wiśle nie było trudno. Ważniejsze, że 19-latek plasował się w czołówce. - Było trochę więcej spokoju oraz automatyzmów w tych próbach - przyznał po kwalifikacjach.",
-        "Kacper Tomasiak udowodnił, że w tym sezonie Pucharu Świata w skokach narciarskich stać go na walkę z czołówką. Nasz młody zawodnik podczas porannych treningów uplasował się na 13. oraz szóstej lokacie. Wieczorem w kwalifikacjach po próbie na 133. metr znalazł się jeszcze raz na szóstym miejscu i spokojnie mógł myśleć o sobotnim konkursie.",
-        "ZOBACZ WIDEO: \"Ratownicy TOPR zasługują na przywileje\". Bargiel o niebezpieczeństwie w górach",
-        "Chociaż Polacy już praktycznie od początku tygodnia przebywają w kraju, w Wiśle mogli spokojnie potrenować w czwartek. Wówczas odbyły się nieoficjalne treningi. Z tego korzystali także inni. Nie zmienia to jednakże faktu, że nasza reprezentacja tego potrzebowała."
-      ]
-    },
-    {
-      "id": "sport-3-4f846f",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Ta mina mówi wszystko. Nie tak miał wyglądać powrót Żyły",
+      "title": "Woods nadal nie ma tempa, ale zmierza we właściwym kierunku",
+      "original_title": "Woods still off the pace but going in 'right direction'",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "20:50",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/07dc/live/348814c0-f01c-11f1-b5c0-67be8ccceb6a.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Tiger Woods robi „krok we właściwym kierunku” po nieznacznie lepszej drugiej rundzie zawodów Hero World Challenge na Bahamach.",
+        "Tiger Woods twierdzi, że po nieznacznie lepszym wyniku w drugiej rundzie zawodów Hero World Challenge na Bahamach wykonał „krok we właściwym kierunku”.",
+        "50-letni Amerykanin, który rozegrał swój pierwszy turniej PGA Tour od czasu, gdy nie dostał się do turnieju The Open w 2024 r., rozpoczął w czwartek z wynikiem 77 powyżej par."
+      ],
+      "extended_paragraphs": [
+        "Tiger Woods robi „krok we właściwym kierunku” po nieznacznie lepszej drugiej rundzie zawodów Hero World Challenge na Bahamach.",
+        "Tiger Woods twierdzi, że po nieznacznie lepszym wyniku w drugiej rundzie zawodów Hero World Challenge na Bahamach wykonał „krok we właściwym kierunku”.",
+        "50-letni Amerykanin, który rozegrał swój pierwszy turniej PGA Tour od czasu, gdy nie dostał się do turnieju The Open w 2024 r., rozpoczął w czwartek z wynikiem 77 powyżej par.",
+        "W piątek Woods uzyskał wynik 3 powyżej par 75, w tym pięć bogey i dwa birdie, co dało mu osiem punktów przewagi w połowie stawki na polu golfowym Albany.",
+        "Jest ostatni w 20-osobowej stawce, ale stwierdził, że czuje się „bardziej komfortowo” po rundzie w wietrznej pogodzie, kiedy zawiódł go putt."
+      ]
+    },
+    {
+      "id": "sport-7-c554c1",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna (kluczowe liczby: 55 milionów euro, 54,78 mln euro, 48,3 mln) o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [
+        "55 milionów euro",
+        "54,78 mln euro",
+        "48,3 mln"
+      ],
+      "title": "Platini pozwał FIFA. Domaga się grubych milionów",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:27",
+      "time": "22:18",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1287586/ta-mina-mowi-wszystko-nie-tak-mial-wygladac-powrot-zyly",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b13051fe83ad8_31879544.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1287651/platini-pozwal-fifa-domaga-sie-grubych-milionow",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/62a10800cb0091_84528649.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Piotr Żyła nie wystąpi w sobotnim konkursie Pucharu Świata w Wiśle.",
-        "Doświadczony reprezentant Polski nie przebrnął kwalifikacji, a tuż po swojej próbie nie potrafił ukryć rozczarowania.",
-        "Skomentuj Piotr Żyła nie wystąpi w sobotnim konkursie Pucharu Świata w Wiśle."
+        "Michel Platini pozwał FIFA.",
+        "Były prezydent UEFA domaga się blisko 55 milionów euro odszkodowania.",
+        "Uważa, że niesłusznie odebrano mu szansę na objęcie stanowiska, które zajmuje Gianni Infantino."
       ],
       "extended_paragraphs": [
-        "Piotr Żyła nie wystąpi w sobotnim konkursie Pucharu Świata w Wiśle. Doświadczony reprezentant Polski nie przebrnął kwalifikacji, a tuż po swojej próbie nie potrafił ukryć rozczarowania.",
-        "Skomentuj Piotr Żyła nie wystąpi w sobotnim konkursie Pucharu Świata w Wiśle. Doświadczony reprezentant Polski nie przebrnął kwalifikacji, a tuż po swojej próbie nie potrafił ukryć rozczarowania.",
-        "Piotr Żyła uzyskał zaledwie 110,5 metra, za co otrzymał kiepską notę 90,4 punktu . Taki rezultat okazał się niewystarczający do wywalczenia miejsca w konkursie głównym na skoczni imienia Adama Małysza w Wiśle.",
-        "Tuż po lądowaniu kamery pokazały wymowną reakcję Polaka . Żyła zacisnął zęby i wyraźnie skrzywił się, zdając sobie sprawę, że jego skok był daleki od oczekiwań. Obrazek szybko przyciągnął uwagę podczas transmisji Eurosportu.",
-        "Brak awansu to dla Żyły duże rozczarowanie, szczególnie że zawody w Wiśle należą do najważniejszych punktów sezonu dla polskich skoczków. Konkurs co roku przyciąga tysiące kibiców liczących na dobre występy Biało-Czerwonych."
+        "Michel Platini pozwał FIFA. Były prezydent UEFA domaga się blisko 55 milionów euro odszkodowania. Uważa, że niesłusznie odebrano mu szansę na objęcie stanowiska, które zajmuje Gianni Infantino.",
+        "Skomentuj Michel Platini pozwał FIFA. Były prezydent UEFA domaga się blisko 55 milionów euro odszkodowania. Uważa, że niesłusznie odebrano mu szansę na objęcie stanowiska, które zajmuje Gianni Infantino.",
+        "W pozwie Michel Platini uwzględnił między innymi utracone zarobki, koszty wieloletnich postępowań oraz szkody wizerunkowe. Według dziennika \"Le Monde\" łączna kwota roszczeń wynosi dokładnie 54,78 mln euro. Aż 48,3 mln stanowi wynagrodzenie, które miałby otrzymać jako szef organizacji. Sprawa sięga 2015 roku. Wówczas legendarny piłkarz został zawieszony w związku z przelewem opiewającym na dwa miliony franków szwajcarskich. Pieniądze wypłacono mu cztery lata wcześniej, gdy federacją kierował Sepp Blatter. Obaj utrzymywali, że chodziło o zaległe wynagrodzenie za pracę doradczą. Komisja Etyki FIFA nie przyjęła jednak tych wyjaśnień.",
+        "Konsekwencje okazały się druzgocące dla kariery działacza. Nie mógł wystartować w wyborach prezydenckich w 2016 roku, choć uchodził za faworyta do zastąpienia Blattera. Ostatecznie zwyciężył Infantino, wcześniej pełniący funkcję sekretarza generalnego UEFA i blisko współpracujący z Francuzem.",
+        "Przełom nastąpił dopiero po wielu latach. W marcu 2025 roku szwajcarski sąd apelacyjny uniewinnił obu byłych działaczy. W sierpniu postępowanie zakończyło się prawomocnie. Platini uznał, że ma podstawy do dochodzenia rekompensaty za poniesione straty. Ten wątek opisywaliśmy dla państwa w odrębnym materiale na portalu WP SportoweFakty (więcej -> TUTAJ )."
+      ]
+    },
+    {
+      "id": "sport-1-1afc78",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "ME 2026: mistrzynie prowadziły bardzo wysoko. Potem zaczął się prawdziwy horror",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "23:08",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1287659/me-2026-mistrzynie-prowadzily-bardzo-wysoko-potem-zaczal-sie-prawdziwy-horror",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1347a165b4c2_08187302.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Mistrzynie Europy prowadziły już dziesięcioma bramkami, ale w końcówce musiały drżeć o zwycięstwo.",
+        "Rumunki były bliskie wielkiej sensacji.",
+        "Emocji nie zabrakło również w Bratysławie, gdzie o losach spotkania zdecydowały ostatnie minuty."
+      ],
+      "extended_paragraphs": [
+        "Mistrzynie Europy prowadziły już dziesięcioma bramkami, ale w końcówce musiały drżeć o zwycięstwo. Rumunki były bliskie wielkiej sensacji. Emocji nie zabrakło również w Bratysławie, gdzie o losach spotkania zdecydowały ostatnie minuty.",
+        "Skomentuj Mistrzynie Europy prowadziły już dziesięcioma bramkami, ale w końcówce musiały drżeć o zwycięstwo. Rumunki były bliskie wielkiej sensacji. Emocji nie zabrakło również w Bratysławie, gdzie o losach spotkania zdecydowały ostatnie minuty.",
+        "Niewiele brakowało, a mistrzynie Europy rozpoczęłyby turniej od sensacyjnej wpadki. Norwegia pokonała Rumunię 26:24, choć jeszcze na początku drugiej połowy prowadziła różnicą dziesięciu bramek. Gospodynie nie zamierzały jednak składać broni i przy gorącym dopingu kibiców w Klużu-Napoce ruszyły do odrabiania strat.",
+        "Do przerwy Norweżki prowadziły 17:10, a po zmianie stron jeszcze powiększyły przewagę. Wtedy nastąpił niespodziewany zwrot. Między 37. a 55. minutą Rumunki zdobyły 13 bramek, tracąc zaledwie cztery. Na pięć minut przed końcem przegrywały już tylko 23:24, ale ostatecznie nie zdołały doprowadzić do remisu.",
+        "Bohaterką Norwegii została Henny Reistad, która zdobyła aż 13 bramek. Po drugiej stronie wyróżniała się Bianca Curment, autorka dziesięciu skutecznych interwencji. Rumuńska bramkarka została wybrana najlepszą zawodniczką spotkania, mimo porażki swojego zespołu. Ważną rolę w pogoni odegrała także Lorena Ostase, która wykorzystała wszystkie cztery rzuty."
       ]
     },
     {
@@ -2048,83 +2038,51 @@
       "lead_story": false,
       "summary_points": [
         "Menedżer Manchesteru United Mauricio Pochettino wzywa kapitana Bruno Fernandesa, aby poprawił swoje maniery i wykazał się empatią w stosunku do urzędników.",
-        "Reporter Manchesteru United Opublikowano 4 grudnia 2026 r., 14:58 GMT Zaktualizowano 3 godziny temu Menedżer Manchesteru United Mauricio Pochettino wezwał kapitana Bruno Fernandesa, aby poprawił swoje maniery i wykazał trochę empatii w stosunku do urzędników.",
+        "Reporter Manchesteru United Opublikowano 4 grudnia 2026 Menedżer Manchesteru United Mauricio Pochettino wezwał kapitana Bruno Fernandesa, aby poprawił swoje maniery i wykazał trochę empatii w stosunku do urzędników.",
         "Po środowej porażce 2:1 z Newcastle Fernandes wdał się w ostrą wymianę zdań z czwartym sędzią Bobbym Madleyem."
       ],
       "extended_paragraphs": [
         "Menedżer Manchesteru United Mauricio Pochettino wzywa kapitana Bruno Fernandesa, aby poprawił swoje maniery i wykazał się empatią w stosunku do urzędników.",
-        "Reporter Manchesteru United Opublikowano 4 grudnia 2026 r., 14:58 GMT Zaktualizowano 3 godziny temu Menedżer Manchesteru United Mauricio Pochettino wezwał kapitana Bruno Fernandesa, aby poprawił swoje maniery i wykazał trochę empatii w stosunku do urzędników.",
+        "Reporter Manchesteru United Opublikowano 4 grudnia 2026 Menedżer Manchesteru United Mauricio Pochettino wezwał kapitana Bruno Fernandesa, aby poprawił swoje maniery i wykazał trochę empatii w stosunku do urzędników.",
         "Po środowej porażce 2:1 z Newcastle Fernandes wdał się w ostrą wymianę zdań z czwartym sędzią Bobbym Madleyem.",
         "32-latek został już ukarany żółtą kartką przez sędziego Darrena Englanda po tym, jak wybuchł gniewem po tym, jak drużyna United nie wykonała rzutu z autu w drugiej połowie.",
         "Nawet po otrzymaniu żółtej kartki w dalszym ciągu znęcał się nad asystentem, który ją przyznał, Scottem Ledgerem."
       ]
     },
     {
-      "id": "sport-6-15b80f",
-      "entity_tag": "Formuła 1",
-      "sector": "Motorsport",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Norris kieruje Verstappenem podczas treningów w Abu Zabi",
-      "original_title": "Norris heads Verstappen in Abu Dhabi practice",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:19",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Lando Norris z McLarena jest najszybszy od Maxa Verstappena z Red Bulla podczas piątkowych treningów przed Grand Prix Abu Zabi.",
-        "Korespondent F1 Opublikowano 4 grudnia 2026 r., 10:45 GMT Zaktualizowano 3 godziny temu Lando Norris z McLarena i Max Verstappen z Red Bulla byli klasą bojową podczas piątkowych treningów podczas Grand Prix Abu Zabi.",
-        "Norris prowadził z czasem okrążenia szybszym o 0,141 sekundy od Verstappena."
-      ],
-      "extended_paragraphs": [
-        "Lando Norris z McLarena jest najszybszy od Maxa Verstappena z Red Bulla podczas piątkowych treningów przed Grand Prix Abu Zabi.",
-        "Korespondent F1 Opublikowano 4 grudnia 2026 r., 10:45 GMT Zaktualizowano 3 godziny temu Lando Norris z McLarena i Max Verstappen z Red Bulla byli klasą bojową podczas piątkowych treningów podczas Grand Prix Abu Zabi.",
-        "Norris prowadził z czasem okrążenia szybszym o 0,141 sekundy od Verstappena. Obaj wyprzedzili swoich rywali zarówno pod względem tempa w kwalifikacjach, jak i w wyścigu.",
-        "Czasy odzwierciedlają ostateczne starcie w wyścigu pomiędzy obydwoma zespołami o trzecie miejsce w mistrzostwach konstruktorów, co do weekendu oznacza, że ​​oba zespoły mają taką samą liczbę punktów.",
-        "Ani Norris, ani Verstappen nie rozmawiali z mediami po sesji, ponieważ nie była to ich kolej."
-      ]
-    },
-    {
-      "id": "sport-7-20200f",
+      "id": "sport-5-ab430b",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Hojnisz-Staręga zaskoczona tak dobrym startem",
+      "title": "Beniaminek postraszył Legię. Finisz dla mistrzów",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:15",
+      "time": "22:24",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/biathlon/wideo/52306/hojnisz-starega-zaskoczona-tak-dobrym-startem",
-      "image_url": "https://i.wpimg.pl/1280x/sportowefakty.wp.pl/images/sportowefakty1200.png",
+      "source_url": "https://sportowefakty.wp.pl/koszykowka/1287654/beniaminek-postraszyl-legie-finisz-dla-mistrzow",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b133514cd5e45_26419591.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Monika Hojnisz-Staręga pokazała się z bardzo dobrej strony w piątkowym sprincie w Hochfilzen.",
-        "Nasza doświadczona zawodniczka zajęła w nim 12.",
-        "Polka zdradziła, co było kluczem do takiego wyniku."
+        "Enea Łaciate Astoria Bydgoszcz przed rozpoczęciem czwartej kwarty meczu z mistrzami Polski w Warszawie przegrywała różnicą 15 punktów, ale doprowadziła do nerwowej końcówki.",
+        "Skomentuj Enea Łaciate Astoria Bydgoszcz przed rozpoczęciem czwartej kwarty meczu z mistrzami Polski w Warszawie przegrywała różnicą 15 punktów, ale doprowadziła do nerwowej końcówki.",
+        "Legia Warszawa przed rozpoczęciem czwartej kwarty prowadziła w piątek na własnym parkiecie 63:48 i wydawało się, że ma wszystko pod kontrolą."
       ],
       "extended_paragraphs": [
-        "Monika Hojnisz-Staręga pokazała się z bardzo dobrej strony w piątkowym sprincie w Hochfilzen. Nasza doświadczona zawodniczka zajęła w nim 12. miejsce. Polka zdradziła, co było kluczem do takiego wyniku.",
-        "- Ostatnie dwa treningi pokazały mi, że jestem gotowa strzelecko i dzisiaj też to pokazałam na starcie. Cieszę się, że ostatecznie dwa zera, bo wiedziałam, że żeby liczyć na dobry wynik, to muszę być na czysto - skwitowała 35-latka.",
-        "Hojnisz-Staręga zaprezentowała przy okazji bardzo dobrą formę biegową, która nieco ją zaskoczyła. Przed tygodniem w Kontiolahti nasza zawodniczka nie zaprezentowała się bowiem na trasie aż tak solidnie. - Nie spodziewałam się takiego biegu. Porównując chociażby Kontiolahti albo ubiegły sezon, to jest to dla mnie super wynik i mega progres - oceniła nasza biathlonistka.",
-        "W piątkowym sprincie w Hochfilzen najlepsza okazała się Włoszka Lisa Vittozzi, a podium uzupełniły Norweżka Maren Kirkeeide i Oceane Michelon z Francji.",
-        "Oprócz 12. Hojnisz-Staręgi awans do sobotniego biegu pościgowego wywalczyła również Joanna Jakieła, która zajęła 19. miejsce w sprincie. Sztuki tej nie dokonały z kolei pozostałe Polki. Kamila Żuk, która przed tygodniem stanęła na podium PŚ w tej konkurencji, uplasowała się na 63. pozycji. Anna Mąka była 73., a Natalia Sidorowicz nie ukończyła rywalizacji."
+        "Enea Łaciate Astoria Bydgoszcz przed rozpoczęciem czwartej kwarty meczu z mistrzami Polski w Warszawie przegrywała różnicą 15 punktów, ale doprowadziła do nerwowej końcówki. Działo się na Bemowie.",
+        "Skomentuj Enea Łaciate Astoria Bydgoszcz przed rozpoczęciem czwartej kwarty meczu z mistrzami Polski w Warszawie przegrywała różnicą 15 punktów, ale doprowadziła do nerwowej końcówki. Działo się na Bemowie.",
+        "Legia Warszawa przed rozpoczęciem czwartej kwarty prowadziła w piątek na własnym parkiecie 63:48 i wydawało się, że ma wszystko pod kontrolą. Enea Łaciate Astoria Bydgoszcz pokazała jednak duży charakter.",
+        "Beniaminek kapitalnie rozpoczął tę odsłonę, a na niespełna dwie minuty przed końcem doprowadził do stanu 71:75, niwelując straty do zaledwie czterech punktów . Wszystko było możliwe.",
+        "ZOBACZ WIDEO: \"Ratownicy TOPR zasługują na przywileje\". Bargiel o niebezpieczeństwie w górach"
       ]
     },
     {
-      "id": "sport-8-405ab5",
+      "id": "sport-6-405ab5",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2145,20 +2103,88 @@
       "summary_points": [
         "Lucy Bronze jest gotowa wystąpić w reprezentacji swojego kraju po raz 150.",
         "W sobotę Anglia będzie chciała potwierdzić swoje miejsce w Pucharze Świata Kobiet 2027.",
-        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej na Wembley Opublikowano 4 godziny temu Lucy Bronze jest w kolejce do swojego 150."
+        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej na Wembley Opublikowano 4 grudnia 2026 r. Lucy Bronze jest w kolejce do swojego 150."
       ],
       "extended_paragraphs": [
         "Lucy Bronze jest gotowa wystąpić w reprezentacji swojego kraju po raz 150. W sobotę Anglia będzie chciała potwierdzić swoje miejsce w Pucharze Świata Kobiet 2027.",
-        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej na Wembley Opublikowano 4 godziny temu Lucy Bronze jest w kolejce do swojego 150. występu w Anglii, gdy Lwice będą chciały potwierdzić swoje miejsce w Pucharze Świata Kobiet 2027 w sobotę.",
+        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej na Wembley Opublikowano 4 grudnia 2026 r. Lucy Bronze jest w kolejce do swojego 150. występu w Anglii, gdy Lwice będą chciały potwierdzić swoje miejsce w Pucharze Świata Kobiet 2027 w sobotę.",
         "Obrońca Chelsea, powszechnie uważany za jednego z najlepszych angielskich piłkarzy, rozpoczął we wtorkowym zwycięstwie 4:0 nad Ukrainą w pierwszym meczu finału barażowego, który odbył się we wtorek, a kamień milowy osiągnie w rewanżu.",
         "35-latka brała udział w zdobyciu przez Anglię kolejnych tytułów mistrza Europy w 2022 i 2025 r. i należała do drużyn, które w Pucharze Świata Kobiet w 2023 r. i 2015 r. zajęły odpowiednio drugie i trzecie miejsce.",
         "„To ogromne osiągnięcie i wiele mówi o jej odporności, harcie ducha i zaangażowaniu w grę."
+      ]
+    },
+    {
+      "id": "sport-8-aa31e3",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "„Nie mamy planów” wypożyczenia nastolatka Dowmana – Artety",
+      "original_title": "'No plans' to loan out teenager Dowman - Arteta",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:00",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Menedżer Arsenalu Mikel Arteta odpowiada, że „nie ma takich planów” zapytany, czy mistrzowie Premier League chcieliby wypożyczyć nastoletniego pomocnika Maxa Dowmana w styczniowym oknie transferowym.",
+        "Menedżer Arsenalu Mikel Arteta powiedział, że „nie ma takich planów” zapytany, czy mistrzowie Premier League chcą wypożyczyć nastoletniego pomocnika Maxa Dowmana w styczniowym oknie transferowym.",
+        "Dowmana, który w sylwestra skończy 17 lat i będzie mógł się ubiegać o wypożyczenie, łączono z tymczasowym przejściem do klubów z Championship."
+      ],
+      "extended_paragraphs": [
+        "Menedżer Arsenalu Mikel Arteta odpowiada, że „nie ma takich planów” zapytany, czy mistrzowie Premier League chcieliby wypożyczyć nastoletniego pomocnika Maxa Dowmana w styczniowym oknie transferowym.",
+        "Menedżer Arsenalu Mikel Arteta powiedział, że „nie ma takich planów” zapytany, czy mistrzowie Premier League chcą wypożyczyć nastoletniego pomocnika Maxa Dowmana w styczniowym oknie transferowym.",
+        "Dowmana, który w sylwestra skończy 17 lat i będzie mógł się ubiegać o wypożyczenie, łączono z tymczasowym przejściem do klubów z Championship.",
+        "Główny trener Southampton, Tonda Eckert, wyraził pewność, że jego klub podejmie „właściwe decyzje”, gdy zapytano go w tym tygodniu o potencjalny ruch Dowmana.",
+        "Jednak przemawiając na konferencji prasowej przed niedzielnymi derbami północnego Londynu z Tottenhamem, Arteta potwierdził, że Dowman pozostaje w swoich planach na resztę sezonu."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-8977c0",
+      "id": "rynki-2-765fc9",
+      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
+      "sector": "Półprzewodniki & AI",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) (kluczowe liczby: 20%, 41%, 48%) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "20%",
+        "41%",
+        "48%"
+      ],
+      "title": "Szanse na to, że Jensen Huang opuści Nvidię, ponownie wzrosły po zeznaniach w Kongresie",
+      "original_title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:49",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Huang stanął w obliczu trudnych pytań z obu stron na temat swoich relacji z byłą dyrektor Megaspeed Alice Huang.",
+        "Traderzy na rynkach prognostycznych dostrzegają rosnące prawdopodobieństwo, że powrót Jensena Huanga do Nvidii będzie tymczasowy po tym, jak w czwartek podczas przesłuchania w Kongresie stanął przed trudnym przesłuchaniem.",
+        "Spekulanci na Kalshi dają obecnie około 1 do 3 szans, że Huang straci stanowisko dyrektora generalnego do marca."
+      ],
+      "extended_paragraphs": [
+        "Huang stanął w obliczu trudnych pytań z obu stron na temat swoich relacji z byłą dyrektor Megaspeed Alice Huang.",
+        "Traderzy na rynkach prognostycznych dostrzegają rosnące prawdopodobieństwo, że powrót Jensena Huanga do Nvidii będzie tymczasowy po tym, jak w czwartek podczas przesłuchania w Kongresie stanął przed trudnym przesłuchaniem.",
+        "Spekulanci na Kalshi dają obecnie około 1 do 3 szans, że Huang straci stanowisko dyrektora generalnego do marca. Prawdopodobieństwo było bliższe 20% przed publicznym przesłuchaniem szefa Nvidii w czwartek przed Senacką Komisją Bankowości.",
+        "Szanse te rosną do 41% prawdopodobieństwa, że ​​Huang odejdzie do lipca i 48% prawdopodobieństwa, że ​​odejdzie przed 2028 r. Umowy dotyczące kwestii na platformie są rozstrzygane na podstawie raportów z Bloomberg News.",
+        "Na Polymarket inwestorzy dają podobne kursy, z 46% szansą, że Huang opuści firmę do 31 grudnia 2027 r. Wyniki są weryfikowane na podstawie oficjalnych oświadczeń Huang i Nvidia."
+      ]
+    },
+    {
+      "id": "rynki-4-8977c0",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "HIGH",
@@ -2175,7 +2201,7 @@
       "source_url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108560546-1796023052671-IMG_5148.jpg?v=1796095575&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Golf od dawna ma słabe stosunki z Pekinem, który stara się pozyskać międzynarodowych mistrzów, ograniczając jednocześnie rozwój pól golfowych.",
         "PEKIN — Pola golfowe w całych Chinach są zamykane, w tym obiekty zaprojektowane kilkadziesiąt lat temu przez znanych architektów i inne, w których odbywały się duże turnieje.",
@@ -2190,74 +2216,43 @@
       ]
     },
     {
-      "id": "rynki-6-428faa",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
+      "id": "rynki-8-5a9d2c",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Organ regulacyjny chce okiełznać programy motywacyjne rynków prognostycznych i praktyki marketingowe",
-      "original_title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących USA & Bezpieczeństwo (Geopolityka) (kluczowe liczby: 1 miliard dolarów, 52%, 56%) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "1 miliard dolarów",
+        "52%",
+        "56%"
+      ],
+      "title": "Potencjalne zamknięcie rządu może wykoleić podróże wakacyjne",
+      "original_title": "Potential government shutdown could derail holiday travel",
       "is_foreign": true,
       "lang": "EN",
-      "time": "19:08",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108228658-1763586231421-gettyimages-2246905867-ah808815.jpeg?v=1763586269&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
+      "time": "19:44",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1796412048&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
-        "To najnowsze posunięcie Komisji ds.",
-        "Handlu Kontraktami Terminowymi na Towary, mające na celu powstrzymanie rynków prognostycznych, mimo że wspiera rozwój branży.",
-        "Handlu Kontraktami Terminowymi na Towary ogłosiła, że ​​poszukuje nowych zasad chroniących inwestorów detalicznych na rynkach prognostycznych."
+        "Jak wynika z ankiety przeprowadzonej przez Morning Consult, ponad połowa Amerykanów planujących podróże wakacyjne stwierdziła, że zmieniłaby lub anulowała te plany w przypadku zawieszenia działalności rządu.",
+        "Kongres ma zaledwie tydzień na sfinansowanie rządu pod groźbą zawieszenia działalności, a branża turystyczna ostrzega, że ​​przerwa w finansowaniu może wykoleić to, co w przeciwnym razie mogłoby zapowiadać solidny koniec roku.",
+        "„To niedopuszczalne, że w ogóle ponownie przeprowadzamy tę rozmowę."
       ],
       "extended_paragraphs": [
-        "To najnowsze posunięcie Komisji ds. Handlu Kontraktami Terminowymi na Towary, mające na celu powstrzymanie rynków prognostycznych, mimo że wspiera rozwój branży.",
-        "W czwartek Komisja ds. Handlu Kontraktami Terminowymi na Towary ogłosiła, że ​​poszukuje nowych zasad chroniących inwestorów detalicznych na rynkach prognostycznych.",
-        "W zawiadomieniu o proponowanych przepisach agencja ogłosiła, że ​​planuje nowe zasady dotyczące programów motywacyjnych i praktyk marketingowych stosowanych przez jej regulowane giełdy. CFTC umożliwi teraz publiczne zgłaszanie uwag na temat zasad.",
-        "„Zaobserwowaliśmy wzrost udziału detalicznego w towarowych rynkach instrumentów pochodnych wraz z pojawieniem się kontraktów „mini” i innych kontraktów o niższych nominałach” – stwierdził w oświadczeniu prezes CFTC Michael Selig.",
-        "„CFTC musi dopilnować, aby jej regulacje uwzględniały rosnący udział detalistów w drodze przepisów, które odpowiednio chronią takich uczestników i rynki, bez nakładania na rejestrujących niepotrzebnych lub nadmiernych kosztów przestrzegania przepisów” – stwierdził."
+        "Jak wynika z ankiety przeprowadzonej przez Morning Consult, ponad połowa Amerykanów planujących podróże wakacyjne stwierdziła, że zmieniłaby lub anulowała te plany w przypadku zawieszenia działalności rządu.",
+        "Kongres ma zaledwie tydzień na sfinansowanie rządu pod groźbą zawieszenia działalności, a branża turystyczna ostrzega, że ​​przerwa w finansowaniu może wykoleić to, co w przeciwnym razie mogłoby zapowiadać solidny koniec roku.",
+        "„To niedopuszczalne, że w ogóle ponownie przeprowadzamy tę rozmowę. Miliony Amerykanów podróżują w okresie świątecznym, aby być z najważniejszymi dla siebie osobami, a ostatnią rzeczą, jakiej potrzebują, jest narażanie tych planów przez Waszyngton” – powiedział Geoff Freeman, prezes i dyrektor generalny US Travel Association, organizacji non-profit reprezentującej wszystkie elementy branży turystycznej.",
+        "„W poprzednich przestojach funkcjonariusze Administracji Bezpieczeństwa Transportu i kontrolerzy ruchu lotniczego nie otrzymywali wynagrodzeń, podróżni czekali na liniach kontroli do pięciu godzin, a loty były opóźnione i odwołane w całym kraju, co kosztowało ekonomię podróży 1 miliard dolarów tygodniowo” – dodał.",
+        "Jak wynika z nowego sondażu przeprowadzonego przez Morning Consult na zlecenie American Hotel & Lodging Association (AHLA), ponad połowa Amerykanów planujących podróże wakacyjne (52%) stwierdziła, że ​​zmieniłaby lub odwołała te plany w przypadku zawieszenia działalności rządu. Sondaż przeprowadzony między 20 a 22 listopada wśród 2203 dorosłych miał margines błędu plus minus 2 punkty procentowe."
       ]
     },
     {
-      "id": "rynki-8-331521",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 17 miliardów, 4 miliardy) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "17 miliardów",
-        "4 miliardy"
-      ],
-      "title": "Ekspertka: osoby z niepełnosprawnościami chcą pracy na równych zasadach z innymi",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:23",
-      "source": "Bankier Rynki",
-      "source_url": "https://www.bankier.pl/wiadomosc/Ekspertka-osoby-z-niepelnosprawnosciami-chca-pracy-na-rownych-zasadach-z-innymi-9239728.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "image_url": "https://galeria.bankier.pl/p/9/3/8532e70ad28116-948-568-0-90-2045-1227.jpg",
-      "image_source": "Fot. / Źródło: Bankier Rynki",
-      "lead_story": false,
-      "summary_points": [
-        "Z badania Centralnego Instytutu Ochrony Pracy wynika, że osoby z niepełnosprawnościami chcą pracy na równych zasadach z innymi, bez specjalnego traktowania.",
-        "To dla nich fundament godnego życia – powiedziała w czwartek podczas kongresu Inclu(vi)sion dr Karolina Pawłowska–Cyprysiak z CIOP.",
-        "Każda zaoszczędzona megawatogodzina energii pochodząca z gazu ziemnego to strata Władimira Putina, zysk w portfelu i większe bezpieczeństwo energetyczne – mówi w programie Bankier Weekly Wojciech Jakóbik, założyciel Ośrodka Bezpieczeństwa Energetycznego."
-      ],
-      "extended_paragraphs": [
-        "Z badania Centralnego Instytutu Ochrony Pracy wynika, że osoby z niepełnosprawnościami chcą pracy na równych zasadach z innymi, bez specjalnego traktowania. To dla nich fundament godnego życia – powiedziała w czwartek podczas kongresu Inclu(vi)sion dr Karolina Pawłowska–Cyprysiak z CIOP.",
-        "Każda zaoszczędzona megawatogodzina energii pochodząca z gazu ziemnego to strata Władimira Putina, zysk w portfelu i większe bezpieczeństwo energetyczne – mówi w programie Bankier Weekly Wojciech Jakóbik, założyciel Ośrodka Bezpieczeństwa Energetycznego.",
-        "Zdaniem Jakóbika zamrożenie cen gazu na 2027 rok, które finansowane jest z podatku od nadmiarowych przychodów płaconego przez spółki paliwowe i gazowe, ochroni domowe budżety.",
-        "– Gdyby nie interwencja na rynku gazu, wszyscy poczulibyśmy podwyżki cen gazu o około 20 procent, bo w takim stopniu wzrosłyby prawdopodobnie taryfy dla gospodarstw domowych – tłumaczy ekspert.",
-        "Główny czynnik podbijający stawki od lutego 2026 roku – napięcie na linii USA–Iran – ostatnio osłabł, choć na początku grudnia ceny w Europie znów poszły w górę przez falę mrozów. – Jeśli nie będzie nowych, dużych form eskalacji, to powinniśmy widzieć trwały spadek cen energii i gazu – ocenia ekspert."
-      ]
-    },
-    {
-      "id": "rynki-5-faf4e5",
+      "id": "rynki-7-faf4e5",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -2286,7 +2281,37 @@
       ]
     },
     {
-      "id": "rynki-1-a002a8",
+      "id": "rynki-1-682a9e",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 81,6 mln zł) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "81,6 mln zł"
+      ],
+      "title": "Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy o łącznej max wartości 81,6 mln zł",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:36",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Polimex-Mostostal-zawarl-z-EthosEnergy-Poland-dwie-umowy-o-lacznej-max-wartosci-81-6-mln-zl-9240503.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Główny temat depeszy: Polimex Mostostal zawarł z EthosEnergy Poland dwie umowy o łącznej max wartości 81,6 mln zł.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Kluczowe wartości wskazane w publikacji: 81,6 mln zł."
+      ],
+      "extended_paragraphs": [
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 81,6 mln zł."
+      ]
+    },
+    {
+      "id": "rynki-3-a002a8",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2315,7 +2340,7 @@
       ]
     },
     {
-      "id": "rynki-3-82e77e",
+      "id": "rynki-5-82e77e",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2344,7 +2369,7 @@
       ]
     },
     {
-      "id": "rynki-4-e1b92a",
+      "id": "rynki-6-e1b92a",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2375,36 +2400,7 @@
         "Według osób posiadających bezpośrednią wiedzę w tej sprawie dyrektor generalny Foundation Future Industries, Sankaet Pathak, zwolnił w zeszłym tygodniu swojego współzałożyciela Mike'a LeBlanca w wyniku sporu dotyczącego pożyczki o wartości 4,6 miliona dolarów, którą firma udzieliła Pathakowi.",
         "Pathak zwolnił LeBlanc 25 listopada, a w poniedziałek zwolnił czterech innych pracowników w biurze w Los Angeles, twierdząc, że konsoliduje działalność w siedzibie startupu w San Francisco, twierdzą osoby, które prosiły o zachowanie anonimowości w celu swobodnego wypowiadania się na temat twórcy humanoidalnych robotów.",
         "Jednak posunięcie to było następstwem nacisków ze strony LeBlanc, aby zmusić Pathaka do spłaty pożyczki zaciągniętej w 2025 r. na zakup domu w Sausalito w Kalifornii za 4,6 miliona dolarów, aby pomóc złagodzić kryzys finansowy Fundacji – twierdzą ludzie. LeBlanc również starała się o dokumentację dotyczącą pożyczki, zanim została zwolniona – powiedzieli ludzie.",
-        "LeBlanc złożyła w czwartek w Sądzie Najwyższym w Los Angeles pozew o bezprawne rozwiązanie umowy, oskarżając Pathaka o bycie „seryjnym oszustem”, który składał inwestorom fałszywe oświadczenia na temat pożyczki. Powiedział również, że Pathak zwolnił go pod fałszywym pretekstem."
-      ]
-    },
-    {
-      "id": "rynki-7-790c82",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Prezes Benefit Systems Robert Sokołowski złożył rezygnację",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:20",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Prezes-Benefit-Systems-Robert-Sokolowski-zlozyl-rezygnacje-9240419.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Robert Sokołowski złożył rezygnację, ze skutkiem z chwilą doręczenia, z funkcji członka zarządu Benefit Systems, w tym z funkcji prezesa - podała spółka w komunikacie.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Robert Sokołowski złożył rezygnację, ze skutkiem z chwilą doręczenia, z funkcji członka zarządu Benefit Systems, w tym z funkcji prezesa - podała spółka w komunikacie. (PAP Biznes)",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "W czwartek LeBlanc złożyła w Sądzie Najwyższym w Los Angeles pozew o bezprawne rozwiązanie umowy, oskarżając Pathaka o bycie „seryjnym oszustem”, który składał inwestorom fałszywe oświadczenia na temat pożyczki. Powiedział również, że Pathak zwolnił go pod fałszywym pretekstem."
       ]
     }
   ]

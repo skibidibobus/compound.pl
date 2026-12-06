@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.340",
-    "last_updated": "2026-12-06 07:55",
+    "last_updated": "2026-12-06 16:41",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,17 +81,17 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$43,897",
-      "change": "-1.88%",
-      "is_positive": false
+      "price": "$46,847",
+      "change": "+9.97%",
+      "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,397",
-      "change": "-0.61%",
-      "is_positive": false
+      "price": "$1,455",
+      "change": "+13.53%",
+      "is_positive": true
     },
     {
       "symbol": "WIG20",
@@ -910,39 +910,32 @@
   ],
   "rynki": [
     {
-      "id": "rynki-1-257cd9",
-      "entity_tag": "XTB (GPW: XTB)",
-      "sector": "Fintech & Brokerzy",
+      "id": "rynki-1-565abe",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla XTB (GPW: XTB) (Fintech & Brokerzy) (kluczowe liczby: 2,52 mld zł, 2,02 mld zł, 400 mln euro) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "2,52 mld zł",
-        "2,02 mld zł",
-        "400 mln euro"
-      ],
-      "title": "Mocne XTB i energetyka. Pepco liderem wzrostów w WIG20",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Od połowy marca bezpłatny przejazd autostradą A4 między Krakowem i Katowicami",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:19",
+      "time": "14:50",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Mocne-XTB-i-energetyka-Pepco-liderem-wzrostow-w-WIG20-9239048.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/6/d/bd2a3de3e0b8d7-948-568-0-143-4386-2631.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/Od-polowy-marca-bezplatny-przejazd-autostrada-A4-miedzy-Krakowem-i-Katowicami-9240787.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": true,
       "summary_points": [
-        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana.",
-        "Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty.",
-        "Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta."
+        "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami.",
+        "Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska.",
+        "Ciężarówki będą rozliczne w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat."
       ],
       "extended_paragraphs": [
-        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana. Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty. Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta. W Europie mocne wzrosty, na tle których GPW tym razem wypadła blado.",
-        "Na zamknięciu środowych notowań WIG20 wzrósł o 0,17 proc. , utrzymując się nad kreską mimo wyraźnej słabości sektora bankowego. Znacznie lepiej poradził sobie indeks średnich spółek – mWIG40 zyskał 1,2 proc. i okazał się najmocniejszym segmentem warszawskiego rynku. Indeks małych spółek sWIG80 wzrósł o 0,46 proc. , natomiast szeroki WIG zwyżkował o 0,39 proc. Obroty wyniosły 2,52 mld zł, z czego 2,02 mld zł dotyczyło spółek z WIG20.",
-        "W momencie zakończenia handlu przy ulicy Książęcej bardzo dobre nastroje panowały na głównych parkietach Starego Kontynentu. Niemiecki DAX rósł o 0,8 proc. , francuski CAC 40 zyskiwał 1,8 proc. , a brytyjski FTSE 100 zwyżkował o 1,4 proc. Zgoła odmienny obraz prezentowała Wall Street, gdzie handel rozpoczął się od spadków w sektorze technologicznym. Indeks Nasdaq tracił 0,8 proc. , podczas gdy szeroki S&P 500 oscylował wokół poziomu odniesienia , nie mogąc zdecydować się na wyraźny kierunek.",
-        "Sektor półprzewodników w USA przerwał odbicie po doniesieniach na temat chipów Nvidii trafiających na rynek chiński. Szef koncernu Jensen Huang przyznał, że układy AI amerykańskiego giganta docierają do Chin za pośrednictwem przekierowanych dostaw. Rynek reaguje na takie sygnały nerwowo, a kolejnym poważnym testem dla nastrojów będzie zaplanowane na czwartek przesłuchanie prezesa Nvidii przed senacką Komisją Bankową.",
-        "W portfelu największych spółek najmocniejszym ogniwem okazało się Pepco (+3,84 proc.) . NA rynku pojawił się komunikat o zakończeniu pierwszego etapu programu skupu akcji własnych o łącznej wartości do 400 mln euro. W ramach sfinalizowanej transzy spółka przeznaczyła 49,7 mln euro na nabycie 4 420 090 walorów po średniej cenie 49,69 zł za papier."
+        "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami. Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska. Ciężarówki będą rozliczne w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
@@ -982,39 +975,39 @@
       ]
     },
     {
-      "id": "rynki-3-e47f8e",
-      "entity_tag": "NBP / RPP",
-      "sector": "Polityka Pieniężna",
+      "id": "rynki-3-257cd9",
+      "entity_tag": "XTB (GPW: XTB)",
+      "sector": "Fintech & Brokerzy",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: -4%, 3%, 3,5%).",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla XTB (GPW: XTB) (Fintech & Brokerzy) (kluczowe liczby: 2,52 mld zł, 2,02 mld zł, 400 mln euro) — wspiera sentyment popytowy w sektorze.",
       "key_metrics": [
-        "-4%",
-        "3%",
-        "3,5%"
+        "2,52 mld zł",
+        "2,02 mld zł",
+        "400 mln euro"
       ],
-      "title": "RPP: stopy bez zmian do końca 2026 roku. Niespodzianki nie było",
+      "title": "Mocne XTB i energetyka. Pepco liderem wzrostów w WIG20",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "17:19",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Decyzja-Rady-Polityki-Pienieznej-w-grudniu-2026-Stopy-nadal-bez-zmian-9238719.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/6/a50ea204ae51fc-948-568-60-15-2827-1696.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/Mocne-XTB-i-energetyka-Pepco-liderem-wzrostow-w-WIG20-9239048.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/6/d/bd2a3de3e0b8d7-948-568-0-143-4386-2631.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
-        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP.",
-        "Rada bowiem nieczęsto zmienia stopy pod koniec roku."
+        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana.",
+        "Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty.",
+        "Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta."
       ],
       "extended_paragraphs": [
-        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
-        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP. Rada bowiem nieczęsto zmienia stopy pod koniec roku. Od 2008 roku w grudniu mieliśmy trzy obniżki stóp (w tym jedną w rok temu) oraz tylko jedną podwyżkę (w 2021 r.). Wychodzi na to, że ostatnia szansa na podwyżkę stóp NBP w 2026 roku byłą w listopadzie, kiedy to Rada zapoznała się z nową projekcją inflacyjną. Mimo to nie zdecydowano się na podwyżkę .",
-        "Od marca inflacja CPI tylko w jednym miesiącu znalazła się w ramach 2,5-procentowego celu Narodowego Banku Polskiego. Stało się to w czerwcu, gdy jeszcze obowiązywały obniżone stawki VAT na benzyny i olej napędowy, a ceny paliw na rynkach światowych przejściowo spadły. Od lipca inflacja konsumencka w Polsce porusza się w przedziale 3-4%, podążając w ślad za cenami na stacjach paliw.",
-        "Trwale podwyższona jest także inflacja bazowa , która jednak w poprzednim okresie spadła poniżej 3%. Należałoby też dodać, że zarówno inflacja CPI jak i jej „bazowa” wersja mieszczą się w ramach dopuszczalnego odchylenia od 2,5-procentowego celu NBP (tj. nie przekraczają 3,5%). Pytanie jednak, ile faktycznie wynosi cel inflacyjny w Polsce: 2,5% czy może jednak 3,5%?",
-        "We wrześniu doszło do sytuacji, gdy po raz pierwszy od stycznia 2024 roku stopa referencyjna NBP znalazła się poniżej inflacji CPI za ostatnie 12 miesięcy. Po październiku realna stopa procentowa w Poslce (liczona ex post) była tylko minimalnie wyższa od zera. I taki stan zapewne utrzyma się w kolejnych miesiącach."
+        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana. Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty. Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta. W Europie mocne wzrosty, na tle których GPW tym razem wypadła blado.",
+        "Na zamknięciu środowych notowań WIG20 wzrósł o 0,17 proc. , utrzymując się nad kreską mimo wyraźnej słabości sektora bankowego. Znacznie lepiej poradził sobie indeks średnich spółek – mWIG40 zyskał 1,2 proc. i okazał się najmocniejszym segmentem warszawskiego rynku. Indeks małych spółek sWIG80 wzrósł o 0,46 proc. , natomiast szeroki WIG zwyżkował o 0,39 proc. Obroty wyniosły 2,52 mld zł, z czego 2,02 mld zł dotyczyło spółek z WIG20.",
+        "W momencie zakończenia handlu przy ulicy Książęcej bardzo dobre nastroje panowały na głównych parkietach Starego Kontynentu. Niemiecki DAX rósł o 0,8 proc. , francuski CAC 40 zyskiwał 1,8 proc. , a brytyjski FTSE 100 zwyżkował o 1,4 proc. Zgoła odmienny obraz prezentowała Wall Street, gdzie handel rozpoczął się od spadków w sektorze technologicznym. Indeks Nasdaq tracił 0,8 proc. , podczas gdy szeroki S&P 500 oscylował wokół poziomu odniesienia , nie mogąc zdecydować się na wyraźny kierunek.",
+        "Sektor półprzewodników w USA przerwał odbicie po doniesieniach na temat chipów Nvidii trafiających na rynek chiński. Szef koncernu Jensen Huang przyznał, że układy AI amerykańskiego giganta docierają do Chin za pośrednictwem przekierowanych dostaw. Rynek reaguje na takie sygnały nerwowo, a kolejnym poważnym testem dla nastrojów będzie zaplanowane na czwartek przesłuchanie prezesa Nvidii przed senacką Komisją Bankową.",
+        "W portfelu największych spółek najmocniejszym ogniwem okazało się Pepco (+3,84 proc.) . NA rynku pojawił się komunikat o zakończeniu pierwszego etapu programu skupu akcji własnych o łącznej wartości do 400 mln euro. W ramach sfinalizowanej transzy spółka przeznaczyła 49,7 mln euro na nabycie 4 420 090 walorów po średniej cenie 49,69 zł za papier."
       ]
     },
     {
@@ -1054,35 +1047,39 @@
       ]
     },
     {
-      "id": "rynki-5-4c7741",
-      "entity_tag": "Amazon (NASDAQ: AMZN)",
-      "sector": "E-commerce & Chmura",
+      "id": "rynki-5-e47f8e",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Amazon (NASDAQ: AMZN) (E-commerce & Chmura) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Wszyscy mają AI, mam i ja. Amazon pochwalił się nowym modelem sztucznej inteligencji Ergo",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: -4%, 3%, 3,5%).",
+      "key_metrics": [
+        "-4%",
+        "3%",
+        "3,5%"
+      ],
+      "title": "RPP: stopy bez zmian do końca 2026 roku. Niespodzianki nie było",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:04",
+      "time": "15:40",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Amazon-ma-nowa-bron-w-wyscigu-AI-Ergo-jest-3-5-razy-szybsza-i-10-razy-tansza-od-konkurencji-9238925.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/f/8/88ed90296b56a3-948-567-0-40-1000-599.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/Decyzja-Rady-Polityki-Pienieznej-w-grudniu-2026-Stopy-nadal-bez-zmian-9238719.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/5/6/a50ea204ae51fc-948-568-60-15-2827-1696.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze.",
-        "Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
-        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje."
+        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
+        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP.",
+        "Rada bowiem nieczęsto zmienia stopy pod koniec roku."
       ],
       "extended_paragraphs": [
-        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze. Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
-        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje. Rynek napędzają przede wszystkim takie rozwiązania jak GPT od OpenAI, Gemini od Google, Claude od Anthropic oraz rodzina modeli Muse (wcześniej Llama) od Mety . Teraz do wyścigu dołączył także Amazon z nowym, otwartym modelem Ergo – choć jego wynik 38 punktów w wymagającym rankingu Artificial Analysis Intelligence Index pokazuje, że wciąż ustępuje on najpotężniejszym zamkniętym modelom konkurencji, to wystarczył on, by Ergo zostało najwyżej ocenianym otwartym modelem stworzonym w USA.",
-        "artificialanalysis.ai Debiut modelu Ergo to wyraźny sygnał, że Amazon zamierza monetyzować rewolucję sztucznej inteligencji nie tylko jako dostawca infrastruktury chmurowej i inwestor zewnętrznych podmiotów, ale również jako pełnoprawny twórca modeli . Z wewnętrznych testów przeprowadzonych przez inżynierów Amazona wynika, że Ergo zajmuje pierwsze miejsce wśród wszystkich amerykańskich modeli o otwartej konstrukcji w siedmiu przeprowadzonych testach kodowania .",
-        "W czterech z tych kategorii rozwiązanie zdeklasowało także całą międzynarodową konkurencję opartą na otwartych wagach . Peter DeSantis , starszy wiceprezes AWS nadzorujący dział sztucznej inteligencji, wskazał, że w testach korporacyjnych Ergo realizował zadania 3,5 razy szybciej niż model Claude Opus 5.5 firmy Anthropic, generując przy tym dziesięciokrotnie niższe koszty operacyjne . Choć najnowsze, zamknięte modele konkurencji wciąż osiągają w ogólnych zestawieniach nieco wyższe wyniki, Ergo wyznacza nowy standard w segmencie otwartym .",
-        "Niezależne analizy firmy konsultingowej Artificial Analysis potwierdzają wysoką pozycję nowego modelu, zwracając jednocześnie uwagę na jego specyficzne pozycjonowanie cenowe . W porównaniu z innymi modelami o otwartej wadze podobnej wielkości, takimi jak francuski Mistral , Ergo jest rozwiązaniem stosunkowo drogim. Jego przewagą pozostaje jednak bezkonkurencyjna szybkość działania ."
+        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
+        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP. Rada bowiem nieczęsto zmienia stopy pod koniec roku. Od 2008 roku w grudniu mieliśmy trzy obniżki stóp (w tym jedną w rok temu) oraz tylko jedną podwyżkę (w 2021 r.). Wychodzi na to, że ostatnia szansa na podwyżkę stóp NBP w 2026 roku byłą w listopadzie, kiedy to Rada zapoznała się z nową projekcją inflacyjną. Mimo to nie zdecydowano się na podwyżkę .",
+        "Od marca inflacja CPI tylko w jednym miesiącu znalazła się w ramach 2,5-procentowego celu Narodowego Banku Polskiego. Stało się to w czerwcu, gdy jeszcze obowiązywały obniżone stawki VAT na benzyny i olej napędowy, a ceny paliw na rynkach światowych przejściowo spadły. Od lipca inflacja konsumencka w Polsce porusza się w przedziale 3-4%, podążając w ślad za cenami na stacjach paliw.",
+        "Trwale podwyższona jest także inflacja bazowa , która jednak w poprzednim okresie spadła poniżej 3%. Należałoby też dodać, że zarówno inflacja CPI jak i jej „bazowa” wersja mieszczą się w ramach dopuszczalnego odchylenia od 2,5-procentowego celu NBP (tj. nie przekraczają 3,5%). Pytanie jednak, ile faktycznie wynosi cel inflacyjny w Polsce: 2,5% czy może jednak 3,5%?",
+        "We wrześniu doszło do sytuacji, gdy po raz pierwszy od stycznia 2024 roku stopa referencyjna NBP znalazła się poniżej inflacji CPI za ostatnie 12 miesięcy. Po październiku realna stopa procentowa w Poslce (liczona ex post) była tylko minimalnie wyższa od zera. I taki stan zapewne utrzyma się w kolejnych miesiącach."
       ]
     },
     {
@@ -1114,7 +1111,39 @@
         "PEKIN — Pola golfowe w całych Chinach są zamykane, w tym obiekty zaprojektowane kilkadziesiąt lat temu przez znanych architektów i inne, w których odbywały się duże turnieje.",
         "„To był mały szok” – powiedział Spencer C. Robinson, rzecznik Azjatyckiej Federacji Przemysłu Golfowego i od 40 lat obserwator sportu w regionie.",
         "„W Chinach zdarzały się już ograniczenia na polach golfowych. ... Jednak myślę, że dzieje się to prawdopodobnie na największą skalę” – powiedział w poniedziałek.",
-        "Robinson spodziewa się, że poza 18 klubami, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
+        "Robinson spodziewa się, że oprócz 18 klubów, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
+      ]
+    },
+    {
+      "id": "rynki-7-4c7741",
+      "entity_tag": "Amazon (NASDAQ: AMZN)",
+      "sector": "E-commerce & Chmura",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Amazon (NASDAQ: AMZN) (E-commerce & Chmura) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Wszyscy mają AI, mam i ja. Amazon pochwalił się nowym modelem sztucznej inteligencji Ergo",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "15:04",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Amazon-ma-nowa-bron-w-wyscigu-AI-Ergo-jest-3-5-razy-szybsza-i-10-razy-tansza-od-konkurencji-9238925.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/f/8/88ed90296b56a3-948-567-0-40-1000-599.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze.",
+        "Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
+        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje."
+      ],
+      "extended_paragraphs": [
+        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze. Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
+        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje. Rynek napędzają przede wszystkim takie rozwiązania jak GPT od OpenAI, Gemini od Google, Claude od Anthropic oraz rodzina modeli Muse (wcześniej Llama) od Mety . Teraz do wyścigu dołączył także Amazon z nowym, otwartym modelem Ergo – choć jego wynik 38 punktów w wymagającym rankingu Artificial Analysis Intelligence Index pokazuje, że wciąż ustępuje on najpotężniejszym zamkniętym modelom konkurencji, to wystarczył on, by Ergo zostało najwyżej ocenianym otwartym modelem stworzonym w USA.",
+        "artificialanalysis.ai Debiut modelu Ergo to wyraźny sygnał, że Amazon zamierza monetyzować rewolucję sztucznej inteligencji nie tylko jako dostawca infrastruktury chmurowej i inwestor zewnętrznych podmiotów, ale również jako pełnoprawny twórca modeli . Z wewnętrznych testów przeprowadzonych przez inżynierów Amazona wynika, że Ergo zajmuje pierwsze miejsce wśród wszystkich amerykańskich modeli o otwartej konstrukcji w siedmiu przeprowadzonych testach kodowania .",
+        "W czterech z tych kategorii rozwiązanie zdeklasowało także całą międzynarodową konkurencję opartą na otwartych wagach . Peter DeSantis , starszy wiceprezes AWS nadzorujący dział sztucznej inteligencji, wskazał, że w testach korporacyjnych Ergo realizował zadania 3,5 razy szybciej niż model Claude Opus 5.5 firmy Anthropic, generując przy tym dziesięciokrotnie niższe koszty operacyjne . Choć najnowsze, zamknięte modele konkurencji wciąż osiągają w ogólnych zestawieniach nieco wyższe wyniki, Ergo wyznacza nowy standard w segmencie otwartym .",
+        "Niezależne analizy firmy konsultingowej Artificial Analysis potwierdzają wysoką pozycję nowego modelu, zwracając jednocześnie uwagę na jego specyficzne pozycjonowanie cenowe . W porównaniu z innymi modelami o otwartej wadze podobnej wielkości, takimi jak francuski Mistral , Ergo jest rozwiązaniem stosunkowo drogim. Jego przewagą pozostaje jednak bezkonkurencyjna szybkość działania ."
       ]
     },
     {
@@ -1152,47 +1181,11 @@
         "„W poprzednich przestojach funkcjonariusze Administracji Bezpieczeństwa Transportu i kontrolerzy ruchu lotniczego nie otrzymywali wynagrodzeń, podróżni czekali na liniach kontroli do pięciu godzin, a loty były opóźnione i odwołane w całym kraju, co kosztowało ekonomię podróży 1 miliard dolarów tygodniowo” – dodał.",
         "Jak wynika z nowego sondażu przeprowadzonego przez Morning Consult na zlecenie American Hotel & Lodging Association (AHLA), ponad połowa Amerykanów planujących podróże wakacyjne (52%) stwierdziła, że ​​zmieniłaby lub odwołała te plany w przypadku zawieszenia działalności rządu. Sondaż przeprowadzony pomiędzy 20 a 22 listopada wśród 2203 dorosłych miał margines błędu plus minus 2 punkty procentowe."
       ]
-    },
-    {
-      "id": "rynki-7-b37cd2",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 1,4 mln zł, 94 mln zł, 3 mln zł) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "1,4 mln zł",
-        "94 mln zł",
-        "3 mln zł"
-      ],
-      "title": "Kolejne zatrzymanie w sprawie Aforti Holding. Zarzuty dla członka rady nadzorczej",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:27",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Kolejne-zatrzymanie-w-sprawie-Aforti-Holding-Zarzuty-dla-czlonka-rady-nadzorczej-9238889.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/c/d/08a8e01938b8dc-948-568-0-318-3395-2037.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Śledztwo w sprawie afery Aforti Holding zatacza coraz szersze kręgi.",
-        "Po październikowym zatrzymaniu członków zarządu spółki, policja na polecenie warszawskiej prokuratury zatrzymała Kamilę S.",
-        "- członkinię rady nadzorczej odpowiedzialną za sprawozdawczość finansową."
-      ],
-      "extended_paragraphs": [
-        "Śledztwo w sprawie afery Aforti Holding zatacza coraz szersze kręgi. Po październikowym zatrzymaniu członków zarządu spółki, policja na polecenie warszawskiej prokuratury zatrzymała Kamilę S. - członkinię rady nadzorczej odpowiedzialną za sprawozdawczość finansową. Kobieta usłyszała zarzuty pomocnictwa w oszustwie i fałszowania sprawozdań, za co grozi jej do 25 lat więzienia.",
-        "fot. Daniel Dmitriew / / FORUM Do zatrzymania doszło 1 grudnia, a informację o postawieniu zarzutów Prokuratura Regionalna w Warszawie przekazała w środę 2 grudnia. Kamila S. odpowiadała w Aforti Holding za sprawozdawczość finansową, pełniąc jednocześnie funkcję członka rady nadzorczej spółki.",
-        "Według ustaleń śledczych podejrzana miała sporządzać nierzetelne sprawozdania finansowe oraz pomagać w oszustwie na szkodę inwestorów kupujących produkty finansowe grupy. Prokuratura zarzuca jej m.in. wprowadzanie klientów w błąd co do możliwości odzyskania zainwestowanych pieniędzy i osiągnięcia zysków poprzez kreowanie fałszywie pozytywnego obrazu sytuacji majątkowej i finansowej holdingu.",
-        "Zarzuty postawione Kamili S. dotyczą przestępstw z art. 286 § 1 k.k. w zw. z art. 294 § 4 k.k. (oszustwo w stosunku do mienia znacznej wartości) oraz art. 77 pkt 1 i 2 ustawy o rachunkowości. Grozi za nie kara do 25 lat pozbawienia wolności - podano w komunikacie Prokuratury.",
-        "Na podejrzaną nałożono dozór policji połączony z zakazem kontaktowania się z określonymi osobami, zakaz opuszczania kraju wraz z zatrzymaniem paszportu, a także poręczenie majątkowe w wysokości 1,4 mln zł."
-      ]
     }
   ],
   "makro": [
     {
-      "id": "makro-3-67adc3",
+      "id": "makro-1-67adc3",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1228,74 +1221,75 @@
       ]
     },
     {
-      "id": "makro-4-0c2d16",
+      "id": "makro-4-b7da7b",
       "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Spotkanie Jensena Huanga w Senacie może być tylko zapowiedzią nadchodzących wielkich technologii",
+      "original_title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "01:04",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Big Tech sprzymierzył się z Republikanami Trumpa.",
+        "Wkrótce Demokraci przejmą kontrolę nad Kongresem, a kadra kierownicza ponownie się nad tym zastanawia Gdy w tym tygodniu Jensen Huang miał wiele pytań od amerykańskich prawodawców w związku z jego pozamałżeńskim romansem z podejrzanym o szpiegostwo na rzecz Chin, w centrum uwagi znalazł się inny związek: związek Huanga z prezydentem USA Donaldem Trumpem.",
+        "Huanga, często obecnego na szczytach Białego Domu, zapytano o wielomilionowe prezenty pieniężne Nvidii na rzecz projektów Trumpa."
+      ],
+      "extended_paragraphs": [
+        "Big Tech sprzymierzył się z Republikanami Trumpa. Wkrótce Demokraci przejmą kontrolę nad Kongresem, a kadra kierownicza ponownie się nad tym zastanawia",
+        "Gdy w tym tygodniu Jensen Huang miał wiele pytań od amerykańskich prawodawców w związku z jego pozamałżeńskim romansem z podejrzanym o szpiegostwo na rzecz Chin, w centrum uwagi znalazł się inny związek: związek Huanga z prezydentem USA Donaldem Trumpem.",
+        "Huanga, często obecnego na szczytach Białego Domu, zapytano o wielomilionowe prezenty pieniężne Nvidii na rzecz projektów Trumpa. I zdradził, że często rozmawia z prezydentem – przez telefon i przez SMS. (Teksty, które Huang często usuwa.)",
+        "„Prezydent wierzy, że jestem dobry dla Nvidii” – tak Huang opisał ogólny temat swoich czwartkowych rozmów z Trumpem. „Jest dumny z naszej firmy”.",
+        "Trump zadzwonił do miliardera zaledwie dzień po jego odejściu z Nvidii, gdy do publicznej wiadomości wyszedł romans Huanga z pracownikiem."
+      ]
+    },
+    {
+      "id": "makro-5-037f80",
+      "entity_tag": "GUS / Makro Polska",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [],
-      "title": "Warren Buffett zarobił miliardy – oto, czego możesz się nauczyć z jego podejścia do pieniędzy",
-      "original_title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:32",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Eksperci twierdzą, że zwykli ludzie mogą się nauczyć z podejścia Buffetta do pieniędzy – nawet jeśli nie jesteś profesjonalnym inwestorem.",
-        "Podczas zarządzania konglomeratem inwestycyjnym Berkshire Hathaway był dobrze znany z tłumaczenia złożonego żargonu finansowego i inwestycyjnego na język potoczny i lekcje życia.",
-        "Chociaż nie każdy postawiony przez niego zakład był zwycięski, eksperci twierdzą, że z jego podejścia do pieniędzy zwykli ludzie mogą się wiele nauczyć, nawet jeśli nie jesteś profesjonalnym inwestorem."
-      ],
-      "extended_paragraphs": [
-        "Eksperci twierdzą, że zwykli ludzie mogą się nauczyć z podejścia Buffetta do pieniędzy – nawet jeśli nie jesteś profesjonalnym inwestorem.",
-        "Podczas zarządzania konglomeratem inwestycyjnym Berkshire Hathaway był dobrze znany z tłumaczenia złożonego żargonu finansowego i inwestycyjnego na język potoczny i lekcje życia.",
-        "Chociaż nie każdy postawiony przez niego zakład był zwycięski, eksperci twierdzą, że z jego podejścia do pieniędzy zwykli ludzie mogą się wiele nauczyć, nawet jeśli nie jesteś profesjonalnym inwestorem.",
-        "Jedną z najbardziej znanych zasad, którymi kierował się Buffett, było inwestowanie w znane mu firmy, mówiąc: „Ryzyko wynika z niewiedzy, co robisz”.",
-        "Innym sposobem wyjaśnienia swojego podejścia było porównanie kupna akcji do sposobu, w jaki ktoś kupuje dom: „Zrozum i polub go tak, abyś był zadowolony z posiadania go w przypadku braku jakiegokolwiek rynku”."
-      ]
-    },
-    {
-      "id": "makro-1-fd6523",
-      "entity_tag": "Rynek Krypto",
-      "sector": "Aktywa Cyfrowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Aktywa Cyfrowe” (kluczowe liczby: 50 tys. dolarów, 4 proc.) — istotne dla ochrony realnej wartości kapitału.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 18,1 proc., 6,1 proc., 2,5 proc.) — istotne dla ochrony realnej wartości kapitału.",
       "key_metrics": [
-        "50 tys. dolarów",
-        "4 proc."
+        "18,1 proc.",
+        "6,1 proc.",
+        "2,5 proc."
       ],
-      "title": "Złamana psychologiczna bariera. Panika wybuchła na rynku kryptowalut",
+      "title": "Ile naprawdę zarabia przeciętny Polak? GUS podał dane o medianie zarobków",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:31",
+      "time": "09:01",
       "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-05/zlamana-psychologiczna-bariera-panika-wybuchla-na-rynku-kryptowalut/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/u3/u32cdtzpiyvk85actf6feuz3532tijrr.png",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-04/ile-naprawde-zarabia-przecietny-polak-gus-podal-nowe-dane/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/7q/7q5zhdmivgy48bh9smq3pu3eousyqvhs.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Biznes",
       "lead_story": false,
       "summary_points": [
-        "Bitcoin i większość innych kryptowalut notują kolejne spadki.",
-        "Za panikę na rynkach po części odpowiedzialne są obawy o bezpieczeństwo systemów kryptograficznych, którym ma zagrażać sztuczna inteligencja.",
-        "W piątek kurs bitcoina - po raz pierwszy od ponad dwóch lat - spadł poniżej 50 tys. dolarów."
+        "Mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto - poinformował w grudniu Główny Urząd Statystyczny.",
+        "Jednocześnie była ona o 18,1 proc. niższa od średniego krajowego wynagrodzenia, które osiągnęło poziom 9247,52 zł brutto.",
+        "Wyjaśniamy skąd ta różnica i dlaczego warto zwracać uwagę na ten pierwszy wskaźnik."
       ],
       "extended_paragraphs": [
-        "Bitcoin i większość innych kryptowalut notują kolejne spadki. Za panikę na rynkach po części odpowiedzialne są obawy o bezpieczeństwo systemów kryptograficznych, którym ma zagrażać sztuczna inteligencja. W piątek kurs bitcoina - po raz pierwszy od ponad dwóch lat - spadł poniżej 50 tys. dolarów.",
-        "Po kilkunastoprocentowym spadku w ciągu ostatniego tygodnia, kurs bitcoina, największej kryptowaluty na rynku , zanurkował poniżej psychologicznej bariery 50 tys. dolarów - przekazał portal \"Financial Times\".",
-        "Podobne spadki dotknęły innych walut cyfrowych; według CoinMarketCap cały rynek stracił na wartości ponad 4 proc., do 1,82 bln dolarów. Dla bitcoina jest to najgorszy wynik od 2024 r.",
-        "Według \"Wall Street Journal\" powodem są dalsze obawy o to, że rozwój sztucznej inteligencji i przełomy dokonywane przez modele AI w łamaniu szyfrów mogą stanowić \"egzystencjalne\" zagrożenie dla systemów kryptograficznych, na których oparte są kryptowaluty.",
-        "Spadki wywołały także ostrzeżenia władz USA oraz największych firm z branży sztucznej inteligencji (AI) i cyberbezpieczeństwa o nieujawnionym odkryciu dokonanym przez czołowe modele sztucznej inteligencji."
+        "Mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto - poinformował w grudniu Główny Urząd Statystyczny. Jednocześnie była ona o 18,1 proc. niższa od średniego krajowego wynagrodzenia, które osiągnęło poziom 9247,52 zł brutto. Wyjaśniamy skąd ta różnica i dlaczego warto zwracać uwagę na ten pierwszy wskaźnik.",
+        "Mediana wynagrodzeń pokazuje w sposób bardziej wiarygodny, ile zarabia przeciętny Polak , niż pokazuje to średnia krajowa . Ten drugi wskaźnik wylicza się na podstawie wszystkich pensji i premii wypłacanych w Polsce, a więc także tych najlepiej zarabiających osób. To sprawia, że jest ona zdecydowanie wyższa niż mediana. Ten drugi wskaźnik ustala się dzieląc zatrudnionych na połowę. Jedna dostaje pensję nie wyższą niż ta kwota, a druga połowa pensję nie niższą.",
+        "W porównaniu z czerwcem ubiegłego roku mediana wzrosła o 6,1 proc. Wtedy wynosiła 7138,25 zł brutto, więc w ciągu roku zwiększyła się o ponad 430 zł. Część tej podwyżki zjadła jednak inflacja, która w czerwcu wyniosła 2,5 proc. Po jej uwzględnieniu mediana poszła w górę o około 3,5 proc., czyli o około 250 zł brutto. Przy umowie o pracę to około 170 zł więcej na rękę.",
+        "W czerwcu średnie wynagrodzenie wzrosło rok do roku o 5,5 proc., czyli wolniej niż mediana. Mimo to różnica między nimi nadal jest duża i wynosi 1672,76 zł brutto. Skąd tak duża rozbieżność? Średnia krajowa uwzględnia wszystkie pensje, także osób na wysokich stanowiskach, które potrafią zarabiać tyle, co kilku ich podwładnych. To one podnoszą jej wartość.",
+        "Najnowsze dane GUS pokazują również różnice w zarobkach między płciami. W czerwcu mediana wyniosła:"
       ]
     },
     {
-      "id": "makro-5-52e570",
+      "id": "makro-3-52e570",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1330,75 +1324,75 @@
       ]
     },
     {
-      "id": "makro-6-07de23",
-      "entity_tag": "GPW w Warszawie",
-      "sector": "Rynek Kapitałowy",
+      "id": "makro-7-b74719",
+      "entity_tag": "Rynek Nieruchomości",
+      "sector": "Nieruchomości",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Rynek Kapitałowy” (GPW w Warszawie) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Huang powiedział „nie pamiętam” i „nie wiem” ponad 250 razy podczas zeznań za zamkniętymi drzwiami",
-      "original_title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Nieruchomości” (kluczowe liczby: 501 mln dolarów, 372 mln funtów, 430 mln dolarów) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "501 mln dolarów",
+        "372 mln funtów",
+        "430 mln dolarów"
+      ],
+      "title": "Dwóch Brytyjczyków uwolnionych po 18 latach spędzonych w więzieniu w Dubaju",
+      "original_title": "Two British men freed after 18 years in Dubai prison",
       "is_foreign": true,
       "lang": "EN",
-      "time": "03:44",
+      "time": "11:04",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Z nowo opublikowanych transkrypcji wynika, że w ciągu prawie 12 godzin zeznań szef Nvidii powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
-        "Przewodniczący komisji, które w piątek opublikowały protokół i protokół przesłuchania, stwierdziły w oświadczeniu, że Huang „umyślnie nie dostrzegał swojej roli w naszym bezpieczeństwie narodowym i mamy poważne obawy co do jego niezdolności do przypomnienia sobie podstawowych faktów”.",
-        "Ustawodawcy obu partii zaatakowali Huanga za jego niedawne wystąpienia na Kapitolu, podczas których zapytano go o jego relacje z podejrzanym chińskim szpiegiem i możliwy przemyt chipów Nvidia."
+        "Ryan Cornelius i Charles Ridley odbyli wyroki 10 lat więzienia w 2018 r., ale władze Zjednoczonych Emiratów Arabskich przedłużyły ich areszt.",
+        "Źródło zdjęcia, ulotki rodzinne Tytuł zdjęcia, Ryan Cornelius (w środku) ze swoim szwagrem Chrisem Pagettem (po lewej) i Diane Pagett oraz Jonas Helyar (po prawej) Piya Garg z Global Magnitsky Justice Campaign na londyńskim lotnisku Heathrow w sobotę Dwóch Brytyjczyków przetrzymywanych w Zjednoczonych Emiratach Arabskich od 18 lat zostało zwolnionych z więzienia i po interwencji brytyjskiego rządu wróciło do Londynu.",
+        "Deweloper Ryan Cornelius (72 lata) został aresztowany na lotnisku w Dubaju w 2008 roku."
       ],
       "extended_paragraphs": [
-        "Z nowo opublikowanych transkrypcji wynika, że w ciągu prawie 12 godzin zeznań szef Nvidii powiedział „nie pamiętam” 138 razy i „nie wiem” 122 razy.",
-        "Przewodniczący komisji, które w piątek opublikowały protokół i protokół przesłuchania, stwierdziły w oświadczeniu, że Huang „umyślnie nie dostrzegał swojej roli w naszym bezpieczeństwie narodowym i mamy poważne obawy co do jego niezdolności do przypomnienia sobie podstawowych faktów”.",
-        "Ustawodawcy obu partii zaatakowali Huanga za jego niedawne wystąpienia na Kapitolu, podczas których zapytano go o jego relacje z podejrzanym chińskim szpiegiem i możliwy przemyt chipów Nvidia.",
-        "W piątek prezydent USA Donald Trump wezwał do zakończenia przesłuchań w Kongresie, aby Huang mógł wrócić do pracy.",
-        "Nvidia oświadczyła, że ​​opóźnia przesłanie kwartalnego raportu finansowego do Komisji Papierów Wartościowych i Giełd i dokonuje przeglądu ujawnień ujawnionych inwestorom po przesłuchaniach Huanga."
+        "Ryan Cornelius i Charles Ridley odbyli wyroki 10 lat więzienia w 2018 r., ale władze Zjednoczonych Emiratów Arabskich przedłużyły ich areszt.",
+        "Źródło zdjęcia, ulotki rodzinne Tytuł zdjęcia, Ryan Cornelius (w środku) ze swoim szwagrem Chrisem Pagettem (po lewej) i Diane Pagett oraz Jonas Helyar (po prawej) Piya Garg z Global Magnitsky Justice Campaign na londyńskim lotnisku Heathrow w sobotę",
+        "Dwóch Brytyjczyków przetrzymywanych w Zjednoczonych Emiratach Arabskich od 18 lat zostało zwolnionych z więzienia i po interwencji brytyjskiego rządu wróciło do Londynu.",
+        "Deweloper Ryan Cornelius (72 lata) został aresztowany na lotnisku w Dubaju w 2008 roku. W tym samym roku zatrzymano jego partnera biznesowego Charlesa Ridleya.",
+        "W 2011 roku oboje zostali skazani wraz z dwoma pracownikami banku za oszustwo związane z pożyczką o wartości 501 mln dolarów (372 mln funtów) udzieloną przez Dubai Islamic Bank na sfinansowanie inwestycji deweloperskiej i skazani na 10 lat więzienia."
       ]
     },
     {
-      "id": "makro-7-4d8276",
-      "entity_tag": "GPW w Warszawie",
-      "sector": "Rynek Kapitałowy",
-      "market_impact": "MEDIUM",
+      "id": "makro-2-8d9497",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "LOW",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Rynek Kapitałowy” (kluczowe liczby: 2,4%, 1,5%, 9%) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "2,4%",
-        "1,5%",
-        "9%"
-      ],
-      "title": "Akcje Nvidii spadają, a rynki amerykańskie tracą w związku z ciągłymi obawami dotyczącymi sztucznej inteligencji",
-      "original_title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” — istotne dla ochrony realnej wartości kapitału.",
+      "key_metrics": [],
+      "title": "Sekretarz ds. biznesu ostrzega przed przepisami spowalniającymi rozwój sztucznej inteligencji",
+      "original_title": "Business secretary warns against laws to slow AI development",
       "is_foreign": true,
       "lang": "EN",
-      "time": "21:14",
+      "time": "14:43",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Kilka kluczowych kwestii związanych z technologią i sztuczną inteligencją ciążyło na inwestorach, powodując spadek kluczowych akcji AI i szerszych rynków amerykańskich.",
-        "Akcje Nvidii spadły, a szerszy rynek amerykański stracił pozycję w miarę nasilania się obaw o trwałość boomu na sztuczną inteligencję (AI).",
-        "Wykorzystujący technologię indeks Nasdaq Composite Index zamknął dzień spadkiem o 2,4%, a S&P 500 zakończył dzień spadkiem o około 1,5%."
+        "Jonathan Reynolds twierdzi, że zablokowanie postępu w branży spowodowałoby, że Wielka Brytania utraciłaby dostęp do nowych modeli.",
+        "Źródło zdjęcia, BBC/PA Tytuł zdjęcia Jonathan Reynolds powiedział, że „odcinanie się” od sztucznej inteligencji (AI) wiąże się z ryzykiem Przepisy spowalniające rozwój sztucznej inteligencji przyniosłyby efekt przeciwny do zamierzonego i spowodowałyby, że Wielka Brytania utraciłaby dostęp do najnowszych technologii, powiedział sekretarz biznesu Jonathan Reynolds.",
+        "W rozmowie z Sunday z Laurą Kuenssberg powiedział: „Kraje proponujące systemy regulacji, gdy nie mają nikogo, kto mógłby regulować – cóż, to tak samo złe, jak posiadanie wszystkich graczy, ale nikogo, kto by ich regulował”."
       ],
       "extended_paragraphs": [
-        "Kilka kluczowych kwestii związanych z technologią i sztuczną inteligencją ciążyło na inwestorach, powodując spadek kluczowych akcji AI i szerszych rynków amerykańskich.",
-        "Akcje Nvidii spadły, a szerszy rynek amerykański stracił pozycję w miarę nasilania się obaw o trwałość boomu na sztuczną inteligencję (AI).",
-        "Wykorzystujący technologię indeks Nasdaq Composite Index zamknął dzień spadkiem o 2,4%, a S&P 500 zakończył dzień spadkiem o około 1,5%. Akcje Nvidii spadły w pewnym momencie porannych notowań o prawie 9%, a następnie zamknęły się spadkiem o prawie 8%.",
-        "Inwestorów zaprzątało kilka kluczowych kwestii w sektorze technologii i sztucznej inteligencji, w tym niepotwierdzony przez BBC raport w Wall Street Journal, że OpenAI nie osiągnęło docelowego poziomu przychodów wewnętrznych.",
-        "Upadek Nvidii nastąpił po tym, jak dyrektor generalny firmy Jensen Huang został w czwartek zaatakowany przez komisję senacką na Kapitolu."
+        "Jonathan Reynolds twierdzi, że zablokowanie postępu w branży spowodowałoby, że Wielka Brytania utraciłaby dostęp do nowych modeli.",
+        "Źródło zdjęcia, BBC/PA Tytuł zdjęcia Jonathan Reynolds powiedział, że „odcinanie się” od sztucznej inteligencji (AI) wiąże się z ryzykiem",
+        "Przepisy spowalniające rozwój sztucznej inteligencji przyniosłyby efekt przeciwny do zamierzonego i spowodowałyby, że Wielka Brytania utraciłaby dostęp do najnowszych technologii, powiedział sekretarz biznesu Jonathan Reynolds.",
+        "W rozmowie z Sunday z Laurą Kuenssberg powiedział: „Kraje proponujące systemy regulacji, gdy nie mają nikogo, kto mógłby regulować – cóż, to tak samo złe, jak posiadanie wszystkich graczy, ale nikogo, kto by ich regulował”.",
+        "Następuje tydzień ostrzeżeń o sztucznej inteligencji, a szef MI6 wzywa do wydawania większych środków na testowanie bezpieczeństwa modeli przed wypuszczeniem na rynek."
       ]
     },
     {
-      "id": "makro-2-f26039",
+      "id": "makro-6-f26039",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1434,39 +1428,76 @@
   ],
   "tech": [
     {
-      "id": "tech-1-e4150a",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-2-6776b8",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "HIGH",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Wszyscy czekali na GTA VI, a to Nintendo zrobiło grę roku. Recenzja The Legend of Zelda: Ocarina of Time",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/the-legend-of-zelda-ocarina-of-time-recenzja",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/the-legend-of-zelda-ocarina-of-time-35.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 100%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "100%"
+      ],
+      "title": "Dyrektor generalny Pangram twierdzi, że „nie powinniśmy udawać”, że jego detektor AI jest „nieomylny”",
+      "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:32",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": true,
       "summary_points": [
-        "W roku, w którym niemal cała branża gier wideo żyła premierą Grand Theft Auto VI, Nintendo postanowiło przypomnieć nam o produkcji sprzed 28 lat.",
-        "I to na całe dwa tygodnie przed debiutem długo wyczekiwanego dzieła Rockstar Games.",
-        "The Legend of Zelda: Ocarina of Time powraca w formie pełnoprawnego remake’u, przygotowanego wyłącznie z myślą o Nintendo […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Wszyscy czekali na GTA VI, a to Nintendo zrobiło grę roku."
+        "Nawet dyrektor generalny Pangram, Max Spero, uważa, że błędem jest traktowanie narzędzia do wykrywania AI stosowanego w startupie jako „nieomylnego”.",
+        "Dyrektor generalny Pangram twierdzi, że „nie powinniśmy udawać”, że jego detektor AI jest „nieomylny” Anthony Ha 8:32 PST · 6 grudnia 2026 Nawet dyrektor generalny Pangram Max Spero uważa, że ​​błędem jest traktowanie narzędzia do wykrywania sztucznej inteligencji stosowanego w startupie jako „nieomylnego”.",
+        "„Wiem, że wiele osób uważa, że ​​Pangram jest całkowicie dokładny i choć doceniam wiarę w nas, uważam, że zawsze najlepiej jest spojrzeć na dane” – napisał Spero w X ."
       ],
       "extended_paragraphs": [
-        "W roku, w którym niemal cała branża gier wideo żyła premierą Grand Theft Auto VI, Nintendo postanowiło przypomnieć nam o produkcji sprzed 28 lat. I to na całe dwa tygodnie przed debiutem długo wyczekiwanego dzieła Rockstar Games. The Legend of Zelda: Ocarina of Time powraca w formie pełnoprawnego remake’u, przygotowanego wyłącznie z myślą o Nintendo […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Wszyscy czekali na GTA VI, a to Nintendo zrobiło grę roku. Recenzja The Legend of Zelda: Ocarina of Time \" ? Dodaj CHIP.pl do preferowanych źródeł w Google The Legend of Zelda: Ocarina of Time to powrót do korzeni w 2026 roku Ocarina of Time ma w świecie gier wideo status absolutnie wyjątkowy. Wydana w 1998 roku na Nintendo 64 produkcja była pierwszą trójwymiarową odsłoną serii, a przy okazji rozwiązywała szereg problemów, z którymi dopiero zaczynali mierzyć się twórcy gier przenoszących swoich bohaterów do trójwymiarowego świata. Wiele zastosowanych wówczas mechanik z biegiem lat stało się dla nas czymś tak oczywistym, że dzisiaj nawet nie zastanawiamy się nad ich pochodzeniem. Dobrym przykładem jest system namierzania przeciwników, czyli słynny Z-targeting, którego rozmaite wariacje znajdziemy współcześnie w całej masie gier akcji.",
-        "Nintendo miało już zresztą okazję odświeżyć tę produkcję w 2011 roku, kiedy na Nintendo 3DS zadebiutowało The Legend of Zelda: Ocarina of Time 3D. Tym razem skala przedsięwzięcia jest jednak nieporównywalnie większa. Mówimy o grze zbudowanej od podstaw, z zupełnie nową oprawą audiowizualną, przebudowanym sterowaniem, współczesnym systemem obsługi kamery i szeregiem mniejszych usprawnień. Fundamenty pozostały natomiast w dużej mierze nienaruszone — i świetnie!",
-        "To również dość interesująca sytuacja z perspektywy osób, które swoją przygodę z Zeldą rozpoczęły od Breath of the Wild lub Tears of the Kingdom. Nintendo przez ostatnie lata przyzwyczaiło nas do zupełnie innego podejścia do projektowania Hyrule — ogromnych, otwartych przestrzeni, eksperymentowania z fizyką i praktycznie nieograniczonej swobody w obieraniu własnej drogi. Ocarina of Time reprezentuje znacznie bardziej uporządkowaną filozofię tworzenia gier przygodowych. I bardzo dobrze, bo klasyczna formuła Zeldy nadal ma mnóstwo do zaoferowania.",
-        "Czytaj też: Wróciłem do dzieciństwa i nie chcę wracać. Recenzja Nintendo Switch Sports Resort"
+        "Nawet dyrektor generalny Pangram, Max Spero, uważa, że błędem jest traktowanie narzędzia do wykrywania AI stosowanego w startupie jako „nieomylnego”.",
+        "Dyrektor generalny Pangram twierdzi, że „nie powinniśmy udawać”, że jego detektor AI jest „nieomylny” Anthony Ha 8:32 PST · 6 grudnia 2026 Nawet dyrektor generalny Pangram Max Spero uważa, że ​​błędem jest traktowanie narzędzia do wykrywania sztucznej inteligencji stosowanego w startupie jako „nieomylnego”.",
+        "„Wiem, że wiele osób uważa, że ​​Pangram jest całkowicie dokładny i choć doceniam wiarę w nas, uważam, że zawsze najlepiej jest spojrzeć na dane” – napisał Spero w X .",
+        "W rzeczywistości twierdził, że firma jest „bardzo pewna, że ​​jeśli ktoś napisze bez sztucznej inteligencji [w ogóle], ocenimy ten tekst jako w 100% ludzki”. Spero powiedział jednak, że istnieją inne przypadki, w których wyniki Pangram mogą być mniej wiarygodne. Po pierwsze, tekst w całości wygenerowany przez sztuczną inteligencję może nie zawsze zapewniać 100% wyniku AI.",
+        "A jeśli chodzi o „tekst mieszany”, który może na różne sposoby łączyć zdania napisane przez sztuczną inteligencję i ludzi (na przykład tekst początkowo napisany przez sztuczną inteligencję, a następnie zredagowany przez człowieka), Spero stwierdził, że Pangram ma „dużo miejsca na ulepszenia”."
       ]
     },
     {
-      "id": "tech-2-81e553",
+      "id": "tech-5-09ba75",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 2,8 miliarda, 100 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "2,8 miliarda",
+        "100 milionów"
+      ],
+      "title": "Niewidzialny sąsiad 650 lat świetlnych od Ziemi. Misja Gaia odkrywa najbliższą czarną dziurę",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "13:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/niewidzialny-sasiad-650-lat-swietlnych-od-ziemi-misja-gaia-odkrywa-najblizsza-czarna-dziure",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/gaia-dr4-rgb-cartesian-2000x1000-media-9a2dd926-query.6ca46ae2_16x9.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Teleskop kosmiczny Gaia Europejskiej Agencji Kosmicznej (ESA) zakończył swoje obserwacje naukowe w styczniu 2025 roku, a jego definitywny, podsumowujący cały okres operacyjny katalog ujrzy światło dzienne nie wcześniej niż pod koniec 2030 roku.",
+        "Udostępniony 2 grudnia nowy pakiet danych już teraz rewolucjonizuje astrofizykę gwiazdową i galaktyczną.",
+        "Zestaw obejmujący 1,5 biliona precyzyjnych pomiarów dla 2,8 miliarda […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Niewidzialny sąsiad 650 lat świetlnych od Ziemi."
+      ],
+      "extended_paragraphs": [
+        "Teleskop kosmiczny Gaia Europejskiej Agencji Kosmicznej (ESA) zakończył swoje obserwacje naukowe w styczniu 2025 roku, a jego definitywny, podsumowujący cały okres operacyjny katalog ujrzy światło dzienne nie wcześniej niż pod koniec 2030 roku. Udostępniony 2 grudnia nowy pakiet danych już teraz rewolucjonizuje astrofizykę gwiazdową i galaktyczną. Zestaw obejmujący 1,5 biliona precyzyjnych pomiarów dla 2,8 miliarda […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Niewidzialny sąsiad 650 lat świetlnych od Ziemi. Misja Gaia odkrywa najbliższą czarną dziurę \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Jak podkreśla Johannes Sahlmann, naukowiec projektu Gaia w ESA, publikacja ta wyznacza moment, w którym prawdziwa eksploracja naukowa dopiero się rozpoczyna, otwierając przed badaczami na całym świecie cyfrową kopalnię wiedzy o przeszłości naszej Galaktyki.",
+        "Wśród najgłośniejszych rezultatów analizy znalazła się detekcja czarnej dziury o masie równej dziesięciu masom Słońca, zlokalizowanej zaledwie 650 lat świetlnych od Ziemi. Obiekt ten pobił dotychczasowy rekord odległości ustanowiony w 2022 roku przez Gaia BH1 (znajdującą się w dystansie 1560 lat świetlnych) , redukując ten dystans o ponad połowę. Wyjątkowość nowo odkrytego układu polega również na naturze jego grawitacyjnego partnera: jest nim biały karzeł – gęsta, wypalona pozostałość po gwieździe o rozmiarach zbliżonych do Ziemi.",
+        "Jak zauważył Berry Holl, astronom z Uniwersytetu Genewskiego, jest to pierwszy przypadek w historii astrofizyki, w którym bezdyskusyjnie potwierdzono obecność uśpionej czarnej dziury krążącej po wspólnej orbicie z białym karłem. Mimo tak bliskiego sąsiedztwa obiekt nie stwarza zagrożenia dla Układu Słonecznego; oba ciała obiegają wspólny środek masy na bezpieczny dystans, uniemożliwiający czarnej dziurze zrywanie i pochłanianie materii z towarzysza.",
+        "Wykrycie tego typu układów wymaga zupełnie innych metod niż rejestracja klasycznych czarnych dziur o masach gwiazdowych. Tradycyjne obiekty zdradzają swoją obecność promieniowaniem rentgenowskim, generowanym przez rozgrzaną materię ściąganą z bliskiej gwiazdy do dysku akrecyjnego. W przypadku obiektów uśpionych, pozbawionych dopływu gazu, jedynym śladem pozostaje grawitacja. Gaia identyfikuje je metodą astrometrii relatywistycznej: rejestruje subtelne, okresowe wahania pozycji widocznej gwiazdy na sferze niebieskiej wywołane obecnością niewidocznego grawitacyjnego partnera, co pozwala precyzyjnie wyznaczyć jego masę."
+      ]
+    },
+    {
+      "id": "tech-6-81e553",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
@@ -1498,201 +1529,169 @@
       ]
     },
     {
-      "id": "tech-5-6de012",
-      "entity_tag": "Złoto (XAU/USD)",
-      "sector": "Surowce Szlachetne",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) (kluczowe liczby: 200 miliardów dolarów, 300 miliardów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "200 miliardów dolarów",
-        "300 miliardów dolarów"
-      ],
-      "title": "Indonezja odkryła złoża metali ziem rzadkich o gigantycznej wartości. Władze mówią, jaki mają na nie plan",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:53",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/indonezja-zloza-metali-ziem-rzadkich-miliardy",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/jakarta.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Indonezja może dysponować jednym z najcenniejszych nowo zidentyfikowanych zasobów strategicznych na świecie.",
-        "Prezydent tego kraju, Prabowo Subianto, poinformował o odkryciu złóż metali ziem rzadkich, których deklarowana wartość przekracza 200 miliardów dolarów.",
-        "Jak dodał, zasoby te będą niezwykle ważne i strategiczne dla przyszłości państwa."
-      ],
-      "extended_paragraphs": [
-        "Indonezja może dysponować jednym z najcenniejszych nowo zidentyfikowanych zasobów strategicznych na świecie. Prezydent tego kraju, Prabowo Subianto, poinformował o odkryciu złóż metali ziem rzadkich, których deklarowana wartość przekracza 200 miliardów dolarów. Jak dodał, zasoby te będą niezwykle ważne i strategiczne dla przyszłości państwa. Na tym nie kończą się potencjalne bogactwa indonezyjskiej gospodarki. Prezydent ujawnił przy […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak dodał, zasoby te będą niezwykle ważne i strategiczne dla przyszłości państwa. Na tym nie kończą się potencjalne bogactwa indonezyjskiej gospodarki. Prezydent ujawnił przy okazji, że w obrębie jednej koncesji wydobywczej udało się zidentyfikować złoża miedzi i złota o szacowanej wartości rzędu 300 miliardów dolarów.",
-        "Czytaj też: Chiny mają silnik odrzutowy na sproszkowany metal. Testują technologię, która ma zmienić przyszłość lotnictwa",
-        "I choć tego rodzaju deklaracje brzmią imponująco, to na razie brakuje szczegółowych danych pozwalających realnie ocenić skalę odkrycia. Subianto nie podał dokładnej lokalizacji złóż metali ziem rzadkich, ich wielkości ani zawartości poszczególnych pierwiastków. Nie wyjaśnił również, jakich metod użyli naukowcy, aby stworzyć wycenę przekraczającą 200 miliardów dolarów.",
-        "Ale czym w tak w zasadzie są metale ziem rzadkich? To grupa 17 pierwiastków chemicznych, obejmująca między innymi neodym, prazeodym, terb i dysproz. Choć ich nazwa sugeruje wyjątkową rzadkość, część z nich występuje w skorupie ziemskiej stosunkowo powszechnie. Problemem jest jednak znalezienie złóż o odpowiednim stężeniu oraz opracowanie opłacalnych metod wydobycia i separacji poszczególnych pierwiastków."
-      ]
-    },
-    {
-      "id": "tech-4-852966",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
+      "id": "tech-1-8dc0a2",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
       "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "YouTube twierdzi, że wycina utwory „w pełni AI” z wypłat za subskrypcje",
-      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "18:51",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "YouTube powstrzymał się od usunięcia lub całkowitego demonetyzowania muzyki generowanej przez sztuczną inteligencję.",
-        "YouTube powiedział w piątek, że podejmuje szereg kroków, aby chronić muzyków przed wpływem sztucznej inteligencji, choć nie zamierza usuwać z platformy muzyki generowanej przez sztuczną inteligencję.",
-        "Zamiast tego YouTube oświadczył, że wykluczy wszelką muzykę „w pełni sztuczną inteligencję”, gdy będzie wypłacał artystom przychody z subskrypcji."
-      ],
-      "extended_paragraphs": [
-        "YouTube powstrzymał się od usunięcia lub całkowitego demonetyzowania muzyki generowanej przez sztuczną inteligencję.",
-        "YouTube powiedział w piątek, że podejmuje szereg kroków, aby chronić muzyków przed wpływem sztucznej inteligencji, choć nie zamierza usuwać z platformy muzyki generowanej przez sztuczną inteligencję.",
-        "Zamiast tego YouTube oświadczył, że wykluczy wszelką muzykę „w pełni sztuczną inteligencję”, gdy będzie wypłacał artystom przychody z subskrypcji. Firma stwierdziła: „Kiedy fani płacą za subskrypcję muzyki w YouTube, pieniądze te powinny przynieść korzyści osobom tworzącym muzykę”.",
-        "To skupienie się na muzyce w całości wygenerowanej przez sztuczną inteligencję – w przeciwieństwie do utworów, które mogą zawierać elementy wygenerowane przez sztuczną inteligencję – odzwierciedla rozróżnienie dokonane przez Tidal, gdy w zeszłym miesiącu zakazał takich utworów.",
-        "W ogłoszeniu nie ma nic o odcięciu przychodów z reklam. Serwis Variety, który przekazał tę wiadomość, zauważył, że zasady monetyzacji YouTube stanowią, że kanały z reklamami powinny być „oryginalne i„ autentyczne ”, ale nie zabraniają konkretnie sztucznej inteligencji."
-      ]
-    },
-    {
-      "id": "tech-3-7ed28d",
-      "entity_tag": "Półprzewodniki",
-      "sector": "Hardware & Chipy",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Półprzewodniki (Hardware & Chipy) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Jeden procesor kwantowy to za mało. IBM chce łączyć je jak klocki, żeby przekroczyć 1000 kubitów",
+      "title": "Test Audi RS e-tron GT performance. Piękno o brutalnej naturze",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "05:00",
+      "time": "16:00",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/ibm-procesor-kwantowy-laczenie-ukladow",
-      "image_url": "https://konto.chip.pl/uploads/2026/11/ibm-procesor-kwantowy-laczenie-ukladow-1.jpg",
+      "source_url": "https://www.chip.pl/2026/12/audi-rs-e-tron-gt-performance-test-recenzja",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/audi-rs-e-tron-gt-performance-83.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Podczas mojej rozmowy ze Sławomirem Kumką z IBM o przyszłości komputerów kwantowych wielokrotnie wracaliśmy do tego, że komputery kwantowe mają współpracować z klasycznymi maszynami, a nie je zastępować.",
-        "Najnowsze plany tej firmy tylko utwierdzają mnie w przekonaniu, że przyszłość tej technologii będzie zależeć od całej infrastruktury, a nie samej liczby kubitów.",
-        "IBM już w 2023 […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Jeden procesor kwantowy to za mało."
+        "Kiedy Ridley Scott w 1982 roku pokazywał światu swoją wizję przyszłości w „Blade Runnerze”, chyba niewielu z nas przypuszczało, że rzeczywistość motoryzacyjna kiedykolwiek zacznie tak sugestywnie przypominać kadry z filmów science fiction.",
+        "Fascynujące sylwetki maszyn, światło odbijające się od precyzyjnie wyprofilowanych powierzchni, syntetyczne dźwięki i technologia, która zdaje się wyprzedzać człowieka.",
+        "Siedziałem za kierownicą maszyn projektowanych z myślą o osiągach, luksusie czy dostarczaniu możliwie najbardziej intensywnych emocji."
       ],
       "extended_paragraphs": [
-        "Podczas mojej rozmowy ze Sławomirem Kumką z IBM o przyszłości komputerów kwantowych wielokrotnie wracaliśmy do tego, że komputery kwantowe mają współpracować z klasycznymi maszynami, a nie je zastępować. Najnowsze plany tej firmy tylko utwierdzają mnie w przekonaniu, że przyszłość tej technologii będzie zależeć od całej infrastruktury, a nie samej liczby kubitów. IBM już w 2023 […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Jeden procesor kwantowy to za mało. IBM chce łączyć je jak klocki, żeby przekroczyć 1000 kubitów \" ? Dodaj CHIP.pl do preferowanych źródeł w Google IBM już w 2023 roku stworzył procesor kwantowy Condor z 1121 kubitami. Tymczasem na 2027 rok producent zapowiedział system, który ma dysponować 1040 kubitami. Czyżby więc przez cztery lata firma nie zrobiła żadnego postępu? Nic bardziej mylnego, bo choć obie liczby dotyczą różnych kategorii kubitów, to przede wszystkim doskonale pokazują, jak bardzo zmieniło się podejście IBM do budowania komputerów kwantowych. Najbardziej zaskakuje mnie jednak coś innego, bo według wcześniejszych planów IBM chciał osiągnąć skalę 1080 kubitów, łącząc dziewięć mniejszych procesorów. Teraz z kolei zamierza uzyskać niemal identyczny wynik za pomocą zaledwie dwóch układów Nighthawk r3.",
-        "Czy inżynierowie znaleźli znacznie lepszy sposób na rozwijanie tej technologii, czy może łączenie wielu procesorów okazało się trudniejsze, niż zakładali? Obie możliwości są interesujące, zwłaszcza że modularność ma być jednym z fundamentów przyszłych komputerów kwantowych.",
-        "Nowy Nighthawk r3 ma zawierać 2034 fizyczne elementy kwantowe, ale tylko 520 z nich będzie kubitami programowalnymi, czyli takimi, na których komputer może bezpośrednio wykonywać operacje przewidziane przez algorytm. Co więc z pozostałymi? Służą przede wszystkim do wspomagania pracy tych właściwych kubitów. Dla przykładu obecny Nighthawk r2 ma 120 kubitów programowalnych, 218 elementów odpowiedzialnych za sprzęganie kubitów oraz 120 dodatkowych elementów umożliwiających ich szybkie resetowanie. Łącznie daje to 458 fizycznych elementów kwantowych, choć tylko 120 służy bezpośrednio do wykonywania obliczeń. Pozostałe sprawiają, że cały procesor może pracować szybciej i sprawniej.",
-        "Czytaj też: Są w Polsce od 35 lat. IBM pokazuje, jak ich rozwój pomoże polskim firmom"
+        "Kiedy Ridley Scott w 1982 roku pokazywał światu swoją wizję przyszłości w „Blade Runnerze”, chyba niewielu z nas przypuszczało, że rzeczywistość motoryzacyjna kiedykolwiek zacznie tak sugestywnie przypominać kadry z filmów science fiction. Fascynujące sylwetki maszyn, światło odbijające się od precyzyjnie wyprofilowanych powierzchni, syntetyczne dźwięki i technologia, która zdaje się wyprzedzać człowieka. Było w tej estetyce […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Przez ostatnie lata miałem okazję jeździć samochodami, których ceny spokojnie wystarczyłyby na zakup całkiem przyjemnego mieszkania w Warszawie. Siedziałem za kierownicą maszyn projektowanych z myślą o osiągach, luksusie czy dostarczaniu możliwie najbardziej intensywnych emocji. Większość testowanych przeze mnie samochodów miała zresztą napęd elektryczny, więc błyskawiczna dostępność momentu obrotowego dawno przestała być dla mnie czymś egzotycznym. A jednak w pewnym momencie przychodzi taki samochód, który każe na nowo uporządkować wszystkie dotychczasowe doświadczenia.",
+        "Audi RS e-tron GT performance ma ku temu całkiem przekonujące argumenty. Dysponuje mocą sięgającą 925 KM, do pierwszej setki rozpędza się w 2,5 sekundy, ma niemal pięć metrów długości i niespełna 1,4 metra wysokości. Wszystko to zamknięte w czterodrzwiowym nadwoziu, którego projektanci najwyraźniej mieli wyjątkowo dobry dzień. Albo kilka wyjątkowo dobrych lat.",
+        "Uwielbiam samochody, które wyglądają tak, jakby nie powinny jeszcze istnieć. Mam słabość do odważnych proporcji, futurystycznych sygnatur świetlnych, czystych powierzchni i projektów, w których dostrzegalna jest jakaś większa idea stylistyczna. Audi RS e-tron GT performance trafia w zasadzie we wszystkie te obszary, choć jednocześnie pozostaje samochodem zaskakująco eleganckim.",
+        "Co więcej, trudno właściwie mówić tutaj o zupełnie nowym projekcie. Pierwsze Audi e-tron GT zadebiutowało w 2021 roku, a w 2024 roku producent przeprowadził modernizację całej rodziny modelowej, wprowadzając między innymi testowany wariant performance. Fundamenty tej sylwetki mają więc już kilka lat, co w świecie współczesnej motoryzacji mogłoby oznaczać początek stylistycznego starzenia się produktu. Tymczasem w moim odczuciu e-tron GT nadal wygląda bardziej futurystycznie niż zdecydowana większość samochodów debiutujących na rynku obecnie."
       ]
     },
     {
-      "id": "tech-6-923496",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Recenzja projektora XGIMI Elfin Flip 4K: Imponująca jakość obrazu w kompaktowej obudowie",
-      "original_title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:00",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Elfin Flip 4K jest tańszy niż większość potrójnych projektorów laserowych 4K, co moim zdaniem czyni go świetną opcją dla osób dopiero rozpoczynających przygodę z projektorami laserowymi.",
-        "Recenzja projektora XGIMI Elfin Flip 4K: Imponująca jakość obrazu w kompaktowym opakowaniu Aisha Malik 9:00 PST · 5 grudnia 2026 r. Jako osoba, która nie korzystała z projektora od ponad dziesięciu lat, byłem zaintrygowany, gdy XGIMI skontaktowała się z nami i zapytała, czy byłbym zainteresowany przetestowaniem ich nowego projektora laserowego Elfin Flip 4K za 999 USD.",
-        "Ze względu na rozmieszczenie drzwi i okien moja sypialnia nie jest dokładnie zaprojektowana w sposób umożliwiający zamontowanie telewizora, dlatego chciałem doświadczyć oglądania na dużym ekranie podczas wylegiwania się w łóżku."
-      ],
-      "extended_paragraphs": [
-        "Elfin Flip 4K jest tańszy niż większość potrójnych projektorów laserowych 4K, co moim zdaniem czyni go świetną opcją dla osób dopiero rozpoczynających przygodę z projektorami laserowymi.",
-        "Recenzja projektora XGIMI Elfin Flip 4K: Imponująca jakość obrazu w kompaktowym opakowaniu Aisha Malik 9:00 PST · 5 grudnia 2026 r. Jako osoba, która nie korzystała z projektora od ponad dziesięciu lat, byłem zaintrygowany, gdy XGIMI skontaktowała się z nami i zapytała, czy byłbym zainteresowany przetestowaniem ich nowego projektora laserowego Elfin Flip 4K za 999 USD.",
-        "Ze względu na rozmieszczenie drzwi i okien moja sypialnia nie jest dokładnie zaprojektowana w sposób umożliwiający zamontowanie telewizora, dlatego chciałem doświadczyć oglądania na dużym ekranie podczas wylegiwania się w łóżku. Pomyślałem, że to świetna okazja, aby ponownie przyjrzeć się technologii projektorów i przekonać się, jak daleko zaszła.",
-        "Kiedy wracam pamięcią do projektorów, z których korzystałem, pamiętam ziarnisty obraz i niezbyt dobrą jakość obrazu. Ale po kilku miesiącach testowania Elfin Flip 4K mogę szczerze powiedzieć, że mnie zaskoczył i pokazał, jak daleko zaawansowana jest technologia. Byłem pod wielkim wrażeniem tego, jak ostry i żywy był obraz.",
-        "XGIMI Elfin Flip 4K to przenośny projektor laserowy 4K o kompaktowej i lekkiej konstrukcji, który ułatwia przenoszenie z pokoju do pokoju, umożliwiając oglądanie obrazu na dużym ekranie, gdziekolwiek chcesz. Łączy w sobie rozdzielczość 4K, wbudowany głośnik Harman-Kardon, technologię potrójnego lasera RGB, Google TV i wbudowaną regulowaną podstawkę w gadżet ważący zaledwie 3,4 funta."
-      ]
-    },
-    {
-      "id": "tech-7-08e2b6",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Kto ma telefon Samsunga, powinien dostosować pasek stanu. Oto jak to zrobić",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:00",
-      "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/kto-ma-telefon-samsunga-powinien-dostosowac-pasek-stanu-oto-jak-to-zrobic",
-      "image_url": "https://static.antyweb.pl/img/w_full/wp-content/uploads/2014/07/samsung-logo.jpg",
-      "image_source": "Fot. / Źródło: Antyweb Innowacje",
-      "lead_story": false,
-      "summary_points": [
-        "Jedną z największych zalet nakładki Samsung One UI są rozbudowane możliwości personalizacji interfejsu, dzięki którym jako użytkownicy możemy dostosować smartfon do naszych widzimisię.",
-        "Nie wszystkie dostępne funkcje znajdziemy jednak w standardowych ustawieniach systemowych.",
-        "Doskonałym przykładem jest pasek stanu, którego wygląd można zmodyfikować za pomocą oficjalnego narzędzia Samsunga."
-      ],
-      "extended_paragraphs": [
-        "Jedną z największych zalet nakładki Samsung One UI są rozbudowane możliwości personalizacji interfejsu, dzięki którym jako użytkownicy możemy dostosować smartfon do naszych widzimisię. Nie wszystkie dostępne funkcje znajdziemy jednak w standardowych ustawieniach systemowych. Doskonałym przykładem jest pasek stanu, którego wygląd można zmodyfikować za pomocą oficjalnego narzędzia Samsunga. Wystarczy zainstalować bezpłatny moduł QuickStar, by zyskać znacznie większą kontrolę nad informacjami wyświetlanymi w górnej części ekranu.",
-        "Kontekst sektorowy (Sektor Tech — Technologia & Innowacje): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
-      ]
-    },
-    {
-      "id": "tech-8-20900b",
-      "entity_tag": "Azja & Pacyfik",
-      "sector": "Gospodarka Światowa",
-      "market_impact": "LOW",
+      "id": "tech-8-f29da9",
+      "entity_tag": "Rynek Nieruchomości",
+      "sector": "Nieruchomości",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Azja & Pacyfik (Gospodarka Światowa) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Rynek Nieruchomości (Nieruchomości) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Urzędnik USA: Chiny przetestowały nowy rodzaj broni kosmicznej, której nikt inny nie ma",
-      "original_title": "US official: China tested a new kind of space weapon nobody else has",
+      "title": "Odwołany Next Fest na Steamie sprawia, że niezależni programiści walczą o przetrwanie",
+      "original_title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
       "is_foreign": true,
       "lang": "EN",
-      "time": "20:24",
+      "time": "12:15",
       "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+      "source_url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
       "image_source": "Fot. / Źródło: Ars Technica",
       "lead_story": false,
       "summary_points": [
-        "„Wygląda na to, że Chiny zrobiły coś, czego nie zrobiły Stany Zjednoczone”.",
-        "Admirał Samuel Paparo, dowódca Dowództwa Stanów Zjednoczonych na Pacyfiku, potwierdził w sobotę w przemówieniach na Forum Obrony Narodowej im.",
-        "Reagana bezprecedensowy test tarczy antyrakietowej."
+        "Czekanie kolejnych czterech miesięcy nie jest rozwiązaniem dla deweloperów „na krawędzi niewypłacalności”.",
+        "Kilka dni po tym, jak Imagination Port podjęło zobowiązanie dotyczące reklamy, Valve ogłosiło, że odwołuje lutowy Next Fest, powołując się na niemożność obsłużenia „ilości wersji demonstracyjnych wymagających sprawdzenia na czas, aby wziąć w nich udział”.",
+        "Teraz Imagination Port jest jednym z wielu niezależnych deweloperów, którzy borykają się z trudnościami, gdy nagłe odwołanie lutowego Next Fest wprawia ich kalendarze rozwojowe, promocyjne i finansowe w chaos."
       ],
       "extended_paragraphs": [
-        "„Wygląda na to, że Chiny zrobiły coś, czego nie zrobiły Stany Zjednoczone”.",
-        "Admirał Samuel Paparo, dowódca Dowództwa Stanów Zjednoczonych na Pacyfiku, potwierdził w sobotę w przemówieniach na Forum Obrony Narodowej im. Reagana bezprecedensowy test tarczy antyrakietowej.",
-        "„Byłem zaskoczony bezczelnością wykorzystania przez Chiny pierwszej w historii broni z kosmosu, po czym zdjęto zasłonę” – powiedział Paparo. „Chociaż niekoniecznie byłem zaskoczony tą możliwością, byłem zaskoczony jej bezczelnością i stanowi ona wyzwanie dla nas wszystkich, wyzwanie, któremu musimy sprostać”.",
-        "Komentarze były pierwszymi publicznymi oświadczeniami amerykańskiego urzędnika wojskowego na temat charakteru testu. „Widziałem zastosowanie ładunku kosmicznego w zintegrowanej obronie przeciwlotniczej i przeciwrakietowej” – powiedział Paparo. Powiedział, że Chiny próbowały zaciemnić test, jednocześnie wystrzeliwując rakietę z powierzchni do powietrza.",
-        "Powołując się na trzy osoby zaznajomione z testem, Reuters poinformował w piątek, że chiński satelita o nazwie Shiyan-33 wystrzelił w październiku broń z niskiej orbity okołoziemskiej, aby przechwycić w locie rakietę wystrzeloną z ziemi. Szczegóły dodają ważny kontekst historii opublikowanej po raz pierwszy przez Reuters we wtorek podczas testu."
+        "Czekanie kolejnych czterech miesięcy nie jest rozwiązaniem dla deweloperów „na krawędzi niewypłacalności”.",
+        "Kilka dni po tym, jak Imagination Port podjęło zobowiązanie dotyczące reklamy, Valve ogłosiło, że odwołuje lutowy Next Fest, powołując się na niemożność obsłużenia „ilości wersji demonstracyjnych wymagających sprawdzenia na czas, aby wziąć w nich udział”. Teraz Imagination Port jest jednym z wielu niezależnych deweloperów, którzy borykają się z trudnościami, gdy nagłe odwołanie lutowego Next Fest wprawia ich kalendarze rozwojowe, promocyjne i finansowe w chaos.",
+        "„Teraz faktycznie wyczerpaliśmy nasze możliwości finansowe” – powiedział Ars deweloper Imagination Port Lukas Kleiza. „Nasza strategia komercyjnego uruchomienia została zbudowana wokół lutowego festiwalu Steam Next Fest… Będziemy musieli zwolnić wszystkie dodatkowe osoby, które zatrudniamy, ponieważ nie będzie przychodów, kiedy będziemy ich potrzebować.",
+        "„Obecnie badamy wszystkie możliwe sposoby utrzymania projektu przy życiu” – dodał Kleiza. „[Musimy] zdecydować, [czy] jesteśmy po prostu zbyt zmęczeni uderzaniem ściana za ścianą, wrzucając w to nasze życie osobiste i zasoby”.",
+        "Wszyscy programiści, którzy rozmawiali z Ars, podkreślali, jak ważny może być udany Steam Next Fest dla przyciągnięcia uwagi potrzebnej do wyróżnienia się na coraz bardziej zatłoczonym rynku Steam. A ponieważ Valve obecnie upiera się, że wydarzenie demonstracyjne powróci w czerwcu (jak twierdzi, będą to nowe narzędzia usprawniające zarówno dla programistów, jak i graczy), niektórzy programiści rozważają opóźnienie długo planowanych premier, aby skorzystać z okazji marketingowej."
+      ]
+    },
+    {
+      "id": "tech-3-ff6a18",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Amerykanie wsadzili Samsunga do motocykla. Niejeden kierowca samochodu im pozazdrości",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/indian-motorcycle-amerykanskie-motocykle-komputer-samsunga",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/indian-motorcycle-amerykanskie-motocykle-komputer-samsunga-1.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Ile koni mechanicznych, ile niutonometrów, a teraz jeszcze… ile gigabajtów?",
+        "Gdyby ktoś przed laty powiedział mi, że przy okazji pisania o amerykańskich motocyklach będę zaglądał do specyfikacji procesorów Samsunga, to raczej podejrzewałbym go o robienie sobie ze mnie żartów.",
+        "Tymczasem właśnie dożyliśmy takich czasów."
+      ],
+      "extended_paragraphs": [
+        "Ile koni mechanicznych, ile niutonometrów, a teraz jeszcze… ile gigabajtów? Gdyby ktoś przed laty powiedział mi, że przy okazji pisania o amerykańskich motocyklach będę zaglądał do specyfikacji procesorów Samsunga, to raczej podejrzewałbym go o robienie sobie ze mnie żartów. Tymczasem właśnie dożyliśmy takich czasów. Firma Indian Motorcycle przedstawiła swoje motocykle na 2027 rok i zrobiła […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Amerykanie wsadzili Samsunga do motocykla. Niejeden kierowca samochodu im pozazdrości \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Firma Indian Motorcycle przedstawiła swoje motocykle na 2027 rok i zrobiła to, czego można było oczekiwać od amerykańskiego producenta, czyli wycisnęła jeszcze więcej mocy z potężnego V2. Znacznie ciekawsze rzeczy dzieją się jednak nad zbiornikiem paliwa, bo Amerykanie najwyraźniej pozazdrościli producentom samochodów ich rozbudowanych centrów multimedialnych.",
+        "Wszystkie cztery modele z rodziny PowerPlus, a więc Chieftain, Challenger, Roadmaster oraz Pursuit, doczekały się 12,3-calowego ekranu dotykowego, który zastąpił dotychczasowy 7-calowy wyświetlacz. Mowa więc o ponad 31 cm przekątnej, a więc ekranie, którego wielkości nie powstydziłby się niejeden laptop. Jego maksymalnej jasności, rozdzielczości czy nawet możliwości obsługi w rękawicach nie znamy. Zresztą sam jego rozmiar nie jest aż tak wyjątkowy w skali całego rynku, bo konkurencyjny Harley-Davidson oferował podobny wyświetlacz już w motocyklach na 2024 rok, ale na tym wyjątkowość się nie kończy.",
+        "Czytaj też: Amerykanie wracają do korzeni. Wygląda jak motocykl sprzed pół wieku, ale zaskakuje osiągami",
+        "Ciekawsza jest dla mnie obecność procesora Samsung Exynos oraz dwukrotnie większego pokładu pamięci (64 GB). Exynosy kojarzymy wprawdzie głównie ze smartfonami Galaxy, ale Samsung od lat rozwija również układy z tej rodziny z myślą o samochodach . Przykładowo Exynos Auto V7 znalazł zastosowanie w systemach multimedialnych Volkswagena. Niestety Indian Motorcycle nie zdradza dokładnego modelu procesora."
+      ]
+    },
+    {
+      "id": "tech-4-752d73",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Skończyłeś z obsesją na punkcie Spotify Wrapped? Poznaj naśladowców",
+      "original_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:00",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Kiedy już skończysz mieć obsesję na punkcie Spotify Wrapped 2026 i tego twojego tajemniczego bliźniaka audio, oto inne naśladowcy do sprawdzenia.",
+        "Skończyłeś z obsesją na punkcie Spotify Wrapped?",
+        "Poznaj naśladowców Lauren Forristal 8:00 PST · 6 grudnia 2026 r. W środę w serwisie Spotify coroczna edycja Wrapped umożliwiła słuchaczom spersonalizowane spojrzenie na ich nawyki muzyczne z ostatniego roku."
+      ],
+      "extended_paragraphs": [
+        "Kiedy już skończysz mieć obsesję na punkcie Spotify Wrapped 2026 i tego twojego tajemniczego bliźniaka audio, oto inne naśladowcy do sprawdzenia.",
+        "Skończyłeś z obsesją na punkcie Spotify Wrapped? Poznaj naśladowców Lauren Forristal 8:00 PST · 6 grudnia 2026 r. W środę w serwisie Spotify coroczna edycja Wrapped umożliwiła słuchaczom spersonalizowane spojrzenie na ich nawyki muzyczne z ostatniego roku.",
+        "Tym razem gigant strumieniowego przesyłania muzyki wprowadził kilka nowych funkcji, dzięki którym wrażenia będą jeszcze bardziej wciągające. Wśród nich znajduje się dopasowanie „Audio Twin”, które łączy użytkowników z osobą o podobnych gustach muzycznych. Inne dodatki obejmują „karty kolekcjonerskie” artystów i wehikuł czasu, który pozwala wieloletnim użytkownikom Spotify zobaczyć, jak zmieniły się ich preferencje muzyczne na przestrzeni lat.",
+        "Zawijanie stało się niezwykle popularną coroczną tradycją. A wraz z tą popularnością pojawia się mnóstwo naśladowców. Tegoroczna oferta obejmuje znane nazwy, takie jak Amazon, Apple i YouTube, a także kilka nieoczekiwanych dodatków. Nawet Waymo po raz pierwszy dołączył do tego trendu.",
+        "Ponadto mamy pewne zalecenia dotyczące podsumowań innych firm, jeśli aplikacje same tego nie oferują."
+      ]
+    },
+    {
+      "id": "tech-7-62b5cc",
+      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
+      "sector": "Półprzewodniki & AI",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Posiadacze tych kart stoją przed ogromną zmianą w Windows 11. Jest tuż za rogiem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "15:30",
+      "source": "Antyweb Innowacje",
+      "source_url": "https://antyweb.pl/nvidia-nvdriver-windows",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/11/msi-nvidia-1-scaled.jpg",
+      "image_source": "Fot. / Źródło: Antyweb Innowacje",
+      "lead_story": false,
+      "summary_points": [
+        "Nie pisze ich Nvidia, są napisane w języku Rust, a ponadto osiągają parametry, które są co najmniej interesujące.",
+        "29 stopni Celsjusza na nieobciążonej karcie graficznej, to efekt ciekawej kombinacji: między GeForce’em RTX 5090 a Windowsem 11 pracował open-source'owy sterownik.",
+        "Eric Hartford, bez wielkiej pompy, ale spotykając się z niemałym zainteresowaniem entuzjastów, zapowiedział nvdriver-windows w serwisie X."
+      ],
+      "extended_paragraphs": [
+        "Nie pisze ich Nvidia, są napisane w języku Rust, a ponadto osiągają parametry, które są co najmniej interesujące. 29 stopni Celsjusza na nieobciążonej karcie graficznej, to efekt ciekawej kombinacji: między GeForce’em RTX 5090 a Windowsem 11 pracował open-source'owy sterownik.",
+        "Eric Hartford, bez wielkiej pompy, ale spotykając się z niemałym zainteresowaniem entuzjastów, zapowiedział nvdriver-windows w serwisie X. Prace są na bardzo wczesnym etapie i sterownik nie jest jeszcze gotowy do użytku na jakiejkolwiek produkcyjnej maszynie. Odbyły się już jednak próby na RTX-ie 5090 podłączonym do maszyny wirtualnej z Windowsem 11. To pozwoliło zmierzyć m.in. temperaturę układu, ale nie tylko.",
+        "Zespół zajął się tą częścią sterownika, która pracuje w jądrze Windowsa i rozmawia sobie ze sprzętem: nietrudno wykoncypować, że jest to krytyczna część współpracy. Po stronie normalnie działających aplikacji zostały jednak oryginalne biblioteki Nvidii, dzięki czemu można było sprawdzić, czy odpowiedzi nowego sterownika są dla nich zrozumiałe. Odczytano poprawnie nazwę karty, ilość pamięci i temperaturę utrzymującą się w... okolicach 29 stopni. Także i biblioteka CUDA 13.5 pozytywnie zidentyfikowała tego konkretnego GeForce’a.",
+        "W beczce miodu pojawić się musiała łyżka dziegciu. Jednak na tym etapie to żaden grzech. Dopiero w trakcie jakichkolwiek operacji związanych z CUDA, pojawił się komunikat o błędzie. Vulkan załadował bibliotekę tego sterownika, ale już lista urządzeń fizycznych, które obsłużyłyby renderowanie, była pusta. Jak jednak załadowano obraz w maszynie wirtualnej? Tu pomógł osobny adapter VirtIO. Tak można było sprawdzić pracę eksperymentalnego sterownika również, gdy sterownik nie wyświetlał pulpitu Windowsa.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Sterownik w Rust? Na co to komu? Komu to potrzebne? Microsoft aktywnie rozwija zestaw narzędzi windows-drivers-rs, który pozwala korzystać z z poziomu Rusta do tych mocno chronionych elementów Windowsa 11. Gigant tym samym zachęca, aby przechodzić na dużo żwawszy, jednak nie idealny (jeszcze) język i jest to jedna z pierwszych takich prób tworzenia sterownika w tym środowisku. Sam Microsoft wskazuje ponadto, że na wdrożenia \"na produkcji\" takich sterowników oraz innych komponentów jest jeszcze za wcześnie, aczkolwiek: do odważnych świat należy."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-5-4c0962",
+      "id": "swiat-1-4c0962",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
@@ -1726,7 +1725,7 @@
       ]
     },
     {
-      "id": "swiat-1-21252a",
+      "id": "swiat-2-952535",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1734,95 +1733,127 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Śmiertelny atak rekina, nie żyje surfer. \"Nie wynurzył się na powierzchnię\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "08:52",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/smiertelny-atak-rekina-nie-zyje-surfer-nie-wynurzyl-sie-na-powierzchnie/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/18/18vwouk4edy4tbmo7p1hw43hzweiquof.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Szczątki zaginionego surfera, który został zaatakowany przez rekina i fragment jego deski surfingowej odnaleziono na południowym wschodzie Australii - przekazała tamtejsza policja.",
-        "Plaża Handkerchief Beach została zamknięta, a funkcjonariusze przeszukują teren.",
-        "Funkcjonariusze z Nowej Południowej Walii dowiedzieli się o ataku rekina przy plaży na plażę Handkerchief Beach o godz. 7:20 lokalnego czasu w niedzielę (21:40 w sobotę w Polsce)."
-      ],
-      "extended_paragraphs": [
-        "Szczątki zaginionego surfera, który został zaatakowany przez rekina i fragment jego deski surfingowej odnaleziono na południowym wschodzie Australii - przekazała tamtejsza policja. Plaża Handkerchief Beach została zamknięta, a funkcjonariusze przeszukują teren.",
-        "Funkcjonariusze z Nowej Południowej Walii dowiedzieli się o ataku rekina przy plaży na plażę Handkerchief Beach o godz. 7:20 lokalnego czasu w niedzielę (21:40 w sobotę w Polsce).",
-        "Jak zgłoszono, 20-kilkuletni surfer nie wynurzył się na powierzchnię. W komunikacie policji przekazano, że podczas poszukiwań znaleziono \" szczątki ludzkie wraz z częścią deski surfingowej , która, jak się podejrzewa, należała do zaginionego surfera\".",
-        "ZOBACZ: Śmiertelny atak rekina w RPA. Zginęła 65-letnia kobieta, zamknięto pobliskie plaże",
-        "W akcji ratunkowej oprócz policji brały udział także morskie służby ratunkowe. Do tragedii doszło u wybrzeża miasta Narooma , około 300 kilometrów na południe od Sydney. Miejscowe plaże zostały zamknięte, a funkcjonariusze wciąż przeszukują teren."
-      ]
-    },
-    {
-      "id": "swiat-2-505c0c",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Izrael twierdzi, że podczas nocnego ataku w Gazie wziął na cel szefa wojskowego Hamasu",
-      "original_title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "title": "Tłumy zbierają się na plaży Bondi, aby uczcić rocznicę masowej strzelaniny",
+      "original_title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
       "is_foreign": true,
       "lang": "EN",
-      "time": "07:26",
+      "time": "10:51",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Nie jest jasne, czy w strajku zginął Nafiz Sabih, piąty szef wojskowego skrzydła Hamasu od początku wojny w Gazie.",
-        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia, izraelski premier Benjamin Netanjahu powiedział, że Nafiz Sabih był w nocy celem w Gazie Izrael oświadczył, że w nocnym strajku obrał za cel przywódcę wojskowego skrzydła Hamasu w Gazie.",
-        "Premier Benjamin Netanjahu i minister obrony Israel Katz przekazali, że Nafiz Sabih stał się celem wspólnej operacji Sił Obronnych Izraela (IDF) i izraelskiej agencji bezpieczeństwa Shin Bet."
+        "Tysiące osób zebrało się w Sydney, aby uczcić rok od śmiertelnej masowej strzelaniny podczas obchodów Chanuki.",
+        "Źródło zdjęcia, Reuters Katy Watson, Simon Atkinson i Ella Kipling Opublikowano 6 grudnia 2026 r., 09:02 GMT Zaktualizowano 5 godzin temu Tłumy zebrały się na plaży Bondi w Sydney na początku żydowskiego święta Chanuki, aby uczcić pierwszą rocznicę śmiertelnej strzelaniny.",
+        "Niedzielne wydarzenie zatytułowane We Are One – From Darkness to Light miało na celu zjednoczenie społeczności, aby uczcić pamięć ofiar i „być zjednoczonym i odpornym na żydowską dumę”."
       ],
       "extended_paragraphs": [
-        "Nie jest jasne, czy w strajku zginął Nafiz Sabih, piąty szef wojskowego skrzydła Hamasu od początku wojny w Gazie.",
-        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia, izraelski premier Benjamin Netanjahu powiedział, że Nafiz Sabih był w nocy celem w Gazie",
-        "Izrael oświadczył, że w nocnym strajku obrał za cel przywódcę wojskowego skrzydła Hamasu w Gazie.",
-        "Premier Benjamin Netanjahu i minister obrony Israel Katz przekazali, że Nafiz Sabih stał się celem wspólnej operacji Sił Obronnych Izraela (IDF) i izraelskiej agencji bezpieczeństwa Shin Bet.",
-        "Sabih jest piątym dowódcą stojącym na czele wojskowego skrzydła Hamasu od rozpoczęcia wojny w Gazie w październiku 2023 r. Nie jest jasne, czy zginął w ataku."
+        "Tysiące osób zebrało się w Sydney, aby uczcić rok od śmiertelnej masowej strzelaniny podczas obchodów Chanuki.",
+        "Źródło zdjęcia, Reuters Katy Watson, Simon Atkinson i Ella Kipling Opublikowano 6 grudnia 2026 r., 09:02 GMT Zaktualizowano 5 godzin temu Tłumy zebrały się na plaży Bondi w Sydney na początku żydowskiego święta Chanuki, aby uczcić pierwszą rocznicę śmiertelnej strzelaniny.",
+        "Niedzielne wydarzenie zatytułowane We Are One – From Darkness to Light miało na celu zjednoczenie społeczności, aby uczcić pamięć ofiar i „być zjednoczonym i odpornym na żydowską dumę”.",
+        "W ataku z 14 grudnia 2025 r., który był najgorszą masową strzelaniną w Australii od prawie trzydziestu lat, zginęło 15 osób, w tym 10-letnia dziewczynka. W zeszłym miesiącu w wyniku odniesionych obrażeń zmarła 16. osoba.",
+        "Organizatorzy wyrazili nadzieję, że festiwal będzie największym żydowskim wydarzeniem w historii Australii."
       ]
     },
     {
-      "id": "swiat-3-0bbff1",
+      "id": "swiat-3-c5c79d",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Zełenski apeluje do Trumpa. \"Zmieńcie taktykę wobec Putina\"",
+      "title": "\"To był akt sprawiedliwości\". Donald Trump skomentował egzekucję",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "08:30",
+      "time": "05:42",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/zelenski-apeluje-do-trumpa-zmiencie-taktyke-wobec-putina/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/2x/2xqqgkgpgmqm9x9xdavpejs5ox5svp27.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/to-byl-akt-sprawiedliwosci-donald-trump-skomentowal-sobotnia-egzekucje/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/xx/xxihzfd77yteszcd1k7ktu5ehmehxrru.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "- Zmieńcie taktykę wobec Putina i zmuszajcie go do rozmów w dowolnej formule - zaapelował do amerykańskiej administracji prezydent Ukrainy Wołodymyr Zełenski.",
-        "W wywiadzie dla stacji Newsmax ocenił, że dotychczasowe podejście Waszyngtonu nie skłania rosyjskiego przywódcy do zakończenia wojny.",
-        "Odniósł się również do działań amerykańskich negocjatorów."
+        "To był akt sprawiedliwości dla 13 pięknych dusz, które Hasan zamordował, w tym kobiety w ciąży - napisał w mediach społecznościowych Donald Trump, odnosząc się do sobotniej egzekucji Nidala Hasana.",
+        "Były major i wojskowy psychiatra w 2009 roku krzycząc Allahu Akbar, zabił w Fort Hood 13 osób.",
+        "\"To był akt sprawiedliwości dla 13 pięknych dusz, które Hasan zamordował, w tym kobiety w ciąży\" - napisał w mediach społecznościowych Donald Trump, odnosząc się do sobotniej egzekucji Nidala Hasana."
       ],
       "extended_paragraphs": [
-        "- Zmieńcie taktykę wobec Putina i zmuszajcie go do rozmów w dowolnej formule - zaapelował do amerykańskiej administracji prezydent Ukrainy Wołodymyr Zełenski. W wywiadzie dla stacji Newsmax ocenił, że dotychczasowe podejście Waszyngtonu nie skłania rosyjskiego przywódcy do zakończenia wojny. Odniósł się również do działań amerykańskich negocjatorów.",
-        "Prezydent Ukrainy Wołodymyr Zełenski w rozmowie z amerykańską stacją Newsmax ocenił dotychczasowe wysiłki administracji Donalda Trumpa na rzecz zakończenia wojny. Zdaniem ukraińskiego przywódcy Rosja, wobec niepowodzeń na froncie, zdecydowała się nasilić ataki na ludność cywilną i infrastrukturę.",
-        "- Chciał wygrać na polu bitwy. Nie udało mu się. W tym miesiącu stracili mnóstwo ludzi - od 50 do ponad 60 tysięcy. Tak, to ogromna liczba. I postanowili zastosować nową taktykę - atakować ludność cywilną, ludzi i infrastrukturę - powiedział Zełenski.",
-        "Ukraiński przywódca zwrócił się też bezpośrednio do Trumpa.- Moja propozycja dla prezydenta Stanów Zjednoczonych, jako przywódcy najpotężniejszej armii i najsilniejszej gospodarki świata, jest taka: zmieńcie taktykę wobec Putina i zmuszajcie go do rozmów w dowolnej formule . W przeciwnym razie Putin będzie kontynuował masowe i zakrojone na szeroką skalę ataki - ostrzegł.",
-        "W ocenie Zełenskiego przyjęty przez amerykańskiego lidera \"ton dialogu\" nie skłania rosyjskiego przywódcy do podjęcia decyzji o zakończeniu wojny. Odniósł się również do działań amerykańskich negocjatorów - Steve'a Witkoffa i Jareda Kushnera . Przyznał, iż obaj włożyli wiele pracy w rozmowy, jednak - jego zdaniem - postawili na dialog zamiast wywierania presji."
+        "To był akt sprawiedliwości dla 13 pięknych dusz, które Hasan zamordował, w tym kobiety w ciąży - napisał w mediach społecznościowych Donald Trump, odnosząc się do sobotniej egzekucji Nidala Hasana. Były major i wojskowy psychiatra w 2009 roku krzycząc Allahu Akbar, zabił w Fort Hood 13 osób.",
+        "\"To był akt sprawiedliwości dla 13 pięknych dusz, które Hasan zamordował, w tym kobiety w ciąży\" - napisał w mediach społecznościowych Donald Trump, odnosząc się do sobotniej egzekucji Nidala Hasana. Były major i wojskowy psychiatra w 2009 roku krzycząc \"Allahu Akbar\", zabił w Fort Hood 13 osób.",
+        "Hasan został w sobotę rozstrzelany przez czternastoosobowy pluton egzekucyjny w Fort Hood w ramach pierwszej egzekucji tego typu od 1945 r. Taka metoda wykonania kary śmierci za masakrę z 2009 r. była efektem decyzji prezydenta Trumpa i szefa Pentagonu Pete'a Hegsetha. Pierwotnie Hegseth planował publiczne rozstrzelanie więźnia, lecz wycofał się z tego w obliczu fali krytyki.",
+        "\"Pod moim przywództwem Stany Zjednoczone nigdy nie będą bezpieczną przystanią dla terrorystów, którzy brutalnie mordują i atakują niewinnych Amerykanów\" - dodał.",
+        "Hegseth jeszcze przed egzekucją sprawę skomentował lakonicznym wpisem na platformie X: \"Fort Hood. 2 po południu. Pluton egzekucyjny. Martwy Islamista. Sprawiedliwość\"."
       ]
     },
     {
-      "id": "swiat-4-13cd26",
+      "id": "swiat-4-3d9c6a",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Szef wojskowy Hamasu zginął w nocnym strajku w Gazie",
+      "original_title": "Hamas military chief killed in overnight Gaza strike",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "12:17",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "IDF twierdzi, że Nafez Sabih, szef wojskowego skrzydła Hamasu, został zabity „aby usunąć zagrożenie, jakie stwarzał”.",
+        "Izraelskie Siły Obronne (IDF) poinformowały w niedzielę, że Izrael zabił przywódcę wojskowego skrzydła Hamasu w Gazie podczas nocnego strajku.",
+        "Premier Benjamin Netanjahu i minister obrony Israel Katz powiedzieli, że Nafez Sabih stał się celem wspólnej operacji IDF i Shin Bet, izraelskiej agencji bezpieczeństwa."
+      ],
+      "extended_paragraphs": [
+        "IDF twierdzi, że Nafez Sabih, szef wojskowego skrzydła Hamasu, został zabity „aby usunąć zagrożenie, jakie stwarzał”.",
+        "Izraelskie Siły Obronne (IDF) poinformowały w niedzielę, że Izrael zabił przywódcę wojskowego skrzydła Hamasu w Gazie podczas nocnego strajku.",
+        "Premier Benjamin Netanjahu i minister obrony Israel Katz powiedzieli, że Nafez Sabih stał się celem wspólnej operacji IDF i Shin Bet, izraelskiej agencji bezpieczeństwa.",
+        "Według ministerstwa zdrowia kierowanego przez Hamas w Gazie w sumie sześć osób zginęło w ataku na apartamentowiec, w którym zamordowano Sabih. Z doniesień wynika, że ​​wśród zabitych są dzieci.",
+        "IDF stwierdziło, że przed atakiem „podjęto środki w celu złagodzenia szkód wyrządzonych ludności cywilnej, w tym użycie amunicji precyzyjnej i nadzór z powietrza”."
+      ]
+    },
+    {
+      "id": "swiat-5-70d647",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Mikołaj \"przeleciał\" nad jarmarkiem w Bochum. Skończył za kratami",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:16",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-05/mikolaj-przelecial-nad-jarmarkiem-w-bochum-i-wpadl-mial-do-odsiadki-pol-roku/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/c3/c3ugso7eebcrkjcx9ip69owrid1yb6sw.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Aresztowano latającego mikołaja w Bochum.",
+        "Jak dowiedziały się niemieckie media, do zatrzymania doszło we wtorek po tym, jak 42-latek przeleciał na saniach nad tamtejszym jarmarkiem świątecznym.",
+        "Mikołaj był ścigany z powodu niestawienia się na odbycie kary sześciu miesięcy więzienia."
+      ],
+      "extended_paragraphs": [
+        "Aresztowano latającego mikołaja w Bochum. Jak dowiedziały się niemieckie media, do zatrzymania doszło we wtorek po tym, jak 42-latek przeleciał na saniach nad tamtejszym jarmarkiem świątecznym. Mikołaj był ścigany z powodu niestawienia się na odbycie kary sześciu miesięcy więzienia.",
+        "Latający mikołaj to jedna z największych atrakcji świątecznego jarmarku w Bochum . Jak wyjaśnia niemiecka stacja RTL, dwa razy dziennie sanie z reniferami suną po stalowych linach na wysokości ponad 30 metrów nad ziemią .",
+        "W miniony wtorek występ \"świętego\" zakończył się jednak za kratami . Mężczyzna został zatrzymany na podstawie nakazu aresztowania. Policja poszukiwała go, ponieważ nie stawił się w zakładzie karnym, gdzie miał odbyć karę sześciu miesięcy pozbawienia wolności.",
+        "Według portalu WAZ i Radia Bochum aresztowany to 42-latek , wobec którego w październiku wydano ostateczny wyrok sześciu miesięcy więzienia za kierowanie samochodem bez prawa jazdy .",
+        "ZOBACZ: Fortuna na zabawki w sklepie Wokulskiego. Reżyser Maciej Kawalski o pracy nad filmem \"Lalka\""
+      ]
+    },
+    {
+      "id": "swiat-6-13cd26",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1854,7 +1885,7 @@
       ]
     },
     {
-      "id": "swiat-6-9e1f02",
+      "id": "swiat-7-9e1f02",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1866,127 +1897,93 @@
       "original_title": "Surfer dies in shark attack in eastern Australia",
       "is_foreign": true,
       "lang": "EN",
-      "time": "03:04",
+      "time": "13:24",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Policja podała, że podczas akcji poszukiwawczo-ratowniczej na plaży Handkerchief w Nowej Południowej Walii znaleziono szczątki dwudziestokilkuletniego mężczyzny.",
+        "Jak podają lokalne media, policja zidentyfikowała surfera jako 22-letniego Phillipa Daviesa.",
         "Źródło zdjęcia, rząd Nowej Południowej Walii Tytuł zdjęcia: Atak miał miejsce na plaży Handkerchief w pobliżu Narooma w Nowej Południowej Walii.",
         "Surfer zmarł po ataku rekina przy plaży Handkerchief w Narooma we wschodniej Australii."
       ],
       "extended_paragraphs": [
-        "Policja podała, że podczas akcji poszukiwawczo-ratowniczej na plaży Handkerchief w Nowej Południowej Walii znaleziono szczątki dwudziestokilkuletniego mężczyzny.",
+        "Jak podają lokalne media, policja zidentyfikowała surfera jako 22-letniego Phillipa Daviesa.",
         "Źródło zdjęcia, rząd Nowej Południowej Walii Tytuł zdjęcia: Atak miał miejsce na plaży Handkerchief w pobliżu Narooma w Nowej Południowej Walii.",
         "Surfer zmarł po ataku rekina przy plaży Handkerchief w Narooma we wschodniej Australii.",
-        "Policja poinformowała, że ​​w niedzielę rano na plaży zaginął dwudziestoletni mężczyzna. Służby ratunkowe zostały wezwane na plażę około godziny 7:40 w związku z doniesieniami, że surfer został zaatakowany przez rekina i nie wypłynął na powierzchnię.",
-        "Podczas kolejnej akcji poszukiwawczo-ratowniczej odnaleziono ludzkie szczątki. W oświadczeniu policja stanu Nowa Południowa Walia podała, że ​​znaleziono także część deski surfingowej należącej do mężczyzny."
-      ]
-    },
-    {
-      "id": "swiat-7-c27683",
-      "entity_tag": "Miedź (LME)",
-      "sector": "Surowce Przemysłowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Surowce Przemysłowe” (Miedź (LME)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Trzej obcokrajowcy spośród ośmiu zabitych w ataku bojowników na pakistańską kopalnię",
-      "original_title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "03:21",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Dziesiątki kolejnych osób zostało zakładnikami w wyniku ataku na projekt wydobywczy Reko Diq w Beludżystanie.",
-        "Rząd twierdzi, że w ataku bojowników na projekt wydobywczy w pakistańskim regionie Beludżystan zginęło trzech cudzoziemców i pięciu Pakistańczyków.",
-        "Ministerstwo spraw zagranicznych Pakistanu podało, że wśród ofiar śmiertelnych jest jeden Australijczyk i dwóch obywateli Republiki Południowej Afryki."
-      ],
-      "extended_paragraphs": [
-        "Dziesiątki kolejnych osób zostało zakładnikami w wyniku ataku na projekt wydobywczy Reko Diq w Beludżystanie.",
-        "Rząd twierdzi, że w ataku bojowników na projekt wydobywczy w pakistańskim regionie Beludżystan zginęło trzech cudzoziemców i pięciu Pakistańczyków.",
-        "Ministerstwo spraw zagranicznych Pakistanu podało, że wśród ofiar śmiertelnych jest jeden Australijczyk i dwóch obywateli Republiki Południowej Afryki. Zamordowanych nie udało się zidentyfikować.",
-        "Władze podały, że inni zostali wzięci jako zakładnicy, a kolejnych 14 zostało rannych w ataku. Rząd podał, że podczas akcji ratowania zakładników zginęło siedmiu napastników.",
-        "Front Wyzwolenia Beludżystanu (BLF) przyznał się do ataku na projekt wydobycia miedzi Reko Diq i podał, że wziął 46 zakładników, z których dwóch pochodziło z Republiki Południowej Afryki, a dwóch z Australii."
+        "Lokalne media podają, że policja Nowej Południowej Walii zidentyfikowała surfera jako 22-letniego Phillipa Daviesa, mieszkańca Narooma mieszkającego w pobliskim Bodalla.",
+        "Policja poinformowała, że ​​mężczyzna zaginął w niedzielę rano na plaży. Służby ratunkowe zostały wezwane na plażę około godziny 07:40 czasu lokalnego (20:40 GMT w sobotę) po zgłoszeniu, że surfer został zaatakowany przez rekina i nie wypłynął na powierzchnię."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-2-1201ab",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
+      "id": "sport-7-d14e31",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna (kluczowe liczby: 2 miliardów funtów) o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [
-        "2 miliardów funtów"
-      ],
-      "title": "Chaos, zamieszanie i gra, która prawie się nie wydarzyła",
-      "original_title": "Chaos, confusion and a game that nearly didn't happen",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:58",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Żużel. Mają powód do dumy. Trzy wielkie imprezy FIM w jednym miejscu!",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:30",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1287605/zuzel-maja-powod-do-dumy-trzy-wielkie-imprezy-fim-w-jednym-miejscu",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1340ed900c48_83967797.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": true,
       "summary_points": [
-        "Piłkarze Manchesteru United utknęli w autobusach na trzy i pół godziny podczas protestu fanów, który prawie doprowadził do odwołania ich meczu Premier League przeciwko Coventry.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Protest uniemożliwił zawodnikom i sztabowi Manchesteru United opuszczenie poligonu w sobotę Główny reporter wiadomości piłkarskich na Old Trafford Opublikowano 8 godzin temu To był dzień zamieszania i chaosu.",
-        "Kiedy piłkarze Manchesteru United przybyli do Carrington w sobotę, aby rozpocząć przygotowania do meczu Premier League z Coventry u siebie, około 50 kibiców głośno protestowało na Old Trafford."
+        "Glasgow Tigers będą gospodarzami trzech prestiżowych imprez FIM w 2027 roku.",
+        "Na torze w Ashfield odbędą się zawody Speedway of Nations, eliminacje do mistrzostw Europy oraz finał drużynowych mistrzostw świata juniorów.",
+        "Skomentuj Glasgow Tigers będą gospodarzami trzech prestiżowych imprez FIM w 2027 roku."
       ],
       "extended_paragraphs": [
-        "Piłkarze Manchesteru United utknęli w autobusach na trzy i pół godziny podczas protestu fanów, który prawie doprowadził do odwołania ich meczu Premier League przeciwko Coventry.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Protest uniemożliwił zawodnikom i sztabowi Manchesteru United opuszczenie poligonu w sobotę",
-        "Główny reporter wiadomości piłkarskich na Old Trafford Opublikowano 8 godzin temu To był dzień zamieszania i chaosu.",
-        "Kiedy piłkarze Manchesteru United przybyli do Carrington w sobotę, aby rozpocząć przygotowania do meczu Premier League z Coventry u siebie, około 50 kibiców głośno protestowało na Old Trafford.",
-        "Kibice ci wyrażali swój sprzeciw wobec planów klubu dotyczących budowy stadionu o wartości 2 miliardów funtów na terenie oddalonym o 400 metrów od ich obecnego domu."
+        "Glasgow Tigers będą gospodarzami trzech prestiżowych imprez FIM w 2027 roku. Na torze w Ashfield odbędą się zawody Speedway of Nations, eliminacje do mistrzostw Europy oraz finał drużynowych mistrzostw świata juniorów.",
+        "Skomentuj Glasgow Tigers będą gospodarzami trzech prestiżowych imprez FIM w 2027 roku. Na torze w Ashfield odbędą się zawody Speedway of Nations, eliminacje do mistrzostw Europy oraz finał drużynowych mistrzostw świata juniorów.",
+        "Przed Glasgow Tigers wyjątkowy sezon. W 2027 roku brytyjski klub będzie gospodarzem aż trzech międzynarodowych imprez żużlowych organizowanych pod egidą Międzynarodowej Federacji Motocyklowej ( FIM ).",
+        "Takiego wyróżnienia nie sposób traktować inaczej niż jako potwierdzenia rosnącej pozycji ośrodka z Ashfield Stadium na żużlowej mapie Europy.",
+        "ZOBACZ WIDEO: Koszmarny wypadek mistrza Polski. Walka o powrót do zdrowia kosztuje fortunę"
       ]
     },
     {
-      "id": "sport-6-890013",
+      "id": "sport-8-46753a",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Najniższy poziom wyścigu o tytuł od lat? Man City i spółka znów się potykają",
-      "original_title": "The lowest-quality title race in years? Man City and Co stumble again",
+      "title": "Glazer „nie obwinia” fanów za frustrację, ale co dalej z Man Utd?",
+      "original_title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:50",
+      "time": "11:59",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c650/live/8d5b7b50-f170-11f1-b77b-cf755c7e0b43.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Brentford 1:1 Man City: Grupa pogoni za tytułem Premier League nadal maleje Główny pisarz piłkarski na stadionie Gtech Community Stadium Opublikowano 8 godzin temu Udział Manchesteru City w wyścigu o tytuł Premier League w tym sezonie może jeszcze zostać uznany za nieistotny ze względu na sprawy poza boiskiem, ale obecnie jest to rywalizacja, która coraz bardziej przypomina porażkę Arsenalu.",
-        "Ostatnie starcie Brentforda z tak zwanymi supermocarstwami zakończyło się w taki sam sposób, jak kilka dni wcześniej Arsenal na stadionie Gtech Community Stadium.",
-        "Fatalny gol Igora Thiago dwie minuty przed końcem odebrał City zwycięstwo, które przynajmniej wywarłoby presję na drużynie Mikela Artety, choć ostatecznie mogłoby to nie mieć żadnego znaczenia."
+        "Współprzewodniczący Manchesteru United, Avi Glazer, mówi o protestach, które spowodowały, że sobotnie starcie Premier League z Coventry zostało opóźnione o 95 minut.",
+        "Reporter Manchesteru United Opublikowano 4 godziny temu Współprzewodniczący Manchesteru United, Avram Glazer, powiedział, że nie wini fanów za frustrację – kilka godzin po protestach opóźniających rozpoczęcie meczu Premier League przeciwko Coventry.",
+        "Sobotni mecz rozpoczął się 95 minut później niż planowano, po tym jak dziesiątki kibiców zablokowały autobus drużyny United przed wyjazdem z kompleksu treningowego w Carrington."
       ],
       "extended_paragraphs": [
-        "Brentford 1:1 Man City: Grupa pogoni za tytułem Premier League nadal maleje",
-        "Główny pisarz piłkarski na stadionie Gtech Community Stadium Opublikowano 8 godzin temu Udział Manchesteru City w wyścigu o tytuł Premier League w tym sezonie może jeszcze zostać uznany za nieistotny ze względu na sprawy poza boiskiem, ale obecnie jest to rywalizacja, która coraz bardziej przypomina porażkę Arsenalu.",
-        "Ostatnie starcie Brentforda z tak zwanymi supermocarstwami zakończyło się w taki sam sposób, jak kilka dni wcześniej Arsenal na stadionie Gtech Community Stadium.",
-        "Fatalny gol Igora Thiago dwie minuty przed końcem odebrał City zwycięstwo, które przynajmniej wywarłoby presję na drużynie Mikela Artety, choć ostatecznie mogłoby to nie mieć żadnego znaczenia.",
-        "Oczywiście każdy wynik i każdą tabelę ligową należy teraz rozpatrywać w kontekście uznania City za winnego 114 zarzutów związanych z naruszeniami zasad finansowych Premier League."
+        "Współprzewodniczący Manchesteru United, Avi Glazer, mówi o protestach, które spowodowały, że sobotnie starcie Premier League z Coventry zostało opóźnione o 95 minut.",
+        "Reporter Manchesteru United Opublikowano 4 godziny temu Współprzewodniczący Manchesteru United, Avram Glazer, powiedział, że nie wini fanów za frustrację – kilka godzin po protestach opóźniających rozpoczęcie meczu Premier League przeciwko Coventry.",
+        "Sobotni mecz rozpoczął się 95 minut później niż planowano, po tym jak dziesiątki kibiców zablokowały autobus drużyny United przed wyjazdem z kompleksu treningowego w Carrington.",
+        "Zapytany przez Sky News o protesty podczas spaceru z psem na Florydzie Glazer powiedział: „To był rozczarowujący widok, ale myślę, że fani są bardzo pełni entuzjazmu. Fani są sfrustrowani. Nie winię ich. Zatem idziemy dalej”.",
+        "Kiedy zwrócono uwagę, że niektórzy kibice uważali, że własność United „dusi życie” w klubie, Glazer odpowiedział: „Każdy ma prawo do swojej opinii, ale ja się z tym nie zgadzam”."
       ]
     },
     {
-      "id": "sport-1-d8f7b7",
+      "id": "sport-1-044fb1",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1994,159 +1991,101 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Bonus od Superbet: zgarnij 350 zł za wygraną lub remis Realu Madryt | kod BETWP",
+      "title": "Kontuzja reprezentanta Polski. Musiał zejść z boiska",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "07:50",
+      "time": "16:36",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1287780/bonus-od-superbet-zgarnij-350-zl-za-wygrana-lub-remis-realu-madryt-kod-betwp",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b14752d1166e8_36800080.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1287919/kontuzja-reprezentanta-polski-musial-zejsc-z-boiska",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b158eb5256952_01434101.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "W niedzielę 6 grudnia Królewscy zagrają na wyjeździe z Athletic Bilbao.",
-        "Początek spotkania zaplanowano na 16:15.",
-        "Superbet przygotował specjalną promocję, w której można zdobyć 350 zł bonusu za poprawne wskazanie podwójnej szansy X2."
+        "Lazio zremisowało 2:2 z Atalantą w meczu 14.",
+        "minucie musiał opuścić Nicola Zalewski.",
+        "Włoskie media przekazały, że Polak nabawił się kontuzji."
       ],
       "extended_paragraphs": [
-        "W niedzielę 6 grudnia Królewscy zagrają na wyjeździe z Athletic Bilbao. Początek spotkania zaplanowano na 16:15. Superbet przygotował specjalną promocję, w której można zdobyć 350 zł bonusu za poprawne wskazanie podwójnej szansy X2.",
-        "Skomentuj TOP RANKING BUKMACHERÓW 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź 950 zł Sprawdź 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
-        "Faworytem niedzielnego starcia będą goście, którzy wygrali pięć z sześciu ostatnich bezpośrednich spotkań. Athletic ma jednak argumenty, aby pokrzyżować im plany. Baskowie dobrze czują się na San Mames i wygrali trzy ostatnie ligowe mecze z Realem na własnym stadionie.",
-        "Dla zespołu z Madrytu każdy punkt jest obecnie bardzo ważny. Królewscy zajmują drugie miejsce w tabeli i przed rozpoczęciem kolejki tracą sześć punktów do Barcelony. Czy unikną porażki w Bilbao? Właśnie na taki scenariusz można postawić w specjalnej ofercie Superbet.",
-        "Promocja jest przeznaczona dla nowych graczy. Aby otrzymać nagrodę, trzeba spełnić kilka warunków:"
+        "Lazio zremisowało 2:2 z Atalantą w meczu 14. kolejki Serie A. Niestety boisko w 68. minucie musiał opuścić Nicola Zalewski. Włoskie media przekazały, że Polak nabawił się kontuzji.",
+        "Skomentuj Lazio zremisowało 2:2 z Atalantą w meczu 14. kolejki Serie A. Niestety boisko w 68. minucie musiał opuścić Nicola Zalewski. Włoskie media przekazały, że Polak nabawił się kontuzji.",
+        "W świetnej formie jest ostatnio Nicola Zalewski , który ma już siedem asyst w trwającym sezonie ligowym. Reprezentant Polski zanotował po dwa ostatnie podania w meczach z Lecce (2:1) i Interem Mediolan (4:4).",
+        "W wyjściowym składzie rozpoczął spotkanie z liderującym SS Lazio . W 68. minucie opuścił boisko i został zmieniony przez Edersona. Gianluca Di Marzio przekazał, że stało się tak z powodu kontuzji mięśniowej.",
+        "Atalanta BC bardzo dobrze rozpoczęła mecz z liderem. Objęła prowadzenie w 20. minucie zmagań. Stało się tak po rzucie karnym, którego wykorzystał Franck Kessie. Siedem minut później było już 2:0 dla gości."
       ]
     },
     {
-      "id": "sport-3-237efc",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Widział z bliska porażkę Cieślaka. \"Musi być zawiedziony\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:37",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1287820/widzial-z-bliska-porazke-cieslaka-musi-byc-zawiedziony",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b150f3563fa95_03564252.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Nie tak wyobrażał sobie walkę życia Michał Cieślak.",
-        "Polski pięściarz został zastopowany przez Davida Benavideza już w trzeciej rundzie.",
-        "- Musi być zawiedziony tym, co się w tej walce stało - mówi Przemysław Garczarczyk na swoim kanale Garnek Sports."
-      ],
-      "extended_paragraphs": [
-        "Nie tak wyobrażał sobie walkę życia Michał Cieślak. Polski pięściarz został zastopowany przez Davida Benavideza już w trzeciej rundzie. - Musi być zawiedziony tym, co się w tej walce stało - mówi Przemysław Garczarczyk na swoim kanale Garnek Sports.",
-        "Skomentuj Nie tak wyobrażał sobie walkę życia Michał Cieślak. Polski pięściarz został zastopowany przez Davida Benavideza już w trzeciej rundzie. - Musi być zawiedziony tym, co się w tej walce stało - mówi Przemysław Garczarczyk na swoim kanale Garnek Sports.",
-        "Stawką walki w Glendale były mistrzowskie pasy organizacji WBO, WBA i WBC kategorii junior ciężkiej. Michał Cieślak z czasem został zdominowany przez Davida Benavideza . Polak był dwukrotnie liczony w trzeciej rundzie, aż w końcu sędzia przerwał walkę ( więcej tutaj ).",
-        "Po walce o komentarz pokusił się Przemysław Garczarczyk , który na miejscu obserwował wydarzenia na gali. Dziennikarz na swoim kanale Garnek Sports na YouTube przypomniał, że Cieślak dwukrotnie był liczony, dlatego nie można mówić o kontrowersyjnej decyzji sędziego.",
-        "ZOBACZ WIDEO: \"Cyrk, wstyd, kompromitacja\". Nie gryzł się w język po walce o mistrzostwo świata"
-      ]
-    },
-    {
-      "id": "sport-4-9c5ed1",
+      "id": "sport-2-de33bb",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Wiegman buduje Anglię 2.0 w obliczu zbliżających się mistrzostw świata",
-      "original_title": "Wiegman building England 2.0 as World Cup beckons",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 20%) o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [
+        "20%"
+      ],
+      "title": "Trump przejmuje kontrolę nad finałem mistrzostw Wielkiej Brytanii przeciwko Wu",
+      "original_title": "Trump takes control of UK Championship final against Wu",
       "is_foreign": true,
       "lang": "EN",
-      "time": "19:31",
+      "time": "16:27",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0751/live/ea99bf30-f0d9-11f1-9e7a-2f3e6e7f1688.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6d7a/live/001ae2f0-f191-11f1-9579-391855c56e75.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Miejsce Anglii na Mistrzostwa Świata Kobiet 2027 jest pewne, ale w jaki sposób menadżerka Sarina Wiegman rozwijała skład w ramach przygotowań do tego?",
-        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej na stadionie Wembley Opublikowano 5 grudnia 2026 r. Ponieważ miejsce Anglii na Mistrzostwach Świata Kobiet 2027 jest już zapewnione, menadżerka Sarina Wiegman po cichu rozwijała skład przez ostatnie 12 miesięcy.",
-        "Mistrzowie Europy jeden po drugim mają cel na plecach, dlatego pracujemy nad Anglią 2.0, próbując wyprzedzić rywali."
+        "Judd Trump popisał się dominującą postawą i zapewnił sobie przewagę 6:2 nad mistrzem świata Wu Yize w sesji otwierającej finał mistrzostw Wielkiej Brytanii w Yorku.",
+        "Judd Trump popisał się dominującym występem i zapewnił sobie przewagę 6:2 nad mistrzem świata Wu Yize w sesji otwierającej finał mistrzostw Wielkiej Brytanii w Yorku.",
+        "Anglik, który ma zamiar zdobyć trofeum po raz trzeci, nadał ton przerwami na 75 i 64, aby zwyciężyć w dwóch pierwszych klatkach."
       ],
       "extended_paragraphs": [
-        "Miejsce Anglii na Mistrzostwa Świata Kobiet 2027 jest pewne, ale w jaki sposób menadżerka Sarina Wiegman rozwijała skład w ramach przygotowań do tego?",
-        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej na stadionie Wembley Opublikowano 5 grudnia 2026 r. Ponieważ miejsce Anglii na Mistrzostwach Świata Kobiet 2027 jest już zapewnione, menadżerka Sarina Wiegman po cichu rozwijała skład przez ostatnie 12 miesięcy.",
-        "Mistrzowie Europy jeden po drugim mają cel na plecach, dlatego pracujemy nad Anglią 2.0, próbując wyprzedzić rywali.",
-        "Pokonanie Ukrainy 3:0 w sobotę (7:0 w dwumeczu) w finale barażowym zapewniło im drugie miejsce w piątkowym losowaniu Pucharu Świata (16:30 GMT) i trzymało ich z dala od rywalizującej Hiszpanii aż do ostatnich etapów.",
-        "Wiegman była z tego zadowolona i po nadzorowaniu okresu przejściowego może teraz skoncentrować się wyłącznie na przygotowaniach i zobowiązała się do realizacji swojej przyszłości do 2029 r."
+        "Judd Trump popisał się dominującą postawą i zapewnił sobie przewagę 6:2 nad mistrzem świata Wu Yize w sesji otwierającej finał mistrzostw Wielkiej Brytanii w Yorku.",
+        "Judd Trump popisał się dominującym występem i zapewnił sobie przewagę 6:2 nad mistrzem świata Wu Yize w sesji otwierającej finał mistrzostw Wielkiej Brytanii w Yorku.",
+        "Anglik, który ma zamiar zdobyć trofeum po raz trzeci, nadał ton przerwami na 75 i 64, aby zwyciężyć w dwóch pierwszych klatkach.",
+        "Wu, który dzięki swojej wyprawie na najważniejszy mecz wspiął się na szczyty światowych rankingów, odpowiedział 70 punktami, co na krótko zredukowało zaległości do jednej klatki.",
+        "Jednak jego gra w długie wbijanie, zwykle kluczowa broń w jego arsenale, nie była trafna, a jego skuteczność z dystansu wyniosła zaledwie 20% w ósmej klatce dnia."
       ]
     },
     {
-      "id": "sport-5-6fe0a1",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Betis zaskoczy Atletico?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:30",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1287559/betis-zaskoczy-atletico",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b12dfcd0b6be9_53941741.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Niedzielne spotkanie, w którym Atletico Madryt zmierzy się z Realem Betis, jest jednym z najciekawszych spotkań w nadchodzącej kolejce La Liga.",
-        "Czy gospodarze wykorzystają atut w postaci własnego boiska?",
-        "Skomentuj TOP RANKING BUKMACHERÓW 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź 950 zł Sprawdź 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów Niedzielne spotkanie, w którym Atletico Madryt zmierzy się z Realem Betis, jest jednym z najciekawszych spotkań w nadchodzącej kolejce La Liga."
-      ],
-      "extended_paragraphs": [
-        "Niedzielne spotkanie, w którym Atletico Madryt zmierzy się z Realem Betis, jest jednym z najciekawszych spotkań w nadchodzącej kolejce La Liga. Czy gospodarze wykorzystają atut w postaci własnego boiska?",
-        "Skomentuj TOP RANKING BUKMACHERÓW 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź 950 zł Sprawdź 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
-        "W niedzielę o godzinie 20:00 na Estadio Metropolitano rozpocznie się rywalizacja, w której aktualnie trzecia drużyna ligowej tabeli zmierzy się z czwartym zespołem. Atletico po piętnastu rozegranych meczach ma na koncie 34 wywalczone punkty. Ich najbliższy rywal, czyli Real Betis, po czternastu rozegranych spotkaniach uzbierał 27 oczek. Oznacza to, że te drużyny dzieli w tabeli dokładnie siedem punktów, lecz goście mają jedno spotkanie rozegrane mniej. Właśnie dlatego najbliższe starcie bezpośrednie może być niezwykle istotne. Goście w przypadku wygranej mogą zmniejszyć ten dystans do zaledwie czterech oczek, a mając w perspektywie mecz zaległy, może to być nawet jeden punkt.",
-        "Atletico nie może więc pozwolić sobie na porażkę przed własną publicznością. Gospodarze będą chcieli zmazać plamę, którą dali w ostatniej kolejce podczas wyjazdowego spotkania z Barceloną. Atletico nie było faworytem i ostatecznie przegrało w stolicy Katalonii 2:1. Aktualna strata tego zespołu do lidera rozgrywek to już osiem punktów. Sytuacja w kontekście walki o mistrzostwo robi się więc skomplikowana.",
-        "Real Betis w ostatnich tygodniach punktował całkiem nieźle, chociaż w ostatni weekend przegrał na swoim boisku z Rayo Vallecano, co również było sporą niespodzianką. Drużyna z Andaluzji przystąpi do tej rywalizacji po serii pięciu kolejnych meczów wyjazdowych, w których nie doznała porażki. Cztery z nich zakończyły się zwycięstwem Realu Betis."
-      ]
-    },
-    {
-      "id": "sport-7-370d26",
+      "id": "sport-3-223446",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Zdemolował Polaka. A potem takie słowa w ringu. \"Gdzie jesteś?\"",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 26 pkt, 1770 pkt, 1097 pkt) o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [
+        "26 pkt",
+        "1770 pkt",
+        "1097 pkt"
+      ],
+      "title": "Dobre wieści dla polskich skoków. Dwie zmiany w klasyfikacjach",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "07:19",
+      "time": "16:34",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1287829/zdemolowal-polaka-a-potem-takie-slowa-w-ringu-gdzie-jestes",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b150bec245600_65925652.jpg",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1287391/dobre-wiesci-dla-polskich-skokow-dwie-zmiany-w-klasyfikacjach",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b158e63514d07_56269702.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "David Benavidez nie zatrzymał się na efektownym zwycięstwie nad Michałem Cieślakiem.",
-        "Chwilę po zdobyciu kolejnego pasa Amerykanin już zaczął układać sobie następne wielkie walki i rzucił wyzwanie kolejnym gwiazdom.",
-        "Skomentuj David Benavidez nie zatrzymał się na efektownym zwycięstwie nad Michałem Cieślakiem."
+        "Kacper Tomasiak i Paweł Wąsek poprawili swoje pozycje w klasyfikacji generalnej Pucharu Świata.",
+        "Powody do zadowolenia mają również Polacy w Pucharze Narodów, gdzie wyprzedzili Finlandię.",
+        "Skomentuj Kacper Tomasiak i Paweł Wąsek poprawili swoje pozycje w klasyfikacji generalnej Pucharu Świata."
       ],
       "extended_paragraphs": [
-        "David Benavidez nie zatrzymał się na efektownym zwycięstwie nad Michałem Cieślakiem. Chwilę po zdobyciu kolejnego pasa Amerykanin już zaczął układać sobie następne wielkie walki i rzucił wyzwanie kolejnym gwiazdom.",
-        "Skomentuj David Benavidez nie zatrzymał się na efektownym zwycięstwie nad Michałem Cieślakiem. Chwilę po zdobyciu kolejnego pasa Amerykanin już zaczął układać sobie następne wielkie walki i rzucił wyzwanie kolejnym gwiazdom.",
-        "David Benavidez rozbił Polaka w trzeciej rundzie. Michał Cieślak dwukrotnie znalazł się na deskach, a po kolejnej serii sędzia Chris Flores przerwał pojedynek w 2. minucie i 19. sekundzie tej odsłony. Amerykanin poprawił bilans do 33-0, z czego 27 walk wygrał przed czasem. Do pasów WBA oraz WBO dołożył tytuł WBC kategorii junior ciężkiej.",
-        "Jeszcze w ringu Benavidez natychmiast skierował uwagę na Jaia Opetaię . - Myślałem, że będzie dziś tutaj. Gdzie jesteś? Wiem, że ogląda w telewizji. Podobało ci się to, co zobaczyłeś? - rzucił w stronę niepokonanego Australijczyka.",
-        "Opetaia odpowiedział później w mediach społecznościowych: \"Dotrzymałeś słowa, szanuję to. Do zobaczenia wkrótce\"."
+        "Kacper Tomasiak i Paweł Wąsek poprawili swoje pozycje w klasyfikacji generalnej Pucharu Świata. Powody do zadowolenia mają również Polacy w Pucharze Narodów, gdzie wyprzedzili Finlandię.",
+        "Skomentuj Kacper Tomasiak i Paweł Wąsek poprawili swoje pozycje w klasyfikacji generalnej Pucharu Świata. Powody do zadowolenia mają również Polacy w Pucharze Narodów, gdzie wyprzedzili Finlandię.",
+        "Niedzielne rozstrzygnięcia przyniosły niewielkie, ale istotne zmiany w klasyfikacji generalnej Pucharu Świata w skokach narciarskich . Największy awans spośród Polaków zanotował Kacper Tomasiak , który przesunął się z 22. na 17. miejsce i ma obecnie 91 punktów. Paweł Wąsek awansował natomiast z 32. na 31. pozycję (26 pkt).",
+        "Zmiana nastąpiła również w Pucharze Narodów, gdzie reprezentacja Polski wyprzedziła Finlandię i zajmuje obecnie siódme miejsce z dorobkiem 170 punktów . Na czele zestawienia znajduje się Austria (1770 pkt), przed Norwegią (1097 pkt) i Japonią (581 pkt).",
+        "Tomasiak jest także trzeci w klasyfikacji Pucharu Świata U23, ustępując jedynie Embacherowi i Isakowi Andreasowi Langmo."
       ]
     },
     {
-      "id": "sport-8-b6eb51",
+      "id": "sport-4-dce266",
       "entity_tag": "Formuła 1",
       "sector": "Motorsport",
       "market_impact": "LOW",
@@ -2154,65 +2093,119 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Hamilton „zachwycony” Hadjarem po gwiezdnym pole position w Abu Zabi",
-      "original_title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "title": "Emocjonalny Verstappen wyprzedza Piastriego i zdobywa emocjonujące zwycięstwo",
+      "original_title": "Emotional Verstappen passes Piastri for thrilling win",
       "is_foreign": true,
       "lang": "EN",
-      "time": "18:09",
+      "time": "15:35",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Lewis Hamilton mówi, że jest „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w F1 podczas zamykającego sezon Grand Prix Abu Zabi.",
-        "Korespondent F1 Opublikowano 5 grudnia 2026 r. Lewis Hamilton powiedział, że był „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w Formule 1 podczas zamykającego sezon Grand Prix Abu Zabi.",
-        "Obaj nawiązali bliskie relacje, odkąd Hadjara pocieszył ojciec Hamiltona, Anthony, gdy ten wrócił na padok po wypadnięciu z pierwszego Grand Prix na okrążeniu formującym na początku poprzedniego sezonu."
+        "Max Verstappen z Red Bulla prowadzi jeden ze swoich wspaniałych wyścigów, aby wygrać porywające Grand Prix Abu Zabi, wyprzedzając cztery samochody na końcowych etapach.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Max Verstappen wygrał pięć z ośmiu wyścigów od października Korespondent F1 Opublikowano 6 grudnia 2026 r., 14:55 GMT Zaktualizowano 1 godzinę temu Max Verstappen z Red Bulla poprowadził jeden ze swoich wspaniałych wyścigów, aby wygrać porywające Grand Prix Abu Zabi, wyprzedzając cztery samochody na końcowych etapach, aby spektakularnie zakończyć sezon Formuły 1 2026.",
+        "Jednak zwycięstwo Verstappena, zakończone wyprzedzeniem Oscara Piastriego z McLarena na dwa okrążenia przed końcem, nie wystarczyło, aby Red Bull pokonał McLarena i zapewnił sobie trzecie miejsce w mistrzostwach konstruktorów."
       ],
       "extended_paragraphs": [
-        "Lewis Hamilton mówi, że jest „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w F1 podczas zamykającego sezon Grand Prix Abu Zabi.",
-        "Korespondent F1 Opublikowano 5 grudnia 2026 r. Lewis Hamilton powiedział, że był „zachwycony”, widząc, jak Isack Hadjar zdobywa swoje pierwsze pole position w Formule 1 podczas zamykającego sezon Grand Prix Abu Zabi.",
-        "Obaj nawiązali bliskie relacje, odkąd Hadjara pocieszył ojciec Hamiltona, Anthony, gdy ten wrócił na padok po wypadnięciu z pierwszego Grand Prix na okrążeniu formującym na początku poprzedniego sezonu.",
-        "Kiedy tego dnia siedział we łzach za barierką Albert Park w Melbourne, czując i być może obawiając się, że jego świat legnie w gruzach, początek kariery Francuza w Grand Prix nie wydawał się zbyt pomyślny.",
-        "Ale 22-letni Hadjar powrócił w wielkim stylu. Następnie nastąpił debiutancki sezon z juniorskim zespołem Red Bulla Racing Bulls, w którym po raz pierwszy stanął na podium podczas Grand Prix Holandii."
+        "Max Verstappen z Red Bulla prowadzi jeden ze swoich wspaniałych wyścigów, aby wygrać porywające Grand Prix Abu Zabi, wyprzedzając cztery samochody na końcowych etapach.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Max Verstappen wygrał pięć z ośmiu wyścigów od października",
+        "Korespondent F1 Opublikowano 6 grudnia 2026 r., 14:55 GMT Zaktualizowano 1 godzinę temu Max Verstappen z Red Bulla poprowadził jeden ze swoich wspaniałych wyścigów, aby wygrać porywające Grand Prix Abu Zabi, wyprzedzając cztery samochody na końcowych etapach, aby spektakularnie zakończyć sezon Formuły 1 2026.",
+        "Jednak zwycięstwo Verstappena, zakończone wyprzedzeniem Oscara Piastriego z McLarena na dwa okrążenia przed końcem, nie wystarczyło, aby Red Bull pokonał McLarena i zapewnił sobie trzecie miejsce w mistrzostwach konstruktorów.",
+        "Lando Norris uratował sytuację swojej drużynie, wygrywając na ostatnim okrążeniu błyskawiczną bitwę z Georgem Russellem z Mercedesa i zajmując czwarte miejsce, pokonując Red Bulla zaledwie jednym punktem."
+      ]
+    },
+    {
+      "id": "sport-5-6809be",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Losowanie grup eliminacyjnych Euro 2028 NA ŻYWO!",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:30",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/na-zywo/1287794/losowanie-grup-eliminacyjnych-euro-2028-na-zywo",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ac415bbbddd07_43624102.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Przed nami losowanie grup eliminacyjnych do mistrzostw Europy, które odbędą się w 2028 roku.",
+        "Reprezentacja Polski znalazła się w trzecim koszyku.",
+        "Już w niedzielę poznamy rywali reprezentacji Polski w walce o awans na Euro 2028."
+      ],
+      "extended_paragraphs": [
+        "Przed nami losowanie grup eliminacyjnych do mistrzostw Europy, które odbędą się w 2028 roku. Reprezentacja Polski znalazła się w trzecim koszyku.",
+        "Już w niedzielę poznamy rywali reprezentacji Polski w walce o awans na Euro 2028. Sytuacja jest bardzo trudna, a warunki losowania nam nie sprzyjają."
+      ]
+    },
+    {
+      "id": "sport-6-660d6b",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Dlaczego losowanie Euro 2028 jest tak skomplikowane – i co to oznacza dla współgospodarzy",
+      "original_title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "06:23",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5dd9/live/4e5c8230-efc4-11f1-a716-1bf9cf1a0445.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Losowanie kwalifikacji do Euro 2028 odbędzie się w niedzielę i zapowiada się na jedno z najbardziej skomplikowanych w historii.",
+        "piłki nożnej Opublikowano 6 grudnia 2026, 06:23 GMT Losowanie eliminacji Euro 2028 odbywa się w niedzielę i zapowiada się na jedno z najbardziej skomplikowanych w historii.",
+        "Od play-offów Ligi Narodów po ograniczenia w podróżowaniu, zabronione starcia drużyn i ograniczenia dotyczące stadionów w zimie – jest mnóstwo tematów, na które warto zwrócić uwagę."
+      ],
+      "extended_paragraphs": [
+        "Losowanie kwalifikacji do Euro 2028 odbędzie się w niedzielę i zapowiada się na jedno z najbardziej skomplikowanych w historii.",
+        "Korespondent ds. piłki nożnej Opublikowano 6 grudnia 2026, 06:23 GMT Losowanie eliminacji Euro 2028 odbywa się w niedzielę i zapowiada się na jedno z najbardziej skomplikowanych w historii.",
+        "Od play-offów Ligi Narodów po ograniczenia w podróżowaniu, zabronione starcia drużyn i ograniczenia dotyczące stadionów w zimie – jest mnóstwo tematów, na które warto zwrócić uwagę.",
+        "Co najważniejsze dla Anglii, Szkocji, Walii i Republiki Irlandii, uchroni to współgospodarzy przed wzajemnym eliminowaniem.",
+        "Tak, to prawda – ponieważ po raz pierwszy w zwykłym formacie Euro nie ma gwarancji, że gospodarze zagrają we własnym turnieju."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-1-257cd9",
-      "entity_tag": "XTB (GPW: XTB)",
-      "sector": "Fintech & Brokerzy",
+      "id": "rynki-1-565abe",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla XTB (GPW: XTB) (Fintech & Brokerzy) (kluczowe liczby: 2,52 mld zł, 2,02 mld zł, 400 mln euro) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "2,52 mld zł",
-        "2,02 mld zł",
-        "400 mln euro"
-      ],
-      "title": "Mocne XTB i energetyka. Pepco liderem wzrostów w WIG20",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Od połowy marca bezpłatny przejazd autostradą A4 między Krakowem i Katowicami",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:19",
+      "time": "14:50",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Mocne-XTB-i-energetyka-Pepco-liderem-wzrostow-w-WIG20-9239048.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/6/d/bd2a3de3e0b8d7-948-568-0-143-4386-2631.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/Od-polowy-marca-bezplatny-przejazd-autostrada-A4-miedzy-Krakowem-i-Katowicami-9240787.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": true,
       "summary_points": [
-        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana.",
-        "Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty.",
-        "Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta."
+        "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami.",
+        "Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska.",
+        "Ciężarówki będą rozliczne w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat."
       ],
       "extended_paragraphs": [
-        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana. Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty. Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta. W Europie mocne wzrosty, na tle których GPW tym razem wypadła blado.",
-        "Na zamknięciu środowych notowań WIG20 wzrósł o 0,17 proc. , utrzymując się nad kreską mimo wyraźnej słabości sektora bankowego. Znacznie lepiej poradził sobie indeks średnich spółek – mWIG40 zyskał 1,2 proc. i okazał się najmocniejszym segmentem warszawskiego rynku. Indeks małych spółek sWIG80 wzrósł o 0,46 proc. , natomiast szeroki WIG zwyżkował o 0,39 proc. Obroty wyniosły 2,52 mld zł, z czego 2,02 mld zł dotyczyło spółek z WIG20.",
-        "W momencie zakończenia handlu przy ulicy Książęcej bardzo dobre nastroje panowały na głównych parkietach Starego Kontynentu. Niemiecki DAX rósł o 0,8 proc. , francuski CAC 40 zyskiwał 1,8 proc. , a brytyjski FTSE 100 zwyżkował o 1,4 proc. Zgoła odmienny obraz prezentowała Wall Street, gdzie handel rozpoczął się od spadków w sektorze technologicznym. Indeks Nasdaq tracił 0,8 proc. , podczas gdy szeroki S&P 500 oscylował wokół poziomu odniesienia , nie mogąc zdecydować się na wyraźny kierunek.",
-        "Sektor półprzewodników w USA przerwał odbicie po doniesieniach na temat chipów Nvidii trafiających na rynek chiński. Szef koncernu Jensen Huang przyznał, że układy AI amerykańskiego giganta docierają do Chin za pośrednictwem przekierowanych dostaw. Rynek reaguje na takie sygnały nerwowo, a kolejnym poważnym testem dla nastrojów będzie zaplanowane na czwartek przesłuchanie prezesa Nvidii przed senacką Komisją Bankową.",
-        "W portfelu największych spółek najmocniejszym ogniwem okazało się Pepco (+3,84 proc.) . NA rynku pojawił się komunikat o zakończeniu pierwszego etapu programu skupu akcji własnych o łącznej wartości do 400 mln euro. W ramach sfinalizowanej transzy spółka przeznaczyła 49,7 mln euro na nabycie 4 420 090 walorów po średniej cenie 49,69 zł za papier."
+        "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami. Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska. Ciężarówki będą rozliczne w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
@@ -2252,39 +2245,39 @@
       ]
     },
     {
-      "id": "rynki-3-e47f8e",
-      "entity_tag": "NBP / RPP",
-      "sector": "Polityka Pieniężna",
+      "id": "rynki-3-257cd9",
+      "entity_tag": "XTB (GPW: XTB)",
+      "sector": "Fintech & Brokerzy",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: -4%, 3%, 3,5%).",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla XTB (GPW: XTB) (Fintech & Brokerzy) (kluczowe liczby: 2,52 mld zł, 2,02 mld zł, 400 mln euro) — wspiera sentyment popytowy w sektorze.",
       "key_metrics": [
-        "-4%",
-        "3%",
-        "3,5%"
+        "2,52 mld zł",
+        "2,02 mld zł",
+        "400 mln euro"
       ],
-      "title": "RPP: stopy bez zmian do końca 2026 roku. Niespodzianki nie było",
+      "title": "Mocne XTB i energetyka. Pepco liderem wzrostów w WIG20",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "17:19",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Decyzja-Rady-Polityki-Pienieznej-w-grudniu-2026-Stopy-nadal-bez-zmian-9238719.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/6/a50ea204ae51fc-948-568-60-15-2827-1696.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/Mocne-XTB-i-energetyka-Pepco-liderem-wzrostow-w-WIG20-9239048.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/6/d/bd2a3de3e0b8d7-948-568-0-143-4386-2631.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
-        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP.",
-        "Rada bowiem nieczęsto zmienia stopy pod koniec roku."
+        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana.",
+        "Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty.",
+        "Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta."
       ],
       "extended_paragraphs": [
-        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
-        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP. Rada bowiem nieczęsto zmienia stopy pod koniec roku. Od 2008 roku w grudniu mieliśmy trzy obniżki stóp (w tym jedną w rok temu) oraz tylko jedną podwyżkę (w 2021 r.). Wychodzi na to, że ostatnia szansa na podwyżkę stóp NBP w 2026 roku byłą w listopadzie, kiedy to Rada zapoznała się z nową projekcją inflacyjną. Mimo to nie zdecydowano się na podwyżkę .",
-        "Od marca inflacja CPI tylko w jednym miesiącu znalazła się w ramach 2,5-procentowego celu Narodowego Banku Polskiego. Stało się to w czerwcu, gdy jeszcze obowiązywały obniżone stawki VAT na benzyny i olej napędowy, a ceny paliw na rynkach światowych przejściowo spadły. Od lipca inflacja konsumencka w Polsce porusza się w przedziale 3-4%, podążając w ślad za cenami na stacjach paliw.",
-        "Trwale podwyższona jest także inflacja bazowa , która jednak w poprzednim okresie spadła poniżej 3%. Należałoby też dodać, że zarówno inflacja CPI jak i jej „bazowa” wersja mieszczą się w ramach dopuszczalnego odchylenia od 2,5-procentowego celu NBP (tj. nie przekraczają 3,5%). Pytanie jednak, ile faktycznie wynosi cel inflacyjny w Polsce: 2,5% czy może jednak 3,5%?",
-        "We wrześniu doszło do sytuacji, gdy po raz pierwszy od stycznia 2024 roku stopa referencyjna NBP znalazła się poniżej inflacji CPI za ostatnie 12 miesięcy. Po październiku realna stopa procentowa w Poslce (liczona ex post) była tylko minimalnie wyższa od zera. I taki stan zapewne utrzyma się w kolejnych miesiącach."
+        "Środowa sesja na GPW przyniosła lekką przewagę kupujących, choć skala zwyżek głównych indeksów pozostała umiarkowana. Krajowi inwestorzy zdołali obronić wzrosty na głównych indeksach, przy czym na mWIG40 trwa mocny rajd w górę, który wymazała całość listopadowej korekty. Mieszane nastroje płynęły ze Stanów Zjednoczonych, gdzie rynek żyje doniesieniami o śmierci legendarnego Warrena Buffetta. W Europie mocne wzrosty, na tle których GPW tym razem wypadła blado.",
+        "Na zamknięciu środowych notowań WIG20 wzrósł o 0,17 proc. , utrzymując się nad kreską mimo wyraźnej słabości sektora bankowego. Znacznie lepiej poradził sobie indeks średnich spółek – mWIG40 zyskał 1,2 proc. i okazał się najmocniejszym segmentem warszawskiego rynku. Indeks małych spółek sWIG80 wzrósł o 0,46 proc. , natomiast szeroki WIG zwyżkował o 0,39 proc. Obroty wyniosły 2,52 mld zł, z czego 2,02 mld zł dotyczyło spółek z WIG20.",
+        "W momencie zakończenia handlu przy ulicy Książęcej bardzo dobre nastroje panowały na głównych parkietach Starego Kontynentu. Niemiecki DAX rósł o 0,8 proc. , francuski CAC 40 zyskiwał 1,8 proc. , a brytyjski FTSE 100 zwyżkował o 1,4 proc. Zgoła odmienny obraz prezentowała Wall Street, gdzie handel rozpoczął się od spadków w sektorze technologicznym. Indeks Nasdaq tracił 0,8 proc. , podczas gdy szeroki S&P 500 oscylował wokół poziomu odniesienia , nie mogąc zdecydować się na wyraźny kierunek.",
+        "Sektor półprzewodników w USA przerwał odbicie po doniesieniach na temat chipów Nvidii trafiających na rynek chiński. Szef koncernu Jensen Huang przyznał, że układy AI amerykańskiego giganta docierają do Chin za pośrednictwem przekierowanych dostaw. Rynek reaguje na takie sygnały nerwowo, a kolejnym poważnym testem dla nastrojów będzie zaplanowane na czwartek przesłuchanie prezesa Nvidii przed senacką Komisją Bankową.",
+        "W portfelu największych spółek najmocniejszym ogniwem okazało się Pepco (+3,84 proc.) . NA rynku pojawił się komunikat o zakończeniu pierwszego etapu programu skupu akcji własnych o łącznej wartości do 400 mln euro. W ramach sfinalizowanej transzy spółka przeznaczyła 49,7 mln euro na nabycie 4 420 090 walorów po średniej cenie 49,69 zł za papier."
       ]
     },
     {
@@ -2324,35 +2317,39 @@
       ]
     },
     {
-      "id": "rynki-5-4c7741",
-      "entity_tag": "Amazon (NASDAQ: AMZN)",
-      "sector": "E-commerce & Chmura",
+      "id": "rynki-5-e47f8e",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Amazon (NASDAQ: AMZN) (E-commerce & Chmura) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Wszyscy mają AI, mam i ja. Amazon pochwalił się nowym modelem sztucznej inteligencji Ergo",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: -4%, 3%, 3,5%).",
+      "key_metrics": [
+        "-4%",
+        "3%",
+        "3,5%"
+      ],
+      "title": "RPP: stopy bez zmian do końca 2026 roku. Niespodzianki nie było",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:04",
+      "time": "15:40",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Amazon-ma-nowa-bron-w-wyscigu-AI-Ergo-jest-3-5-razy-szybsza-i-10-razy-tansza-od-konkurencji-9238925.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/f/8/88ed90296b56a3-948-567-0-40-1000-599.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/Decyzja-Rady-Polityki-Pienieznej-w-grudniu-2026-Stopy-nadal-bez-zmian-9238719.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/5/6/a50ea204ae51fc-948-568-60-15-2827-1696.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze.",
-        "Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
-        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje."
+        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
+        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP.",
+        "Rada bowiem nieczęsto zmienia stopy pod koniec roku."
       ],
       "extended_paragraphs": [
-        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze. Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
-        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje. Rynek napędzają przede wszystkim takie rozwiązania jak GPT od OpenAI, Gemini od Google, Claude od Anthropic oraz rodzina modeli Muse (wcześniej Llama) od Mety . Teraz do wyścigu dołączył także Amazon z nowym, otwartym modelem Ergo – choć jego wynik 38 punktów w wymagającym rankingu Artificial Analysis Intelligence Index pokazuje, że wciąż ustępuje on najpotężniejszym zamkniętym modelom konkurencji, to wystarczył on, by Ergo zostało najwyżej ocenianym otwartym modelem stworzonym w USA.",
-        "artificialanalysis.ai Debiut modelu Ergo to wyraźny sygnał, że Amazon zamierza monetyzować rewolucję sztucznej inteligencji nie tylko jako dostawca infrastruktury chmurowej i inwestor zewnętrznych podmiotów, ale również jako pełnoprawny twórca modeli . Z wewnętrznych testów przeprowadzonych przez inżynierów Amazona wynika, że Ergo zajmuje pierwsze miejsce wśród wszystkich amerykańskich modeli o otwartej konstrukcji w siedmiu przeprowadzonych testach kodowania .",
-        "W czterech z tych kategorii rozwiązanie zdeklasowało także całą międzynarodową konkurencję opartą na otwartych wagach . Peter DeSantis , starszy wiceprezes AWS nadzorujący dział sztucznej inteligencji, wskazał, że w testach korporacyjnych Ergo realizował zadania 3,5 razy szybciej niż model Claude Opus 5.5 firmy Anthropic, generując przy tym dziesięciokrotnie niższe koszty operacyjne . Choć najnowsze, zamknięte modele konkurencji wciąż osiągają w ogólnych zestawieniach nieco wyższe wyniki, Ergo wyznacza nowy standard w segmencie otwartym .",
-        "Niezależne analizy firmy konsultingowej Artificial Analysis potwierdzają wysoką pozycję nowego modelu, zwracając jednocześnie uwagę na jego specyficzne pozycjonowanie cenowe . W porównaniu z innymi modelami o otwartej wadze podobnej wielkości, takimi jak francuski Mistral , Ergo jest rozwiązaniem stosunkowo drogim. Jego przewagą pozostaje jednak bezkonkurencyjna szybkość działania ."
+        "Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, czyli najniższym od kwietnia 2022 roku.",
+        "Nie było chyba ekonomisty, który spodziewałby się zmiany stóp procentowych na grudniowym posiedzeniu RPP. Rada bowiem nieczęsto zmienia stopy pod koniec roku. Od 2008 roku w grudniu mieliśmy trzy obniżki stóp (w tym jedną w rok temu) oraz tylko jedną podwyżkę (w 2021 r.). Wychodzi na to, że ostatnia szansa na podwyżkę stóp NBP w 2026 roku byłą w listopadzie, kiedy to Rada zapoznała się z nową projekcją inflacyjną. Mimo to nie zdecydowano się na podwyżkę .",
+        "Od marca inflacja CPI tylko w jednym miesiącu znalazła się w ramach 2,5-procentowego celu Narodowego Banku Polskiego. Stało się to w czerwcu, gdy jeszcze obowiązywały obniżone stawki VAT na benzyny i olej napędowy, a ceny paliw na rynkach światowych przejściowo spadły. Od lipca inflacja konsumencka w Polsce porusza się w przedziale 3-4%, podążając w ślad za cenami na stacjach paliw.",
+        "Trwale podwyższona jest także inflacja bazowa , która jednak w poprzednim okresie spadła poniżej 3%. Należałoby też dodać, że zarówno inflacja CPI jak i jej „bazowa” wersja mieszczą się w ramach dopuszczalnego odchylenia od 2,5-procentowego celu NBP (tj. nie przekraczają 3,5%). Pytanie jednak, ile faktycznie wynosi cel inflacyjny w Polsce: 2,5% czy może jednak 3,5%?",
+        "We wrześniu doszło do sytuacji, gdy po raz pierwszy od stycznia 2024 roku stopa referencyjna NBP znalazła się poniżej inflacji CPI za ostatnie 12 miesięcy. Po październiku realna stopa procentowa w Poslce (liczona ex post) była tylko minimalnie wyższa od zera. I taki stan zapewne utrzyma się w kolejnych miesiącach."
       ]
     },
     {
@@ -2384,7 +2381,39 @@
         "PEKIN — Pola golfowe w całych Chinach są zamykane, w tym obiekty zaprojektowane kilkadziesiąt lat temu przez znanych architektów i inne, w których odbywały się duże turnieje.",
         "„To był mały szok” – powiedział Spencer C. Robinson, rzecznik Azjatyckiej Federacji Przemysłu Golfowego i od 40 lat obserwator sportu w regionie.",
         "„W Chinach zdarzały się już ograniczenia na polach golfowych. ... Jednak myślę, że dzieje się to prawdopodobnie na największą skalę” – powiedział w poniedziałek.",
-        "Robinson spodziewa się, że poza 18 klubami, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
+        "Robinson spodziewa się, że oprócz 18 klubów, o których słyszał, że zamknięto już 18, kolejnych 20–30 może zostać zamkniętych. Oszacował, że zamknięcie może mieć wpływ na tysiące miejsc pracy."
+      ]
+    },
+    {
+      "id": "rynki-7-4c7741",
+      "entity_tag": "Amazon (NASDAQ: AMZN)",
+      "sector": "E-commerce & Chmura",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Amazon (NASDAQ: AMZN) (E-commerce & Chmura) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Wszyscy mają AI, mam i ja. Amazon pochwalił się nowym modelem sztucznej inteligencji Ergo",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "15:04",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Amazon-ma-nowa-bron-w-wyscigu-AI-Ergo-jest-3-5-razy-szybsza-i-10-razy-tansza-od-konkurencji-9238925.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/f/8/88ed90296b56a3-948-567-0-40-1000-599.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze.",
+        "Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
+        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje."
+      ],
+      "extended_paragraphs": [
+        "Amazon zaprezentował Ergo – pierwszy w historii koncernu modelu sztucznej inteligencji o otwartej strukturze. Nowe rozwiązanie ma połączyć rekordową szybkość przetwarzania danych z własną infrastrukturą półprzewodników giganta, stając się bezpieczną alternatywą dla amerykańskiego biznesu.",
+        "Wszyscy najwięksi giganci technologiczni pracują dziś nad własnymi dużymi modelami językowymi (LLM) i regularnie prezentują ich kolejne generacje. Rynek napędzają przede wszystkim takie rozwiązania jak GPT od OpenAI, Gemini od Google, Claude od Anthropic oraz rodzina modeli Muse (wcześniej Llama) od Mety . Teraz do wyścigu dołączył także Amazon z nowym, otwartym modelem Ergo – choć jego wynik 38 punktów w wymagającym rankingu Artificial Analysis Intelligence Index pokazuje, że wciąż ustępuje on najpotężniejszym zamkniętym modelom konkurencji, to wystarczył on, by Ergo zostało najwyżej ocenianym otwartym modelem stworzonym w USA.",
+        "artificialanalysis.ai Debiut modelu Ergo to wyraźny sygnał, że Amazon zamierza monetyzować rewolucję sztucznej inteligencji nie tylko jako dostawca infrastruktury chmurowej i inwestor zewnętrznych podmiotów, ale również jako pełnoprawny twórca modeli . Z wewnętrznych testów przeprowadzonych przez inżynierów Amazona wynika, że Ergo zajmuje pierwsze miejsce wśród wszystkich amerykańskich modeli o otwartej konstrukcji w siedmiu przeprowadzonych testach kodowania .",
+        "W czterech z tych kategorii rozwiązanie zdeklasowało także całą międzynarodową konkurencję opartą na otwartych wagach . Peter DeSantis , starszy wiceprezes AWS nadzorujący dział sztucznej inteligencji, wskazał, że w testach korporacyjnych Ergo realizował zadania 3,5 razy szybciej niż model Claude Opus 5.5 firmy Anthropic, generując przy tym dziesięciokrotnie niższe koszty operacyjne . Choć najnowsze, zamknięte modele konkurencji wciąż osiągają w ogólnych zestawieniach nieco wyższe wyniki, Ergo wyznacza nowy standard w segmencie otwartym .",
+        "Niezależne analizy firmy konsultingowej Artificial Analysis potwierdzają wysoką pozycję nowego modelu, zwracając jednocześnie uwagę na jego specyficzne pozycjonowanie cenowe . W porównaniu z innymi modelami o otwartej wadze podobnej wielkości, takimi jak francuski Mistral , Ergo jest rozwiązaniem stosunkowo drogim. Jego przewagą pozostaje jednak bezkonkurencyjna szybkość działania ."
       ]
     },
     {
@@ -2421,42 +2450,6 @@
         "„To niedopuszczalne, że w ogóle ponownie przeprowadzamy tę rozmowę. Miliony Amerykanów podróżują w okresie świątecznym, aby być z najważniejszymi dla siebie osobami, a ostatnią rzeczą, jakiej potrzebują, jest narażanie tych planów przez Waszyngton” – powiedział Geoff Freeman, prezes i dyrektor generalny US Travel Association, organizacji non-profit reprezentującej wszystkie elementy branży turystycznej.",
         "„W poprzednich przestojach funkcjonariusze Administracji Bezpieczeństwa Transportu i kontrolerzy ruchu lotniczego nie otrzymywali wynagrodzeń, podróżni czekali na liniach kontroli do pięciu godzin, a loty były opóźnione i odwołane w całym kraju, co kosztowało ekonomię podróży 1 miliard dolarów tygodniowo” – dodał.",
         "Jak wynika z nowego sondażu przeprowadzonego przez Morning Consult na zlecenie American Hotel & Lodging Association (AHLA), ponad połowa Amerykanów planujących podróże wakacyjne (52%) stwierdziła, że ​​zmieniłaby lub odwołała te plany w przypadku zawieszenia działalności rządu. Sondaż przeprowadzony pomiędzy 20 a 22 listopada wśród 2203 dorosłych miał margines błędu plus minus 2 punkty procentowe."
-      ]
-    },
-    {
-      "id": "rynki-7-b37cd2",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 1,4 mln zł, 94 mln zł, 3 mln zł) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "1,4 mln zł",
-        "94 mln zł",
-        "3 mln zł"
-      ],
-      "title": "Kolejne zatrzymanie w sprawie Aforti Holding. Zarzuty dla członka rady nadzorczej",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:27",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Kolejne-zatrzymanie-w-sprawie-Aforti-Holding-Zarzuty-dla-czlonka-rady-nadzorczej-9238889.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/c/d/08a8e01938b8dc-948-568-0-318-3395-2037.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Śledztwo w sprawie afery Aforti Holding zatacza coraz szersze kręgi.",
-        "Po październikowym zatrzymaniu członków zarządu spółki, policja na polecenie warszawskiej prokuratury zatrzymała Kamilę S.",
-        "- członkinię rady nadzorczej odpowiedzialną za sprawozdawczość finansową."
-      ],
-      "extended_paragraphs": [
-        "Śledztwo w sprawie afery Aforti Holding zatacza coraz szersze kręgi. Po październikowym zatrzymaniu członków zarządu spółki, policja na polecenie warszawskiej prokuratury zatrzymała Kamilę S. - członkinię rady nadzorczej odpowiedzialną za sprawozdawczość finansową. Kobieta usłyszała zarzuty pomocnictwa w oszustwie i fałszowania sprawozdań, za co grozi jej do 25 lat więzienia.",
-        "fot. Daniel Dmitriew / / FORUM Do zatrzymania doszło 1 grudnia, a informację o postawieniu zarzutów Prokuratura Regionalna w Warszawie przekazała w środę 2 grudnia. Kamila S. odpowiadała w Aforti Holding za sprawozdawczość finansową, pełniąc jednocześnie funkcję członka rady nadzorczej spółki.",
-        "Według ustaleń śledczych podejrzana miała sporządzać nierzetelne sprawozdania finansowe oraz pomagać w oszustwie na szkodę inwestorów kupujących produkty finansowe grupy. Prokuratura zarzuca jej m.in. wprowadzanie klientów w błąd co do możliwości odzyskania zainwestowanych pieniędzy i osiągnięcia zysków poprzez kreowanie fałszywie pozytywnego obrazu sytuacji majątkowej i finansowej holdingu.",
-        "Zarzuty postawione Kamili S. dotyczą przestępstw z art. 286 § 1 k.k. w zw. z art. 294 § 4 k.k. (oszustwo w stosunku do mienia znacznej wartości) oraz art. 77 pkt 1 i 2 ustawy o rachunkowości. Grozi za nie kara do 25 lat pozbawienia wolności - podano w komunikacie Prokuratury.",
-        "Na podejrzaną nałożono dozór policji połączony z zakazem kontaktowania się z określonymi osobami, zakaz opuszczania kraju wraz z zatrzymaniem paszportu, a także poręczenie majątkowe w wysokości 1,4 mln zł."
       ]
     }
   ]

@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.346",
-    "last_updated": "2026-12-12 03:57",
+    "last_updated": "2026-12-12 19:14",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$47,439",
-      "change": "+1.87%",
+      "price": "$47,726",
+      "change": "+1.94%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,457",
-      "change": "+0.68%",
+      "price": "$1,460",
+      "change": "+0.94%",
       "is_positive": true
     },
     {
@@ -910,7 +910,74 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-b890fd",
+      "id": "rynki-2-57e553",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
+      "key_metrics": [],
+      "title": "Sytuacja „Nie czołgaj się pod biurkiem”, ale Janus Henderson Investors ostrzega przed hossą w miarę wzrostu obaw związanych ze wzrostem gospodarczym",
+      "original_title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:00",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108280599-1773956111350-gettyimages-2267437819-anotherday197764726_agd3gqcv.jpeg?v=1773956163&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Michael Contopoulos z Janus Henderson Investors ostrzega, że przed Rezerwą Federalną może stanąć dylemat.",
+        "Według Michaela Contopoulosa z Janus Henderson Investors hossa może wykazywać oznaki zachowania na koniec cyklu.",
+        "makroinwestycji obejmujących wiele aktywów ostrzega, że ​​przed Rezerwą Federalną może stanąć dylemat: może zostać zmuszona do podniesienia stóp procentowych, gdy warunki rynkowe obrócą się przeciwko niej."
+      ],
+      "extended_paragraphs": [
+        "Michael Contopoulos z Janus Henderson Investors ostrzega, że przed Rezerwą Federalną może stanąć dylemat.",
+        "Według Michaela Contopoulosa z Janus Henderson Investors hossa może wykazywać oznaki zachowania na koniec cyklu.",
+        "Szef firmy ds. makroinwestycji obejmujących wiele aktywów ostrzega, że ​​przed Rezerwą Federalną może stanąć dylemat: może zostać zmuszona do podniesienia stóp procentowych, gdy warunki rynkowe obrócą się przeciwko niej.",
+        "„Niepokoi mnie to, że wzrost zarobków osiąga szczyt i wkrótce zacznie zwalniać z bardzo wysokiego poziomu. To nie jest kwestia wpełzania pod biurko… tutaj są rzeczy związane z pozycją embrionalną” – powiedział w środę w „Fast Money” CNBC. „Ale w przyszłym roku zacznie zwalniać, w tym samym czasie, gdy Fed zamierza podwyższyć”.",
+        "Ocena Contopoulosa pojawiła się po tym, jak Fed po raz drugi w tym roku podniósł referencyjną stopę procentową o ćwierć punktu procentowego."
+      ]
+    },
+    {
+      "id": "rynki-4-b88be4",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 18 miliardów dolarów, 4%) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "18 miliardów dolarów",
+        "4%"
+      ],
+      "title": "„Rynek nie jest do połowy pusty”: Pimco postrzega fundusze ETF o stałym dochodzie jako kluczowe narzędzie zwalczania zmienności",
+      "original_title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:00",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108285958-1775048847413-gettyimages-2269291716-6e6a0716_copy_dwyr67au.jpeg?v=1797026844&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": false,
+      "summary_points": [
+        "Zdaniem Jerome’a Schneidera z Pimco, wysokodochodowe fundusze notowane na giełdzie to dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "zarządzania portfelami krótkoterminowymi w Pimco, wysokodochodowe fundusze giełdowe o stałym dochodzie stanowią dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "„To nie jest rynek do połowy pusty” – powiedział w poniedziałek Jerome Schneider w „ETF Edge” CNBC."
+      ],
+      "extended_paragraphs": [
+        "Zdaniem Jerome’a Schneidera z Pimco, wysokodochodowe fundusze notowane na giełdzie to dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "Zdaniem dyrektora ds. zarządzania portfelami krótkoterminowymi w Pimco, wysokodochodowe fundusze giełdowe o stałym dochodzie stanowią dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "„To nie jest rynek do połowy pusty” – powiedział w poniedziałek Jerome Schneider w „ETF Edge” CNBC. „Inwestorzy muszą po prostu… znaleźć dostępne możliwości w środowisku, które nie jest podyktowane jedynie możliwościami na rynku akcji”.",
+        "Schneider, który stoi za funduszem Pimco Enhanced Short Maturity Active Exchange-Traded Fund (MINT), powiedział, że aktywnie zarządzane fundusze ETF o stałym dochodzie mogą pomóc inwestorom w generowaniu dochodu i rentowności, „co generuje zwroty na poziomie akcji z nieruchomościami o stałym dochodzie i defensywie”.",
+        "Fundusz posiada aktywa netto ogółem o wartości ponad 18 miliardów dolarów, a według piątkowego zamknięcia jego zwrot w tym roku wyniósł prawie 4%. Tymczasem, jak wynika ze strony internetowej firmy, Pimco, która jest główną aktywnie zarządzającą firmą zarządzającą instrumentami o stałym dochodzie, zarządza aktywami o wartości prawie 2,3 biliona dolarów."
+      ]
+    },
+    {
+      "id": "rynki-6-b890fd",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
       "market_impact": "HIGH",
@@ -930,7 +997,7 @@
       "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Goolsbee jako niepokojące obszary wymienił inflację w sektorze usług i pozycje powiązane z rozwojem sztucznej inteligencji.",
         "Prezes Rezerwy Federalnej w Chicago, Austan Goolsbee, wyraził w piątek obawy, że inflacja w niektórych krytycznych obszarach może się pogorszyć.",
@@ -942,6 +1009,38 @@
         "„W najlepszym wypadku postęp inflacji został zahamowany” – stwierdził Goolsbee podczas sesji pytań i odpowiedzi podczas 40. dorocznego sympozjum Fed w Chicago dotyczącego perspektyw gospodarczych. „Pod wieloma względami sytuacja się pogarsza i pogarsza się w zakłócających obszarach, takich jak usługi, które zwykle nie znikają szybko”.",
         "Komentarze pojawiają się dwa dni po jednomyślnym głosowaniu Federalnego Komitetu Otwartego Rynku za podniesieniem podstawowej stopy procentowej o ćwierć punktu procentowego do docelowego zakresu 4–4,25%, co stanowi drugą taką podwyżkę od września.",
         "Przed spotkaniem Waller nalegał na potencjalną podwyżkę o pół punktu. Stwierdził jednak, że wspólne wskazanie komisji w sprawie kierunku stóp procentowych upewniło go, że ruch o ćwierć punktu na tym posiedzeniu wystarczy."
+      ]
+    },
+    {
+      "id": "rynki-8-7106a2",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Bilety na „Dunesday” za 300 dolarów? Liczba odsprzedaży filmów rośnie przed premierami „Avengers” i „Diuna”.",
+      "original_title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "12:00",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Finance",
+      "lead_story": false,
+      "summary_points": [
+        "W miarę jak rosną oczekiwania przed premierą filmów „Avengers: Doomsday” i „Dune: Część trzecia”, niektórzy kinomani w poszukiwaniu miejsc zwracają się do witryn z odsprzedażą biletów.",
+        "W miarę jak emocje narastają przed piątkową premierą filmów Disneya „Avengers: Doomsday” i „Dune: część trzecia” studia Skydance, niektórzy sprzedawcy biletów do kina wykorzystują desperację fanów, aby obejrzeć długo oczekiwane filmy.",
+        "Bilety na określone pokazy nadchodzących tytułów są odsprzedawane po setkach dolarów za sztukę w StubHub, eBay i u innych zewnętrznych sprzedawców."
+      ],
+      "extended_paragraphs": [
+        "W miarę jak rosną oczekiwania przed premierą filmów „Avengers: Doomsday” i „Dune: Część trzecia”, niektórzy kinomani w poszukiwaniu miejsc zwracają się do witryn z odsprzedażą biletów.",
+        "W miarę jak emocje narastają przed piątkową premierą filmów Disneya „Avengers: Doomsday” i „Dune: część trzecia” studia Skydance, niektórzy sprzedawcy biletów do kina wykorzystują desperację fanów, aby obejrzeć długo oczekiwane filmy.",
+        "Bilety na określone pokazy nadchodzących tytułów są odsprzedawane po setkach dolarów za sztukę w StubHub, eBay i u innych zewnętrznych sprzedawców. CNBC ustaliło, że 7 grudnia dwa bilety na film „Dune: Part Three” na AMC Lincoln Square w Nowym Jorku sprzedały się za łączną kwotę 600 dolarów. Kolejna para biletów na film w AMC w Nashville została sprzedana 9 grudnia za 300 dolarów.",
+        "Tydzień przed premierami w kinach w Dallas pojawiły się dodatkowe bilety w cenach od 100 do 300 dolarów za miejsce; San Antonio; San Francisco; Grand Rapids, Michigan; Providence, Rhode Island; i Rochester w stanie Nowy Jork.",
+        "Zapał do otwierania biletów weekendowych nie dziwi. Wielkie hity franczyzowe często przyciągają ogromne tłumy w ciągu pierwszych kilku dni w kinach, ponieważ fani chcą uniknąć zdradzania fabuły w mediach społecznościowych."
       ]
     },
     {
@@ -971,42 +1070,6 @@
       "extended_paragraphs": [
         "Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie."
-      ]
-    },
-    {
-      "id": "rynki-4-b9d0c4",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 1%, 90%, 10%) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "1%",
-        "90%",
-        "10%"
-      ],
-      "title": "Rynki prognostyczne wyczuły w czasopiśmie „Człowieka roku” po tym, jak Dario Amodei został ogłoszony zwycięzcą",
-      "original_title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:12",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108550657-1794523910753-108550657-1794523778580-gettyimages-2235057510-yeh_8158_95i9s3ni_kxuzy9en_yn8fiozr.jpeg?v=1795019793&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Dyrektor generalny Anthropic, Dario Amodei, miał zaledwie 1% szans na otrzymanie tego zaszczytu.",
-        "Burmistrz Nowego Jorku Zohran Mamdani miał ponad 90% szans.",
-        "W czwartek rano Dario Amodei został uznany przez magazyn Time za „Człowieka Roku”, w publikacji stwierdzającej, że dyrektor generalny firmy Anthropic jest twarzą technologii, która ma zmienić świat."
-      ],
-      "extended_paragraphs": [
-        "Dyrektor generalny Anthropic, Dario Amodei, miał zaledwie 1% szans na otrzymanie tego zaszczytu. Burmistrz Nowego Jorku Zohran Mamdani miał ponad 90% szans.",
-        "W czwartek rano Dario Amodei został uznany przez magazyn Time za „Człowieka Roku”, w publikacji stwierdzającej, że dyrektor generalny firmy Anthropic jest twarzą technologii, która ma zmienić świat.",
-        "Jednak wybór Amodei był szokiem dla traderów na rynku prognostycznym, którzy dawali mu niecałe 10% szans na zostanie wybranym nawet 30 minut przed ujawnieniem pierwszej okładki magazynu. Seria transakcji przeprowadzona w środę pokazała jasno, że widzą zupełnie innego lidera.",
-        "Na wiodących rynkach prognostycznych Kalshi i Polymarket szanse burmistrza Nowego Jorku Zohrana Mamdaniego na tytuł „Człowieka roku” magazynu Time wzrosły z około 30% tuż przed 15:40. ET na północ od 90% do 16:00",
-        "Co spowodowało ten wzrost, nie było jasne. Traderzy, z którymi rozmawiało CNBC, przypisywali gwałtowny wzrost w dużej mierze spekulacjom na temat możliwego wycieku, który pozwoliłby zidentyfikować osobę, którą magazyn wybrał na długo oczekiwany tytuł."
       ]
     },
     {
@@ -1094,70 +1157,6 @@
       "extended_paragraphs": [
         "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
-      ]
-    },
-    {
-      "id": "rynki-6-a07f5c",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Sektor AI (Sztuczna Inteligencja) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Chińskie modele sztucznej inteligencji tracą na popularności, gdy amerykańscy rywale dominują pod względem wydajności i pokonują lukę kosztową",
-      "original_title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:35",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108567901-1796864116241-gettyimages-2196646150-deepseekchatgpt-4.jpeg?v=1796864136&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Według stanu na czwartek żaden chiński model sztucznej inteligencji nie znalazł się na liście 10 najlepszych rankingów Sztucznej Analizy, która przeprowadza analizę porównawczą inteligencji branżowej.",
-        "PEKIN — Amerykańskie modele sztucznej inteligencji po raz kolejny ze znaczną przewagą zajmują czołowe miejsca w światowych rankingach, odzwierciedlając rosnące wyzwania stojące przed chińskimi firmami pragnącymi dogonić Stany Zjednoczone.",
-        "W czwartkowym raporcie Rhodium Group stwierdziła, że chińskie laboratoria sztucznej inteligencji polegają na tym, że są „otwarte, tanie i wystarczająco dobre”, aby zyskać przewagę nad amerykańskimi modelami sztucznej inteligencji."
-      ],
-      "extended_paragraphs": [
-        "Według stanu na czwartek żaden chiński model sztucznej inteligencji nie znalazł się na liście 10 najlepszych rankingów Sztucznej Analizy, która przeprowadza analizę porównawczą inteligencji branżowej.",
-        "PEKIN — Amerykańskie modele sztucznej inteligencji po raz kolejny ze znaczną przewagą zajmują czołowe miejsca w światowych rankingach, odzwierciedlając rosnące wyzwania stojące przed chińskimi firmami pragnącymi dogonić Stany Zjednoczone.",
-        "W czwartkowym raporcie Rhodium Group stwierdziła, że chińskie laboratoria sztucznej inteligencji polegają na tym, że są „otwarte, tanie i wystarczająco dobre”, aby zyskać przewagę nad amerykańskimi modelami sztucznej inteligencji. „Wygląda na to, że wszystkie trzy zalety zanikają”.",
-        "Odwracając trend, który zachęcał firmy na całym świecie do korzystania z chińskiej sztucznej inteligencji zamiast z ofert amerykańskich, modele GPT-6 OpenAI, wprowadzone na rynek we wrześniu, okazały się najbardziej inteligentne pod względem kosztu zadania – tańsze niż wiodące chińskie modele sztucznej inteligencji.",
-        "Przed zmianą indeksu pod koniec października model Kimi K3.1 Pro AI firmy Moonshot pojawił się na czwartym miejscu w rankingach, a tego lata wcześniejszy model K3 pokonał Claude Opus 4.8 firmy Anthropic i zajął trzecie miejsce."
-      ]
-    },
-    {
-      "id": "rynki-8-af5a46",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [],
-      "title": "FDA zatwierdza pigułkę Foundayo firmy Eli Lilly na cukrzycę typu 2, rozszerzając jej zastosowanie poza otyłość",
-      "original_title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:43",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Finance",
-      "lead_story": false,
-      "summary_points": [
-        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
-        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
-        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo."
-      ],
-      "extended_paragraphs": [
-        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
-        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
-        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo. Jednak piątkowa decyzja otwiera nową, dużą grupę pacjentów dla Foundayo, co prawdopodobnie zwiększy jej wykorzystanie.",
-        "Na pytanie, czy dla Foundayo większa szansa jest otyłość czy cukrzyca typu 2, Ken Custer, prezes Lilly Cardiometabolic Health, powiedział: „Myślę, że obie stwarzają duże możliwości”.",
-        "„Prawdopodobnie połowa rynku lub połowa wolumenu będzie dostępna w Typie 2” – dodał."
       ]
     }
   ],
@@ -1301,6 +1300,41 @@
       ]
     },
     {
+      "id": "makro-7-f28a17",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) (kluczowe liczby: 60 milionów, 52,5%) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [
+        "60 milionów",
+        "52,5%"
+      ],
+      "title": "Właściciel Lego gotowy przejąć brytyjskiego giganta parków rozrywki",
+      "original_title": "Lego owner set to take over UK theme park giant",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "07:25",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Spółka-matka Lego, Kirkbi, ma zamiar nabyć 52,5% akcji Merlin, których jeszcze nie posiada.",
+        "Firma-matka Lego, Kirkbi, ogłosiła zawarcie umowy mającej na celu przejęcie pełnej kontroli nad niektórymi z największych atrakcji Wielkiej Brytanii, w tym Alton Towers, Cadbury World, Warwick Castle, Legoland i Thorpe Park.",
+        "Firma będąca właścicielem Lego Holding jest udziałowcem Merlin Entertainments od 2005 roku i ogłosiła w piątek, że zamierza nabyć 52,5% udziałów, których jeszcze nie posiadała."
+      ],
+      "extended_paragraphs": [
+        "Spółka-matka Lego, Kirkbi, ma zamiar nabyć 52,5% akcji Merlin, których jeszcze nie posiada.",
+        "Firma-matka Lego, Kirkbi, ogłosiła zawarcie umowy mającej na celu przejęcie pełnej kontroli nad niektórymi z największych atrakcji Wielkiej Brytanii, w tym Alton Towers, Cadbury World, Warwick Castle, Legoland i Thorpe Park.",
+        "Firma będąca właścicielem Lego Holding jest udziałowcem Merlin Entertainments od 2005 roku i ogłosiła w piątek, że zamierza nabyć 52,5% udziałów, których jeszcze nie posiadała.",
+        "Merlin Entertainments obsługuje atrakcje w 20 krajach, w tym kurorty i parki tematyczne Legolandu, przyciągając ponad 60 milionów gości rocznie.",
+        "Właściciel i przewodniczący Lego w czwartym pokoleniu, Thomas Kirk Kristiansen, powiedział, że jest podekscytowany możliwością stworzenia „jeszcze bardziej zabawnych wrażeń” w atrakcjach grupy."
+      ]
+    },
+    {
       "id": "makro-6-978bcf",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
@@ -1337,307 +1371,205 @@
       ]
     },
     {
-      "id": "makro-7-5eebf9",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Kierowcy płacą nawet o 12 pensów więcej za litr benzyny w „czarnych punktach”",
-      "original_title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "13:47",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "konkurencji stwierdził, że warsztaty pobierają wyższe opłaty w obszarach, w których konkuruje mniej sprzedawców detalicznych.",
-        "Konkurencji i Rynków (CMA) stwierdził, że sprzedawcy detaliczni ustalają wyższe ceny w niektórych „czarnych punktach”, gdzie kierowcy mają mniej możliwości wyboru, nazywając to „loterią kodów pocztowych”.",
-        "Organ regulacyjny stwierdził, że niektórzy kierowcy mogą zaoszczędzić nawet 200 funtów rocznie, korzystając z narzędzi do porównywania cen paliw."
-      ],
-      "extended_paragraphs": [
-        "Organ regulacyjny ds. konkurencji stwierdził, że warsztaty pobierają wyższe opłaty w obszarach, w których konkuruje mniej sprzedawców detalicznych.",
-        "Urząd ds. Konkurencji i Rynków (CMA) stwierdził, że sprzedawcy detaliczni ustalają wyższe ceny w niektórych „czarnych punktach”, gdzie kierowcy mają mniej możliwości wyboru, nazywając to „loterią kodów pocztowych”.",
-        "Organ regulacyjny stwierdził, że niektórzy kierowcy mogą zaoszczędzić nawet 200 funtów rocznie, korzystając z narzędzi do porównywania cen paliw.",
-        "Organizacja motoryzacyjna AA stwierdziła, że ​​raport stanowi „niszczycielski akt oskarżenia” wobec sposobu funkcjonowania branży.",
-        "Inna organizacja motoryzacyjna, RAC, stwierdziła, że ​​ustalenia są „rozczarowujące”, zwłaszcza biorąc pod uwagę ciągłe ograniczenie budżetów gospodarstw domowych."
-      ]
-    },
-    {
-      "id": "makro-2-bc2c07",
+      "id": "makro-2-6766b4",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 1,7 miliona) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "1,7 miliona"
-      ],
-      "title": "Ryanair zgłasza naruszenie danych, które dotknęło pół miliona pasażerów",
-      "original_title": "Ryanair reports data breach, affecting half a million passengers",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Ryanair i Jet2 dotknięte naruszeniem danych dotyczących 575 000 pasażerów",
+      "original_title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "is_foreign": true,
       "lang": "EN",
-      "time": "00:28",
+      "time": "11:14",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Brytyjska platforma sprzedaży Gumtree również zgłosiła „incydent związany z bezpieczeństwem cybernetycznym”, który miał wpływ na prywatne informacje o klientach.",
-        "Tania irlandzka linia lotnicza Ryanair poinformowała w piątek, że naruszenie danych w zewnętrznym serwisie płatniczym APEXX wpłynęło na dane osobowe nawet pół miliona pasażerów, lecz nie uzyskano dostępu do żadnych informacji o płatnościach.",
-        "Naruszenia są następstwem wielu podobnych problemów, w tym kilkudniowych zakłóceń w Ministerstwie Pracy i Emerytur w zeszłym miesiącu oraz szeregu innych wydarzeń w Wielkiej Brytanii i na całym świecie od tego czasu."
+        "Ryanair stwierdził, że naruszenie danych dotyczyło około 500 000 pasażerów, natomiast Jet2 stwierdził, że wpłynęło to na „ograniczone dane osobowe” 75 000 klientów Ryanair poinformował w piątek, że naruszenie danych w zewnętrznej usłudze płatniczej Apexx wpłynęło na dane osobowe około 500 000 pasażerów, ale nie uzyskano dostępu do żadnych informacji o płatnościach.",
+        "Problem dotyczył około 100 klientów Virgin Atlantic.",
+        "Jet2 twierdzi, że miało to wpływ na „ograniczone dane osobowe” 75 000 klientów, a w przypadku 23 klientów – z którymi się skontaktowano – uzyskano dostęp do szczegółów płatności."
       ],
       "extended_paragraphs": [
-        "Brytyjska platforma sprzedaży Gumtree również zgłosiła „incydent związany z bezpieczeństwem cybernetycznym”, który miał wpływ na prywatne informacje o klientach.",
-        "Tania irlandzka linia lotnicza Ryanair poinformowała w piątek, że naruszenie danych w zewnętrznym serwisie płatniczym APEXX wpłynęło na dane osobowe nawet pół miliona pasażerów, lecz nie uzyskano dostępu do żadnych informacji o płatnościach.",
-        "Naruszenia są następstwem wielu podobnych problemów, w tym kilkudniowych zakłóceń w Ministerstwie Pracy i Emerytur w zeszłym miesiącu oraz szeregu innych wydarzeń w Wielkiej Brytanii i na całym świecie od tego czasu.",
-        "Tylko w tym tygodniu firmy Woolworths w Australii i Australia Post doświadczyły cyberataków, które dotknęły miliony klientów.",
-        "Lotnisko Changi w Singapurze poinformowało, że skradziono dane osobowe około 1,7 miliona pasażerów."
+        "Ryanair stwierdził, że naruszenie danych dotyczyło około 500 000 pasażerów, natomiast Jet2 stwierdził, że wpłynęło to na „ograniczone dane osobowe” 75 000 klientów",
+        "Ryanair poinformował w piątek, że naruszenie danych w zewnętrznej usłudze płatniczej Apexx wpłynęło na dane osobowe około 500 000 pasażerów, ale nie uzyskano dostępu do żadnych informacji o płatnościach. Problem dotyczył około 100 klientów Virgin Atlantic.",
+        "Jet2 twierdzi, że miało to wpływ na „ograniczone dane osobowe” 75 000 klientów, a w przypadku 23 klientów – z którymi się skontaktowano – uzyskano dostęp do szczegółów płatności.",
+        "Apexx potwierdził BBC, że zidentyfikował „incydent związany z bezpieczeństwem”, który dotknął klientów Ryanair i Jet2, ale zapewnił, że został on „szybko opanowany”.",
+        "Brytyjska platforma sprzedaży Gumtree również zgłosiła w piątek „incydent związany z bezpieczeństwem cybernetycznym”, który miał wpływ na informacje o klientach prywatnych."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-8-c437dd",
+      "id": "tech-1-394eb2",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Kompresja bez zewnętrznych elektromagnesów. Zap Energy osiąga dwa kamienie milowe na drodze do ekonomicznej fuzji jądrowej",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/kompresja-bez-zewnetrznych-elektromagnesow-zap-energy-osiaga-dwa-kamienie-milowe-na-drodze-do-ekonomicznej-fuzji-jadrowej",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/z-pinch-1600x1092.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": true,
+      "summary_points": [
+        "Zamiast wykorzystywać kosztowne, rozbudowane cewki nadprzewodzące do utrzymywania paliwa termojądrowego w ryzach, amerykańska spółka Zap Energy stawia na kompaktową architekturę, w której sam prąd elektryczny przepływający przez plazmę generuje pole magnetyczne ściskające ją w wąską kolumnę, znaną jako Z-pinch.",
+        "Fundamentalnym rozwiązaniem stabilizującym kolumnę plazmy przed rozpadem jest technika przepływu ścinanego, w której zewnętrzne warstwy zjonizowanego gazu przemieszczają się znacznie szybciej od jego rdzenia.",
+        "Pomiary diagnostyczne przeprowadzone na urządzeniu FuZE-Q za pomocą rozpraszania Thomsona – metody wykorzystującej rozproszone światło laserowe do precyzyjnego określania parametrów plazmy – wykazały, że naddźwiękowe krawędzie zewnętrzne poruszały się o ponad 320 000 kilometrów na godzinę szybciej niż centrum kolumny ."
+      ],
+      "extended_paragraphs": [
+        "Zamiast wykorzystywać kosztowne, rozbudowane cewki nadprzewodzące do utrzymywania paliwa termojądrowego w ryzach, amerykańska spółka Zap Energy stawia na kompaktową architekturę, w której sam prąd elektryczny przepływający przez plazmę generuje pole magnetyczne ściskające ją w wąską kolumnę, znaną jako Z-pinch. Choć taki układ pozwala drastycznie zmniejszyć rozmiary i koszty przyszłych reaktorów, niestabilizowane kolumny Z-pinch ulegają samorzutnemu […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Opublikowane w nowej pracy naukowej oraz prezentacjach branżowych wyniki eksperymentów na platformach FuZE ( Fusion Z-pinch Experiment ) dowodzą jednak przełamania tej bariery: spółka zrealizowała dwa kluczowe kamienie milowe w ramach programu rozwojowego Departamentu Energii USA (DOE – Milestone-Based Fusion Development Program ), kończąc tym samym z kompletem sukcesów wszystkie dotychczasowe etapy obu faz tego programu.",
+        "Fundamentalnym rozwiązaniem stabilizującym kolumnę plazmy przed rozpadem jest technika przepływu ścinanego, w której zewnętrzne warstwy zjonizowanego gazu przemieszczają się znacznie szybciej od jego rdzenia. Pomiary diagnostyczne przeprowadzone na urządzeniu FuZE-Q za pomocą rozpraszania Thomsona – metody wykorzystującej rozproszone światło laserowe do precyzyjnego określania parametrów plazmy – wykazały, że naddźwiękowe krawędzie zewnętrzne poruszały się o ponad 320 000 kilometrów na godzinę szybciej niż centrum kolumny .",
+        "Taki gradient prędkości pozwolił utrzymać stabilność plazmy przez ponad 15 mikrosekund (15 milionowych części sekundy), co wielokrotnie przewyższa czas życia klasycznego Z-pinchu i zbliża się do progów wymaganych w zastosowaniach komercyjnych.",
+        "Równolegle na drugiej platformie badawczej, FuZE-3, inżynierowie zademonstrowali rekordową kompresję paliwa termojądrowego. Urządzenie to rozbudowano o dodatkową elektrodę aplikującą drugi impuls prądu elektrycznego, co pozwala na dalsze, gwałtowne ściśnięcie przemieszczającej się plazmy i zbliżenie do siebie jąder atomowych."
+      ]
+    },
+    {
+      "id": "tech-6-ca9c94",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 50 miliardów dolarów, 42%, 1%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "50 miliardów dolarów",
+        "42%",
+        "1%"
+      ],
+      "title": "Według doniesień OpenAI odnotowuje znaczne spowolnienie przychodów",
+      "original_title": "OpenAI reportedly sees major revenue slowdown",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:27",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Według doniesień OpenAI nie zrealizowało większości swoich docelowych przychodów w listopadzie.",
+        "Według raportu opublikowanego w Wall Street Journal OpenAI nie zrealizowało w listopadzie większości swoich celów dotyczących przychodów, a wzrost znacznie spowolnił w porównaniu z latem i wczesną jesienią.",
+        "Na przykład WSJ twierdzi, że sprzedaż produktu korporacyjnego OpenAI przekroczyła docelowe przychody firmy o 42%."
+      ],
+      "extended_paragraphs": [
+        "Według doniesień OpenAI nie zrealizowało większości swoich docelowych przychodów w listopadzie.",
+        "Według raportu opublikowanego w Wall Street Journal OpenAI nie zrealizowało w listopadzie większości swoich celów dotyczących przychodów, a wzrost znacznie spowolnił w porównaniu z latem i wczesną jesienią.",
+        "Na przykład WSJ twierdzi, że sprzedaż produktu korporacyjnego OpenAI przekroczyła docelowe przychody firmy o 42%. Według doniesień subskrypcje konsumenckie również nie osiągnęły zakładanych celów, a firma miała trudności z zwiększeniem wydatków dużych reklamodawców.",
+        "Ogólnie rzecz biorąc, sprzedaż firmy klientom korporacyjnym wzrosła jedynie o 1% w ujęciu miesięcznym, podczas gdy sprzedaż konsumencka wzrosła o 6%. WSJ twierdzi również, że wydatki kluczowych klientów OpenAI, takich jak GitHub, Jane Street i OpenRouter, gwałtownie spadły.",
+        "Wynika to z wcześniejszego raportu WSJ, z którego wynikało, że roczne przychody OpenAI na koniec listopada oscylowały wokół 50 miliardów dolarów, co sugeruje, że wzrost zatrzymał się w ciągu ostatnich kilku miesięcy."
+      ]
+    },
+    {
+      "id": "tech-7-a51109",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Trzeci raz w tym tygodniu zmieniam hasło i Tobie też radzę. Zobacz, dlaczego",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
+      "source": "Antyweb Innowacje",
+      "source_url": "https://antyweb.pl/trzeci-raz-w-tym-tygodniu-zmieniam-haslo-i-tobie-tez-radze-zobacz-dlaczego",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/close-fictive-letters.jpg",
+      "image_source": "Fot. / Źródło: Antyweb Innowacje",
+      "lead_story": false,
+      "summary_points": [
+        "Liczne firmy alarmują, że padły ofiarą ataków hakerskich.",
+        "Zmień często używane hasła, bo problem może dotyczyć także i Ciebie.",
+        "Zawsze wydawało mi się, że używam dość skomplikowanych i bezpiecznych haseł."
+      ],
+      "extended_paragraphs": [
+        "Liczne firmy alarmują, że padły ofiarą ataków hakerskich. Zmień często używane hasła, bo problem może dotyczyć także i Ciebie.",
+        "Zawsze wydawało mi się, że używam dość skomplikowanych i bezpiecznych haseł. Różne kombinacje do różnych kont, znaki specjalne, brak powiązań z danymi osobowymi i powtarzających się ciągów znaków. Mimo to już trzeci raz w tym tygodniu otrzymuję powiadomienie o konieczności zmiany hasła, bo podmiot doznał ataku ze strony botów. Te trzy przykłady to zaledwie wierzchołek góry lodowej – w ostatnich dniach możemy mówić o małej pladze incydentów bezpieczeństwa i wiele wskazuje na to, że będzie ich coraz więcej. Czas przygotować się na niespokojną przyszłość.",
+        "Wizz Air, KFC i GreenWay. Te trzy firmy na przestrzeni ostatnich kilku dni ostrzegły mnie przed wyciekiem danych oraz zaprosiły mnie do zmiany hasła w trybie natychmiastowym. Powód? Nasilone próby logowania przez automatyczne boty – i to tylko na głównym adresie mailowym! Trochę mnie to zaskoczyło, więc zacząłem szperać dalej – nie tylko po sieci, ale też w moich alternatywnych skrzynkach. Co się okazało? Że do tej listy należy dopisać też Ryanair, sklep iParts, platformę Stuart czy nawet Pajacyka, prowadzonego przez Polską Akcję Humanitarną.",
+        "W przypadku Wizz Air sprawa jest zresztą poważniejsza, bo przewoźnik przyznał, że ktoś niepowołany dostał się do adresów e-mail klientów i tzw. hashy haseł, czyli skrótów generowanych z hasła jednokierunkowym przekształceniem matematycznym, których nie da się bezpośrednio odwrócić. Same hasła więc nie wyciekły, ale te proste i popularne (typu admin123) da się odgadnąć, przepuszczając przez ten sam algorytm miliony typowych kombinacji i porównując wyniki – stąd mailowa prośba o natychmiastową zmianę.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → A z czego to wynika? Cóż, najbardziej prawdopodobne wyjaśnienie tkwi w… AI. Sztuczna inteligencja, owszem, służy nam dzielnie w wyszukiwaniu przepisów na sernik, transkrypcji nagrań i generowaniu nieśmiesznych memów, ale ma też swoją mroczną stronę."
+      ]
+    },
+    {
+      "id": "tech-8-a0c2bb",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 4,3 miliarda dolarów, 17 mln dolarów, 14,3 mln dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "4,3 miliarda dolarów",
-        "17 mln dolarów",
-        "14,3 mln dolarów"
-      ],
-      "title": "Rachunki za leczenie przytłaczają Amerykanów, a dyrektorzy placówek służby zdrowia zabierają do domu 4,3 miliarda dolarów: raport",
-      "original_title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:44",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
-      "image_source": "Fot. / Źródło: Ars Technica",
-      "lead_story": true,
-      "summary_points": [
-        "Reporterzy statystyczni przeanalizowali „faktycznie zrealizowane zyski” ponad 350 dyrektorów generalnych.",
-        "Analiza opublikowana w piątek przez Stat wykazała, że ​​w roku finansowym 2025 dyrektorzy generalni 237 czołowych firm z branży opieki zdrowotnej zarabiali średnio 17 mln dolarów, w porównaniu ze średnią 14,3 mln dolarów w 2024 r., co oznacza 19-procentowy wzrost ich wynagrodzeń.",
-        "Spośród dyrektorów generalnych 96 zarobiło co najmniej 10 milionów dolarów, a sześciu zarobiło 100 milionów dolarów lub więcej."
-      ],
-      "extended_paragraphs": [
-        "Reporterzy statystyczni przeanalizowali „faktycznie zrealizowane zyski” ponad 350 dyrektorów generalnych.",
-        "Analiza opublikowana w piątek przez Stat wykazała, że ​​w roku finansowym 2025 dyrektorzy generalni 237 czołowych firm z branży opieki zdrowotnej zarabiali średnio 17 mln dolarów, w porównaniu ze średnią 14,3 mln dolarów w 2024 r., co oznacza 19-procentowy wzrost ich wynagrodzeń. Spośród dyrektorów generalnych 96 zarobiło co najmniej 10 milionów dolarów, a sześciu zarobiło 100 milionów dolarów lub więcej.",
-        "Na szczycie listy znalazł się Leonard Schleifer, dyrektor generalny i współzałożyciel Regeneron Pharmaceuticals, który zarobił aż 514 milionów dolarów. Prawie wszystkie pieniądze pochodziły z przyznanych nagród i opcji na akcje.",
-        "Ogółem ponad 350 dyrektorów generalnych sektora opieki zdrowotnej w USA zarobiło łącznie 4,3 miliarda dolarów.",
-        "Inne wybitne osoby w pierwszej dziesiątce najlepiej zarabiających to David Ricks, dyrektor generalny Eli Lilly, twórca hitowych leków GLP-1 GLP-1 Mounjaro i Zepbound. Ricks zarobił 104 miliony dolarów, a Stat zauważył, że jego akcje są warte prawie 1,2 miliarda dolarów. W zeszłym roku wycena Eli Lilly przekroczyła 1 bilion dolarów, a oczekuje się, że sprzedaż leków GLP-1 wyniesie 60 miliardów dolarów. Dzieje się tak pomimo tego, że wiele programów ubezpieczeń pracodawców w USA wycofuje ubezpieczenie leków ze względu na koszty stratosferyczne."
-      ]
-    },
-    {
-      "id": "tech-4-66ff5a",
-      "entity_tag": "Tesla / SpaceX",
-      "sector": "Motoryzacja & Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Tesla / SpaceX (Motoryzacja & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "SpaceX buduje 20-metrowy mur wokół swojego centrum danych. Czy to powstrzyma skargi?",
-      "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "20:57",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Centra danych Colossus firmy SpaceX były celem procesów sądowych, w których zarzucano im uciążliwość związaną z hałasem.",
-        "Może ściana załatwi sprawę?",
-        "SpaceX buduje 20-metrowy mur wokół swojego centrum danych."
-      ],
-      "extended_paragraphs": [
-        "Centra danych Colossus firmy SpaceX były celem procesów sądowych, w których zarzucano im uciążliwość związaną z hałasem. Może ściana załatwi sprawę?",
-        "SpaceX buduje 20-metrowy mur wokół swojego centrum danych. Czy to powstrzyma skargi? Tim De Chant 12:57 PST · 11 grudnia 2026 r. Dobre ściany czynią dobrych sąsiadów, mówi przysłowie. Czy dotyczy to również centrów danych?",
-        "SpaceX planuje zbudować sześciopiętrowy mur wokół elektrowni Southaven w stanie Mississippi, która zasila centra danych Colossus. Burmistrz miasta twierdzi, że ściana ma wyciszyć hałas, choć firma rutynowo stara się oddalić skargi sąsiadów na jej temat.",
-        "Według burmistrza Southaven, Darrena Musselwhite’a, stacja Fox13 Memphis poinformowała, że ​​mierzący 20 metrów mur ma zostać oddany do użytku pod koniec stycznia.",
-        "Musselwhite już od jakiegoś czasu zgłasza skargi dotyczące hałasu. W listopadzie 2025 r. powiedział Mississippi Today, że „hałas to głównie tymczasowy hałas związany z budową, który ustąpi w ciągu kilku dni. xAI zapewniło miasto, że w ciągu kilku dni zostaną wprowadzone wszelkie niezbędne korekty, aby złagodzić wszelki hałas i nie wpływać w żaden sposób negatywnie na okoliczne inwestycje i dzielnice”."
-      ]
-    },
-    {
-      "id": "tech-6-031310",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 3,6 miliona) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "3,6 miliona"
-      ],
-      "title": "Współzałożyciel firmy Anthropic, Tom Brown, daje dzieciom część boomu na sztuczną inteligencję",
-      "original_title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "18:35",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Każde amerykańskie dziecko urodzone w latach 2022–2026 wkrótce otrzyma część Anthropic dzięki uprzejmości jednego z jej założycieli.",
-        "Współzałożyciel Anthropic, Tom Brown, daje dzieciom cząstkę boomu na sztuczną inteligencję Connie Loizos 10:35 PST · 11 grudnia 2026 Tom Brown, współzałożyciel firmy Anthropic zajmującej się sztuczną inteligencją, powiedział w piątek, że on i jego żona Michelle przekażą część swoich osobistych zasobów Anthropic prawie 20 milionom amerykańskich dzieci.",
-        "Pomysł: każde dziecko urodzone w latach 2022–2026 – czyli około 3,6 miliona dzieci rocznie – otrzyma część prezentu za pośrednictwem konta Trump."
-      ],
-      "extended_paragraphs": [
-        "Każde amerykańskie dziecko urodzone w latach 2022–2026 wkrótce otrzyma część Anthropic dzięki uprzejmości jednego z jej założycieli.",
-        "Współzałożyciel Anthropic, Tom Brown, daje dzieciom cząstkę boomu na sztuczną inteligencję Connie Loizos 10:35 PST · 11 grudnia 2026 Tom Brown, współzałożyciel firmy Anthropic zajmującej się sztuczną inteligencją, powiedział w piątek, że on i jego żona Michelle przekażą część swoich osobistych zasobów Anthropic prawie 20 milionom amerykańskich dzieci.",
-        "Pomysł: każde dziecko urodzone w latach 2022–2026 – czyli około 3,6 miliona dzieci rocznie – otrzyma część prezentu za pośrednictwem konta Trump.",
-        "Konta Trump, znane formalnie jako konta 530A, działają jako rodzaj indywidualnego konta emerytalnego dla osób poniżej 18 roku życia, z korzyściami podatkowymi. Utworzone na mocy ustawy podpisanej w lipcu ubiegłego roku, zaczęły przyjmować datki 4 lipca. Departament Skarbu przekazał również pojedynczą składkę w wysokości 1000 dolarów na rzecz kwalifikujących się obywateli USA urodzonych w latach 2025–2028.",
-        "Możesz także umieszczać akcje na tych kontach dzięki tymczasowym zasadom wydanym przez Departament Skarbu i IRS pod koniec września, które mogły, ale nie muszą, mieć coś wspólnego z listopadową ofertą publiczną Anthropic. (Sekretarz skarbu USA Scott Bessent powiedział CNBC kilka tygodni temu, że anonimowy współzałożyciel Anthropic przekaże prezent Trump Accounts, więc za kulisami nastąpiła pewna koordynacja.)"
-      ]
-    },
-    {
-      "id": "tech-1-363361",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Chińczycy stworzyli węzeł bez fizycznego materiału. Nagle stało się coś szokującego",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:56",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/wezel-swietlny-transport-komorki-chiny",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/wezel-swiatla-1600x900.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Czy można zawiązać supeł ze światła?",
-        "Wydawałoby się to kompletnie nieosiągalne, a naukowcy z Chin pokazali, jak bardzo się mylimy.",
-        "Wykorzystując laser i specjalnie zaprojektowane hologramy, stworzyli świecący, trójwymiarowy węzeł, który istnieje w przestrzeni bez żadnego fizycznego materiału."
-      ],
-      "extended_paragraphs": [
-        "Czy można zawiązać supeł ze światła? Wydawałoby się to kompletnie nieosiągalne, a naukowcy z Chin pokazali, jak bardzo się mylimy. Wykorzystując laser i specjalnie zaprojektowane hologramy, stworzyli świecący, trójwymiarowy węzeł, który istnieje w przestrzeni bez żadnego fizycznego materiału. Za eksperyment odpowiada zespół naukowców kierowany przez Yixiana Qiana z Zhejiang Normal University, który zaprezentował przebieg swojego […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Chińczycy stworzyli węzeł bez fizycznego materiału. Nagle stało się coś szokującego \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Za eksperyment odpowiada zespół naukowców kierowany przez Yixiana Qiana z Zhejiang Normal University, który zaprezentował przebieg swojego eksperymentu w Physical Review Letters . Ale skoro światło nie jest fizycznie istniejącą nicią, to w jaki sposób mielibyśmy z niego zrobić supeł? Jak się okazuje, odpowiednie właściwości fal świetlnych można układać w skomplikowane struktury przestrzenne.",
-        "Czytaj też: Grzyb z Czarnobyla może teraz chronić ludzi. Powstaje nowatorski materiał",
-        "Wcześniejsze eksperymenty pozwalały tworzyć węzły optyczne, choć miały one pewną istotną cechę: powstawały przede wszystkim w obszarach ciemności, czyli miejscach, w których fale świetlne wzajemnie się wygaszały. W najnowszym eksperymencie badacze poszli o krok dalej. Zamiast wykorzystywać ciemne linie, stworzyli strukturę, w której światło jest skoncentrowane wzdłuż całej zapętlonej trajektorii. Oznacza to, że powstał rzeczywisty, świecący węzeł, a nie jedynie przestrzenna struktura wyznaczona przez brak światła.",
-        "Naukowcy wybrali tak zwany węzeł trójlistny, czyli najprostszy nietrywialny węzeł matematyczny, przypominający pętlę skrzyżowaną w trzech miejscach. Do stworzenia niezwykłej konstrukcji wykorzystali laser oraz urządzenie nazywane przestrzennym modulatorem światła. To specjalny ekran ciekłokrystaliczny, który pozwala precyzyjnie kontrolować właściwości fali świetlnej."
-      ]
-    },
-    {
-      "id": "tech-2-f69cfb",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 10%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "10%"
-      ],
-      "title": "Najnowszym projektem współzałożyciela Zoox jest zmiennokształtny robot dostawczy",
-      "original_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:11",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Hyprlabs, firma, której współzałożycielem jest Tim Kentley-Klay, twierdzi, że kieruje się modelem biznesowym, który eliminuje opłaty za dostawę dla klientów.",
-        "Najnowszy projekt współzałożyciela firmy Zoox to zmiennokształtny robot dostawczy Lucas Ropek 16:11 PST · 11 grudnia 2026 r. W czwartek w eleganckiej lokalu na najwyższym piętrze Ferry Building w San Francisco niewielki tłum dobrze ubranych widzów wybuchł brawami, gdy robot dostarczył sałatkę na kobiecy stół.",
-        "Dostawa sałatki – i nie, nie była to sałatka z homara – miała być czymś więcej niż imprezową sztuczką."
-      ],
-      "extended_paragraphs": [
-        "Hyprlabs, firma, której współzałożycielem jest Tim Kentley-Klay, twierdzi, że kieruje się modelem biznesowym, który eliminuje opłaty za dostawę dla klientów.",
-        "Najnowszy projekt współzałożyciela firmy Zoox to zmiennokształtny robot dostawczy Lucas Ropek 16:11 PST · 11 grudnia 2026 r. W czwartek w eleganckiej lokalu na najwyższym piętrze Ferry Building w San Francisco niewielki tłum dobrze ubranych widzów wybuchł brawami, gdy robot dostarczył sałatkę na kobiecy stół.",
-        "Dostawa sałatki – i nie, nie była to sałatka z homara – miała być czymś więcej niż imprezową sztuczką. Była to publiczna prezentacja Roobota, najnowszego dzieła Hyprlabs, startupu założonego przez byłego dyrektora generalnego i współzałożyciela Zoox Tima Kentleya-Klaya.",
-        "Firma Hyprlabs spędziła ostatnie cztery lata na opracowywaniu Roobota, robota wyposażonego w duże, a czasem jaskrawe opony, zaprojektowanego do transportu żywności z restauracji do domów lub biur klientów. Chociaż w tej kategorii jest wielu konkurentów, w tym Serve Robotics, Starship i DoorDash, Roobot ma kilka unikalnych cech konstrukcyjnych, które, jak ma nadzieję Kentley-Klay, odróżnią go od rosnącej floty botów dostawczych, które coraz częściej krążą po ulicach Ameryki.",
-        "Hyprlabs twierdzi, że nie będzie pobierać opłaty za dostawę – klienci, którzy otrzymają jedzenie dostarczane przez Roobota, nie będą musieli płacić firmie ani centa. \"Restauracje płacą stałą opłatę platformową w wysokości 10%. Klienci płacą dokładnie zero za dostawę. Napiwki trafiają do personelu restauracji, który przygotował posiłek\" – twierdzi startup."
-      ]
-    },
-    {
-      "id": "tech-3-bb8e4b",
-      "entity_tag": "Złoto (XAU/USD)",
-      "sector": "Surowce Szlachetne",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Inteligentne pierścienie nie muszą być nudne. Qring Titan 2 Duo zrywa z klasyką",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:01",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/inteligentne-pierscienie-nie-musza-byc-nudne-qring-titan-2-duo-zrywa-z-klasyka",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/qring-titan-2-duo-6.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Ostatnio coraz popularniejsza staje się dyskretna elektronika.",
-        "Inteligentne pierścienie, opaski bez ekranów, nawet słuchawki, które bardziej przypominają biżuterię – wszystko to ma spełniać swoje zadanie, ale jednocześnie stanowić element codziennej stylizacji.",
-        "W przypadku inteligentnych pierścieni producenci stawiają więc na minimalizm i zachowawcze kolory."
-      ],
-      "extended_paragraphs": [
-        "Ostatnio coraz popularniejsza staje się dyskretna elektronika. Inteligentne pierścienie, opaski bez ekranów, nawet słuchawki, które bardziej przypominają biżuterię – wszystko to ma spełniać swoje zadanie, ale jednocześnie stanowić element codziennej stylizacji. W przypadku inteligentnych pierścieni producenci stawiają więc na minimalizm i zachowawcze kolory. Ty króluje srebro i złoto w różnych odcieniach, ale choć to klasyczne […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Inteligentne pierścienie nie muszą być nudne. Qring Titan 2 Duo zrywa z klasyką \" ? Dodaj CHIP.pl do preferowanych źródeł w Google To właśnie zrobiono w modelu Qring Titan 2 Duo. Jego projektanci postanowili zainspirować się trikiem jubilerskim i zamiast w bezpieczną nudę, poszli w połączenie kilku odcieni metalu w jednej bryle.",
-        "Producent postawił w tych pierścieniach na połączenia kolorów, jednak nie takie typowe. Na pierwszy rzut oka nazwy dwóch dostępnych wykończeń – Pink and White Gold oraz Black and White Gold – brzmią dość prosto, ale pomijają detal, który robi tu całą robotę. Między szerszymi pasami koloru oraz wzdłuż zaokrąglonych krawędzi biegną cienkie, złote linie. Ten zabieg sprawia, że obrączka sprawia wrażenie kilku różnych pierścionków noszonych jeden obok drugiego, co świetnie przełamuje jej szerokość i dodaje lekkości.",
-        "Czytaj też: Smartwatch z gigantyczną baterią i okulary z elektrochromatycznymi szkłami. Xiaomi znów zaskakuje premierami",
-        "Taki dwukolorowy układ daje też sporą swobodę podczas kompletowania codziennych dodatków. Wariant z różowym złotem naturalnie odnajdzie się w towarzystwie złotej bransoletki, podczas gdy wersja z czarnym pasem nabiera bardziej wyrazistego charakteru obok klasycznego, stalowego zegarka. Jasny, neutralny pasek w obu wersjach pełni rolę łącznika, dzięki któremu bez obaw można mieszać ze sobą różne odcienie biżuterii. Trzeba jedynie pamiętać, że sam pierścień pozostaje dość szeroki, więc osoby przyzwyczajone wyłącznie do bardzo cienkich obrączek na początku na pewno poczują jego obecność na palcu."
-      ]
-    },
-    {
-      "id": "tech-5-b0b071",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "A po seansie Kevina – karaoke. Epson ma pomysł na świąteczną rozrywkę dla całej rodziny",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/a-po-seansie-kevina-karaoke-epson-ma-pomysl-na-swiateczna-rozrywke-dla-calej-rodziny",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/epson-swiateczna-promocja-1-1.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "title": "Na sprzedaż: Niestandardowy program kosmiczny, gotowy do uruchomienia",
+      "original_title": "For sale: Custom space program, ready to launch",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "12:11",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+      "image_source": "Fot. / Źródło: Ars Technica",
       "lead_story": false,
       "summary_points": [
-        "Święta to dobry moment, żeby na chwilę zwolnić, odłożyć telefony i spędzić trochę czasu razem.",
-        "Można po raz setny obejrzeć Kevina samego w domu, usiąść przy pierwszym odcinku nowego Harry’ego Pottera albo urządzić wieczór z muzyką.",
-        "A gdyby tak połączyć te wszystkie pomysły w jednym zestawie?"
+        "Kraje nie potrzebują już krajowego programu kosmicznego.",
+        "Co to oznacza dla geopolityki?",
+        "Aby niezależnie sprawdzić skuteczność tego ataku, „The New York Times” zwrócił się częściowo do firmy satelitarnej o nazwie Umbra."
       ],
       "extended_paragraphs": [
-        "Święta to dobry moment, żeby na chwilę zwolnić, odłożyć telefony i spędzić trochę czasu razem. Można po raz setny obejrzeć Kevina samego w domu, usiąść przy pierwszym odcinku nowego Harry’ego Pottera albo urządzić wieczór z muzyką. A gdyby tak połączyć te wszystkie pomysły w jednym zestawie? Epson przygotował świąteczną promocję, w której kompaktowy projektor Lifestudio […]",
-        "Epson przygotował świąteczną promocję, w której kompaktowy projektor Lifestudio Pop EF-61W można kupić razem z dwoma bezprzewodowymi mikrofonami karaoke. To propozycja dla tych, którzy chcą zamienić zwykły wieczór w domowy seans, sesję karaoke lub po prostu pograć na naprawdę gigantycznym ekranie.",
-        "W ostatnich latach projektory w końcu zerwały z biurową, nieporęczną konstrukcją, stając się czymś, co bez wstydu możemy trzymać w salonie, a w razie potrzeby przenieść później do sypialni i nie nabawić się przy tym bólu kręgosłupa. Epson Lifestudio Pop EF-61W zdecydowanie pasuje do ten nowej wizji. To przenośny projektor Full HD, który pozwala wyświetlić obraz o przekątnej nawet 150 cali. Nie trzeba przy tym organizować w domu osobnej sali kinowej. Urządzenie jest niewielkie i lekkie, więc można bez trudu przenosić je między pomieszczeniami, a nawet zabrać ze sobą na spotkanie ze znajomymi. Wystarczy więc kawałek pustej ściany i można cieszyć się seansem.",
-        "Wiele osób obawia się projektorów ze względu na skomplikowaną konfigurację i ustawianie tego wszystkiego. Dlatego Epson dodał nam tu funkcję Intelligent Instant Setup, która sprawia, że projektor automatycznie dostosowuje ustawienia obrazu po uruchomieniu, dzięki czemu nie trzeba marnować czasu (i nerwów) na robienie tego samemu. Włączamy urządzenie, wybieramy film i można zaczynać seans.",
-        "Za wyświetlanie obrazu odpowiada technologia 3LCD z RGB-LED i mamy tu jasność na poziomie 700 lumenów. Epson podkreśla, że pozwala to uzyskać żywe, naturalne kolory bez charakterystycznego dla niektórych projektorów efektu tęczy. To ważne szczególnie wtedy, gdy na dużym ekranie oglądamy nie tylko filmy, ale też transmisje sportowe czy koncerty."
+        "Kraje nie potrzebują już krajowego programu kosmicznego. Co to oznacza dla geopolityki?",
+        "Aby niezależnie sprawdzić skuteczność tego ataku, „The New York Times” zwrócił się częściowo do firmy satelitarnej o nazwie Umbra. Umbra obsługuje satelity radarowe wyposażone w czujniki, które potrafią przebić się przez chmury i widzieć ciemność, ujawniając informacje o tym, co dzieje się pod ziemią o każdej porze, niezależnie od tego, czy jest pogodny dzień, czy pochmurny. Statek kosmiczny wysyła fale radiowe na ziemię (oraz na szczyty budynków i spalone szkielety odrzutowców); fale te odbijają się i wracają do statku kosmicznego. Oprogramowanie może wygenerować obraz krajobrazu na podstawie zmiany fal. W przypadku doniesień „The Times” satelity Umbry obserwujące rosyjską bazę lotniczą zauważyły, że siedem bombowców strategicznych zamieniło się w plamy popiołu.",
+        "Tego rodzaju wszechstronne spojrzenie było pożądane w agencjach amerykańskich: Siły Powietrzne, NASA, Narodowe Biuro Rozpoznania i Narodowa Agencja Wywiadu Geoprzestrzennego dały firmie z biurami w Kalifornii i Wirginii kontrakty warte miliony dolarów.",
+        "Okazuje się, że inne kraje też chcą się w to włączyć. Odkąd w 2021 r. Umbra wystrzeliła swojego pierwszego komercyjnego satelitę, rządy zażądały nie tylko danych, jak żądał „The New York Times”, ale także gotowych systemów radarów kosmicznych.",
+        "Początkowo firma była zainteresowana jedynie sprzedażą danych rządów zagranicznych z ich satelitów, ograniczając się do zdjęć i analiz radarowych, powiedział Todd Master, dyrektor ds. strategii w Umbra. Jednak po wielokrotnych prośbach z zagranicy, powiedział Joe Morrison, wiceprezes firmy ds. teledetekcji, Umbra otworzyła nową linię biznesową o nazwie Mission Solutions, która umożliwia krajom zakup tak zwanych suwerennych zdolności kosmicznych. Oznacza to, że kraje i inni klienci mogą poprosić firmę Umbra o zbudowanie dla nich niestandardowej konstelacji satelitów, dzięki czemu nie będą musieli dzielić czasu z innymi klientami i będą mogli dostosować jej wykorzystanie do swoich konkretnych potrzeb."
       ]
     },
     {
-      "id": "tech-7-f9c6de",
+      "id": "tech-2-81463b",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Czy żądny przygód duch Riviana zdoła przetrwać erę robotaxi?",
+      "original_title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:06",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-headlight.jpg?resize=1200,799",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Outdoorowa marka Rivian jest przeciwieństwem nowego autonomicznego Ubera – D2.",
+        "Czy żądny przygód duch Riviana zdoła przetrwać erę robotaxi?",
+        "Tim De Chant 10:06 PST · 12 grudnia 2026 r. Firma Rivian zaprezentowała w tym tygodniu D2, specjalnie skonstruowany pojazd autonomiczny, który w 2028 r. ma dołączyć do aplikacji do transportu pasażerów Ubera."
+      ],
+      "extended_paragraphs": [
+        "Outdoorowa marka Rivian jest przeciwieństwem nowego autonomicznego Ubera – D2. Oto jak może ewoluować.",
+        "Czy żądny przygód duch Riviana zdoła przetrwać erę robotaxi? Tim De Chant 10:06 PST · 12 grudnia 2026 r. Firma Rivian zaprezentowała w tym tygodniu D2, specjalnie skonstruowany pojazd autonomiczny, który w 2028 r. ma dołączyć do aplikacji do transportu pasażerów Ubera. D2 zapewnia firmie Rivian pozycję na rozwijającym się rynku robotxi, choć stawia także markę kojarzoną z przygodą i indywidualizmem na niezręcznych podstawach.",
+        "Z technologicznego i ekonomicznego punktu widzenia D2 ma duży sens. Pojazdy autonomiczne poczyniły ogromne postępy, a każdy producent samochodów pozostający na uboczu ryzykuje zagrożeniem dla swojej przyszłości. Wydaje się, że Rivian jest w tym przypadku w dobrej sytuacji, jeśli można oprzeć się na pierwszych recenzjach funkcji automatycznej jazdy Point to Point bez użycia rąk.",
+        "Jednak z punktu widzenia marki D2 stanowi dylemat dla młodego producenta samochodów, który przez lata kultywował odrębną tożsamość. To dylemat, przed którym stanie każdy producent samochodów, jeśli pojazdy autonomiczne będą w stanie spełnić swoje obietnice.",
+        "Od samego początku Rivian prezentował się jako producent samochodów dla niezależnych, żądnych przygód i lubiących spędzać czas na świeżym powietrzu kierowców. Widać wysiłki firmy rozwijające markę. Rivian nie tylko sprzedaje pojazdy elektryczne, ale także styl życia, który prawdopodobnie obejmuje posiadanie psa, preferowanie dni w proszku i popijanie kawy z izolowanego kubka MiiR."
+      ]
+    },
+    {
+      "id": "tech-3-cd9be2",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1645,355 +1577,419 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Fizycy kwantowi robią rzeczy niemożliwe. Tu wystarczyły lustra i laser",
+      "title": "Nawet nie wiedziałem, że drewno może być tak wytrzymałe. W nowym wydaniu dorównuje aluminium",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:30",
-      "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/lustra-laser-zjawiska-kwantowe",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/lustro1.jpeg",
-      "image_source": "Fot. / Źródło: Antyweb Innowacje",
+      "time": "17:59",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/zmodyfikowane-drewno-wytrzymalsze-niz-aluminium",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/material-drewno-1600x1067.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Nawet gdyby \"ścisnąć\" drgania cieplne lustra, jego położenia wciąż nie dałoby się idealnie ustalić.",
-        "Tak fizycy zbliżyli się do kwantowego poziomu niepewności za pomocą li tylko światła, które przy każdym odbiciu...",
-        "lekko popychało zwierciadło w przestrzeni."
+        "Drewno bez wątpienia ma wiele zastosowań i już od zarania dziejów pomagało ludzkości na różne sposoby.",
+        "Teraz ich lista może się jeszcze bardziej wydłużyć, ponieważ naukowcy ze Szwecji opracowali metodę, która pozwala przekształcić zwykłe drewno w cienki, przezroczysty i elastyczny materiał o wyjątkowych właściwościach mechanicznych.",
+        "Punktem wyjścia była balsa, czyli wyjątkowo lekkie drewno wykorzystywane między innymi w modelarstwie, konstrukcji łodzi czy też jako materiał wypełniający łopaty turbin wiatrowych."
       ],
       "extended_paragraphs": [
-        "Nawet gdyby \"ścisnąć\" drgania cieplne lustra, jego położenia wciąż nie dałoby się idealnie ustalić. Tak fizycy zbliżyli się do kwantowego poziomu niepewności za pomocą li tylko światła, które przy każdym odbiciu... lekko popychało zwierciadło w przestrzeni.",
-        "To trochę jak z linijką trzymaną przy krawędzi stołu tak, żeby jej wolny koniec mógł drgać: dokładnie tak, jak robi się to w trakcie \"grania\" na linijce. W doświadczeniu z 7 grudnia 2026 roku w Nature Physics, coś takiego przypominała belka zakończona okrągłym lustrem. Gdy tylko belka się uginała, zwierciadło przesuwało się wraz z nią, a ślad tego owego ruchu można były wyczytać z odbitego światła. Badaczy z MIT, Louisiana State University i University of Arizona zainteresowało, jak dokładnie da się określić stan takiego układu, zanim kolejne drgnięcie zmieni jego położenie.",
-        "W laboratorium w Luizjanie badacze schłodzili układ do 50 kelwinów, to ok. minus 223 stopni Celsjusza. Tak ograniczono przypadkowe drgania cieplne, które zwykle maskują znacznie subtelniejsze efekty kwantowe. Zasada jest prosta: im niższa temperatura, tym mniejsze drgania w układzie. Naprzeciwko ruchomego lustra, w odległości zaledwie centymetra, zamieszczono drugie zwierciadło. Pomiędzy nimi krążyło laserowe światło. Badacze szacują, iż pojedynczy foton mógł odbić się od ruchomego lustra około tysiąca razy, zanim poleciał poza układ.",
-        "Skąd tu aż tyle odbić? Gdy belka się ugina, zmienia się odległość między zwierciadłami, a wraz z nią droga, którą przebywa światło w postaci fali. Po wielu powrotach światła do tego samego lustra nawet niewielkie wychylenie zostawia w fazie fali ślad, który można potem odczytać w detektorze. Ważne jest ponadto tempo zbierania informacji, bowiem lustro cały czas drży, a jego pęd w konkretnej chwili wpływa na to, gdzie znajdzie się ono za moment.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → A teraz przejdźmy do \"ściskania\" Ruch lustra można opisać parą liczb określających jego położenie i pęd. Przenosząc to na wykres dwóch wielkości można zaznaczyć obszar najbardziej prawdopodobnych wyników, a szerokość pokaże, jak dobrze znamy położenie i pęd. Dalsze odczyty zawężają obszar w jednym kierunku, a w drugim pozostaje on rozciągnięty, między innymi dlatego, że odbijające się fotony przekazują lustru... pęd. To właśnie nazywa się ściskaniem, a jego kwantowa natura ujawnia się dopiero wtedy, gdy w najwęższym kierunku rozrzut spada poniżej poziomu właściwego dla stanu podstawowego."
+        "Drewno bez wątpienia ma wiele zastosowań i już od zarania dziejów pomagało ludzkości na różne sposoby. Teraz ich lista może się jeszcze bardziej wydłużyć, ponieważ naukowcy ze Szwecji opracowali metodę, która pozwala przekształcić zwykłe drewno w cienki, przezroczysty i elastyczny materiał o wyjątkowych właściwościach mechanicznych. Przedstawiciele Uniwersytetu w Linköping postanowili zmienić właściwości drewna za pomocą […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Przedstawiciele Uniwersytetu w Linköping postanowili zmienić właściwości drewna za pomocą odpowiednio dobranych procesów chemicznych. Punktem wyjścia była balsa, czyli wyjątkowo lekkie drewno wykorzystywane między innymi w modelarstwie, konstrukcji łodzi czy też jako materiał wypełniający łopaty turbin wiatrowych. Badacze nie chcieli jednak stworzyć kolejnego tradycyjnego kompozytu. Ich celem było uzyskanie materiału, który zachowa naturalne pochodzenie, a jednocześnie będzie znacznie mocniejszy, elastyczny i przepuszczający światło.",
+        "Czytaj też: Fizycy początkowo nie wierzyli, że tego dokonali. Doprowadzili do historycznego splątania",
+        "Drewno zawdzięcza swoje właściwości złożonej strukturze komórkowej. Jego ściany komórkowe zawierają celulozę, hemicelulozę oraz ligninę. Ta ostatnia odpowiada między innymi za sztywność i naturalną barwę materiału. Wewnętrzna budowa drewna zawiera również liczne przestrzenie powietrzne, które wpływają na jego niewielką gęstość.",
+        "Szwedzcy badacze opracowali proces pozwalający wykorzystać tę strukturę do stworzenia zupełnie nowego materiału. Najpierw z cienkich arkuszy balsy usuwają ligninę i hemicelulozę, wykorzystując odpowiednie kąpiele chemiczne. Następnie pozostały szkielet celulozowy poddają tzw. sukcynylacji, czyli modyfikacji chemicznej. Po wypłukaniu materiału w acetonie i wodzie pozostawiają go do wyschnięcia na powietrzu. Wraz z odparowywaniem cieczy zmodyfikowana struktura celulozy kurczy się i zagęszcza. Co istotne, nie trzeba stosować mechanicznych pras ani dodatkowego nacisku. Materiał samoczynnie zmienia swoją strukturę, tworząc cienką i zwartą warstwę."
+      ]
+    },
+    {
+      "id": "tech-4-780108",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Byli znawcy bezpieczeństwa OpenAI i Anthropic zwracają się do prawodawców, aby powstrzymali byłych pracodawców",
+      "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:00",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Byli pracownicy OpenAI i Anthropic ds.",
+        "bezpieczeństwa nawołują do wprowadzenia przepisów spowalniających rozwój pionierskiej sztucznej inteligencji, powołując się na obawy, że presja konkurencyjna wewnątrz laboratoriów podkopała wysiłki mające na celu zapewnienie bezpieczeństwa sztucznej inteligencji.",
+        "bezpieczeństwa OpenAI i Anthropic zwracają się do prawodawców, aby powstrzymali byłych pracodawców Rebecca Bellan 10:00 PST · 12 grudnia 2026 W zeszłym tygodniu dwóch byłych pracowników ds."
+      ],
+      "extended_paragraphs": [
+        "Byli pracownicy OpenAI i Anthropic ds. bezpieczeństwa nawołują do wprowadzenia przepisów spowalniających rozwój pionierskiej sztucznej inteligencji, powołując się na obawy, że presja konkurencyjna wewnątrz laboratoriów podkopała wysiłki mające na celu zapewnienie bezpieczeństwa sztucznej inteligencji.",
+        "Byli specjaliści ds. bezpieczeństwa OpenAI i Anthropic zwracają się do prawodawców, aby powstrzymali byłych pracodawców Rebecca Bellan 10:00 PST · 12 grudnia 2026 W zeszłym tygodniu dwóch byłych pracowników ds. bezpieczeństwa — jeden z Anthropic i jeden z OpenAI — ogłosiło plany przeniesienia walki o bezpieczeństwo sztucznej inteligencji poza laboratoria na arenę legislacyjną.",
+        "Należą do rosnącej grupy specjalistów zajmujących się sztuczną inteligencją, którzy doszli do przekonania, że ​​nie można polegać na firmach opracowujących najpotężniejsze systemy sztucznej inteligencji na świecie, jeśli chodzi o samokontrolę, i że potrzebne jest ustawodawstwo, aby zmusić ich do działania.",
+        "Gavin Weinberg, poprzednio pracujący w Anthropic, ogłosił swoją tygodniową rezygnację z pracy i dołączenia do Encode, organizacji non-profit, która opowiada się za odpowiedzialnym rozwojem sztucznej inteligencji. Jasmine Wang, była pracownica bezpieczeństwa OpenAI, która została niedawno zwolniona w, jak to określiła, „podejrzanych okolicznościach”, również dołączyła do Encode. Obaj będą doradzać w zakresie bardziej technicznych aspektów kształtowania polityki w zakresie sztucznej inteligencji.",
+        "„Jesteśmy tak blisko posiadania nadludzkich zdolności, a tak daleko od zapewnienia im bezpieczeństwa dzięki superinteligencji” – Weinberg powiedział TechCrunch. \"Te firmy czują, że są uwięzione w tym wyścigu... i nie robią wystarczająco dużo, aby się z niego wydostać. Najważniejsza jest polityka rozwiązująca ten problem w zakresie działań zbiorowych. \""
+      ]
+    },
+    {
+      "id": "tech-5-81937b",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Cały YouTube czyta dzieciom? Powstała dedykowana sekcja dla książek",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:01",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/youtube-books-sekcja-audiobookow",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/pexels-zulfugarkarimov-33440278.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "YouTube stara się zdobyć jak najwięcej zaangażowania użytkowników nie tylko poprzez krótkie wideo.",
+        "Po drugiej stronie stoją długie treści, a pośród podcastów i przerośniętych wideoesejów są audiobooki oraz treści o książkach.",
+        "Właśnie tej części publikacji jest poświęcona nowa strona oraz zestaw narzędzi."
+      ],
+      "extended_paragraphs": [
+        "YouTube stara się zdobyć jak najwięcej zaangażowania użytkowników nie tylko poprzez krótkie wideo. Po drugiej stronie stoją długie treści, a pośród podcastów i przerośniętych wideoesejów są audiobooki oraz treści o książkach. Właśnie tej części publikacji jest poświęcona nowa strona oraz zestaw narzędzi. W ostatnich miesiącach główne dyskusje na temat YouTube skupiają się głównie na tematach […]",
+        "powrót Tech Testy Moto Nauka Publicystyka YouTube Chcesz czytać więcej treści jak „ Cały YouTube czyta dzieciom? Powstała dedykowana sekcja dla książek \" ? Dodaj CHIP.pl do preferowanych źródeł w Google W ostatnich miesiącach główne dyskusje na temat YouTube skupiają się głównie na tematach rosnących cen , jak i dyskusji o roli sztucznej inteligencji na platformie. Ostatnio firma podjęła działania, by każdy mógł się zabezpieczyć przez zostaniem ofiarą deepfaków . Choć ostatnimi czasy platformę zapełniają fale powtarzalnej zawartości, w dalszym ciągu jest ona miejscem dla zaangażowanych społeczności.",
+        "Przez lata YouTube gromadził treści w różnych kategoriach, decydując się na sztywne podziały. Osobne sekcje dostawały między innymi muzyka, materiały o grach czy wiadomości. W ostatnich czasach kategorie pojawiły się w górnej części strony i stały się mocniej spersonalizowane, podobnie jak strona główna. Platforma ułatwi dostęp do treści powiązanych z książkami dzięki dedykowanej podstronie.",
+        "W Stanach Zjednoczonych YouTube otwiera stronę youtube.com/books. Według zapewnień platformy z oficjalnego posta na blogu, będzie to “napędzana społecznością przestrzeń, która połączy ze sobą oficjalne książki, streszczenia, listy książek do przeczytania, teorie, organizowane przez twórców kluby książek, recenzje i inne”.",
+        "Na stronie pojawią się funkcje poświęcone odbiorcom, a wśród nich półki z gatunkami, które pozwalają poszukiwać wideo nie tylko w ramach rekomendacji, ale i rodzaju książki, opcje zapisywania, które pozwolą dodać książki do listy “do przeczytania”, a także możliwość zapisywania swojego progresu w lekturze danej książki. Pojawi się też opcja uczestniczenia w sprintach czytania na żywo."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-1-832379",
+      "id": "swiat-1-b99815",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Reprymenda zza oceanu. Na celowniku Grzegorz Braun",
+      "title": "Miedwiediew \"pokazał\" filmik z Zełenskim. Nawiązuje do \"Pulp Fiction\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:01",
+      "time": "19:20",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/reprymenda-zza-oceanu-na-celowniku-grzegorz-braun/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/fv/fv5yu86sf5hxnmtngr4sdvwtefa31uvy.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/miedwiediew-pokazal-filmik-z-zelenskim-nawiazuje-do-pulp-fiction/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/82/82mnt123b79bp3ng8vjbmnaytna9e3xa.png",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": true,
       "summary_points": [
-        "Specjalny wysłannik Departamentu Stanu USA ds.",
-        "monitorowania antysemityzmu i walki z nim Yehuda Kaploun potępił lidera Konfederacji Korony Polskiej Grzegorza Brauna za pełną nienawiści retorykę dotyczącą żydowskiego święta Chanuka.",
-        "Jak dodał, \"podczas gdy oni i inni ścigają się w szerzeniu antysemityzmu, musimy pamiętać, że Żydzi od wieków wnosili wkład w historię i kulturę Polski\"."
+        "Wiceprzewodniczący Rady Bezpieczeństwa Rosji Dmitrij Miedwiediew opublikował w mediach społecznościowych propagandowy materiał wideo wygenerowany przez sztuczną inteligencję.",
+        "W materiale nawiązującym do słynnej sceny z filmu Pulp Fiction Quentina Tarantino pojawili się m.in. Wołodymyr Zełenski, Emmanuel Macron i Friedrich Merz.",
+        "Na nagraniu, które pojawiło się w serwisie społecznościowym Telegram, Dmitrij Miedwiediew wciela się w znaną z \"Pulp Fiction\" postać płatnego zabójcy Julesa Winnfielda."
       ],
       "extended_paragraphs": [
-        "Specjalny wysłannik Departamentu Stanu USA ds. monitorowania antysemityzmu i walki z nim Yehuda Kaploun potępił lidera Konfederacji Korony Polskiej Grzegorza Brauna za pełną nienawiści retorykę dotyczącą żydowskiego święta Chanuka.",
-        "Jak dodał, \"podczas gdy oni i inni ścigają się w szerzeniu antysemityzmu, musimy pamiętać, że Żydzi od wieków wnosili wkład w historię i kulturę Polski\".",
-        "\"Po tym, jak nazistowskie Niemcy podczas Holokaustu zdziesiątkowały polską społeczność żydowską - przy udziale niektórych polskich obywateli - dzisiejszą społeczność żydowską w Polsce należy chronić, a jej tradycje należy celebrować\" - napisał.",
-        "Kaplouna na stanowisko specjalnego wysłannika Departamentu Stanu USA ds. monitorowania antysemityzmu i walki z nim w 2025 roku powołał prezydent Donald Trump .",
-        "Chanuka, nazywana również Świętem Świateł, to trwające osiem dni żydowskie święto upamiętniające zwycięstwo powstania Machabeuszy w II w. p.n.e. i ponowne poświęcenie Świątyni Jerozolimskiej."
+        "Wiceprzewodniczący Rady Bezpieczeństwa Rosji Dmitrij Miedwiediew opublikował w mediach społecznościowych propagandowy materiał wideo wygenerowany przez sztuczną inteligencję. W materiale nawiązującym do słynnej sceny z filmu Pulp Fiction Quentina Tarantino pojawili się m.in. Wołodymyr Zełenski, Emmanuel Macron i Friedrich Merz.",
+        "Na nagraniu, które pojawiło się w serwisie społecznościowym Telegram, Dmitrij Miedwiediew wciela się w znaną z \"Pulp Fiction\" postać płatnego zabójcy Julesa Winnfielda. Towarzyszy mu szef MSZ Rosji Siergiej Ławrow , nawiązujący do postaci innego płatnego zabójcy z filmu - Vincenta Vegi.",
+        "W materiale pojawiają się również prezydent Francji Emmanuel Macron , przywódca Ukrainy Wołodymyr Zełenski oraz kanclerz Niemiec Friedrich Merz . Cała trójka nawiązuje do osób, na które Jules i Vincent otrzymali w \"Pulp Fiction\" zlecenie od swojego mocodawcy za kradzież walizki.",
+        "Na początku nagrania pojawia się też wymowna plansza z napisem: \"Bruksela. Po zamrożone aktywa\".",
+        "🇷🇺 Dmitrij Miedwiediew opublikował na swoim kanale w Telegramie wygenerowany przez AI filmik, w którym wciela się w Julesa z „Pulp Fiction” i zabija Emmanuela Macrona oraz Wołodymyra Zełenskiego. Podpisał go krótko: „«Pulp Fiction» – klasyka gatunku”. Na początku pojawia się plansza „Bruksela. Po zamrożone aktywa”. Miedwiediew, w ciemnym mundurze ze wstążką gieorgijewską, zajmuje miejsce granego przez Samuela L. Jacksona gangstera, a jego partnerem jest Siergiej Ławrow. Przy stole siedzą Macron i Zełenski, a w tle pojawia się też Friedrich Merz. Dialog o burgerze i słynny monolog o zemście zostają niemal bez zmian, tyle że w połowie „Miedwiediew” strzela do przerywającego mu Zełenskiego, a na końcu razem z Ławrowem do Macrona. Nawet jeśli potraktować to jako filmową parodię, nie zmienia to faktu, że groźbę śmierci pokazuje człowiek z samej góry rosyjskiej władzy. #ZrozumiecRosje"
       ]
     },
     {
-      "id": "swiat-3-8f1723",
+      "id": "swiat-2-b25bc0",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
-      "market_impact": "HIGH",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "„To katastrofa”: chwilowy wybuch w serbskiej fabryce materiałów wybuchowych",
+      "original_title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "11:33",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Lokalne władze podają, że wiele osób nie żyje, a setki są ranne.",
+        "„To katastrofa”: chwilowy wybuch w serbskiej fabryce materiałów wybuchowych Zamknij Wiele osób zginęło, a setki zostało rannych w wyniku potężnego wybuchu w fabryce materiałów wybuchowych niedaleko Belgradu w Serbii, mówią lokalne władze.",
+        "Tysiące mieszkańców miasta Baric, na południowy zachód od stolicy, wezwano do ewakuacji ze swoich domów w obawie przed kolejnymi eksplozjami."
+      ],
+      "extended_paragraphs": [
+        "Lokalne władze podają, że wiele osób nie żyje, a setki są ranne.",
+        "„To katastrofa”: chwilowy wybuch w serbskiej fabryce materiałów wybuchowych Zamknij Wiele osób zginęło, a setki zostało rannych w wyniku potężnego wybuchu w fabryce materiałów wybuchowych niedaleko Belgradu w Serbii, mówią lokalne władze.",
+        "Tysiące mieszkańców miasta Baric, na południowy zachód od stolicy, wezwano do ewakuacji ze swoich domów w obawie przed kolejnymi eksplozjami.",
+        "Wyższy urzędnik serbskiego ministerstwa spraw wewnętrznych twierdzi, że w wyniku wybuchu „bardzo duża część miasta” została zniszczona.",
+        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy powiązane Serbia Obserwuj Serbię"
+      ]
+    },
+    {
+      "id": "swiat-3-d92009",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Tragedia pod Belgradem. Donald Tusk zabrał głos. \"Jesteśmy z wami\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:39",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/tragedia-pod-belgradem-donald-tusk-zabral-glos-jestesmy-z-wami/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ny/nytus5to4y7oqnx7m6ger9ocdmx6jad2.png",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Donald Tusk złożył kondolencje po wybuchu w fabryce uzbrojenia w Serbii.",
+        "Do tragedii doszło w Bariczu koło Belgradu.",
+        "Nie żyje co najmniej siedem osób, ponad tysiąc jest rannych."
+      ],
+      "extended_paragraphs": [
+        "Donald Tusk złożył kondolencje po wybuchu w fabryce uzbrojenia w Serbii. Do tragedii doszło w Bariczu koło Belgradu. Nie żyje co najmniej siedem osób, ponad tysiąc jest rannych.",
+        "\"Drodzy serbscy przyjaciele. Dziś wszyscy Polacy mają w swoich myślach ofiary i rannych tragicznego wybuchu w Bariču, a także ich bliskich. Jesteśmy z wami w tym strasznym czasie\" - czytamy we wpisie premiera.",
+        "Dear Serbian friends. Today, all the Poles are holding in their thoughts the victims and the injured of the tragic explosion in Barič, as well as their loved ones. We are with you in this terrible time.🇷🇸❤️🇵🇱",
+        "W fabryce uzbrojenia Prva Iskra w miejscowości Baricz, położonej około 30 km od Belgradu doszło do serii eksplozji.",
+        "Zginęło co najmniej siedem osób. Wiadomo, ze wśród ofiar jest funkcjonariusz straży pożarnej. Trwają poszukiwania ewentualnych kolejnych ofiar."
+      ]
+    },
+    {
+      "id": "swiat-4-1d183f",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Osoby, które przeżyły eksplozję w Serbii, opisują, jak budziły się przy dźwiękach krzyków i eksplozji kołyszących się domów",
+      "original_title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:04",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Krajowe badanie sejsmologiczne podaje, że zarejestrowało na tym obszarze ponad 10 detonacji w ciągu 15 minut.",
+        "Świadkowie śmiertelnego wybuchu w fabryce materiałów wybuchowych w Serbii opowiedzieli BBC, jak w sobotę wcześnie rano obudzili ich krzyki i eksplozje, które rozbiły okna, pozostawiając część ocalałych we krwi, a ich domy zostały zniszczone.",
+        "Radovan Simić spał w Bariču koło Belgradu, kiedy nastąpiła pierwsza eksplozja."
+      ],
+      "extended_paragraphs": [
+        "Krajowe badanie sejsmologiczne podaje, że zarejestrowało na tym obszarze ponad 10 detonacji w ciągu 15 minut.",
+        "Świadkowie śmiertelnego wybuchu w fabryce materiałów wybuchowych w Serbii opowiedzieli BBC, jak w sobotę wcześnie rano obudzili ich krzyki i eksplozje, które rozbiły okna, pozostawiając część ocalałych we krwi, a ich domy zostały zniszczone.",
+        "Radovan Simić spał w Bariču koło Belgradu, kiedy nastąpiła pierwsza eksplozja. Dwóch kolejnych podążyło za nimi, wybijając okna i drzwi z framug.",
+        "„Nie było prądu, wszędzie było szkło. Po prostu tam stałem, nie wiedziałem, co robić, czułem krew na twarzy” – powiedział BBC Serbian.",
+        "Podpis pod zdjęciem Radovan Simić doznał obrażeń ucha, brwi i kości policzkowych i został zabrany do centrum ratunkowego w Belgradzie"
+      ]
+    },
+    {
+      "id": "swiat-5-437a49",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Pożar w zakładach zbrojeniowych. Kłęby dymu nad miastem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:11",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/pozar-w-serbii-ogien-objal-zaklad-zbrojeniowy/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/wh/wh1aazicq3yzfj2dspz76hne2sn56525.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "W serbskiej fabryce Zastava Tervo produkującej pojazdy wojskowe specjalnego przeznaczenia wybuchł w sobotę pożar, który zdołano już opanować.",
+        "Przedsiębiorstwo w Kragujevacu to kolejny zakład, w którym w ostatnim czasie pojawił się ogień.",
+        "Firma Zastava Tervo specjalizuje się w opracowywaniu i produkcji pojazdów specjalnego przeznaczenia, ich modernizacji oraz świadczeniu usług przemysłowych."
+      ],
+      "extended_paragraphs": [
+        "W serbskiej fabryce Zastava Tervo produkującej pojazdy wojskowe specjalnego przeznaczenia wybuchł w sobotę pożar, który zdołano już opanować. Przedsiębiorstwo w Kragujevacu to kolejny zakład, w którym w ostatnim czasie pojawił się ogień.",
+        "Firma Zastava Tervo specjalizuje się w opracowywaniu i produkcji pojazdów specjalnego przeznaczenia, ich modernizacji oraz świadczeniu usług przemysłowych. Ministerstwo obrony Serbii potwierdziło, że w wyniku pożaru w zakładach nikt nie odniósł obrażeń.",
+        "Do pożaru doszło ok. godziny 9:45. W obiekcie prowadzono prace związane z demontażem starej infrastruktury produkcyjnej i wyposażenia, które nie było używane od ponad 10 lat - podał resort obrony.",
+        "Burmistrz Kragujevaca, Nikola Daszić, wyjaśnił, że budynek, w którym wybuchł pożar, był pusty od półtora miesiąca i prowadzono w nim prace związane z \"demontażem poszczególnych elementów\". - To zwykły pożar. Dowiemy się, jaka była jego przyczyna, gdy zostanie przeprowadzone dochodzenie i gdy właściwe służby wykonają swoją pracę – powiedział.",
+        "W nocy z piątku na sobotę w fabryce produkującej materiały wybuchowe w położonym na północy Serbii Bariczu, miejscowości znajdującej się w pobliżu Belgradu, doszło do serii eksplozji, w których zginęło co najmniej 11 osób, a ponad 1600 wymagało pomocy medycznej."
+      ]
+    },
+    {
+      "id": "swiat-6-7c98a2",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Premier Belgii rezygnuje po nieudanych negocjacjach budżetowych",
+      "original_title": "Belgium's prime minister resigns after failed budget negotiations",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:03",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Bart De Wever odchodzi po miesiącach nieudanych negocjacji w sprawie budżetu państwa.",
+        "Źródło zdjęcia, EPA Autor: Craig Hoyle Opublikowano 12 grudnia 2026 r., 15:57 GMT Zaktualizowano 3 minuty temu Premier Belgii Bart De Wever podał się do dymisji po tym, jak jego rząd wielokrotnie nie osiągnął porozumienia w sprawie budżetu kraju.",
+        "Pałac królewski poinformował w sobotę, że król Filip przyjął rezygnację, a rząd został poproszony o dalsze zajmowanie się bieżącymi sprawami, co oznacza, że ​​De Wever pozostanie na stanowisku dozorcy."
+      ],
+      "extended_paragraphs": [
+        "Bart De Wever odchodzi po miesiącach nieudanych negocjacji w sprawie budżetu państwa.",
+        "Źródło zdjęcia, EPA Autor: Craig Hoyle Opublikowano 12 grudnia 2026 r., 15:57 GMT Zaktualizowano 3 minuty temu Premier Belgii Bart De Wever podał się do dymisji po tym, jak jego rząd wielokrotnie nie osiągnął porozumienia w sprawie budżetu kraju.",
+        "Pałac królewski poinformował w sobotę, że król Filip przyjął rezygnację, a rząd został poproszony o dalsze zajmowanie się bieżącymi sprawami, co oznacza, że ​​De Wever pozostanie na stanowisku dozorcy.",
+        "De Wever, który przewodził pięciopartyjnej koalicji, od miesięcy znajdował się w impasie, ponieważ jedna z tych partii odmówiła zatwierdzenia planów budżetowych uzgodnionych przez pozostałe cztery.",
+        "W oświadczeniu stwierdził, że jego rozczarowanie nieudanymi negocjacjami jest „szczególnie głębokie”."
+      ]
+    },
+    {
+      "id": "swiat-7-070988",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Nie żyje najstarsza osoba na świecie. Miała prosty sposób na długowieczność",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:32",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/nie-zyje-najstarsza-osoba-na-swiecie-miala-prosty-sposob-na-dlugowiecznosc/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/fg/fgvhqpt3y3cgc337o4han1vnxauc7gng.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Nie żyje Ethel Caterham, najstarsza osoba na świecie.",
-        "Brytyjka zmarła w czwartek, mając 117 lat i 111 dni.",
-        "Za jej życia na brytyjskim tronie zasiadało sześciu monarchów, przeżyła też dwie wojny światowe."
-      ],
-      "extended_paragraphs": [
-        "Nie żyje Ethel Caterham, najstarsza osoba na świecie. Brytyjka zmarła w czwartek, mając 117 lat i 111 dni. Za jej życia na brytyjskim tronie zasiadało sześciu monarchów, przeżyła też dwie wojny światowe. - Nigdy się z nikim nie kłócę. Słucham, a potem robię to, co chcę - odpowiadała, zapytana o sekret długowieczności.",
-        "Pani Ethel odeszła w czwartek, w domu opieki w miejscowości Lightwater w hrabstwie Surrey. Była ostatnią poddaną króla Edwarda VII , syna królowej Wiktorii. Informację o jej śmierci przekazała w piątek Gerontology Research Group (Grupa Badań Gerontologicznych).",
-        "Ethel Caterham urodziła się w hrabstwie Hampshire. Jako nastolatka pracowała w Indiach jako opiekunka do dzieci. Wyszła za mąż za żołnierza. Para żyła w Hongkongu, gdzie kobieta założyła przedszkole. Do Wielkiej Brytanii pani Ethel wróciła w latach 60. minionego wieku.",
-        "Najstarszym człowiekiem żyjącym na świecie jest teraz Naomi Whitehead urodzona 26 września 1910 r. w amerykańskim stanie Georgia. Ma 28 prawnucząt, 50 praprawnucząt i troje prapraprawnucząt. Rekordzistką wszech czasów natomiast pozostaje Francuzka Jeanne Calment, która zmarła w 1997 roku, w wieku 122 lat.",
-        "Seniorka mówiła dziennikarzom, że jej sekret długowieczności jest prosty: - Nigdy się z nikim nie kłócę . Słucham, a potem robię to, co chcę - zapewniła."
-      ]
-    },
-    {
-      "id": "swiat-7-9cef36",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Senat przyjął ustawę finansową, która ma zapobiec zawieszeniu rządu USA",
-      "original_title": "Senate passes funding bill to avert US government shutdown",
+      "title": "Lekarze ze Strefy Gazy ratują dziecko urodzone przez matkę zamordowaną w izraelskim nalocie",
+      "original_title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "is_foreign": true,
       "lang": "EN",
-      "time": "03:54",
+      "time": "12:44",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Senat głosował za przyjęciem przepisów dotyczących wydatków przyjętych już przez Izbę, wysyłając projekt ustawy do prezydenta Trumpa.",
-        "Na 82–14 godzin przed ostatecznym terminem głosowania senatorowie późnym wieczorem w piątek zatwierdzili ustawę uchwaloną już przez Izbę Reprezentantów.",
-        "Pakiet sfinansuje większość agencji federalnych do 19 marca, dając ustawodawcom więcej czasu na wynegocjowanie długoterminowej umowy w sprawie wydatków."
+        "Ostatnie ataki rozwiały poczucie ostrożnego optymizmu związane z przybyciem nowego premiera Izraela Gadiego Eisenkota.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Dziecko zostało przeniesione na oddział intensywnej terapii noworodków Lekarze w Gazie twierdzą, że udało im się wydobyć dziecko z łona matki wkrótce po tym, jak ona i jej mąż zginęli w izraelskim nalocie.",
+        "Lekarz na oddziale pediatrycznym szpitala Nasser w Khan Younis powiedział, że personel medyczny przeprowadził pilną operację, aby urodzić dziecko 37-letniej Rawyi Abu Musy niedługo po jej śmierci w wyniku obrażeń odniesionych w strajku."
       ],
       "extended_paragraphs": [
-        "Senat głosował za przyjęciem przepisów dotyczących wydatków przyjętych już przez Izbę, wysyłając projekt ustawy do prezydenta Trumpa.",
-        "Na 82–14 godzin przed ostatecznym terminem głosowania senatorowie późnym wieczorem w piątek zatwierdzili ustawę uchwaloną już przez Izbę Reprezentantów.",
-        "Pakiet sfinansuje większość agencji federalnych do 19 marca, dając ustawodawcom więcej czasu na wynegocjowanie długoterminowej umowy w sprawie wydatków.",
-        "Oczekuje się, że prezydent Donald Trump podpisze ustawę. Gdyby rozwiązanie to nie zostało przyjęte w piątkowy wieczór, rząd zakończyłby działalność o północy.",
-        "Działanie to, utrzymując finansowanie rządu do marca, zapewni także finansowanie programów dotyczących spraw weteranów, projektów budowy obiektów wojskowych i władzy ustawodawczej do 30 września, czyli końca roku budżetowego."
-      ]
-    },
-    {
-      "id": "swiat-2-00bf11",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Ukraina i Rosja sygnalizują poparcie dla wspieranych przez Trumpa rozejmów na Boże Narodzenie i Nowy Rok",
-      "original_title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:08",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Putin i Zełenski odbyli osobne rozmowy z Trumpem, aby omówić planowaną wymianę więźniów i propozycje zawieszenia broni.",
-        "Zarówno Ukraina, jak i Rosja zasygnalizowały swoje poparcie dla proponowanych rozejmów w okresie Bożego Narodzenia i Nowego Roku, po tym, jak przywódcy obu krajów odbyli osobne rozmowy telefoniczne z prezydentem USA Donaldem Trumpem.",
-        "Trump powiedział, że prezydent Rosji Władimir Putin zgodził się na dwa okresy zawieszenia broni na przełomie grudnia i stycznia, natomiast Kreml powiedział, że Putin zasugerował taką propozycję."
-      ],
-      "extended_paragraphs": [
-        "Putin i Zełenski odbyli osobne rozmowy z Trumpem, aby omówić planowaną wymianę więźniów i propozycje zawieszenia broni.",
-        "Zarówno Ukraina, jak i Rosja zasygnalizowały swoje poparcie dla proponowanych rozejmów w okresie Bożego Narodzenia i Nowego Roku, po tym, jak przywódcy obu krajów odbyli osobne rozmowy telefoniczne z prezydentem USA Donaldem Trumpem.",
-        "Trump powiedział, że prezydent Rosji Władimir Putin zgodził się na dwa okresy zawieszenia broni na przełomie grudnia i stycznia, natomiast Kreml powiedział, że Putin zasugerował taką propozycję.",
-        "Wołodymyr Zełenski rozmawiał także z Trumpem, pisząc w mediach społecznościowych, że Ukraina popiera amerykańską propozycję zawieszenia broni, ale nie potwierdził, że została ona uzgodniona.",
-        "Powiedział, że spodziewa się, że „wszystkie szczegóły, wszystkie aspekty, wszystkie propozycje, które zostały dzisiaj przedstawione, zostaną opracowane przez nasze zespoły tak szybko, jak to możliwe”."
-      ]
-    },
-    {
-      "id": "swiat-4-a71dd1",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Zełenski potępia „szalony” rosyjski strajk w autobusie, w wyniku którego na Ukrainie zginęło 29 osób",
-      "original_title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:21",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Co najmniej 25 osób zginęło w strajkach autobusów w jednym mieście po tym, jak trzech wyższych rangą wojskowych zginęło w eksplozji samochodu w Kijowie Źródło obrazu, DSNS / obwód zaporoski Tytuł zdjęcia, zdjęcia z następstw przedstawiają uderzenie zniszczonego autobusu pasażerskiego w Zaporożu Urzędnicy podali, że w piątek w rosyjskich atakach na Ukrainie zginęło dwadzieścia dziewięć osób, w tym w atakach na dwa autobusy i w zamachu bombowym w samochodzie w Kijowie, w którym zginęło trzech wyższych oficerów wojskowych.",
-        "Lokalny urzędnik podał, że w ataku na autobus pasażerski w południowym Zaporożu zginęło 20 osób, a 11 zostało rannych.",
-        "Prezydent Zełenski nazwał to „absolutnie szalonym, dzikim”."
-      ],
-      "extended_paragraphs": [
-        "Co najmniej 25 osób zginęło w strajkach autobusów w jednym mieście po tym, jak trzech wyższych rangą wojskowych zginęło w eksplozji samochodu w Kijowie",
-        "Źródło obrazu, DSNS / obwód zaporoski Tytuł zdjęcia, zdjęcia z następstw przedstawiają uderzenie zniszczonego autobusu pasażerskiego w Zaporożu",
-        "Urzędnicy podali, że w piątek w rosyjskich atakach na Ukrainie zginęło dwadzieścia dziewięć osób, w tym w atakach na dwa autobusy i w zamachu bombowym w samochodzie w Kijowie, w którym zginęło trzech wyższych oficerów wojskowych.",
-        "Lokalny urzędnik podał, że w ataku na autobus pasażerski w południowym Zaporożu zginęło 20 osób, a 11 zostało rannych. Prezydent Zełenski nazwał to „absolutnie szalonym, dzikim”.",
-        "Wcześniej w środę pięć osób zginęło w wyniku uderzenia minibusa w tym samym mieście."
-      ]
-    },
-    {
-      "id": "swiat-5-a6eac5",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "\"Jeśli Rosja się zgodzi\". Aleksandr Łukaszenka gotów pomóc Ukrainie",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:53",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/jesli-rosja-sie-zgodzi-aleksandr-lukaszenka-gotow-pomoc-ukrainie/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/xq/xqyu7ybkfu6hdx1v5ontywuw4ad2ohwr.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Jeśli Ukraińcy chcą sprzedawać zboże przez Białoruś, jeśli nie będzie to na niekorzyść Rosji i ona się zgodzi, zrobimy to - zadeklarował białoruski przywódca Alaksandr Łukaszenka.",
-        "Tłumaczył też, że spoglądanie w takiej sprawie w kierunku Moskwy, nie jest wyrazem zależności od Kremla tylko pragmatyzmu.",
-        "Dziennikarze zapytali Alaksandra Łukaszenkę o pojawiające się w mediach doniesienia dotyczące możliwości transportu ukraińskiego zboża przez terytorium Białorusi ."
-      ],
-      "extended_paragraphs": [
-        "Jeśli Ukraińcy chcą sprzedawać zboże przez Białoruś, jeśli nie będzie to na niekorzyść Rosji i ona się zgodzi, zrobimy to - zadeklarował białoruski przywódca Alaksandr Łukaszenka. Tłumaczył też, że spoglądanie w takiej sprawie w kierunku Moskwy, nie jest wyrazem zależności od Kremla tylko pragmatyzmu.",
-        "Dziennikarze zapytali Alaksandra Łukaszenkę o pojawiające się w mediach doniesienia dotyczące możliwości transportu ukraińskiego zboża przez terytorium Białorusi .",
-        "Przywódca tego kraju przekazał, jaka byłaby reakcja Mińska w przypadku podjęcia tematu przez władze w Kijowie .",
-        "Łukaszenka dodał, że rzeczywiście rozmowa o zbożu się odbyła, ale nie o ukraińskim. - Niektórzy mówili o amerykańskim zbożu, inni o zbożu emirackim. To są przyjaciele Rosji (odnosząc się do ZEA - red.) i nie sądzę, by tutaj pojawiły się jakiekolwiek problemy - stwierdził.",
-        "Łukaszenka tłumaczył, że takie podejście nie ma związku z zależnością od Moskwy, tylko z pragmatyzmem . - Jak musimy się chronić - jedziemy do Rosji. Więc jeśli Rosja czegoś potrzebuje, musimy pójść jej na kompromis - tłumaczył."
-      ]
-    },
-    {
-      "id": "swiat-6-e9a342",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Jedna osoba zginęła w „ukierunkowanym ataku na społeczność muzułmańską” w meczecie w Milwaukee",
-      "original_title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:25",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "19-letni podejrzany, który został śmiertelnie postrzelony przez uzbrojonego mężczyznę, miał na sobie kamizelkę kuloodporną ze swastyką.",
-        "19-letni bandyta w kamizelce kuloodpornej ze swastyką śmiertelnie zastrzelił jedną osobę, a drugą ranił w ośrodku islamskim w amerykańskim stanie Wisconsin.",
-        "Podejrzany wysiadł z pojazdu przed meczetem w Milwaukee w piątkowe popołudnie i zaczął strzelać, po czym został zastrzelony przez „bohaterskiego” uzbrojonego mężczyznę – podała policja."
-      ],
-      "extended_paragraphs": [
-        "19-letni podejrzany, który został śmiertelnie postrzelony przez uzbrojonego mężczyznę, miał na sobie kamizelkę kuloodporną ze swastyką.",
-        "19-letni bandyta w kamizelce kuloodpornej ze swastyką śmiertelnie zastrzelił jedną osobę, a drugą ranił w ośrodku islamskim w amerykańskim stanie Wisconsin.",
-        "Podejrzany wysiadł z pojazdu przed meczetem w Milwaukee w piątkowe popołudnie i zaczął strzelać, po czym został zastrzelony przez „bohaterskiego” uzbrojonego mężczyznę – podała policja.",
-        "Wierni zebrali się w Islamskim Centrum Dawah na nabożeństwie, gdy rozległy się strzały.",
-        "Szef policji w Milwaukee nazwał to „ukierunkowanym atakiem na społeczność muzułmańską”, co zabójca transmitował na żywo."
+        "Ostatnie ataki rozwiały poczucie ostrożnego optymizmu związane z przybyciem nowego premiera Izraela Gadiego Eisenkota.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Dziecko zostało przeniesione na oddział intensywnej terapii noworodków",
+        "Lekarze w Gazie twierdzą, że udało im się wydobyć dziecko z łona matki wkrótce po tym, jak ona i jej mąż zginęli w izraelskim nalocie.",
+        "Lekarz na oddziale pediatrycznym szpitala Nasser w Khan Younis powiedział, że personel medyczny przeprowadził pilną operację, aby urodzić dziecko 37-letniej Rawyi Abu Musy niedługo po jej śmierci w wyniku obrażeń odniesionych w strajku.",
+        "Zginął także jej mąż, 38-letni Tawfiq Abu Musa. Uważa się, że to on był celem ataku."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-3-e8e225",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-2-066fdc",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "HIGH",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Joshua pokonał Fury'ego. Na tę walkę czekaliśmy 10 lat?!",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "03:08",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288908/joshua-pokonal-furyego-na-te-walke-czekalismy-10-lat",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1cb9f42333f6_94032364.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Problemy Liverpoolu ze strzeleniem bramek okazują się kosztowne dla Iraoli",
+      "original_title": "Liverpool's goal-scoring problems prove costly for Iraola",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:03",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": true,
       "summary_points": [
-        "Lata negocjacji, wzajemnych oskarżeń, niedotrzymanych obietnic i podgrzewania atmosfery.",
-        "Tyson Fury i Anthony Joshua wreszcie stanęli naprzeciwko siebie.",
-        "Tyle że w pewnym momencie nawet sędzia ringowy stracił cierpliwość."
+        "Liverpool po raz czwarty w tym sezonie w Premier League nie zdobył bramki na Anfield, remisując z Leeds.",
+        "Czy mają problem z bramką?",
+        "Po raz piąty w tym sezonie Liverpoolowi nie udało się strzelić gola w meczu Premier League, a cztery z nich padły teraz na Anfield."
       ],
       "extended_paragraphs": [
-        "Lata negocjacji, wzajemnych oskarżeń, niedotrzymanych obietnic i podgrzewania atmosfery. Tyson Fury i Anthony Joshua wreszcie stanęli naprzeciwko siebie. Tyle że w pewnym momencie nawet sędzia ringowy stracił cierpliwość.",
-        "6 Komentarzy Lata negocjacji, wzajemnych oskarżeń, niedotrzymanych obietnic i podgrzewania atmosfery. Tyson Fury i Anthony Joshua wreszcie stanęli naprzeciwko siebie. Tyle że w pewnym momencie nawet sędzia ringowy stracił cierpliwość.",
-        "W 2015 roku Tyson Fury zdetronizował Władimira Kliczkę, a kilka miesięcy później Anthony Joshua zdobył swój pierwszy mistrzowski pas. Brytyjczycy mieli dwóch mistrzów świata w wadze ciężkiej i naturalnym krokiem wydawało się skonfrontowanie ich ze sobą. Nikt wówczas nie przypuszczał, że doprowadzenie do tej walki zajmie całą dekadę.",
-        "Najbliżej realizacji marzeń kibiców było w 2021 roku. Obaj pięściarze podpisali kontrakt na dwa pojedynki, a pierwszy z nich miał odbyć się w sierpniu w Arabii Saudyjskiej. Na przeszkodzie stanęło jednak orzeczenie amerykańskiego arbitra, który zobligował Fury'ego do stoczenia trzeciej walki z Deontayem Wilderem. Kolejna próba zorganizowania brytyjskiego megastarcia, podjęta jesienią 2022 roku, rozbiła się o termin podpisania kontraktu.",
-        "W międzyczasie obaj pięściarze po dwa razy przegrali z Ołeksandrem Usykiem, Joshua został znokautowany przez Daniela Dubois, a Fury ponownie ogłosił zakończenie kariery. Dopiero zaangażowanie saudyjskiego promotora Turkiego Alalshikha pozwoliło sfinalizować przedsięwzięcie. Na Principality Stadium w Cardiff stawką pojedynku był wakujący pas mistrza świata WBA w wadze ciężkiej. Choć obaj Brytyjczycy najlepsze lata mieli już prawdopodobnie za sobą, oczekiwania wobec widowiska pozostawały gigantyczne."
+        "Liverpool po raz czwarty w tym sezonie w Premier League nie zdobył bramki na Anfield, remisując z Leeds. Czy mają problem z bramką?",
+        "Po raz piąty w tym sezonie Liverpoolowi nie udało się strzelić gola w meczu Premier League, a cztery z nich padły teraz na Anfield.",
+        "Po tym, jak w sezonie 2024–2025 pod wodzą Arne Slota nie udało mu się zdobyć tylko jednego gola i dwa razy w sezonie 25–26 pod wodzą Arne Slota, pod wodzą Andoniego Iraoli zdarza się to coraz częściej, a ostatnim był sobotni remis 0:0 u siebie z Leeds United.",
+        "Hiszpan powiedział, że to nie był mecz, który powinien zakończyć się wynikiem 0:0, a końcowy oczekiwany wynik (xG) dla Liverpoolu wynoszący 2,35 sugeruje, że Liverpool zrobił wystarczająco dużo, aby wygrać.",
+        "Myślę, że mieliśmy bardzo wyraźne szanse na zdobycie goli, ale ich nie zrobiliśmy” – powiedział."
       ]
     },
     {
-      "id": "sport-6-738883",
+      "id": "sport-7-a413d6",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Rosenior, derby Paryża i wyścig o tytuł Ligue 1",
-      "original_title": "Rosenior, a Paris derby and the Ligue 1 title race",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:57",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b015/live/45ccaff0-f3f7-11f1-a443-271e54337b63.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "Deklasacja w mistrzowskiej walce. Do zdobycia były trzy pasy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:50",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/boks/1289014/deklasacja-w-mistrzowskiej-walce-do-zdobycia-byly-trzy-pasy",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1d95f08adbc5_83135109.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Liam Rosenior poprowadzi swoją drużynę Paris FC w sobotę na spotkanie z rywalem PSG, a obie drużyny mają w planach mistrzostwo Ligue 1.",
-        "Przed sobotnimi derbami Paryża ratusz rozpoczął kampanię reklamową promującą mecz.",
-        "Jeden z plakatów przedstawia szaliki obu drużyn owinięte wokół Wieży Eiffla."
+        "Dmitrij Biwoł zdecydowanie pokonał Calluma Smitha na punkty w Jekaterynburg.",
+        "Tym samym zachował tytuły WBA, WBO, IBF oraz magazynu \"The Ring\" w wadze półciężkiej.",
+        "Skomentuj Dmitrij Biwoł zdecydowanie pokonał Calluma Smitha na punkty w Jekaterynburg."
       ],
       "extended_paragraphs": [
-        "Liam Rosenior poprowadzi swoją drużynę Paris FC w sobotę na spotkanie z rywalem PSG, a obie drużyny mają w planach mistrzostwo Ligue 1.",
-        "Przed sobotnimi derbami Paryża ratusz rozpoczął kampanię reklamową promującą mecz.",
-        "Jeden z plakatów przedstawia szaliki obu drużyn owinięte wokół Wieży Eiffla. Podpis pod nim jest trafny, biorąc pod uwagę, że Paris St-Germain i Paris FC były kiedyś tym samym klubem, i odzwierciedla nowość tego spotkania oraz brak wrogości: „Dwie drużyny. Jedna paryska duma”.",
-        "Ogólnie rzecz biorąc, lokalne derby we francuskiej piłce nożnej są rzadkością, częściowo dlatego, że większość stadionów jest własnością władz lokalnych, które dzierżawią je jednemu klubowi. Do awansu Paris FC do Ligue 1 w 2025 roku stolica Francji nie widziała derbów najwyższej klasy rozgrywkowej mężczyzn od ponad trzydziestu lat. Teraz PSG ma konkurencję na wyciągnięcie ręki.",
-        "Ten kontrast z sąsiednimi krajami był szczególnie wyraźny w stolicy, gdzie piłkarski krajobraz pod PSG od dawna składał się z mozaiki niestabilnych klubów z niższych lig. Paris FC, będący odgałęzieniem fuzji, w wyniku której w 1970 roku powstało PSG, większość swojej historii spędził wędrując po ligach nieprofesjonalnych."
+        "Dmitrij Biwoł zdecydowanie pokonał Calluma Smitha na punkty w Jekaterynburg. Tym samym zachował tytuły WBA, WBO, IBF oraz magazynu \"The Ring\" w wadze półciężkiej.",
+        "Skomentuj Dmitrij Biwoł zdecydowanie pokonał Calluma Smitha na punkty w Jekaterynburg. Tym samym zachował tytuły WBA, WBO, IBF oraz magazynu \"The Ring\" w wadze półciężkiej.",
+        "Rosjanin wygrał po 12 rundach jednogłośną decyzją sędziów. Punktowali oni 119-110, 118-111 i 119-110. Dmitrij Biwoł poprawił zawodowy bilans do 26-1, a rekord Calluma Smitha wynosi teraz 31-3.",
+        "Brytyjczyk wrócił na ring po niemal 22 miesiącach przerwy. W lutym 2025 roku pokonał Joshuę Buatsiego, a wcześniej znał Biwoła jeszcze z rywalizacji amatorskiej. Po 14 latach ponownie stanął naprzeciw Rosjanina, tym razem w walce o cztery mistrzowskie pasy.",
+        "Biwoł od początku korzystał z przewagi szybkości rąk i skutecznego lewego prostego. Smith próbował atakować korpus, a w czwartej rundzie zepchnął mistrza pod liny. W piątej doszło do przypadkowego zderzenia głowami, po którym na nosie Anglika pojawiło się rozcięcie."
       ]
     },
     {
-      "id": "sport-2-eee388",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-6-579346",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Joshua przewyższa Fury'ego, a antyklimatyczne starcie kończy się szyderstwami",
-      "original_title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+      "title": "„Żałosne” i „upokarzające” – presja na O'Neila wzrasta po porażce",
+      "original_title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
       "is_foreign": true,
       "lang": "EN",
-      "time": "03:32",
+      "time": "18:51",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/deb1/live/095be100-f657-11f1-9ab6-f7189ec9eaff.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Anthony Joshua pokonuje pokonanego Tysona Fury'ego i zostaje trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff.",
-        "Anthony Joshua wyprzedził pokonanego Tysona Fury'ego i został trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff, a definiująca współczesną rywalizację brytyjskiego boksu zakończyła się chórem szyderstw.",
-        "37-latek zdobył wakujący „super” tytuł WBA przed 74 075 coraz bardziej sfrustrowanymi kibicami na stadionie Princety we wczesnych godzinach porannych w sobotę, gdy walka przygotowywana od dekady znacznie odbiegała od oczekiwań."
+        "Obrona Ipswich przeciwko Newcastle jest opisywana jako „żałosna” i „upokarzająca” w miarę wzrostu presji na trenerze Garym O'Neilu po jego ostatniej porażce.",
+        "Dla menadżera nigdy nie jest miło słyszeć takie słowa wypowiadane pod twoim adresem, zwłaszcza gdy pochodzą od twoich fanów.",
+        "Tak było w przypadku menadżera Ipswich, Gary'ego O'Neila, po porażce jego zespołu u siebie z Newcastle 3:0, w wyniku której Tractor Boys po raz pierwszy w tym sezonie spadli do strefy spadkowej."
       ],
       "extended_paragraphs": [
-        "Anthony Joshua pokonuje pokonanego Tysona Fury'ego i zostaje trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff.",
-        "Anthony Joshua wyprzedził pokonanego Tysona Fury'ego i został trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff, a definiująca współczesną rywalizację brytyjskiego boksu zakończyła się chórem szyderstw.",
-        "37-latek zdobył wakujący „super” tytuł WBA przed 74 075 coraz bardziej sfrustrowanymi kibicami na stadionie Princety we wczesnych godzinach porannych w sobotę, gdy walka przygotowywana od dekady znacznie odbiegała od oczekiwań.",
-        "Zdyscyplinowany Joshua przepracował Fury'ego, któremu brakowało płynności i jakiegokolwiek dostrzegalnego planu gry, kończąc rundy dzięki doskonałej szybkości pracy i celnym pojedynczym strzałom.",
-        "Pomimo tego, że jeden z sędziów niespodziewanie przyznał w konkursie remis, Joshua otrzymał zasłużoną decyzję większości z punktami 114-114, 116-112 i 116-112."
+        "Obrona Ipswich przeciwko Newcastle jest opisywana jako „żałosna” i „upokarzająca” w miarę wzrostu presji na trenerze Garym O'Neilu po jego ostatniej porażce.",
+        "Dla menadżera nigdy nie jest miło słyszeć takie słowa wypowiadane pod twoim adresem, zwłaszcza gdy pochodzą od twoich fanów.",
+        "Tak było w przypadku menadżera Ipswich, Gary'ego O'Neila, po porażce jego zespołu u siebie z Newcastle 3:0, w wyniku której Tractor Boys po raz pierwszy w tym sezonie spadli do strefy spadkowej.",
+        "Ipswich straciło wszystkie trzy gole w okropnych pierwszych 10 minutach, a występ byłego napastnika Premier League, Chrisa Suttona, określił jako „żałosny i upokarzający”.",
+        "Gdy O'Neil chodził po Portman Road, aby oklaskiwać fanów po zakończeniu meczu, niektórzy z kibiców wygwizdywali go i szydzili z niego skandami, w miarę jak rosła ich frustracja z powodu trudnej sytuacji klubu."
       ]
     },
     {
-      "id": "sport-1-f8dc46",
+      "id": "sport-1-c4f182",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2001,31 +1997,31 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Pokonał Fury'ego i nagle zaczął przepraszać. Poruszające słowa Joshuy",
+      "title": "Gwiazdy światowego żużla ponownie w Ostrowie. Klub zapowiada wielkie ściganie",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "03:38",
+      "time": "19:07",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288909/pokonal-furyego-i-nagle-zaczal-przepraszac-poruszajace-slowa-joshuy",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1cc1a748b714_19422447.jpg",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1289017/gwiazdy-swiatowego-zuzla-ponownie-w-ostrowie",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ab034597cab82_43957196.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej.",
-        "Gdy otrzymał mikrofon, publicznie poprosił o wybaczenie.",
-        "Skomentuj Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej."
+        "Podobnie jak w tym roku w Ostrowie Wielkopolskim przed startem sezonu 2027 odbędzie się turniej towarzyski, na którym można spodziewać się wiele gwiazd światowego speedway'a, co zapowiedział klub.",
+        "Skomentuj Podobnie jak w tym roku w Ostrowie Wielkopolskim przed startem sezonu 2027 odbędzie się turniej towarzyski, na którym można spodziewać się wiele gwiazd światowego speedway'a, co zapowiedział klub.",
+        "Trzeba przyznać, że w Ostrowie Wielkopolskim w ostatnich latach dużo się dzieje pod względem turniejów indywidualnych."
       ],
       "extended_paragraphs": [
-        "Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej. Gdy otrzymał mikrofon, publicznie poprosił o wybaczenie.",
-        "Skomentuj Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej. Gdy otrzymał mikrofon, publicznie poprosił o wybaczenie.",
-        "Na zwycięstwo nad Tysonem Furym Anthony Joshua pracował przez wiele miesięcy. W nocy z piątku na sobotę na Principality Stadium w Cardiff pokonał swojego rodaka większościową decyzją sędziów i po raz trzeci w karierze został mistrzem świata wagi ciężkiej. Przygotowania do tego pojedynku wiązały się jednak z ogromnym wyrzeczeniem w życiu prywatnym Brytyjczyka.",
-        "14 listopada Joshua po raz drugi został ojcem. Nicole Osbourne, z którą pięściarz ma również 11-letniego syna, urodziła córkę. Dziewczynka przyszła na świat trzy tygodnie przed planowanym terminem, gdy jej ojciec przebywał na obozie przygotowawczym w hiszpańskiej Marbelli.",
-        "Joshua zdecydował, że po raz pierwszy spotka się z dzieckiem dopiero po walce z Furym. Jeszcze kilka dni przed pojedynkiem przekonywał w rozmowie z Channel 4 News, że córka znajduje się pod doskonałą opieką matki. Jego decyzja spotkała się jednak z falą krytyki w mediach społecznościowych."
+        "Podobnie jak w tym roku w Ostrowie Wielkopolskim przed startem sezonu 2027 odbędzie się turniej towarzyski, na którym można spodziewać się wiele gwiazd światowego speedway'a, co zapowiedział klub.",
+        "Skomentuj Podobnie jak w tym roku w Ostrowie Wielkopolskim przed startem sezonu 2027 odbędzie się turniej towarzyski, na którym można spodziewać się wiele gwiazd światowego speedway'a, co zapowiedział klub.",
+        "Trzeba przyznać, że w Ostrowie Wielkopolskim w ostatnich latach dużo się dzieje pod względem turniejów indywidualnych. Tradycyjnie już odbywa się Łańcuch Herbowy, a w 2026 roku zapoczątkowano także formę przedsezonowych zawodów o nazwie Speed Masters. Zapoczątkowano, gdyż TŻ Ostrovia w swoich mediach społecznościowych zapowiedziała właśnie kolejną edycję w 2027 roku.",
+        "Sponsorem głównym, podobnie jak w 2026 roku, będzie firma Mercedes-Benz Garcarek, z czym wiąże się nazwa wydarzenia. Marcowy turniej był zarazem Memoriałem Rifa Saitgariejewa, a na podium stanęli wszyscy późniejsi medaliści cyklu Grand Prix.",
+        "ZOBACZ WIDEO Koszmarny wypadek mistrza Polski. Walka o powrót do zdrowia kosztuje fortunę"
       ]
     },
     {
-      "id": "sport-4-ad4d57",
+      "id": "sport-3-0354c7",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2033,95 +2029,31 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Littler minął Kista i rozpoczął obronę tytułu mistrza świata",
-      "original_title": "Littler sweeps past Kist to start Worlds title defence",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:52",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Luke Littler rozpoczyna obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia Luke Littler dotarł do finału we wszystkich trzech swoich kampaniach w Mistrzostwach Świata Luke Littler rozpoczął obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
-        "19-latek stara się dołączyć do legendarnego Phila Taylora jako jedyny zawodnik, który wygrał turniej od trzech lat z rzędu – i nie mógł sobie wymarzyć lepszego startu."
-      ],
-      "extended_paragraphs": [
-        "Luke Littler rozpoczyna obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia Luke Littler dotarł do finału we wszystkich trzech swoich kampaniach w Mistrzostwach Świata",
-        "Luke Littler rozpoczął obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
-        "19-latek stara się dołączyć do legendarnego Phila Taylora jako jedyny zawodnik, który wygrał turniej od trzech lat z rzędu – i nie mógł sobie wymarzyć lepszego startu.",
-        "Zagrożenie dla rozstawionego z numerem jeden było bardzo niewielkie, a jedynie przerwa w rzucie w trzecim secie na krótko zatrzymała jego szarżę do drugiej rundy."
-      ]
-    },
-    {
-      "id": "sport-5-6d5b28",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Polki muszą szukać punktów. Kiedy kolejny mecz na ME?",
+      "title": "Klub Polaka uciekł ze strefy spadkowej Serie A",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "01:31",
+      "time": "19:04",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1288906/polki-musza-szukac-punktow-kiedy-kolejny-mecz-na-me",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1ca3f89f1929_92519945.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1288988/klub-polaka-uciekl-ze-strefy-spadkowej-serie-a",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1d948cdf0db1_02961401.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "W niedzielę (13 grudnia) polskie piłkarki ręczne zmierzą się z Chorwatkami w rundzie głównej mistrzostw Europy.",
-        "Obie drużyny wciąż czekają na pierwsze punkty w grupie II.",
-        "Spotkanie w Katowicach rozpocznie się o godz. 15:30."
+        "Koniec serii meczów US Sassuolo bez zwycięstwa.",
+        "Neroverdi okazali się mocniejsi 1:0 niż US Lecce.",
+        "Sebastian Walukiewicz nie pojawił się na boisku."
       ],
       "extended_paragraphs": [
-        "W niedzielę (13 grudnia) polskie piłkarki ręczne zmierzą się z Chorwatkami w rundzie głównej mistrzostw Europy. Obie drużyny wciąż czekają na pierwsze punkty w grupie II. Spotkanie w Katowicach rozpocznie się o godz. 15:30.",
-        "Skomentuj W niedzielę (13 grudnia) polskie piłkarki ręczne zmierzą się z Chorwatkami w rundzie głównej mistrzostw Europy. Obie drużyny wciąż czekają na pierwsze punkty w grupie II. Spotkanie w Katowicach rozpocznie się o godz. 15:30.",
-        "Reprezentacja Polski awansowała do rundy głównej mistrzostw Europy piłkarek ręcznych dzięki zwycięstwom nad Ukrainą i Wyspami Owczymi. W piątek (11 grudnia) przegrała jednak z aktualnymi wicemistrzyniami świata - Niemkami (24:36). W tabeli grupy II uwzględniono także wcześniejszą porażkę z Francuzkami (17:30).",
-        "Biało-Czerwone mają teraz jeden dzień przerwy. W niedzielę o godz. 15:30 zagrają w katowickim Spodku z Chorwatkami, które podobnie jak nasze szczypiornistki nie zdobyły jeszcze punktów na tym etapie rywalizacji.",
-        "W Brnie reprezentacja Chorwacji pokonała Austrię (26:25) i Czechy (26:18), a następnie uległa Holandii (23:38). Zmagania w rundzie głównej rozpoczęła natomiast od porażki ze Szwecją (18:24)."
+        "Koniec serii meczów US Sassuolo bez zwycięstwa. Neroverdi okazali się mocniejsi 1:0 niż US Lecce. Sebastian Walukiewicz nie pojawił się na boisku.",
+        "Skomentuj Koniec serii meczów US Sassuolo bez zwycięstwa. Neroverdi okazali się mocniejsi 1:0 niż US Lecce. Sebastian Walukiewicz nie pojawił się na boisku.",
+        "Po porażce 1:2 z Venezią sytuacja Sassuolo zrobiła się nieprzyjemna. Trwała seria spotkań bez zwycięstwa, a Neroverdi znaleźli się w strefie spadkowej Serie A . Czasu na ratowanie się przed spadkiem jest jeszcze dużo, ale drużyna z regionu Emilia-Romania musiała zwyciężyć. Okazja w wyjazdowym meczu z US Lecce wyglądała na dogodną. Także ekipa ze Stadio Via del Mare jest w dolnej połowie tabeli.",
+        "Sebastian Walukiewicz był na ławce rezerwowych Sassuolo. W podstawowym składzie poza Duje Caletą-Carem i Jayem Idzesem byli także Ignace Van der Brempt i Rafael Obrador .",
+        "Sassuolo rozegrało dobrą pierwszą połowę i prowadziło 1:0. Goście od początku byli aktywniejsi, a gospodarze mieli problemy z powstrzymywaniem ich ataków. W 15. minucie Sebastiano Esposito zmusił Wladimira Falcone do interwencji, a później dobrą okazję miał Joel Monteiro. W 34. minucie prowadzenie Sassuolo zapewnił Kristian Thorstvedt , który wykorzystał podanie Ibrahima Sulemany. Armand Lauriente zdobył jeszcze drugą bramkę, ale VAR anulował trafienie z powodu spalonego."
       ]
     },
     {
-      "id": "sport-7-65b77a",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Wilder brutalnie znokautowany! Zrobił to dobrze znany Polakom pięściarz",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "01:27",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288907/wilder-brutalnie-znokautowany-zrobil-to-dobrze-znany-polakom-piesciarz",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1ca2d4235024_37344682.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut.",
-        "W rolach głównych wystąpili dwaj pięściarze, którzy w przeszłości dali się we znaki Polakom.",
-        "Skomentuj Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut."
-      ],
-      "extended_paragraphs": [
-        "Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut. W rolach głównych wystąpili dwaj pięściarze, którzy w przeszłości dali się we znaki Polakom.",
-        "Skomentuj Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut. W rolach głównych wystąpili dwaj pięściarze, którzy w przeszłości dali się we znaki Polakom.",
-        "Blisko 38 kilogramów różnicy dzieliło Deontaya Wildera i Martina Bakole podczas czwartkowego ważenia. Amerykanin wniósł na wagę nieco ponad 100 kg, podczas gdy reprezentant Demokratycznej Republiki Konga ważył aż 138 kg. Obaj mieli coś do udowodnienia.",
-        "Polskim kibicom tych pięściarzy przedstawiać nie trzeba. W styczniu 2016 roku Wilder brutalnie znokautował Artura Szpilkę w dziewiątej rundzie walki o mistrzostwo świata WBC. Trzy lata później Bakole przyjechał do katowickiego Spodka, gdzie rozprawił się z Mariuszem Wachem. Kongijczyk zwyciężył przez techniczny nokaut w ósmej rundzie, zdobywając pas międzynarodowego mistrza Polski.",
-        "41-letni Wilder przystępował do pojedynku w Cardiff po dwóch zwycięstwach z rzędu i całkiem obiecująco rozpoczął starcie z Bakole. Amerykanin był aktywniejszy w pierwszej rundzie, ale jego uderzenia nie robiły większego wrażenia na znacznie cięższym przeciwniku. Kongijczyk konsekwentnie napierał."
-      ]
-    },
-    {
-      "id": "sport-8-cfabe9",
+      "id": "sport-4-73b5e0",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2129,33 +2061,164 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "O której godzinie są obwodnice? Wszystko, co musisz wiedzieć o meczu Fury kontra Joshua",
-      "original_title": "What time are the ringwalks? All you need to know about Fury v Joshua",
+      "title": "Drayton cieszy się wymarzonym debiutem po tym, jak porzucił golf na rzecz darta",
+      "original_title": "Drayton enjoys dream debut after ditching golf for darts",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:38",
+      "time": "17:32",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7e76/live/406cd0d0-e727-11f1-914b-6d226d813a52.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fbf3/live/3bff3280-f646-11f1-998e-cbcd9eefb829.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Wszystko, co musisz wiedzieć o walce o tytuł mistrza świata wagi superciężkiej WBA pomiędzy Tysonem Furym i Anthonym Joshuą w Cardiff.",
-        "Tyson Fury i Anthony Joshua w końcu spotkają się w jednej z największych walk w historii brytyjskiego boksu na stadionie Princeity w Cardiff we wczesnych godzinach porannych w sobotę, 12 grudnia.",
-        "Przez ponad dekadę fani marzyli o zobaczeniu dwóch gigantów wagi ciężkiej na wspólnym ringu."
+        "Golfista Scratch Jack Drayton debiutuje jak marzenie na Mistrzostwach Świata w Darts, wygrywając 3:0 z Cameronem Menziesem, a 16-letnia Kaya Baysal imponuje porażką Źródło zdjęcia, Press Association Tytuł zdjęcia: Jack Drayton porzucił karierę golfową, aby przejść na grę w rzutki Jack Drayton miał za sobą wymarzony debiut na Mistrzostwach Świata w Darts PDC, pokonując 25.",
+        "rozstawionego Camerona Menziesa 3:0.",
+        "Drayton, 20-letni greenkeeper pracujący na pół etatu i grający w golfa z Lancashire, porzucił swoje marzenia o karierze golfowej i zaczął grać w rzutki, co wydaje się być bardzo mądrym posunięciem."
       ],
       "extended_paragraphs": [
-        "Wszystko, co musisz wiedzieć o walce o tytuł mistrza świata wagi superciężkiej WBA pomiędzy Tysonem Furym i Anthonym Joshuą w Cardiff.",
-        "Tyson Fury i Anthony Joshua w końcu spotkają się w jednej z największych walk w historii brytyjskiego boksu na stadionie Princeity w Cardiff we wczesnych godzinach porannych w sobotę, 12 grudnia.",
-        "Przez ponad dekadę fani marzyli o zobaczeniu dwóch gigantów wagi ciężkiej na wspólnym ringu.",
-        "Były wezwania, obelgi, nieudane negocjacje i niezliczona ilość sytuacji, gdy wydawało się, że do walki nigdy nie dojdzie.",
-        "38-letni Fury i 37-letni Joshua zdominowali brytyjski krajobraz wagi ciężkiej przez większą część ostatniej dekady, zdobywając tytuły mistrza świata, wyprzedając stadiony i stając się dwiema największymi gwiazdami boksu."
+        "Golfista Scratch Jack Drayton debiutuje jak marzenie na Mistrzostwach Świata w Darts, wygrywając 3:0 z Cameronem Menziesem, a 16-letnia Kaya Baysal imponuje porażką",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Jack Drayton porzucił karierę golfową, aby przejść na grę w rzutki",
+        "Jack Drayton miał za sobą wymarzony debiut na Mistrzostwach Świata w Darts PDC, pokonując 25. rozstawionego Camerona Menziesa 3:0.",
+        "Drayton, 20-letni greenkeeper pracujący na pół etatu i grający w golfa z Lancashire, porzucił swoje marzenia o karierze golfowej i zaczął grać w rzutki, co wydaje się być bardzo mądrym posunięciem.",
+        "Po raz kolejny mogliśmy zobaczyć przyszłość rzutek drugiego dnia zawodów w Alexandra Palace, gdy 16-letni Kaya Baysal również zrobił wrażenie w swoim debiucie, mimo przegranej 3:0 z Callanem Rydzem."
+      ]
+    },
+    {
+      "id": "sport-5-ad892e",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Żużel. Polski klub dał mu szansę. Porównał swoją sytuację do Wojciecha Szczęsnego",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1287988/zuzel-polski-klub-dal-mu-szanse-porownal-swoja-sytuacje-do-wojciecha-szczesnego",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6a38878b850ae6_67905058.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Wybrzeże Gdańsk zachowało podstawowy skład po awansie do Metalkas 2.",
+        "Jeden z zawodników nie ukrywa, że drużyna czuje się doceniona, ale jednocześnie zapowiada, że nie zamierza zadowalać się dotychczasowymi sukcesami.",
+        "Skomentuj Wybrzeże Gdańsk zachowało podstawowy skład po awansie do Metalkas 2."
+      ],
+      "extended_paragraphs": [
+        "Wybrzeże Gdańsk zachowało podstawowy skład po awansie do Metalkas 2. Ekstraligi. Jeden z zawodników nie ukrywa, że drużyna czuje się doceniona, ale jednocześnie zapowiada, że nie zamierza zadowalać się dotychczasowymi sukcesami.",
+        "Skomentuj Wybrzeże Gdańsk zachowało podstawowy skład po awansie do Metalkas 2. Ekstraligi. Jeden z zawodników nie ukrywa, że drużyna czuje się doceniona, ale jednocześnie zapowiada, że nie zamierza zadowalać się dotychczasowymi sukcesami.",
+        "Wybrzeże Gdańsk przystąpi do rywalizacji w Metalkas 2. Ekstralidze w sprawdzonym zestawieniu. Klub zdecydował się zachować podstawowych zawodników, którzy wywalczyli awans z Krajowej Ligi Żużlowej. To wyraźny sygnał zaufania wobec drużyny, która w poprzednim sezonie wykonała swoje zadanie.",
+        "Zawodnicy nie zamierzają jednak ograniczać się do wspominania sukcesu i już myślą o znacznie trudniejszym wyzwaniu.",
+        "ZOBACZ WIDEO: Koszmarny wypadek mistrza Polski. Walka o powrót do zdrowia kosztuje fortunę"
+      ]
+    },
+    {
+      "id": "sport-8-ecb930",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Fury i Joshua – koniec pewnej ery, ale nie pożegnanie, jakiego oczekiwał boks",
+      "original_title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "06:21",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Anthony Joshua i Tyson Fury zasłonili złotą erę brytyjskiego boksu wagi ciężkiej, ale nie było to oczekiwane pożegnanie z boksem, pisze Kal Sajad.",
+        "Ze wszystkich sposobów, w jaki wielka era brytyjskiego boksu mogła dobiec końca, niewielu mogło sobie wyobrazić, że sędzia Howard Foster będzie najbardziej zirytowanym człowiekiem na ringu.",
+        "Sędzia, którego zadaniem było rozdzielenie Tysona Fury'ego i Anthony'ego Joshuy, spędził większość sobotniego poranka na próbach przekonania ich do walki."
+      ],
+      "extended_paragraphs": [
+        "Anthony Joshua i Tyson Fury zasłonili złotą erę brytyjskiego boksu wagi ciężkiej, ale nie było to oczekiwane pożegnanie z boksem, pisze Kal Sajad.",
+        "Ze wszystkich sposobów, w jaki wielka era brytyjskiego boksu mogła dobiec końca, niewielu mogło sobie wyobrazić, że sędzia Howard Foster będzie najbardziej zirytowanym człowiekiem na ringu.",
+        "Sędzia, którego zadaniem było rozdzielenie Tysona Fury'ego i Anthony'ego Joshuy, spędził większość sobotniego poranka na próbach przekonania ich do walki.",
+        "Zasłużone zwycięstwo Joshuy decyzją większości na stadionie Princecity w Cardiff ostatecznie rozstrzygnęło rywalizację w kraju, która pochłonęła niezwykłą część sportowych rozmów w całym kraju.",
+        "Przez lata debatowaliśmy, czyja broda wytrzyma, czy Joshua poradzi sobie z ruchem Fury'ego i który mężczyzna lepiej poradzi sobie w tej sytuacji."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-b890fd",
+      "id": "rynki-2-57e553",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
+      "key_metrics": [],
+      "title": "Sytuacja „Nie czołgaj się pod biurkiem”, ale Janus Henderson Investors ostrzega przed hossą w miarę wzrostu obaw związanych ze wzrostem gospodarczym",
+      "original_title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:00",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108280599-1773956111350-gettyimages-2267437819-anotherday197764726_agd3gqcv.jpeg?v=1773956163&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Michael Contopoulos z Janus Henderson Investors ostrzega, że przed Rezerwą Federalną może stanąć dylemat.",
+        "Według Michaela Contopoulosa z Janus Henderson Investors hossa może wykazywać oznaki zachowania na koniec cyklu.",
+        "makroinwestycji obejmujących wiele aktywów ostrzega, że ​​przed Rezerwą Federalną może stanąć dylemat: może zostać zmuszona do podniesienia stóp procentowych, gdy warunki rynkowe obrócą się przeciwko niej."
+      ],
+      "extended_paragraphs": [
+        "Michael Contopoulos z Janus Henderson Investors ostrzega, że przed Rezerwą Federalną może stanąć dylemat.",
+        "Według Michaela Contopoulosa z Janus Henderson Investors hossa może wykazywać oznaki zachowania na koniec cyklu.",
+        "Szef firmy ds. makroinwestycji obejmujących wiele aktywów ostrzega, że ​​przed Rezerwą Federalną może stanąć dylemat: może zostać zmuszona do podniesienia stóp procentowych, gdy warunki rynkowe obrócą się przeciwko niej.",
+        "„Niepokoi mnie to, że wzrost zarobków osiąga szczyt i wkrótce zacznie zwalniać z bardzo wysokiego poziomu. To nie jest kwestia wpełzania pod biurko… tutaj są rzeczy związane z pozycją embrionalną” – powiedział w środę w „Fast Money” CNBC. „Ale w przyszłym roku zacznie zwalniać, w tym samym czasie, gdy Fed zamierza podwyższyć”.",
+        "Ocena Contopoulosa pojawiła się po tym, jak Fed po raz drugi w tym roku podniósł referencyjną stopę procentową o ćwierć punktu procentowego."
+      ]
+    },
+    {
+      "id": "rynki-4-b88be4",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 18 miliardów dolarów, 4%) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "18 miliardów dolarów",
+        "4%"
+      ],
+      "title": "„Rynek nie jest do połowy pusty”: Pimco postrzega fundusze ETF o stałym dochodzie jako kluczowe narzędzie zwalczania zmienności",
+      "original_title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:00",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108285958-1775048847413-gettyimages-2269291716-6e6a0716_copy_dwyr67au.jpeg?v=1797026844&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": false,
+      "summary_points": [
+        "Zdaniem Jerome’a Schneidera z Pimco, wysokodochodowe fundusze notowane na giełdzie to dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "zarządzania portfelami krótkoterminowymi w Pimco, wysokodochodowe fundusze giełdowe o stałym dochodzie stanowią dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "„To nie jest rynek do połowy pusty” – powiedział w poniedziałek Jerome Schneider w „ETF Edge” CNBC."
+      ],
+      "extended_paragraphs": [
+        "Zdaniem Jerome’a Schneidera z Pimco, wysokodochodowe fundusze notowane na giełdzie to dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "Zdaniem dyrektora ds. zarządzania portfelami krótkoterminowymi w Pimco, wysokodochodowe fundusze giełdowe o stałym dochodzie stanowią dla inwestorów strategiczny sposób na poruszanie się po burzliwym rynku akcji.",
+        "„To nie jest rynek do połowy pusty” – powiedział w poniedziałek Jerome Schneider w „ETF Edge” CNBC. „Inwestorzy muszą po prostu… znaleźć dostępne możliwości w środowisku, które nie jest podyktowane jedynie możliwościami na rynku akcji”.",
+        "Schneider, który stoi za funduszem Pimco Enhanced Short Maturity Active Exchange-Traded Fund (MINT), powiedział, że aktywnie zarządzane fundusze ETF o stałym dochodzie mogą pomóc inwestorom w generowaniu dochodu i rentowności, „co generuje zwroty na poziomie akcji z nieruchomościami o stałym dochodzie i defensywie”.",
+        "Fundusz posiada aktywa netto ogółem o wartości ponad 18 miliardów dolarów, a według piątkowego zamknięcia jego zwrot w tym roku wyniósł prawie 4%. Tymczasem, jak wynika ze strony internetowej firmy, Pimco, która jest główną aktywnie zarządzającą firmą zarządzającą instrumentami o stałym dochodzie, zarządza aktywami o wartości prawie 2,3 biliona dolarów."
+      ]
+    },
+    {
+      "id": "rynki-6-b890fd",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
       "market_impact": "HIGH",
@@ -2175,7 +2238,7 @@
       "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Goolsbee jako niepokojące obszary wymienił inflację w sektorze usług i pozycje powiązane z rozwojem sztucznej inteligencji.",
         "Prezes Rezerwy Federalnej w Chicago, Austan Goolsbee, wyraził w piątek obawy, że inflacja w niektórych krytycznych obszarach może się pogorszyć.",
@@ -2187,6 +2250,38 @@
         "„W najlepszym wypadku postęp inflacji został zahamowany” – stwierdził Goolsbee podczas sesji pytań i odpowiedzi podczas 40. dorocznego sympozjum Fed w Chicago dotyczącego perspektyw gospodarczych. „Pod wieloma względami sytuacja się pogarsza i pogarsza się w zakłócających obszarach, takich jak usługi, które zwykle nie znikają szybko”.",
         "Komentarze pojawiają się dwa dni po jednomyślnym głosowaniu Federalnego Komitetu Otwartego Rynku za podniesieniem podstawowej stopy procentowej o ćwierć punktu procentowego do docelowego zakresu 4–4,25%, co stanowi drugą taką podwyżkę od września.",
         "Przed spotkaniem Waller nalegał na potencjalną podwyżkę o pół punktu. Stwierdził jednak, że wspólne wskazanie komisji w sprawie kierunku stóp procentowych upewniło go, że ruch o ćwierć punktu na tym posiedzeniu wystarczy."
+      ]
+    },
+    {
+      "id": "rynki-8-7106a2",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Bilety na „Dunesday” za 300 dolarów? Liczba odsprzedaży filmów rośnie przed premierami „Avengers” i „Diuna”.",
+      "original_title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "12:00",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Finance",
+      "lead_story": false,
+      "summary_points": [
+        "W miarę jak rosną oczekiwania przed premierą filmów „Avengers: Doomsday” i „Dune: Część trzecia”, niektórzy kinomani w poszukiwaniu miejsc zwracają się do witryn z odsprzedażą biletów.",
+        "W miarę jak emocje narastają przed piątkową premierą filmów Disneya „Avengers: Doomsday” i „Dune: część trzecia” studia Skydance, niektórzy sprzedawcy biletów do kina wykorzystują desperację fanów, aby obejrzeć długo oczekiwane filmy.",
+        "Bilety na określone pokazy nadchodzących tytułów są odsprzedawane po setkach dolarów za sztukę w StubHub, eBay i u innych zewnętrznych sprzedawców."
+      ],
+      "extended_paragraphs": [
+        "W miarę jak rosną oczekiwania przed premierą filmów „Avengers: Doomsday” i „Dune: Część trzecia”, niektórzy kinomani w poszukiwaniu miejsc zwracają się do witryn z odsprzedażą biletów.",
+        "W miarę jak emocje narastają przed piątkową premierą filmów Disneya „Avengers: Doomsday” i „Dune: część trzecia” studia Skydance, niektórzy sprzedawcy biletów do kina wykorzystują desperację fanów, aby obejrzeć długo oczekiwane filmy.",
+        "Bilety na określone pokazy nadchodzących tytułów są odsprzedawane po setkach dolarów za sztukę w StubHub, eBay i u innych zewnętrznych sprzedawców. CNBC ustaliło, że 7 grudnia dwa bilety na film „Dune: Part Three” na AMC Lincoln Square w Nowym Jorku sprzedały się za łączną kwotę 600 dolarów. Kolejna para biletów na film w AMC w Nashville została sprzedana 9 grudnia za 300 dolarów.",
+        "Tydzień przed premierami w kinach w Dallas pojawiły się dodatkowe bilety w cenach od 100 do 300 dolarów za miejsce; San Antonio; San Francisco; Grand Rapids, Michigan; Providence, Rhode Island; i Rochester w stanie Nowy Jork.",
+        "Zapał do otwierania biletów weekendowych nie dziwi. Wielkie hity franczyzowe często przyciągają ogromne tłumy w ciągu pierwszych kilku dni w kinach, ponieważ fani chcą uniknąć zdradzania fabuły w mediach społecznościowych."
       ]
     },
     {
@@ -2216,42 +2311,6 @@
       "extended_paragraphs": [
         "Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie."
-      ]
-    },
-    {
-      "id": "rynki-4-b9d0c4",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 1%, 90%, 10%) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "1%",
-        "90%",
-        "10%"
-      ],
-      "title": "Rynki prognostyczne wyczuły w czasopiśmie „Człowieka roku” po tym, jak Dario Amodei został ogłoszony zwycięzcą",
-      "original_title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:12",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108550657-1794523910753-108550657-1794523778580-gettyimages-2235057510-yeh_8158_95i9s3ni_kxuzy9en_yn8fiozr.jpeg?v=1795019793&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Dyrektor generalny Anthropic, Dario Amodei, miał zaledwie 1% szans na otrzymanie tego zaszczytu.",
-        "Burmistrz Nowego Jorku Zohran Mamdani miał ponad 90% szans.",
-        "W czwartek rano Dario Amodei został uznany przez magazyn Time za „Człowieka Roku”, w publikacji stwierdzającej, że dyrektor generalny firmy Anthropic jest twarzą technologii, która ma zmienić świat."
-      ],
-      "extended_paragraphs": [
-        "Dyrektor generalny Anthropic, Dario Amodei, miał zaledwie 1% szans na otrzymanie tego zaszczytu. Burmistrz Nowego Jorku Zohran Mamdani miał ponad 90% szans.",
-        "W czwartek rano Dario Amodei został uznany przez magazyn Time za „Człowieka Roku”, w publikacji stwierdzającej, że dyrektor generalny firmy Anthropic jest twarzą technologii, która ma zmienić świat.",
-        "Jednak wybór Amodei był szokiem dla traderów na rynku prognostycznym, którzy dawali mu niecałe 10% szans na zostanie wybranym nawet 30 minut przed ujawnieniem pierwszej okładki magazynu. Seria transakcji przeprowadzona w środę pokazała jasno, że widzą zupełnie innego lidera.",
-        "Na wiodących rynkach prognostycznych Kalshi i Polymarket szanse burmistrza Nowego Jorku Zohrana Mamdaniego na tytuł „Człowieka roku” magazynu Time wzrosły z około 30% tuż przed 15:40. ET na północ od 90% do 16:00",
-        "Co spowodowało ten wzrost, nie było jasne. Traderzy, z którymi rozmawiało CNBC, przypisywali gwałtowny wzrost w dużej mierze spekulacjom na temat możliwego wycieku, który pozwoliłby zidentyfikować osobę, którą magazyn wybrał na długo oczekiwany tytuł."
       ]
     },
     {
@@ -2339,70 +2398,6 @@
       "extended_paragraphs": [
         "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
-      ]
-    },
-    {
-      "id": "rynki-6-a07f5c",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Sektor AI (Sztuczna Inteligencja) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Chińskie modele sztucznej inteligencji tracą na popularności, gdy amerykańscy rywale dominują pod względem wydajności i pokonują lukę kosztową",
-      "original_title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:35",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108567901-1796864116241-gettyimages-2196646150-deepseekchatgpt-4.jpeg?v=1796864136&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Według stanu na czwartek żaden chiński model sztucznej inteligencji nie znalazł się na liście 10 najlepszych rankingów Sztucznej Analizy, która przeprowadza analizę porównawczą inteligencji branżowej.",
-        "PEKIN — Amerykańskie modele sztucznej inteligencji po raz kolejny ze znaczną przewagą zajmują czołowe miejsca w światowych rankingach, odzwierciedlając rosnące wyzwania stojące przed chińskimi firmami pragnącymi dogonić Stany Zjednoczone.",
-        "W czwartkowym raporcie Rhodium Group stwierdziła, że chińskie laboratoria sztucznej inteligencji polegają na tym, że są „otwarte, tanie i wystarczająco dobre”, aby zyskać przewagę nad amerykańskimi modelami sztucznej inteligencji."
-      ],
-      "extended_paragraphs": [
-        "Według stanu na czwartek żaden chiński model sztucznej inteligencji nie znalazł się na liście 10 najlepszych rankingów Sztucznej Analizy, która przeprowadza analizę porównawczą inteligencji branżowej.",
-        "PEKIN — Amerykańskie modele sztucznej inteligencji po raz kolejny ze znaczną przewagą zajmują czołowe miejsca w światowych rankingach, odzwierciedlając rosnące wyzwania stojące przed chińskimi firmami pragnącymi dogonić Stany Zjednoczone.",
-        "W czwartkowym raporcie Rhodium Group stwierdziła, że chińskie laboratoria sztucznej inteligencji polegają na tym, że są „otwarte, tanie i wystarczająco dobre”, aby zyskać przewagę nad amerykańskimi modelami sztucznej inteligencji. „Wygląda na to, że wszystkie trzy zalety zanikają”.",
-        "Odwracając trend, który zachęcał firmy na całym świecie do korzystania z chińskiej sztucznej inteligencji zamiast z ofert amerykańskich, modele GPT-6 OpenAI, wprowadzone na rynek we wrześniu, okazały się najbardziej inteligentne pod względem kosztu zadania – tańsze niż wiodące chińskie modele sztucznej inteligencji.",
-        "Przed zmianą indeksu pod koniec października model Kimi K3.1 Pro AI firmy Moonshot pojawił się na czwartym miejscu w rankingach, a tego lata wcześniejszy model K3 pokonał Claude Opus 4.8 firmy Anthropic i zajął trzecie miejsce."
-      ]
-    },
-    {
-      "id": "rynki-8-af5a46",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [],
-      "title": "FDA zatwierdza pigułkę Foundayo firmy Eli Lilly na cukrzycę typu 2, rozszerzając jej zastosowanie poza otyłość",
-      "original_title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:43",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Finance",
-      "lead_story": false,
-      "summary_points": [
-        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
-        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
-        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo."
-      ],
-      "extended_paragraphs": [
-        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
-        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
-        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo. Jednak piątkowa decyzja otwiera nową, dużą grupę pacjentów dla Foundayo, co prawdopodobnie zwiększy jej wykorzystanie.",
-        "Na pytanie, czy dla Foundayo większa szansa jest otyłość czy cukrzyca typu 2, Ken Custer, prezes Lilly Cardiometabolic Health, powiedział: „Myślę, że obie stwarzają duże możliwości”.",
-        "„Prawdopodobnie połowa rynku lub połowa wolumenu będzie dostępna w Typie 2” – dodał."
       ]
     }
   ]

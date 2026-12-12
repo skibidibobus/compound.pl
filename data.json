@@ -2,8 +2,8 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.345",
-    "last_updated": "2026-12-11 10:58",
+    "edition": "#2026.346",
+    "last_updated": "2026-12-12 03:57",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,17 +81,17 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$46,893",
-      "change": "-2.01%",
-      "is_positive": false
+      "price": "$47,439",
+      "change": "+1.87%",
+      "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,462",
-      "change": "-0.29%",
-      "is_positive": false
+      "price": "$1,457",
+      "change": "+0.68%",
+      "is_positive": true
     },
     {
       "symbol": "WIG20",
@@ -910,103 +910,71 @@
   ],
   "rynki": [
     {
-      "id": "rynki-6-e475b0",
+      "id": "rynki-2-b890fd",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
       "market_impact": "HIGH",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe.",
-      "key_metrics": [],
-      "title": "Oto pięć najważniejszych wniosków z decyzji Fed i konferencji prasowej Warsha",
-      "original_title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 4,25%, 70%).",
+      "key_metrics": [
+        "4,25%",
+        "70%"
+      ],
+      "title": "Goolsbee z Fed martwi się, że inflacja „pogarsza się”; Waller nalega na dalsze podwyżki",
+      "original_title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "is_foreign": true,
       "lang": "EN",
-      "time": "22:10",
+      "time": "19:52",
       "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&amp;w=1920&amp;h=1080",
+      "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
       "lead_story": true,
       "summary_points": [
-        "W środę Rezerwa Federalna ogłosiła podwyżkę stóp procentowych o ćwierć punktu procentowego W środę Rezerwa Federalna ogłosiła podwyżkę stóp procentowych o ćwierć punktu procentowego, a prezes Kevin Warsh podał kilka wskazówek na temat swojego myślenia i tego, co czeka bank centralny.",
-        "Jastrzębia niespodzianka podwyżki: Chociaż rynki w pełni odbiły się na podwyżce stóp, ukłon w kierunku dwóch kolejnych podwyżek w 2027 r. – i potencjalnej trzeciej – był co najmniej pewnym zaskoczeniem, biorąc pod uwagę niedawną miękkość rynku pracy i rosnące przekonanie, że inflacja może uciekać.",
-        "Przepraszamy, Panie Prezydencie: Decyzja ta była dramatyczna po tym, jak CNBC ujawniło informację, że Natalie Harp, bliska zaufana prezydenta Donalda Trumpa, wysłała e-maile do członków Rady Gubernatorów Fed – z wyjątkiem Warsha – z prośbą o naleganie na obniżenie stóp procentowych."
+        "Goolsbee jako niepokojące obszary wymienił inflację w sektorze usług i pozycje powiązane z rozwojem sztucznej inteligencji.",
+        "Prezes Rezerwy Federalnej w Chicago, Austan Goolsbee, wyraził w piątek obawy, że inflacja w niektórych krytycznych obszarach może się pogorszyć.",
+        "Podobnie gubernator Fed Christopher Waller zalecał czujność i dalsze podwyżki stóp procentowych, aby kontynuować walkę z presją cenową."
       ],
       "extended_paragraphs": [
-        "W środę Rezerwa Federalna ogłosiła podwyżkę stóp procentowych o ćwierć punktu procentowego",
-        "Jastrzębia niespodzianka podwyżki: Chociaż rynki w pełni odbiły się na podwyżce stóp, ukłon w kierunku dwóch kolejnych podwyżek w 2027 r. – i potencjalnej trzeciej – był co najmniej pewnym zaskoczeniem, biorąc pod uwagę niedawną miękkość rynku pracy i rosnące przekonanie, że inflacja może uciekać.",
-        "Przepraszamy, Panie Prezydencie: Decyzja ta była dramatyczna po tym, jak CNBC ujawniło informację, że Natalie Harp, bliska zaufana prezydenta Donalda Trumpa, wysłała e-maile do członków Rady Gubernatorów Fed – z wyjątkiem Warsha – z prośbą o naleganie na obniżenie stóp procentowych. Fed nie tylko podwyższył stopy procentowe, ale potwierdził także jasny komunikat, że presja prezydenta nie ma zastosowania. Tymczasem Warsh wydawał się niewzruszony. „Prezydent, przywódcy Kongresu, sekretarz skarbu, oni mogą wyrażać swoje poglądy na cały szereg spraw, w tym na temat polityki pieniężnej. Nie denerwuje mnie to, raczej niepokoi. Ciekawi mnie ich zdanie”.",
-        "Dziękuję, z gospodarką wszystko w porządku: Warsh wypowiadał się dość poważnie w przemówieniu otwierającym swoją konferencję prasową, a większość przemówienia wychwalała męskość gospodarczą. Prezes stwierdził, że pomimo niskiego wzrostu płac, rynek pracy ma się dobrze. Warsh powiedział, że gospodarka rozwija się „w dużym tempie”, choć zauważył rosnącą niepewność „częściowo wynikającą z rozwoju sytuacji geopolitycznej”.",
-        "Z wyjątkiem inflacji: Rzeczywiście, inflacja pozostaje gospodarczym wrogiem publicznym nr 1 w książce Warsha, który ponownie potwierdził zobowiązanie Fed do opanowania jej. Inflacja „pogarsza dobre samopoczucie ludzi, czyniąc ją jednym z najbardziej regresywnych i niesprawiedliwych obciążeń dla naszych rodaków. Cóż, my w Fed pracujemy nad tym, aby coś z tym zrobić” – powiedział."
+        "Goolsbee jako niepokojące obszary wymienił inflację w sektorze usług i pozycje powiązane z rozwojem sztucznej inteligencji.",
+        "Prezes Rezerwy Federalnej w Chicago, Austan Goolsbee, wyraził w piątek obawy, że inflacja w niektórych krytycznych obszarach może się pogorszyć. Podobnie gubernator Fed Christopher Waller zalecał czujność i dalsze podwyżki stóp procentowych, aby kontynuować walkę z presją cenową.",
+        "„W najlepszym wypadku postęp inflacji został zahamowany” – stwierdził Goolsbee podczas sesji pytań i odpowiedzi podczas 40. dorocznego sympozjum Fed w Chicago dotyczącego perspektyw gospodarczych. „Pod wieloma względami sytuacja się pogarsza i pogarsza się w zakłócających obszarach, takich jak usługi, które zwykle nie znikają szybko”.",
+        "Komentarze pojawiają się dwa dni po jednomyślnym głosowaniu Federalnego Komitetu Otwartego Rynku za podniesieniem podstawowej stopy procentowej o ćwierć punktu procentowego do docelowego zakresu 4–4,25%, co stanowi drugą taką podwyżkę od września.",
+        "Przed spotkaniem Waller nalegał na potencjalną podwyżkę o pół punktu. Stwierdził jednak, że wspólne wskazanie komisji w sprawie kierunku stóp procentowych upewniło go, że ruch o ćwierć punktu na tym posiedzeniu wystarczy."
       ]
     },
     {
-      "id": "rynki-8-515e1e",
+      "id": "rynki-3-a4d1d2",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 1,4 miliarda dolarów, 700 milionów dolarów) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "1,4 miliarda dolarów",
-        "700 milionów dolarów"
-      ],
-      "title": "Nissan zainwestuje 1,4 miliarda dolarów w amerykańskie fabryki nowych hybrydowych SUV-ów i ciężarówek",
-      "original_title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "09:00",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/106887438-1621878020988-abniss.jpg?v=1796940711&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Finance",
-      "lead_story": false,
-      "summary_points": [
-        "W ramach planu przydzielono 700 milionów dolarów dwóm fabrykom w Tennessee i 700 milionów dolarów zakładowi montażowemu Nissana w Canton w stanie Mississippi.",
-        "DETROIT — Nissan Motor ogłosił w piątek plany zainwestowania 1,4 miliarda dolarów w swoich fabrykach w USA do 2030 r. w celu modernizacji zakładów pod kątem nowych pojazdów i silników, w tym modeli hybrydowych.",
-        "Planowana inwestycja obejmuje przeznaczenie prawie 700 milionów dolarów na dwie fabryki hybrydowych SUV-ów w Tennessee i wydanie kolejnych 700 milionów dolarów na fabrykę w Canton w stanie Mississippi, która będzie produkować pięć przyszłych SUV-ów i ciężarówek Nissan i Infiniti z nadwoziem na ramie, w tym wskrzeszony SUV Xterra i średniej wielkości pickup Frontier."
-      ],
-      "extended_paragraphs": [
-        "W ramach planu przydzielono 700 milionów dolarów dwóm fabrykom w Tennessee i 700 milionów dolarów zakładowi montażowemu Nissana w Canton w stanie Mississippi.",
-        "DETROIT — Nissan Motor ogłosił w piątek plany zainwestowania 1,4 miliarda dolarów w swoich fabrykach w USA do 2030 r. w celu modernizacji zakładów pod kątem nowych pojazdów i silników, w tym modeli hybrydowych.",
-        "Planowana inwestycja obejmuje przeznaczenie prawie 700 milionów dolarów na dwie fabryki hybrydowych SUV-ów w Tennessee i wydanie kolejnych 700 milionów dolarów na fabrykę w Canton w stanie Mississippi, która będzie produkować pięć przyszłych SUV-ów i ciężarówek Nissan i Infiniti z nadwoziem na ramie, w tym wskrzeszony SUV Xterra i średniej wielkości pickup Frontier.",
-        "Japoński producent samochodów powiedział, że oczekuje się, że inwestycja stworzy około 1500 nowych miejsc pracy w obu stanach.",
-        "Nissan poinformował również, że przesunie oczekiwaną produkcję ogłoszonego wcześniej terenowego SUV-a Xterra z końca 2028 r. na lato 2029 r., aby dać więcej „czasu na zrobienie tego dobrze”."
-      ]
-    },
-    {
-      "id": "rynki-1-890221",
-      "entity_tag": "CD Projekt (GPW: CDR)",
-      "sector": "Gaming & Tech",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących CD Projekt (GPW: CDR) (Gaming & Tech) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [],
-      "title": "CD Projekt RED pozytywnie zaprezentował się na TGA (opinia)",
+      "title": "Trigon DM obniżył cenę docelową akcji Bioceltix do 105,5 zł",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:04",
+      "time": "19:54",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/CD-Projekt-RED-pozytywnie-zaprezentowal-sie-na-TGA-opinia-9243475.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Trigon-DM-obnizyl-cene-docelowa-akcji-Bioceltix-do-105-5-zl-9243910.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "CD Projekt RED pozytywnie zaprezentował się na tegorocznej gali The Game Awards, pokazując siłę swoich franczyz i ich potencjał komercyjny - oceniają analitycy.",
-        "Obszar tematyczny: Gaming & Tech (CD Projekt (GPW: CDR)).",
-        "Wydarzenie sklasyfikowano w sektorze: Gaming & Tech (wpływ: MEDIUM)."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "CD Projekt RED pozytywnie zaprezentował się na tegorocznej gali The Game Awards, pokazując siłę swoich franczyz i ich potencjał komercyjny - oceniają analitycy.",
-        "Kontekst sektorowy (Gaming & Tech — CD Projekt (GPW: CDR)): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie."
       ]
     },
     {
-      "id": "rynki-2-b9d0c4",
+      "id": "rynki-4-b9d0c4",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -1042,7 +1010,65 @@
       ]
     },
     {
-      "id": "rynki-3-325862",
+      "id": "rynki-5-2c1229",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Trigon DM podwyższył cenę docelową akcji Mirbudu do 15,5 zł (popr.)",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:18",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Trigon-DM-podwyzszyl-cene-docelowa-akcji-Mirbudu-do-15-5-zl-popr-9243898.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
+      ],
+      "extended_paragraphs": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-7-c1d45b",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Trigon DM wznowił wydawanie rekomendacji dla Mirbudu od zalecenia \"trzymaj\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:08",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Trigon-DM-wznowil-wydawanie-rekomendacji-dla-Mirbudu-od-zalecenia-trzymaj-9243891.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
+      ],
+      "extended_paragraphs": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-1-5e2e46",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1050,28 +1076,28 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Software Mansion został partnerem Bielik.AI",
+      "title": "PKP Cargo ma decyzję UTK ws. wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "10:16",
+      "time": "22:22",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Software-Mansion-zostal-partnerem-Bielik-AI-9243452.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/PKP-Cargo-ma-decyzje-UTK-ws-wykorzystania-zdolnosci-przepustowej-w-rozkladzie-jazdy-2026-2027-9243939.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Software Mansion, technologiczna spółka notowana na NewConnect, została partnerem Bielik.AI - projektu, który rozwija polskie modele językowe - podał Software Mansion w komunikacie prasowym.",
-        "Współpraca obejmuje wykorzystanie narzędzi tworzonych przez Software Mansion oraz wymianę doświadczeń w zakresie wdrażania rozwiązań AI.",
+        "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
         "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Software Mansion, technologiczna spółka notowana na NewConnect, została partnerem Bielik.AI - projektu, który rozwija polskie modele językowe - podał Software Mansion w komunikacie prasowym. Współpraca obejmuje wykorzystanie narzędzi tworzonych przez Software Mansion oraz wymianę doświadczeń w zakresie wdrażania rozwiązań AI.",
+        "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-4-a07f5c",
+      "id": "rynki-6-a07f5c",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "LOW",
@@ -1103,65 +1129,35 @@
       ]
     },
     {
-      "id": "rynki-5-da39f9",
-      "entity_tag": "CD Projekt (GPW: CDR)",
-      "sector": "Gaming & Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół CD Projekt (GPW: CDR) (Gaming & Tech) (kluczowe liczby: 2,4 proc., 3 proc., 3.971 pkt) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "2,4 proc.",
-        "3 proc.",
-        "3.971 pkt"
-      ],
-      "title": "WIG20 spada o 2,4 proc. i jest najniżej od kilku miesięcy; CD Projekt RED z najwyższymi obrotami",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:48",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/WIG20-spada-o-2-4-proc-i-jest-najnizej-od-kilku-miesiecy-CD-Projekt-RED-z-najwyzszymi-obrotami-9243441.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "WIG20 spada o 2,4 proc. do 3.971 pkt. Ostatni raz wskaźnik był tak nisko pod koniec sierpnia.",
-        "Najmocniej w indeksie, po ponad 3 proc., zniżkują Orlen, mBank i Allegro, a najwyższe obroty notuje CD Projekt RED.",
-        "Kluczowe wartości wskazane w publikacji: 2,4 proc., 3 proc., 3.971 pkt."
-      ],
-      "extended_paragraphs": [
-        "WIG20 spada o 2,4 proc. do 3.971 pkt. Ostatni raz wskaźnik był tak nisko pod koniec sierpnia. Najmocniej w indeksie, po ponad 3 proc., zniżkują Orlen, mBank i Allegro, a najwyższe obroty notuje CD Projekt RED.",
-        "Kontekst sektorowy (Gaming & Tech — CD Projekt (GPW: CDR)): Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 2,4 proc., 3 proc., 3.971 pkt."
-      ]
-    },
-    {
-      "id": "rynki-7-e27b16",
+      "id": "rynki-8-af5a46",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [],
-      "title": "CI Games zapowiada premierę gry Lords of the Fallen II na 29 kwietnia 2027 roku (opis)",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:16",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/CI-Games-zapowiada-premiere-gry-Lords-of-the-Fallen-II-na-29-kwietnia-2027-roku-opis-9243426.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "title": "FDA zatwierdza pigułkę Foundayo firmy Eli Lilly na cukrzycę typu 2, rozszerzając jej zastosowanie poza otyłość",
+      "original_title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:43",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
-        "CI Games zapowiedziało, że premiera gry Lords of the Fallen II planowana jest na 29 kwietnia 2027 roku.",
-        "Podczas gali The Game Awards w Los Angeles spółka zaprezentowała nowy zwiastun gry.",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
+        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
+        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
+        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo."
       ],
       "extended_paragraphs": [
-        "CI Games zapowiedziało, że premiera gry Lords of the Fallen II planowana jest na 29 kwietnia 2027 roku. Podczas gali The Game Awards w Los Angeles spółka zaprezentowała nowy zwiastun gry.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
+        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
+        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo. Jednak piątkowa decyzja otwiera nową, dużą grupę pacjentów dla Foundayo, co prawdopodobnie zwiększy jej wykorzystanie.",
+        "Na pytanie, czy dla Foundayo większa szansa jest otyłość czy cukrzyca typu 2, Ken Custer, prezes Lilly Cardiometabolic Health, powiedział: „Myślę, że obie stwarzają duże możliwości”.",
+        "„Prawdopodobnie połowa rynku lub połowa wolumenu będzie dostępna w Typie 2” – dodał."
       ]
     }
   ],
@@ -1239,6 +1235,38 @@
       ]
     },
     {
+      "id": "makro-4-45a1c6",
+      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
+      "sector": "Półprzewodniki & AI",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Półprzewodniki & AI” (NVIDIA (NASDAQ: NVDA)) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [],
+      "title": "Jensen Huang nie był pewien, czy ma poświadczenie bezpieczeństwa. Jak to możliwe?",
+      "original_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:49",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Zeznania szefa Nvidii złożone przed amerykańskimi prawodawcami wzbudziły więcej pytań co do jego podejścia do kwestii bezpieczeństwa narodowego.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, dyrektor generalny Nvidii Jensen Huang umieścił tę firmę w centrum głównych problemów związanych z bezpieczeństwem narodowym USA Jensen Huang z Nvidii przyznał w tym tygodniu i przeprosił za „złą ocenę kwestii bezpieczeństwa” podczas ostatniej rundy przesłuchań przed amerykańskimi prawodawcami.",
+        "Pozamałżeński romans Huanga z dyrektorem ds."
+      ],
+      "extended_paragraphs": [
+        "Zeznania szefa Nvidii złożone przed amerykańskimi prawodawcami wzbudziły więcej pytań co do jego podejścia do kwestii bezpieczeństwa narodowego.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, dyrektor generalny Nvidii Jensen Huang umieścił tę firmę w centrum głównych problemów związanych z bezpieczeństwem narodowym USA",
+        "Jensen Huang z Nvidii przyznał w tym tygodniu i przeprosił za „złą ocenę kwestii bezpieczeństwa” podczas ostatniej rundy przesłuchań przed amerykańskimi prawodawcami.",
+        "Pozamałżeński romans Huanga z dyrektorem ds. technologii, obecnie podejrzanym o szpiegostwo, nie tylko wpędził zamieszanie w jego firmie Nvidia, ale potencjalnie dał Chinom dostęp do technologii komputerowej, którą Stany Zjednoczone uważają za kluczową dla bezpieczeństwa narodowego.",
+        "Miliarder zostawił telefon komórkowy i komputer w obecności kochanki. Trzymał ten związek w tajemnicy przed wszystkimi, łącznie z rządem USA."
+      ]
+    },
+    {
       "id": "makro-5-ef0343",
       "entity_tag": "GUS / Makro Polska",
       "sector": "Makroekonomia",
@@ -1273,7 +1301,7 @@
       ]
     },
     {
-      "id": "makro-2-978bcf",
+      "id": "makro-6-978bcf",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -1292,7 +1320,7 @@
       "time": "10:07",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
@@ -1309,22 +1337,22 @@
       ]
     },
     {
-      "id": "makro-4-5eebf9",
+      "id": "makro-7-5eebf9",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” — istotne dla ochrony realnej wartości kapitału.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
       "key_metrics": [],
       "title": "Kierowcy płacą nawet o 12 pensów więcej za litr benzyny w „czarnych punktach”",
       "original_title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
       "is_foreign": true,
       "lang": "EN",
-      "time": "08:45",
+      "time": "13:47",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
@@ -1341,205 +1369,211 @@
       ]
     },
     {
-      "id": "makro-6-d41f4d",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [],
-      "title": "Czy zawsze powinieneś chodzić na spotkania towarzyskie w pracy?",
-      "original_title": "Should you always go to work socials?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:01",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Niezależnie od tego, czy jest to nieformalny drink lub posiłek, zorganizowana impreza firmowa czy przyjęcie bożonarodzeniowe, spędzanie czasu z kolegami poza pracą może podzielić opinie.",
-        "Muzyka dla uszu jednych, dla innych nic gorszego nie przychodzi im do głowy.",
-        "Kaya Moran rozpoczęła pracę jako kierownik projektu w zeszłym roku po ukończeniu studiów."
-      ],
-      "extended_paragraphs": [
-        "Niezależnie od tego, czy jest to nieformalny drink lub posiłek, zorganizowana impreza firmowa czy przyjęcie bożonarodzeniowe, spędzanie czasu z kolegami poza pracą może podzielić opinie.",
-        "– Napoje po pracy? Muzyka dla uszu jednych, dla innych nic gorszego nie przychodzi im do głowy.",
-        "Kaya Moran rozpoczęła pracę jako kierownik projektu w zeszłym roku po ukończeniu studiów. Zaczęła od programu analityków swojej firmy, w którym uczestniczyło kilku innych absolwentów studiów podyplomowych.",
-        "„Wszyscy byli bardzo zadowoleni ze wspólnego spędzania czasu, nikt tak naprawdę nie znał się nawzajem ani nie wiedział, jak będzie wyglądać życie w korporacyjnej Ameryce” – mówi 22-latka mieszkająca w New Jersey.",
-        "Liderzy programów organizowali wydarzenia towarzyskie, na które wstęp był bezpłatny, ale ona i inni analitycy często decydowali się też razem chodzić na drinki po pracy."
-      ]
-    },
-    {
-      "id": "makro-7-427847",
+      "id": "makro-2-bc2c07",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Miejsca pracy w budownictwie objęte ochroną w związku z dalszym zaostrzeniem przepisów wizowych",
-      "original_title": "Construction jobs shielded as visa rules tightened further",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 1,7 miliona) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "1,7 miliona"
+      ],
+      "title": "Ryanair zgłasza naruszenie danych, które dotknęło pół miliona pasażerów",
+      "original_title": "Ryanair reports data breach, affecting half a million passengers",
       "is_foreign": true,
       "lang": "EN",
-      "time": "19:49",
+      "time": "00:28",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6a6/live/83ee98f0-f4c6-11f1-9328-4b2948afd13d.png",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Zatrudnienie pracowników na 32 stanowiskach stanie się trudniejsze, ale na stanowiskach związanych z budownictwem oszczędzono większych zmian.",
-        "Od stycznia firmom będzie coraz trudniej zatrudniać osoby z zagranicy na 32 stanowiska, w tym instalatorów klimatyzacji, tancerzy i techników laboratoryjnych.",
-        "Jednak zasady zostaną złagodzone w przypadku mniejszej liczby zawodów, w tym pracowników zajmujących się obróbką blachy, kowali i tynkarzy."
+        "Brytyjska platforma sprzedaży Gumtree również zgłosiła „incydent związany z bezpieczeństwem cybernetycznym”, który miał wpływ na prywatne informacje o klientach.",
+        "Tania irlandzka linia lotnicza Ryanair poinformowała w piątek, że naruszenie danych w zewnętrznym serwisie płatniczym APEXX wpłynęło na dane osobowe nawet pół miliona pasażerów, lecz nie uzyskano dostępu do żadnych informacji o płatnościach.",
+        "Naruszenia są następstwem wielu podobnych problemów, w tym kilkudniowych zakłóceń w Ministerstwie Pracy i Emerytur w zeszłym miesiącu oraz szeregu innych wydarzeń w Wielkiej Brytanii i na całym świecie od tego czasu."
       ],
       "extended_paragraphs": [
-        "Zatrudnienie pracowników na 32 stanowiskach stanie się trudniejsze, ale na stanowiskach związanych z budownictwem oszczędzono większych zmian.",
-        "Od stycznia firmom będzie coraz trudniej zatrudniać osoby z zagranicy na 32 stanowiska, w tym instalatorów klimatyzacji, tancerzy i techników laboratoryjnych.",
-        "Jednak zasady zostaną złagodzone w przypadku mniejszej liczby zawodów, w tym pracowników zajmujących się obróbką blachy, kowali i tynkarzy.",
-        "Nastąpiło to po tym, jak ministrowie pracy wprowadzili w zeszłym roku zmiany mające na celu powiązanie systemu wizowego z priorytetami przemysłowymi i zapewnieniem infrastruktury krytycznej.",
-        "W ramach zmian wprowadzonych w 2025 r. główna wiza dla wykwalifikowanych pracowników została zasadniczo ograniczona do stanowisk, które według Ministerstwa Spraw Wewnętrznych wymagają kwalifikacji na poziomie wyższym."
+        "Brytyjska platforma sprzedaży Gumtree również zgłosiła „incydent związany z bezpieczeństwem cybernetycznym”, który miał wpływ na prywatne informacje o klientach.",
+        "Tania irlandzka linia lotnicza Ryanair poinformowała w piątek, że naruszenie danych w zewnętrznym serwisie płatniczym APEXX wpłynęło na dane osobowe nawet pół miliona pasażerów, lecz nie uzyskano dostępu do żadnych informacji o płatnościach.",
+        "Naruszenia są następstwem wielu podobnych problemów, w tym kilkudniowych zakłóceń w Ministerstwie Pracy i Emerytur w zeszłym miesiącu oraz szeregu innych wydarzeń w Wielkiej Brytanii i na całym świecie od tego czasu.",
+        "Tylko w tym tygodniu firmy Woolworths w Australii i Australia Post doświadczyły cyberataków, które dotknęły miliony klientów.",
+        "Lotnisko Changi w Singapurze poinformowało, że skradziono dane osobowe około 1,7 miliona pasażerów."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-5-8538ba",
-      "entity_tag": "Apple (NASDAQ: AAPL)",
-      "sector": "Big Tech",
+      "id": "tech-8-c437dd",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 4,3 miliarda dolarów, 17 mln dolarów, 14,3 mln dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "4,3 miliarda dolarów",
+        "17 mln dolarów",
+        "14,3 mln dolarów"
+      ],
+      "title": "Rachunki za leczenie przytłaczają Amerykanów, a dyrektorzy placówek służby zdrowia zabierają do domu 4,3 miliarda dolarów: raport",
+      "original_title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:44",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
+      "image_source": "Fot. / Źródło: Ars Technica",
+      "lead_story": true,
+      "summary_points": [
+        "Reporterzy statystyczni przeanalizowali „faktycznie zrealizowane zyski” ponad 350 dyrektorów generalnych.",
+        "Analiza opublikowana w piątek przez Stat wykazała, że ​​w roku finansowym 2025 dyrektorzy generalni 237 czołowych firm z branży opieki zdrowotnej zarabiali średnio 17 mln dolarów, w porównaniu ze średnią 14,3 mln dolarów w 2024 r., co oznacza 19-procentowy wzrost ich wynagrodzeń.",
+        "Spośród dyrektorów generalnych 96 zarobiło co najmniej 10 milionów dolarów, a sześciu zarobiło 100 milionów dolarów lub więcej."
+      ],
+      "extended_paragraphs": [
+        "Reporterzy statystyczni przeanalizowali „faktycznie zrealizowane zyski” ponad 350 dyrektorów generalnych.",
+        "Analiza opublikowana w piątek przez Stat wykazała, że ​​w roku finansowym 2025 dyrektorzy generalni 237 czołowych firm z branży opieki zdrowotnej zarabiali średnio 17 mln dolarów, w porównaniu ze średnią 14,3 mln dolarów w 2024 r., co oznacza 19-procentowy wzrost ich wynagrodzeń. Spośród dyrektorów generalnych 96 zarobiło co najmniej 10 milionów dolarów, a sześciu zarobiło 100 milionów dolarów lub więcej.",
+        "Na szczycie listy znalazł się Leonard Schleifer, dyrektor generalny i współzałożyciel Regeneron Pharmaceuticals, który zarobił aż 514 milionów dolarów. Prawie wszystkie pieniądze pochodziły z przyznanych nagród i opcji na akcje.",
+        "Ogółem ponad 350 dyrektorów generalnych sektora opieki zdrowotnej w USA zarobiło łącznie 4,3 miliarda dolarów.",
+        "Inne wybitne osoby w pierwszej dziesiątce najlepiej zarabiających to David Ricks, dyrektor generalny Eli Lilly, twórca hitowych leków GLP-1 GLP-1 Mounjaro i Zepbound. Ricks zarobił 104 miliony dolarów, a Stat zauważył, że jego akcje są warte prawie 1,2 miliarda dolarów. W zeszłym roku wycena Eli Lilly przekroczyła 1 bilion dolarów, a oczekuje się, że sprzedaż leków GLP-1 wyniesie 60 miliardów dolarów. Dzieje się tak pomimo tego, że wiele programów ubezpieczeń pracodawców w USA wycofuje ubezpieczenie leków ze względu na koszty stratosferyczne."
+      ]
+    },
+    {
+      "id": "tech-4-66ff5a",
+      "entity_tag": "Tesla / SpaceX",
+      "sector": "Motoryzacja & Tech",
       "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Tesla / SpaceX (Motoryzacja & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Nowość w Quick Share. Docenią ją osoby z Windowsem",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:30",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/nowosc-w-quick-share-windows-kopia-zapasowa",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/quick-share-1600x840.avif",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": true,
-      "summary_points": [
-        "Szybkie udostępnianie plików z Androida na komputery z Windowsem to jedna z przydatniejszych funkcji, zwłaszcza jeśli nie chcemy sięgać po kabel.",
-        "Google uczyni ją wkrótce jeszcze bardziej rozbudowaną.",
-        "Przyda się to zwłaszcza tym, którzy boją się utraty swoich zdjęć w przypadku awarii telefonu, a niekoniecznie zamierzają płacić miesięczną subskrypcję za wirtualny dysk."
-      ],
-      "extended_paragraphs": [
-        "Szybkie udostępnianie plików z Androida na komputery z Windowsem to jedna z przydatniejszych funkcji, zwłaszcza jeśli nie chcemy sięgać po kabel. Google uczyni ją wkrótce jeszcze bardziej rozbudowaną. Przyda się to zwłaszcza tym, którzy boją się utraty swoich zdjęć w przypadku awarii telefonu, a niekoniecznie zamierzają płacić miesięczną subskrypcję za wirtualny dysk. Ostatnie miesiące dla […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Quick Share Chcesz czytać więcej treści jak „ Nowość w Quick Share. Docenią ją osoby z Windowsem \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Ostatnie miesiące dla Quick Share, odpowiednika AirDrop w iOS, zdecydowanie zasługują na pochwałę. Google udało się powiązać protokołem smartfony z Androidem oraz urządzenia z iOS i MacOS. To pozwoliło na wysyłanie plików bezpośrednio na iPhone’a . Na razie rozwiązanie pojawia się przede wszystkim w najdroższych smartfonach największych producentów, więc pozostaje wierzyć, że w miarę upływu czasu ta sytuacja ulegnie zmianie i każdy będzie mógł podrzucać pliki swoim znajomym z iPhone’ami.",
-        "Do tego czasu Google skupia się na rozbudowie funkcji Quick Share. Z pomocą dodatkowej aplikacji na komputerach z Windowsem możemy przesyłać pliki między komputerem i smartfonem bez większych trudności (choć z własnych doświadczeń wiem, że i przy różnej szybkości). Narzędzie od 2023 roku nie doczekało się znacznego rozbudowania, ale nowa funkcja może zdecydowanie się przydać.",
-        "Google nie podzieliło się informacją w ramach dużego ogłoszenia. Zamiast tego w notatkach wydawniczych dotyczących usług Google Play z listopada pojawiła się zapowiedź nowej funkcji. Została ona opisana jako “Automatyczne tworzenie kopii zapasowych zdjęć/wideo z urządzeń Android na Windows z użyciem funkcji Quick Share”.",
-        "To nieco inne podejście niż dotychczas. Producent zezwalał na tworzenie kopii zapasowych z telefonów, ale te lądowały na koncie Google, a w przypadku zdjęć i filmów – w aplikacji Zdjęcia Google. W ten sposób pochłaniały miejsce na wirtualnym dysku przypisanym do każdego konta. W pewnym sensie ta funkcja może odebrać Google część przychodów z abonamentów, które obejmują też przestrzeń na pliki."
-      ]
-    },
-    {
-      "id": "tech-6-26668e",
-      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
-      "sector": "Półprzewodniki & AI",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) (kluczowe liczby: 5,5%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "5,5%"
-      ],
-      "title": "Akcje Nvidii całkowicie oddają wzrost Huanga",
-      "original_title": "Nvidia’s stock gives back its Huang bump entirely",
+      "title": "SpaceX buduje 20-metrowy mur wokół swojego centrum danych. Czy to powstrzyma skargi?",
+      "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "00:55",
+      "time": "20:57",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Jensen Huang został powitany jak bohater 23 listopada.",
-        "Niecałe trzy tygodnie później akcje Nvidii zwróciły praktycznie cały zysk, jaki się z tym wiązały.",
-        "Akcje Nvidii całkowicie oddają spadek Huanga Connie Loizos 16:55 PST · 10 grudnia 2026 To tyle, jeśli chodzi o powrót Jensena Huanga."
+        "Centra danych Colossus firmy SpaceX były celem procesów sądowych, w których zarzucano im uciążliwość związaną z hałasem.",
+        "Może ściana załatwi sprawę?",
+        "SpaceX buduje 20-metrowy mur wokół swojego centrum danych."
       ],
       "extended_paragraphs": [
-        "Jensen Huang został powitany jak bohater 23 listopada. Niecałe trzy tygodnie później akcje Nvidii zwróciły praktycznie cały zysk, jaki się z tym wiązały.",
-        "Akcje Nvidii całkowicie oddają spadek Huanga Connie Loizos 16:55 PST · 10 grudnia 2026 To tyle, jeśli chodzi o powrót Jensena Huanga. Akcje Nvidii zamknęły się w czwartek na poziomie 125,57 dolarów, co oznacza spadek o 5,5% i zaledwie 4 centy powyżej poziomu sprzed powrotu Huanga na stanowisko dyrektora generalnego 23 listopada. Wzrost, który po jego przywróceniu na stanowisko dodał prawie 1 bilion dolarów, prawie minął.",
-        "Firma, niestety dla swoich pracowników i inwestorów, nie wróciła do punktu wyjścia, ale prawdopodobnie jest w gorszej sytuacji. W środowym zgłoszeniu wskazano nowe zagrożenia, w tym możliwe kary związane z przepisami eksportowymi, które mogą być istotne. Ponadto jego partnerzy „neocloudowi”, czyli nowsze firmy wynajmujące moc obliczeniową AI, miały już problemy ze zbieraniem pieniędzy. Jedna z nich, Nscale, oświadczyła w tym tygodniu, że wstrzyma prace nad głównym centrum danych w Wirginii Zachodniej do czasu ustalenia jego sytuacji finansowej. A Kongres tak naprawdę dopiero zaczyna się w to zagłębiać.",
-        "Tak czy inaczej, upadek był prawdopodobnie nieunikniony. Inwestorzy zaczynali się już denerwować sztuczną inteligencją, a Nvidia z nim na czele lub bez niego stanęłaby przed trudnymi pytaniami. Ale szybka naprawa nie naprawiła zbyt wiele. Prezydent Trump nalegał, aby Nvidia przywróciła Huangowi władzę i chętnie przypisywał sobie zasługi za świętowanie rynku. Trwało to niecałe trzy tygodnie.",
-        "Dokonując zakupów za pośrednictwem linków w naszych artykułach, możemy otrzymać niewielką prowizję. Nie wpływa to na naszą niezależność redakcyjną."
+        "Centra danych Colossus firmy SpaceX były celem procesów sądowych, w których zarzucano im uciążliwość związaną z hałasem. Może ściana załatwi sprawę?",
+        "SpaceX buduje 20-metrowy mur wokół swojego centrum danych. Czy to powstrzyma skargi? Tim De Chant 12:57 PST · 11 grudnia 2026 r. Dobre ściany czynią dobrych sąsiadów, mówi przysłowie. Czy dotyczy to również centrów danych?",
+        "SpaceX planuje zbudować sześciopiętrowy mur wokół elektrowni Southaven w stanie Mississippi, która zasila centra danych Colossus. Burmistrz miasta twierdzi, że ściana ma wyciszyć hałas, choć firma rutynowo stara się oddalić skargi sąsiadów na jej temat.",
+        "Według burmistrza Southaven, Darrena Musselwhite’a, stacja Fox13 Memphis poinformowała, że ​​mierzący 20 metrów mur ma zostać oddany do użytku pod koniec stycznia.",
+        "Musselwhite już od jakiegoś czasu zgłasza skargi dotyczące hałasu. W listopadzie 2025 r. powiedział Mississippi Today, że „hałas to głównie tymczasowy hałas związany z budową, który ustąpi w ciągu kilku dni. xAI zapewniło miasto, że w ciągu kilku dni zostaną wprowadzone wszelkie niezbędne korekty, aby złagodzić wszelki hałas i nie wpływać w żaden sposób negatywnie na okoliczne inwestycje i dzielnice”."
       ]
     },
     {
-      "id": "tech-1-1f480c",
+      "id": "tech-6-031310",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 3,6 miliona) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "3,6 miliona"
+      ],
+      "title": "Współzałożyciel firmy Anthropic, Tom Brown, daje dzieciom część boomu na sztuczną inteligencję",
+      "original_title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:35",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Każde amerykańskie dziecko urodzone w latach 2022–2026 wkrótce otrzyma część Anthropic dzięki uprzejmości jednego z jej założycieli.",
+        "Współzałożyciel Anthropic, Tom Brown, daje dzieciom cząstkę boomu na sztuczną inteligencję Connie Loizos 10:35 PST · 11 grudnia 2026 Tom Brown, współzałożyciel firmy Anthropic zajmującej się sztuczną inteligencją, powiedział w piątek, że on i jego żona Michelle przekażą część swoich osobistych zasobów Anthropic prawie 20 milionom amerykańskich dzieci.",
+        "Pomysł: każde dziecko urodzone w latach 2022–2026 – czyli około 3,6 miliona dzieci rocznie – otrzyma część prezentu za pośrednictwem konta Trump."
+      ],
+      "extended_paragraphs": [
+        "Każde amerykańskie dziecko urodzone w latach 2022–2026 wkrótce otrzyma część Anthropic dzięki uprzejmości jednego z jej założycieli.",
+        "Współzałożyciel Anthropic, Tom Brown, daje dzieciom cząstkę boomu na sztuczną inteligencję Connie Loizos 10:35 PST · 11 grudnia 2026 Tom Brown, współzałożyciel firmy Anthropic zajmującej się sztuczną inteligencją, powiedział w piątek, że on i jego żona Michelle przekażą część swoich osobistych zasobów Anthropic prawie 20 milionom amerykańskich dzieci.",
+        "Pomysł: każde dziecko urodzone w latach 2022–2026 – czyli około 3,6 miliona dzieci rocznie – otrzyma część prezentu za pośrednictwem konta Trump.",
+        "Konta Trump, znane formalnie jako konta 530A, działają jako rodzaj indywidualnego konta emerytalnego dla osób poniżej 18 roku życia, z korzyściami podatkowymi. Utworzone na mocy ustawy podpisanej w lipcu ubiegłego roku, zaczęły przyjmować datki 4 lipca. Departament Skarbu przekazał również pojedynczą składkę w wysokości 1000 dolarów na rzecz kwalifikujących się obywateli USA urodzonych w latach 2025–2028.",
+        "Możesz także umieszczać akcje na tych kontach dzięki tymczasowym zasadom wydanym przez Departament Skarbu i IRS pod koniec września, które mogły, ale nie muszą, mieć coś wspólnego z listopadową ofertą publiczną Anthropic. (Sekretarz skarbu USA Scott Bessent powiedział CNBC kilka tygodni temu, że anonimowy współzałożyciel Anthropic przekaże prezent Trump Accounts, więc za kulisami nastąpiła pewna koordynacja.)"
+      ]
+    },
+    {
+      "id": "tech-1-363361",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Czy przez lata źle projektowaliśmy rowery górskie?",
+      "title": "Chińczycy stworzyli węzeł bez fizycznego materiału. Nagle stało się coś szokującego",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "10:53",
+      "time": "19:56",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/rowery-gorskie-geometria-mistress-goodonya",
-      "image_url": "https://konto.chip.pl/uploads/2026/11/elektryczny-rower-fiido-nomads-pro-test-recenzja-opinia-.jpg",
+      "source_url": "https://www.chip.pl/2026/12/wezel-swietlny-transport-komorki-chiny",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/wezel-swiatla-1600x900.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Czy rower górski, na którym zawodowiec wygrywa zawody, powinien stanowić wzór do projektowania rowerów dla zwykłych śmiertelników?",
-        "Niby trudno mieć coś przeciwko przenoszeniu rozwiązań z profesjonalnego sportu na rynek konsumencki, ale w przypadku geometrii rowerów MTB zaczynam się zastanawiać, czy branża nie poszła pod pewnymi względami za daleko.",
-        "Według jego własnych deklaracji przez ten czas pracował z ponad 10000 rowerzystów i na bazie tych doświadczeń stworzył Mistress GoodOnya."
+        "Czy można zawiązać supeł ze światła?",
+        "Wydawałoby się to kompletnie nieosiągalne, a naukowcy z Chin pokazali, jak bardzo się mylimy.",
+        "Wykorzystując laser i specjalnie zaprojektowane hologramy, stworzyli świecący, trójwymiarowy węzeł, który istnieje w przestrzeni bez żadnego fizycznego materiału."
       ],
       "extended_paragraphs": [
-        "Czy rower górski, na którym zawodowiec wygrywa zawody, powinien stanowić wzór do projektowania rowerów dla zwykłych śmiertelników? Niby trudno mieć coś przeciwko przenoszeniu rozwiązań z profesjonalnego sportu na rynek konsumencki, ale w przypadku geometrii rowerów MTB zaczynam się zastanawiać, czy branża nie poszła pod pewnymi względami za daleko. Do takich przemyśleń skłonił mnie Lee McCormack, […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Do takich przemyśleń skłonił mnie Lee McCormack, który od ponad 20 lat zajmuje się szkoleniem kolarzy górskich oraz dopasowywaniem rowerów do ich sylwetek. Według jego własnych deklaracji przez ten czas pracował z ponad 10000 rowerzystów i na bazie tych doświadczeń stworzył Mistress GoodOnya. Rower, którego geometria jest pod kilkoma względami zaprzeczeniem tego, w jakim kierunku ewoluowały współczesne konstrukcje MTB.",
-        "Jednym z kierunków rozwoju współczesnych rowerów enduro było wydłużanie przedniej części roweru oraz zmniejszanie kąta główki ramy, co sprzyja stabilności podczas szybkich zjazdów. McCormack poszedł jednak w zupełnie innym kierunku, bo postawił na stosunkowo krótki przód i absurdalnie długi (jak na obecne standardy) tylny trójkąt.",
-        "Czytaj też: Wreszcie ktoś potraktował rowery jak pecety. Tak powinno wyglądać ich modernizowanie",
-        "W większości współczesnych rowerów trailowych i enduro odległość między osią suportu a osią tylnego koła wynosi około 435-450 mm. Tymczasem w nowym rowerze Mistress GoodOnya wartość ta zaczyna się od 465 mm w najmniejszym rozmiarze i rośnie aż do 505 mm w największym. Jednocześnie reach, czyli pozioma odległość między osią suportu a górnym punktem osi główki ramy, wynosi zaledwie 360-460 mm, a kąt główki ramy sięga 66 stopni."
+        "Czy można zawiązać supeł ze światła? Wydawałoby się to kompletnie nieosiągalne, a naukowcy z Chin pokazali, jak bardzo się mylimy. Wykorzystując laser i specjalnie zaprojektowane hologramy, stworzyli świecący, trójwymiarowy węzeł, który istnieje w przestrzeni bez żadnego fizycznego materiału. Za eksperyment odpowiada zespół naukowców kierowany przez Yixiana Qiana z Zhejiang Normal University, który zaprezentował przebieg swojego […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Chińczycy stworzyli węzeł bez fizycznego materiału. Nagle stało się coś szokującego \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Za eksperyment odpowiada zespół naukowców kierowany przez Yixiana Qiana z Zhejiang Normal University, który zaprezentował przebieg swojego eksperymentu w Physical Review Letters . Ale skoro światło nie jest fizycznie istniejącą nicią, to w jaki sposób mielibyśmy z niego zrobić supeł? Jak się okazuje, odpowiednie właściwości fal świetlnych można układać w skomplikowane struktury przestrzenne.",
+        "Czytaj też: Grzyb z Czarnobyla może teraz chronić ludzi. Powstaje nowatorski materiał",
+        "Wcześniejsze eksperymenty pozwalały tworzyć węzły optyczne, choć miały one pewną istotną cechę: powstawały przede wszystkim w obszarach ciemności, czyli miejscach, w których fale świetlne wzajemnie się wygaszały. W najnowszym eksperymencie badacze poszli o krok dalej. Zamiast wykorzystywać ciemne linie, stworzyli strukturę, w której światło jest skoncentrowane wzdłuż całej zapętlonej trajektorii. Oznacza to, że powstał rzeczywisty, świecący węzeł, a nie jedynie przestrzenna struktura wyznaczona przez brak światła.",
+        "Naukowcy wybrali tak zwany węzeł trójlistny, czyli najprostszy nietrywialny węzeł matematyczny, przypominający pętlę skrzyżowaną w trzech miejscach. Do stworzenia niezwykłej konstrukcji wykorzystali laser oraz urządzenie nazywane przestrzennym modulatorem światła. To specjalny ekran ciekłokrystaliczny, który pozwala precyzyjnie kontrolować właściwości fali świetlnej."
       ]
     },
     {
-      "id": "tech-2-da0c6d",
-      "entity_tag": "Apple (NASDAQ: AAPL)",
-      "sector": "Big Tech",
+      "id": "tech-2-f69cfb",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) (kluczowe liczby: 9 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 10%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [
-        "9 milionów dolarów"
+        "10%"
       ],
-      "title": "Agent AI Instinct udostępnia własną aplikację przed usunięciem WhatsApp",
-      "original_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "title": "Najnowszym projektem współzałożyciela Zoox jest zmiennokształtny robot dostawczy",
+      "original_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "is_foreign": true,
       "lang": "EN",
-      "time": "07:41",
+      "time": "00:11",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Instynkt nie jest jedynym agentem AI wypychanym z WhatsApp; start-upy takie jak Twin też.",
-        "Agent sztucznej inteligencji Instinct udostępnia własną aplikację przed usunięciem WhatsApp Ivan Mehta 23:41 PST · 10 grudnia 2026 r. WhatsApp, aplikacja do przesyłania wiadomości należąca do spółki-matki Facebooka Meta, nakładała w przeszłości ograniczenia na chatboty AI ogólnego przeznaczenia, a teraz znów zaczyna się rozprawiać, tym razem z agentami.",
-        "Noah Shinn, dyrektor generalny startupu AI Instinct, powiedział, że osobisty agent firmy zostanie usunięty z WhatsApp 14 grudnia, z wyjątkiem niektórych miejsc, takich jak Europa, Brazylia i Turcja, gdzie organy regulacyjne podjęły działania, aby powstrzymać Meta przed wyłączeniem konkurencyjnych asystentów AI z aplikacji."
+        "Hyprlabs, firma, której współzałożycielem jest Tim Kentley-Klay, twierdzi, że kieruje się modelem biznesowym, który eliminuje opłaty za dostawę dla klientów.",
+        "Najnowszy projekt współzałożyciela firmy Zoox to zmiennokształtny robot dostawczy Lucas Ropek 16:11 PST · 11 grudnia 2026 r. W czwartek w eleganckiej lokalu na najwyższym piętrze Ferry Building w San Francisco niewielki tłum dobrze ubranych widzów wybuchł brawami, gdy robot dostarczył sałatkę na kobiecy stół.",
+        "Dostawa sałatki – i nie, nie była to sałatka z homara – miała być czymś więcej niż imprezową sztuczką."
       ],
       "extended_paragraphs": [
-        "Instynkt nie jest jedynym agentem AI wypychanym z WhatsApp; start-upy takie jak Twin też.",
-        "Agent sztucznej inteligencji Instinct udostępnia własną aplikację przed usunięciem WhatsApp Ivan Mehta 23:41 PST · 10 grudnia 2026 r. WhatsApp, aplikacja do przesyłania wiadomości należąca do spółki-matki Facebooka Meta, nakładała w przeszłości ograniczenia na chatboty AI ogólnego przeznaczenia, a teraz znów zaczyna się rozprawiać, tym razem z agentami. Noah Shinn, dyrektor generalny startupu AI Instinct, powiedział, że osobisty agent firmy zostanie usunięty z WhatsApp 14 grudnia, z wyjątkiem niektórych miejsc, takich jak Europa, Brazylia i Turcja, gdzie organy regulacyjne podjęły działania, aby powstrzymać Meta przed wyłączeniem konkurencyjnych asystentów AI z aplikacji.",
-        "Użytkownicy nadal będą mieli inne możliwości skontaktowania się z agentem. Shinn powiedział, że firma uruchomiła w tym tygodniu RCS w USA i rozszerzy tę funkcję na inne kraje. (RCS, czyli Rich Communication Services, to udoskonalona forma przesyłania wiadomości tekstowych.) Dodał, że startup wypuścił aplikację na Androida i oferuje wcześniejszy dostęp do testowej wersji aplikacji na iOS (iPhone). Agent jest już dostępny także na innych platformach komunikacyjnych, takich jak Telegram i Signal.",
-        "14 grudnia Meta ogranicza możliwość korzystania z WhatsApp przez osobistych asystentów. Instinct pozostanie dostępny na WhatsApp w Europie, Brazylii i Turcji. Wczoraj uruchomiliśmy usługę Instinct w RCS w Stanach Zjednoczonych, a wkrótce udostępnimy ją w kolejnych krajach. To stawia Instynkt w…",
-        "Instynkt nie jest osamotniony w tej trudnej sytuacji. Twin, kolejna firma zajmująca się agentami sztucznej inteligencji, która zebrała ponad 9 milionów dolarów od inwestorów takich jak Betaworks i Mozilla Ventures, również otrzymała polecenie usunięcia swojego agenta z platformy czatu, poinformował dyrektor generalny Hugo Mercier na X. W ubiegłym roku z podobnymi problemami borykał się Poke, asystent AI będący obecnie częścią firmy Cognition zajmującej się sztuczną inteligencją."
+        "Hyprlabs, firma, której współzałożycielem jest Tim Kentley-Klay, twierdzi, że kieruje się modelem biznesowym, który eliminuje opłaty za dostawę dla klientów.",
+        "Najnowszy projekt współzałożyciela firmy Zoox to zmiennokształtny robot dostawczy Lucas Ropek 16:11 PST · 11 grudnia 2026 r. W czwartek w eleganckiej lokalu na najwyższym piętrze Ferry Building w San Francisco niewielki tłum dobrze ubranych widzów wybuchł brawami, gdy robot dostarczył sałatkę na kobiecy stół.",
+        "Dostawa sałatki – i nie, nie była to sałatka z homara – miała być czymś więcej niż imprezową sztuczką. Była to publiczna prezentacja Roobota, najnowszego dzieła Hyprlabs, startupu założonego przez byłego dyrektora generalnego i współzałożyciela Zoox Tima Kentleya-Klaya.",
+        "Firma Hyprlabs spędziła ostatnie cztery lata na opracowywaniu Roobota, robota wyposażonego w duże, a czasem jaskrawe opony, zaprojektowanego do transportu żywności z restauracji do domów lub biur klientów. Chociaż w tej kategorii jest wielu konkurentów, w tym Serve Robotics, Starship i DoorDash, Roobot ma kilka unikalnych cech konstrukcyjnych, które, jak ma nadzieję Kentley-Klay, odróżnią go od rosnącej floty botów dostawczych, które coraz częściej krążą po ulicach Ameryki.",
+        "Hyprlabs twierdzi, że nie będzie pobierać opłaty za dostawę – klienci, którzy otrzymają jedzenie dostarczane przez Roobota, nie będą musieli płacić firmie ani centa. \"Restauracje płacą stałą opłatę platformową w wysokości 10%. Klienci płacą dokładnie zero za dostawę. Napiwki trafiają do personelu restauracji, który przygotował posiłek\" – twierdzi startup."
       ]
     },
     {
-      "id": "tech-3-3f1d5e",
+      "id": "tech-3-bb8e4b",
       "entity_tag": "Złoto (XAU/USD)",
       "sector": "Surowce Szlachetne",
       "market_impact": "LOW",
@@ -1547,99 +1581,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Naukowcy coraz śmielej kopiują nasz mózg. Elektronika nauczyła się jego języka",
+      "title": "Inteligentne pierścienie nie muszą być nudne. Qring Titan 2 Duo zrywa z klasyką",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "09:51",
+      "time": "19:01",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/sztuczna-synapsa-pamiec-neuromorficzna",
-      "image_url": "https://konto.chip.pl/uploads/2024/03/mozg-model.jpg",
+      "source_url": "https://www.chip.pl/2026/12/inteligentne-pierscienie-nie-musza-byc-nudne-qring-titan-2-duo-zrywa-z-klasyka",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/qring-titan-2-duo-6.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Pisałem już o sztucznych synapsach, które potrafią zapamiętywać informacje dzięki światłu, ale między naśladowaniem pracy mózgu a współpracą z nim jest ogromna różnica.",
-        "Właśnie dlatego moją uwagę zwróciły najnowsze badania zespołu profesora Nae-Eunga Lee z południowokoreańskiego Uniwersytetu Sungkyunkwan.",
-        "Naukowcy stworzyli bowiem elektronikę, która potrafi zapamiętywać sygnały chemiczne pochodzące bezpośrednio z żywych komórek."
+        "Ostatnio coraz popularniejsza staje się dyskretna elektronika.",
+        "Inteligentne pierścienie, opaski bez ekranów, nawet słuchawki, które bardziej przypominają biżuterię – wszystko to ma spełniać swoje zadanie, ale jednocześnie stanowić element codziennej stylizacji.",
+        "W przypadku inteligentnych pierścieni producenci stawiają więc na minimalizm i zachowawcze kolory."
       ],
       "extended_paragraphs": [
-        "Pisałem już o sztucznych synapsach, które potrafią zapamiętywać informacje dzięki światłu, ale między naśladowaniem pracy mózgu a współpracą z nim jest ogromna różnica. Właśnie dlatego moją uwagę zwróciły najnowsze badania zespołu profesora Nae-Eunga Lee z południowokoreańskiego Uniwersytetu Sungkyunkwan. Naukowcy stworzyli bowiem elektronikę, która potrafi zapamiętywać sygnały chemiczne pochodzące bezpośrednio z żywych komórek. Gdyby czujnik temperatury […]",
-        "Chcesz czytać więcej treści jak „ Naukowcy coraz śmielej kopiują nasz mózg. Elektronika nauczyła się jego języka \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Gdyby czujnik temperatury zaczął pokazywać nam różne wartości w identycznych warunkach, to uznalibyśmy go za wadliwy, choć powodem tego byłby fakt, że wcześniej znajdował się w cieplejszym pomieszczeniu. Tymczasem w przypadku naszego mózgu zależność reakcji na bodziec od tego, co wydarzyło się wcześniej, jest jedną z podstaw jego funkcjonowania. Dlaczego więc nie wykorzystać podobnego mechanizmu w elektronice?",
-        "Chociaż aktywność mózgu kojarzymy głównie z impulsami elektrycznymi, to w komunikacji między neuronami ogromną rolę odgrywają neuroprzekaźniki. Jednym z nich jest dopamina, która uczestniczy m.in. w regulacji ruchu, motywacji oraz procesach uczenia się. Połączenia między neuronami nie mają przy tym raz na zawsze określonej skuteczności przekazywania sygnałów, bo może się ona zmieniać pod wpływem wcześniejszej aktywności. Mowa o tzw. plastyczności synaptycznej, stanowiącej jeden z fundamentów naszej zdolności do uczenia się i zapamiętywania.",
-        "Naukowcy z Korei Południowej oraz Uniwersytetu Massachusetts w Amherst spróbowali odtworzyć część tego mechanizmu, wykorzystując organiczny tranzystor elektrochemiczny (F-OECT) w formie miękkiego włókna cienkiego niczym włos. Kluczową rolę odgrywa w nim elektroda bramkowa wykorzystująca pofałdowane nanostruktury ze złota oraz przewodzący polimer PEDOT. Taka konstrukcja pozwala połączyć wykrywanie dopaminy z magazynowaniem ładunku elektrycznego w objętości materiału.",
-        "Bramka tranzystora zachowuje się więc poniekąd jak kondensator, którego stan zależy od wcześniejszej stymulacji chemicznej. Kontakt z dopaminą wpływa na przepływ prądu przez tranzystor, a efekt tego kontaktu nie znika natychmiast wraz z ustąpieniem bodźca. Kolejna porcja neuroprzekaźnika może więc wywołać inną reakcję zależnie od tego, ile czasu upłynęło od poprzedniej. Co istotne, sam sygnał chemiczny inicjuje ten mechanizm pamięci bez konieczności dostarczania dodatkowego impulsu elektrycznego zapisującego informację."
+        "Ostatnio coraz popularniejsza staje się dyskretna elektronika. Inteligentne pierścienie, opaski bez ekranów, nawet słuchawki, które bardziej przypominają biżuterię – wszystko to ma spełniać swoje zadanie, ale jednocześnie stanowić element codziennej stylizacji. W przypadku inteligentnych pierścieni producenci stawiają więc na minimalizm i zachowawcze kolory. Ty króluje srebro i złoto w różnych odcieniach, ale choć to klasyczne […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Inteligentne pierścienie nie muszą być nudne. Qring Titan 2 Duo zrywa z klasyką \" ? Dodaj CHIP.pl do preferowanych źródeł w Google To właśnie zrobiono w modelu Qring Titan 2 Duo. Jego projektanci postanowili zainspirować się trikiem jubilerskim i zamiast w bezpieczną nudę, poszli w połączenie kilku odcieni metalu w jednej bryle.",
+        "Producent postawił w tych pierścieniach na połączenia kolorów, jednak nie takie typowe. Na pierwszy rzut oka nazwy dwóch dostępnych wykończeń – Pink and White Gold oraz Black and White Gold – brzmią dość prosto, ale pomijają detal, który robi tu całą robotę. Między szerszymi pasami koloru oraz wzdłuż zaokrąglonych krawędzi biegną cienkie, złote linie. Ten zabieg sprawia, że obrączka sprawia wrażenie kilku różnych pierścionków noszonych jeden obok drugiego, co świetnie przełamuje jej szerokość i dodaje lekkości.",
+        "Czytaj też: Smartwatch z gigantyczną baterią i okulary z elektrochromatycznymi szkłami. Xiaomi znów zaskakuje premierami",
+        "Taki dwukolorowy układ daje też sporą swobodę podczas kompletowania codziennych dodatków. Wariant z różowym złotem naturalnie odnajdzie się w towarzystwie złotej bransoletki, podczas gdy wersja z czarnym pasem nabiera bardziej wyrazistego charakteru obok klasycznego, stalowego zegarka. Jasny, neutralny pasek w obu wersjach pełni rolę łącznika, dzięki któremu bez obaw można mieszać ze sobą różne odcienie biżuterii. Trzeba jedynie pamiętać, że sam pierścień pozostaje dość szeroki, więc osoby przyzwyczajone wyłącznie do bardzo cienkich obrączek na początku na pewno poczują jego obecność na palcu."
       ]
     },
     {
-      "id": "tech-4-a6949f",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 24,5 miliona dolarów, 24,5 mln dolarów, 2%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "24,5 miliona dolarów",
-        "24,5 mln dolarów",
-        "2%"
-      ],
-      "title": "Założyciele byłych sił specjalnych zbierają 24,5 miliona dolarów na wprowadzenie taktyki wojskowej w przypadku katastrof",
-      "original_title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "06:13",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Prime Minute, startup prowadzony częściowo przez weteranów wojskowych, chce gasić pożary, gdy są jeszcze małe, zrzucając z góry samosterujące kanistry z wodą lub pianą.",
-        "Założyciele byłych sił specjalnych zbierają 24,5 mln dolarów na zastosowanie taktyki wojskowej w przypadku katastrof Connie Loizos 22:13 PST · 10 grudnia 2026 Zeszłego lata Wielki pożar trawy w Oregonie urósł do rozmiarów mniej więcej Los Angeles w ciągu pięciu dni od uderzenia pioruna, który go wywołał.",
-        "W rzeczywistości sytuacja Big Grass tak nadwyrężyła ograniczone zasoby kraju do gaszenia pożarów, że według CBS News na podstawie przeglądu dokumentacji Służby Leśnej Stanów Zjednoczonych po prostu nie można było zrealizować 3170 próśb o przybycie strażaków, samolotów i innych zasobów."
-      ],
-      "extended_paragraphs": [
-        "Prime Minute, startup prowadzony częściowo przez weteranów wojskowych, chce gasić pożary, gdy są jeszcze małe, zrzucając z góry samosterujące kanistry z wodą lub pianą.",
-        "Założyciele byłych sił specjalnych zbierają 24,5 mln dolarów na zastosowanie taktyki wojskowej w przypadku katastrof Connie Loizos 22:13 PST · 10 grudnia 2026 Zeszłego lata Wielki pożar trawy w Oregonie urósł do rozmiarów mniej więcej Los Angeles w ciągu pięciu dni od uderzenia pioruna, który go wywołał. W rzeczywistości sytuacja Big Grass tak nadwyrężyła ograniczone zasoby kraju do gaszenia pożarów, że według CBS News na podstawie przeglądu dokumentacji Służby Leśnej Stanów Zjednoczonych po prostu nie można było zrealizować 3170 próśb o przybycie strażaków, samolotów i innych zasobów.",
-        "Młody startup twierdzi, że w końcu będzie w stanie pomóc w powstrzymaniu pożarów przed osiągnięciem tego punktu, korzystając z kanistra, który można zrzucić z helikoptera lub samolotu transportowego z wysokości kilkuset metrów, kierować się do pożaru za pomocą GPS przy silnym wietrze lub po zmroku i wypuścić do płomieni 50 galonów wody lub piany. Mówiąc dokładniej, planuje umieścić 30 takich kanistrów na raz na samolocie C-130 i wrzucać je kolejno do ognia, gdy jest on jeszcze mały.",
-        "Startup z Palo Alto, Prime Minute, nazywa te precyzyjnie kierowane jednostki tłumiące, w skrócie PGSU: pojemniki stalowe i walcowane na aluminium, które przenoszą wodę, pianę lub środek opóźniający. Na nagraniu wideo, które firma udostępniła redaktorowi, helikopter zrzuca dwa z nich na pożar testowy w Oregonie i oba lądują w tym samym miejscu. Firma twierdzi, że wdrożyła obecnie ponad 100 PGSU w kampaniach testowych w Izraelu, USA i Afryce oraz pracuje nad dokładnością dostawy, rozmiarem i funkcjami „poszukiwania ognia”, które mają poprawić precyzję.",
-        "Współzałożyciel Gabe Sganga twierdzi, że kanistry są zaprojektowane tak, aby kruszyć się „jak puszka napoju gazowanego”, dzięki czemu można je odzyskać i poddać recyklingowi. (Zdecydowanie nie można ich ponownie wykorzystać, biorąc pod uwagę wpływ.)"
-      ]
-    },
-    {
-      "id": "tech-7-8bf65e",
-      "entity_tag": "CD Projekt (GPW: CDR)",
-      "sector": "Gaming & Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół CD Projekt (GPW: CDR) (Gaming & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Wiedźmin 4 z gwiazdorską obsadą. CD PROJEKT RED zaskoczył cały świat",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:30",
-      "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/wiedzmin-4-z-gwiazdorska-obsada-cd-projekt-red-zaskoczyl-caly-swiat",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/wiedzmin4.jpg",
-      "image_source": "Fot. / Źródło: Antyweb Innowacje",
-      "lead_story": false,
-      "summary_points": [
-        "CD PROJEKT RED pokazał nowy zwiastun Wiedźmina 4.",
-        "Dzięki niemu poznajemy pierwsze konkretne szczegóły głównego wątku fabularnego produkcji.",
-        "Studio ujawniło też nazwiska światowych gwiazd, które dołączyły do obsady."
-      ],
-      "extended_paragraphs": [
-        "CD PROJEKT RED pokazał nowy zwiastun Wiedźmina 4. Dzięki niemu poznajemy pierwsze konkretne szczegóły głównego wątku fabularnego produkcji. Studio ujawniło też nazwiska światowych gwiazd, które dołączyły do obsady. Będą zaskoczenia!",
-        "Polskie studio już przy okazji premiery Cyberpunk 2077 pokazało, że potrafi zaangażować w swoje projekty hollywoodzkie gwiazdy. Keanu Reeves oraz Idris Elba pojawili się w Cyberpunku 2077 i jego rozszerzeniu fabularnym „Widmo wolności” a to jedne z ważniejszych nazwisk światowego show-biznesu. Podczas tegorocznej gali The Game Awards w Los Angeles zaprezentowano nowy zwiastun Wiedźmina 4, zatytułowany „Świat na krawędzi”. A w nim zadebiutowali: Lady Gaga, Matthew Lewis oraz Travis Fimmel. Każdemu z nich przypadła istotna rola w historii, której główną bohaterką będzie Ciri.",
-        "Amerykańska piosenkarka, o której chyba słyszał każdy, ma na swoim koncie kilka ról w filmach. Widzowie mogą kojarzyć m.in. z filmów „Narodziny gwiazdy” czy „Dom Gucci”. Teraz przyszła pora na nowe medium. Gaga zawita do świata stworzonego przez Andrzeja Sapkowskiego i przedstawionego przez ekipę z CD PROJEKT RED. W Wiedźminie 4 wcieli się w Aurelię Vanderhoff, nilfgaardzką namiestniczkę Cintry. Przez lata słynęła z wyjątkowo brutalnych rządów, jednak ostatnio jej zachowanie uległo zmianie. Pod pozorami opanowania i współczucia kryje się jednak przerażająca tajemnica, której rąbka uchyla najnowszy zwiastun. Wszystko wskazuje na to, że będzie ona jedną z najważniejszych antagonistek produkcji.",
-        "Matthew Lewis, znany przede wszystkim z roli Neville’a Longbottoma w filmowej serii o Harrym Potterze, wcieli się w Tankreda Thyssena, młodego króla Koviru. Ceniony przez poddanych władca zaczyna doświadczać niewytłumaczalnych napadów obłędu, które mogą doprowadzić jego królestwo do katastrofy. Z kolei Travis Fimmel, odtwórca roli Ragnara Lothbroka w serialu „Wikingowie”, zagra Zayina. To doświadczony wiedźmin ze Szkoły Gryfa, który będzie sojusznikiem Ciri. Na fanów poprzednich odsłon czeka masa niespodzianek. Wiemy, że w „czwórce” pojawi się Geralt. Powróci też Iorweth, doskonale znany fanom Wiedźmina 2: Zabójcy królów. Elfi dowódca będzie jedną ze stron konfliktu rozgrywającego się na terenie okupowanej przez Nilfgaard Cintry.",
-        "CD PROJEKT RED podtrzymuje wcześniejsze deklaracje dotyczące terminu wydania gry. Premiera Wiedźmina 4 planowana jest na 2028 rok, ale konkretnej daty wciąż nie poznaliśmy. Produkcja zmierza na konsole PlayStation 5, Xbox Series X|S oraz PC, gdzie będzie dostępna za pośrednictwem platform Steam, GOG, Epic Games Store oraz Battle.net. Gracze mogą już dodawać ją do swoich list życzeń."
-      ]
-    },
-    {
-      "id": "tech-8-7da5da",
+      "id": "tech-5-b0b071",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "LOW",
@@ -1647,97 +1613,161 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Dyrektor NIH twierdzi, że badania nad „syndromem Hawany” były zmanipulowane i nieetyczne",
-      "original_title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:31",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg",
-      "image_source": "Fot. / Źródło: Ars Technica",
+      "title": "A po seansie Kevina – karaoke. Epson ma pomysł na świąteczną rozrywkę dla całej rodziny",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/a-po-seansie-kevina-karaoke-epson-ma-pomysl-na-swiateczna-rozrywke-dla-calej-rodziny",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/epson-swiateczna-promocja-1-1.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Jay Bhattacharya mówi, że poza NIH będzie prowadzone kolejne dochodzenie.",
-        "W wywiadzie udzielonym przez Politico pod koniec środy Bhattacharya nazwał manipulację badaniem NIH „jednym z najciemniejszych momentów w historii NIH” i przeprosił ofiary.",
-        "Zapowiedział wszczęcie nowego śledztwa w tych przypadkach – przez badaczy spoza NIH."
+        "Święta to dobry moment, żeby na chwilę zwolnić, odłożyć telefony i spędzić trochę czasu razem.",
+        "Można po raz setny obejrzeć Kevina samego w domu, usiąść przy pierwszym odcinku nowego Harry’ego Pottera albo urządzić wieczór z muzyką.",
+        "A gdyby tak połączyć te wszystkie pomysły w jednym zestawie?"
       ],
       "extended_paragraphs": [
-        "Jay Bhattacharya mówi, że poza NIH będzie prowadzone kolejne dochodzenie.",
-        "W wywiadzie udzielonym przez Politico pod koniec środy Bhattacharya nazwał manipulację badaniem NIH „jednym z najciemniejszych momentów w historii NIH” i przeprosił ofiary. Zapowiedział wszczęcie nowego śledztwa w tych przypadkach – przez badaczy spoza NIH.",
-        "Przypadki zespołu hawańskiego, zwane także anomalnymi incydentami zdrowotnymi (AHI), charakteryzują się wyniszczającymi uszkodzeniami mózgu wśród pracowników rządu USA i spekuluje się, że wynikają z tajemniczych ataków, potencjalnie dokonanych przez zagranicznego przeciwnika. Pierwsze zgłoszone przypadki miały miejsce w 2016 r. wśród dyplomatów służących w Hawanie na Kubie.",
-        "W tamtym czasie niektórzy pracownicy ambasady zgłosili dziwne zdarzenia, podczas których poczuli wibracje i słyszeli dźwięki – od wysokiego ćwierkania po drażniące zgrzytanie i dzwonienie w uszach – które zdawały się ustawać w zależności od kierunku, w którym się poruszali. Następnie rozwinęło się u nich szereg objawów, w tym zawroty głowy, nudności, bóle głowy, problemy z równowagą, dzwonienie w uszach (szum w uszach), krwawienia z nosa, trudności z koncentracją i zapamiętywaniem słów, trwała utrata słuchu i problemy z mową.",
-        "W 2018 roku badacze z Uniwersytetu Pensylwanii przekazali wstępne oceny kliniczne 21 amerykańskich dyplomatów i członków ich rodzin dotkniętych AHI. W raporcie stwierdzono, że osoby te prawdopodobnie doznały „uszkodzeń rozległych sieci mózgowych bez powiązanego z tym urazu głowy w przeszłości”. W 2019 roku naukowcy opublikowali kolejne badanie neuroobrazowe, które wykazało, że w przypadkach AHI występowały „niewielkie różnice w strukturze mózgu i łączności w porównaniu ze zdrową grupą kontrolną”."
+        "Święta to dobry moment, żeby na chwilę zwolnić, odłożyć telefony i spędzić trochę czasu razem. Można po raz setny obejrzeć Kevina samego w domu, usiąść przy pierwszym odcinku nowego Harry’ego Pottera albo urządzić wieczór z muzyką. A gdyby tak połączyć te wszystkie pomysły w jednym zestawie? Epson przygotował świąteczną promocję, w której kompaktowy projektor Lifestudio […]",
+        "Epson przygotował świąteczną promocję, w której kompaktowy projektor Lifestudio Pop EF-61W można kupić razem z dwoma bezprzewodowymi mikrofonami karaoke. To propozycja dla tych, którzy chcą zamienić zwykły wieczór w domowy seans, sesję karaoke lub po prostu pograć na naprawdę gigantycznym ekranie.",
+        "W ostatnich latach projektory w końcu zerwały z biurową, nieporęczną konstrukcją, stając się czymś, co bez wstydu możemy trzymać w salonie, a w razie potrzeby przenieść później do sypialni i nie nabawić się przy tym bólu kręgosłupa. Epson Lifestudio Pop EF-61W zdecydowanie pasuje do ten nowej wizji. To przenośny projektor Full HD, który pozwala wyświetlić obraz o przekątnej nawet 150 cali. Nie trzeba przy tym organizować w domu osobnej sali kinowej. Urządzenie jest niewielkie i lekkie, więc można bez trudu przenosić je między pomieszczeniami, a nawet zabrać ze sobą na spotkanie ze znajomymi. Wystarczy więc kawałek pustej ściany i można cieszyć się seansem.",
+        "Wiele osób obawia się projektorów ze względu na skomplikowaną konfigurację i ustawianie tego wszystkiego. Dlatego Epson dodał nam tu funkcję Intelligent Instant Setup, która sprawia, że projektor automatycznie dostosowuje ustawienia obrazu po uruchomieniu, dzięki czemu nie trzeba marnować czasu (i nerwów) na robienie tego samemu. Włączamy urządzenie, wybieramy film i można zaczynać seans.",
+        "Za wyświetlanie obrazu odpowiada technologia 3LCD z RGB-LED i mamy tu jasność na poziomie 700 lumenów. Epson podkreśla, że pozwala to uzyskać żywe, naturalne kolory bez charakterystycznego dla niektórych projektorów efektu tęczy. To ważne szczególnie wtedy, gdy na dużym ekranie oglądamy nie tylko filmy, ale też transmisje sportowe czy koncerty."
+      ]
+    },
+    {
+      "id": "tech-7-f9c6de",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Fizycy kwantowi robią rzeczy niemożliwe. Tu wystarczyły lustra i laser",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:30",
+      "source": "Antyweb Innowacje",
+      "source_url": "https://antyweb.pl/lustra-laser-zjawiska-kwantowe",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/lustro1.jpeg",
+      "image_source": "Fot. / Źródło: Antyweb Innowacje",
+      "lead_story": false,
+      "summary_points": [
+        "Nawet gdyby \"ścisnąć\" drgania cieplne lustra, jego położenia wciąż nie dałoby się idealnie ustalić.",
+        "Tak fizycy zbliżyli się do kwantowego poziomu niepewności za pomocą li tylko światła, które przy każdym odbiciu...",
+        "lekko popychało zwierciadło w przestrzeni."
+      ],
+      "extended_paragraphs": [
+        "Nawet gdyby \"ścisnąć\" drgania cieplne lustra, jego położenia wciąż nie dałoby się idealnie ustalić. Tak fizycy zbliżyli się do kwantowego poziomu niepewności za pomocą li tylko światła, które przy każdym odbiciu... lekko popychało zwierciadło w przestrzeni.",
+        "To trochę jak z linijką trzymaną przy krawędzi stołu tak, żeby jej wolny koniec mógł drgać: dokładnie tak, jak robi się to w trakcie \"grania\" na linijce. W doświadczeniu z 7 grudnia 2026 roku w Nature Physics, coś takiego przypominała belka zakończona okrągłym lustrem. Gdy tylko belka się uginała, zwierciadło przesuwało się wraz z nią, a ślad tego owego ruchu można były wyczytać z odbitego światła. Badaczy z MIT, Louisiana State University i University of Arizona zainteresowało, jak dokładnie da się określić stan takiego układu, zanim kolejne drgnięcie zmieni jego położenie.",
+        "W laboratorium w Luizjanie badacze schłodzili układ do 50 kelwinów, to ok. minus 223 stopni Celsjusza. Tak ograniczono przypadkowe drgania cieplne, które zwykle maskują znacznie subtelniejsze efekty kwantowe. Zasada jest prosta: im niższa temperatura, tym mniejsze drgania w układzie. Naprzeciwko ruchomego lustra, w odległości zaledwie centymetra, zamieszczono drugie zwierciadło. Pomiędzy nimi krążyło laserowe światło. Badacze szacują, iż pojedynczy foton mógł odbić się od ruchomego lustra około tysiąca razy, zanim poleciał poza układ.",
+        "Skąd tu aż tyle odbić? Gdy belka się ugina, zmienia się odległość między zwierciadłami, a wraz z nią droga, którą przebywa światło w postaci fali. Po wielu powrotach światła do tego samego lustra nawet niewielkie wychylenie zostawia w fazie fali ślad, który można potem odczytać w detektorze. Ważne jest ponadto tempo zbierania informacji, bowiem lustro cały czas drży, a jego pęd w konkretnej chwili wpływa na to, gdzie znajdzie się ono za moment.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → A teraz przejdźmy do \"ściskania\" Ruch lustra można opisać parą liczb określających jego położenie i pęd. Przenosząc to na wykres dwóch wielkości można zaznaczyć obszar najbardziej prawdopodobnych wyników, a szerokość pokaże, jak dobrze znamy położenie i pęd. Dalsze odczyty zawężają obszar w jednym kierunku, a w drugim pozostaje on rozciągnięty, między innymi dlatego, że odbijające się fotony przekazują lustru... pęd. To właśnie nazywa się ściskaniem, a jego kwantowa natura ujawnia się dopiero wtedy, gdy w najwęższym kierunku rozrzut spada poniżej poziomu właściwego dla stanu podstawowego."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-7-6355b4",
-      "entity_tag": "Azja & Pacyfik",
-      "sector": "Gospodarka Światowa",
+      "id": "swiat-1-832379",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Gospodarka Światowa” (Azja & Pacyfik) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "„Nie potrzebujemy tchórzliwych osób publicznych”: chińskie gwiazdy wzywają do potępienia zabójstwa nowojorskiego szefa kuchni",
-      "original_title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "23:43",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": true,
-      "summary_points": [
-        "Użytkownicy chińskich mediów społecznościowych chcą, aby celebryci wypowiadali się w imieniu Liang Jie Cai – w przeciwnym razie groziły im sankcje ze strony lukratywnego rynku chińskiego.",
-        "Brutalne zabójstwo chińskiego szefa kuchni w Nowym Jorku wywołało falę szoku i wsparcia w całych Stanach Zjednoczonych.",
-        "Poruszyło to również Chiny, gdzie wielu widzi siebie w ofierze Liang Jie Cai, ciężko pracującego imigranta goniącego za amerykańskim snem."
-      ],
-      "extended_paragraphs": [
-        "Użytkownicy chińskich mediów społecznościowych chcą, aby celebryci wypowiadali się w imieniu Liang Jie Cai – w przeciwnym razie groziły im sankcje ze strony lukratywnego rynku chińskiego.",
-        "Brutalne zabójstwo chińskiego szefa kuchni w Nowym Jorku wywołało falę szoku i wsparcia w całych Stanach Zjednoczonych. Poruszyło to również Chiny, gdzie wielu widzi siebie w ofierze Liang Jie Cai, ciężko pracującego imigranta goniącego za amerykańskim snem.",
-        "Liang, 42-letni szef kuchni kantońskiej restauracji, został zaatakowany 25 listopada, gdy wracał do domu z pracy, przez trzech młodych ludzi. Został pobity w metrze i na peronie, kilka dni później zmarł w szpitalu z powodu urazów mózgu odniesionych podczas napadu.",
-        "Jego sprawa wywołała falę aktywizmu wśród społeczności azjatycko-amerykańskiej. W weekend tysiące ludzi maszerowało w Nowym Jorku, żądając sprawiedliwości dla Lianga – znanego również jako Jacky – i lepszej ochrony dla innych Amerykanów pochodzenia azjatyckiego i chińskich imigrantów.",
-        "Tymczasem w Chinach oburzenie po śmierci Lianga przerodziło się w wezwania celebrytów, aby sprzeciwili się aktom przemocy – pod groźbą sankcji ze strony lukratywnego rynku chińskiego."
-      ]
-    },
-    {
-      "id": "swiat-1-ddae3f",
-      "entity_tag": "USA & Bezpieczeństwo",
-      "sector": "Geopolityka",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Radary wykrywające rakiety. Media: Berlin rozmawia z Polską i Rumunią",
+      "title": "Reprymenda zza oceanu. Na celowniku Grzegorz Braun",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:50",
+      "time": "22:01",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/radary-wykrywajace-rakiety-media-berlin-rozmawia-o-nich-z-polska-i-rumunia/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/6y/6yz2kqn5xziy7jyqogix81uh39zcgq4f.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/reprymenda-zza-oceanu-na-celowniku-grzegorz-braun/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/fv/fv5yu86sf5hxnmtngr4sdvwtefa31uvy.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Niemcy prowadzą z Polską i Rumunią rozmowy na temat rozmieszczenia na ich terytorium radarów zdolnych do wykrywania startów rosyjskich rakiet balistycznych - ustalił Financial Times.",
-        "Jak dodano, niemieckie radary wykrywałyby pociski niezależnie od systemów amerykańskich.",
-        "Porozumienie w tej kwestii może zostać osiągnięte jeszcze przed końcem grudnia."
+        "Specjalny wysłannik Departamentu Stanu USA ds.",
+        "monitorowania antysemityzmu i walki z nim Yehuda Kaploun potępił lidera Konfederacji Korony Polskiej Grzegorza Brauna za pełną nienawiści retorykę dotyczącą żydowskiego święta Chanuka.",
+        "Jak dodał, \"podczas gdy oni i inni ścigają się w szerzeniu antysemityzmu, musimy pamiętać, że Żydzi od wieków wnosili wkład w historię i kulturę Polski\"."
       ],
       "extended_paragraphs": [
-        "Niemcy prowadzą z Polską i Rumunią rozmowy na temat rozmieszczenia na ich terytorium radarów zdolnych do wykrywania startów rosyjskich rakiet balistycznych - ustalił Financial Times. Jak dodano, niemieckie radary wykrywałyby pociski niezależnie od systemów amerykańskich. Porozumienie w tej kwestii może zostać osiągnięte jeszcze przed końcem grudnia.",
-        "Źródła zaznajomione ze sprawą przekazały dziennikowi \"Financial Times\", że Niemcy prowadzą z Polską i Rumunią rozmowy na temat rozmieszczenia na ich terytorium radarów zdolnych do wykrywania startów rosyjskich rakiet balistycznych.",
-        "Berlin planuje skierować do tych krajów od czterech do dziesięciu systemów radarowych TRL-4D LR , opracowanych przez niemiecką firmę Hensoldt oraz izraelski koncern Elta Systems. Porozumienie w tej kwestii może zostać osiągnięte jeszcze przed końcem grudnia w ramach wspólnego ukraińsko-europejskiego programu Freyja , którego celem jest rozwój zdolności w zakresie obrony przeciwrakietowej.",
-        "Dane gromadzone przez radary byłyby przesyłane do systemów informacyjnych NATO , a następnie udostępniane Ukrainie. Rozwiązanie to pozwoliłoby rozwiać obawy Polski i Rumunii, które niepokoją się tym, że bezpośrednie przekazywanie danych wywiadowczych Kijowowi mogłoby zostać odebrane jako zaangażowanie tych państw w konflikt.",
-        "\"Byłoby to rozwiązanie bardziej anonimowe; nie wyglądałoby na to, że system jest obsługiwany przez Ukrainę czy Polskę \" – zauważył jeden z rozmówców dziennika."
+        "Specjalny wysłannik Departamentu Stanu USA ds. monitorowania antysemityzmu i walki z nim Yehuda Kaploun potępił lidera Konfederacji Korony Polskiej Grzegorza Brauna za pełną nienawiści retorykę dotyczącą żydowskiego święta Chanuka.",
+        "Jak dodał, \"podczas gdy oni i inni ścigają się w szerzeniu antysemityzmu, musimy pamiętać, że Żydzi od wieków wnosili wkład w historię i kulturę Polski\".",
+        "\"Po tym, jak nazistowskie Niemcy podczas Holokaustu zdziesiątkowały polską społeczność żydowską - przy udziale niektórych polskich obywateli - dzisiejszą społeczność żydowską w Polsce należy chronić, a jej tradycje należy celebrować\" - napisał.",
+        "Kaplouna na stanowisko specjalnego wysłannika Departamentu Stanu USA ds. monitorowania antysemityzmu i walki z nim w 2025 roku powołał prezydent Donald Trump .",
+        "Chanuka, nazywana również Świętem Świateł, to trwające osiem dni żydowskie święto upamiętniające zwycięstwo powstania Machabeuszy w II w. p.n.e. i ponowne poświęcenie Świątyni Jerozolimskiej."
       ]
     },
     {
-      "id": "swiat-2-3e9240",
+      "id": "swiat-3-8f1723",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Nie żyje najstarsza osoba na świecie. Miała prosty sposób na długowieczność",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:32",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/nie-zyje-najstarsza-osoba-na-swiecie-miala-prosty-sposob-na-dlugowiecznosc/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/fg/fgvhqpt3y3cgc337o4han1vnxauc7gng.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Nie żyje Ethel Caterham, najstarsza osoba na świecie.",
+        "Brytyjka zmarła w czwartek, mając 117 lat i 111 dni.",
+        "Za jej życia na brytyjskim tronie zasiadało sześciu monarchów, przeżyła też dwie wojny światowe."
+      ],
+      "extended_paragraphs": [
+        "Nie żyje Ethel Caterham, najstarsza osoba na świecie. Brytyjka zmarła w czwartek, mając 117 lat i 111 dni. Za jej życia na brytyjskim tronie zasiadało sześciu monarchów, przeżyła też dwie wojny światowe. - Nigdy się z nikim nie kłócę. Słucham, a potem robię to, co chcę - odpowiadała, zapytana o sekret długowieczności.",
+        "Pani Ethel odeszła w czwartek, w domu opieki w miejscowości Lightwater w hrabstwie Surrey. Była ostatnią poddaną króla Edwarda VII , syna królowej Wiktorii. Informację o jej śmierci przekazała w piątek Gerontology Research Group (Grupa Badań Gerontologicznych).",
+        "Ethel Caterham urodziła się w hrabstwie Hampshire. Jako nastolatka pracowała w Indiach jako opiekunka do dzieci. Wyszła za mąż za żołnierza. Para żyła w Hongkongu, gdzie kobieta założyła przedszkole. Do Wielkiej Brytanii pani Ethel wróciła w latach 60. minionego wieku.",
+        "Najstarszym człowiekiem żyjącym na świecie jest teraz Naomi Whitehead urodzona 26 września 1910 r. w amerykańskim stanie Georgia. Ma 28 prawnucząt, 50 praprawnucząt i troje prapraprawnucząt. Rekordzistką wszech czasów natomiast pozostaje Francuzka Jeanne Calment, która zmarła w 1997 roku, w wieku 122 lat.",
+        "Seniorka mówiła dziennikarzom, że jej sekret długowieczności jest prosty: - Nigdy się z nikim nie kłócę . Słucham, a potem robię to, co chcę - zapewniła."
+      ]
+    },
+    {
+      "id": "swiat-7-9cef36",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Senat przyjął ustawę finansową, która ma zapobiec zawieszeniu rządu USA",
+      "original_title": "Senate passes funding bill to avert US government shutdown",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "03:54",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Senat głosował za przyjęciem przepisów dotyczących wydatków przyjętych już przez Izbę, wysyłając projekt ustawy do prezydenta Trumpa.",
+        "Na 82–14 godzin przed ostatecznym terminem głosowania senatorowie późnym wieczorem w piątek zatwierdzili ustawę uchwaloną już przez Izbę Reprezentantów.",
+        "Pakiet sfinansuje większość agencji federalnych do 19 marca, dając ustawodawcom więcej czasu na wynegocjowanie długoterminowej umowy w sprawie wydatków."
+      ],
+      "extended_paragraphs": [
+        "Senat głosował za przyjęciem przepisów dotyczących wydatków przyjętych już przez Izbę, wysyłając projekt ustawy do prezydenta Trumpa.",
+        "Na 82–14 godzin przed ostatecznym terminem głosowania senatorowie późnym wieczorem w piątek zatwierdzili ustawę uchwaloną już przez Izbę Reprezentantów.",
+        "Pakiet sfinansuje większość agencji federalnych do 19 marca, dając ustawodawcom więcej czasu na wynegocjowanie długoterminowej umowy w sprawie wydatków.",
+        "Oczekuje się, że prezydent Donald Trump podpisze ustawę. Gdyby rozwiązanie to nie zostało przyjęte w piątkowy wieczór, rząd zakończyłby działalność o północy.",
+        "Działanie to, utrzymując finansowanie rządu do marca, zapewni także finansowanie programów dotyczących spraw weteranów, projektów budowy obiektów wojskowych i władzy ustawodawczej do 30 września, czyli końca roku budżetowego."
+      ]
+    },
+    {
+      "id": "swiat-2-00bf11",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1745,31 +1775,31 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Trump gratuluje nowemu izraelskiemu premierowi Eisenkotowi, a Netanjahu przysięga kontynuować walkę",
-      "original_title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "title": "Ukraina i Rosja sygnalizują poparcie dla wspieranych przez Trumpa rozejmów na Boże Narodzenie i Nowy Rok",
+      "original_title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "is_foreign": true,
       "lang": "EN",
-      "time": "09:53",
+      "time": "22:08",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cd9/live/9de62310-f550-11f1-a177-cdd300155b36.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Prezydent USA zaprasza Gadiego Eisenkota do złożenia wizyty w Białym Domu w związku z objęciem urzędu przez nowy izraelski rząd po obaleniu Benjamina Netanjahu.",
-        "Prezydent USA Donald Trump pogratulował Gadiemu Eisenkotowi zostania nowym premierem Izraela po tym, jak w czwartek Eisenkot uzyskał wystarczające poparcie izraelskich parlamentarzystów, aby utworzyć rząd.",
-        "Zaprosił także Eisenkota do złożenia wizyty w Białym Domu, choć nie ustalono daty, jak podaje serwis informacyjny Axios."
+        "Putin i Zełenski odbyli osobne rozmowy z Trumpem, aby omówić planowaną wymianę więźniów i propozycje zawieszenia broni.",
+        "Zarówno Ukraina, jak i Rosja zasygnalizowały swoje poparcie dla proponowanych rozejmów w okresie Bożego Narodzenia i Nowego Roku, po tym, jak przywódcy obu krajów odbyli osobne rozmowy telefoniczne z prezydentem USA Donaldem Trumpem.",
+        "Trump powiedział, że prezydent Rosji Władimir Putin zgodził się na dwa okresy zawieszenia broni na przełomie grudnia i stycznia, natomiast Kreml powiedział, że Putin zasugerował taką propozycję."
       ],
       "extended_paragraphs": [
-        "Prezydent USA zaprasza Gadiego Eisenkota do złożenia wizyty w Białym Domu w związku z objęciem urzędu przez nowy izraelski rząd po obaleniu Benjamina Netanjahu.",
-        "Prezydent USA Donald Trump pogratulował Gadiemu Eisenkotowi zostania nowym premierem Izraela po tym, jak w czwartek Eisenkot uzyskał wystarczające poparcie izraelskich parlamentarzystów, aby utworzyć rząd.",
-        "Zaprosił także Eisenkota do złożenia wizyty w Białym Domu, choć nie ustalono daty, jak podaje serwis informacyjny Axios.",
-        "Kilka godzin po objęciu urzędu Eisenkot przewodniczył swojemu pierwszemu posiedzeniu gabinetu, mówiąc, że będzie działał na rzecz wszystkich obywateli Izraela, niezależnie od tego, czy głosowali na jego partnerów koalicyjnych, czy nie.",
-        "Na ulicach Tel Awiwu setki jego zwolenników zebrały się, aby świętować obalenie najdłużej urzędującego premiera w historii Izraela, Benjamina Netanjahu."
+        "Putin i Zełenski odbyli osobne rozmowy z Trumpem, aby omówić planowaną wymianę więźniów i propozycje zawieszenia broni.",
+        "Zarówno Ukraina, jak i Rosja zasygnalizowały swoje poparcie dla proponowanych rozejmów w okresie Bożego Narodzenia i Nowego Roku, po tym, jak przywódcy obu krajów odbyli osobne rozmowy telefoniczne z prezydentem USA Donaldem Trumpem.",
+        "Trump powiedział, że prezydent Rosji Władimir Putin zgodził się na dwa okresy zawieszenia broni na przełomie grudnia i stycznia, natomiast Kreml powiedział, że Putin zasugerował taką propozycję.",
+        "Wołodymyr Zełenski rozmawiał także z Trumpem, pisząc w mediach społecznościowych, że Ukraina popiera amerykańską propozycję zawieszenia broni, ale nie potwierdził, że została ona uzgodniona.",
+        "Powiedział, że spodziewa się, że „wszystkie szczegóły, wszystkie aspekty, wszystkie propozycje, które zostały dzisiaj przedstawione, zostaną opracowane przez nasze zespoły tak szybko, jak to możliwe”."
       ]
     },
     {
-      "id": "swiat-3-abb6da",
+      "id": "swiat-4-a71dd1",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1777,31 +1807,63 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Atak na mosty na Dnieprze. Dwie kluczowe przeprawy zagrożone",
+      "title": "Zełenski potępia „szalony” rosyjski strajk w autobusie, w wyniku którego na Ukrainie zginęło 29 osób",
+      "original_title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:21",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Co najmniej 25 osób zginęło w strajkach autobusów w jednym mieście po tym, jak trzech wyższych rangą wojskowych zginęło w eksplozji samochodu w Kijowie Źródło obrazu, DSNS / obwód zaporoski Tytuł zdjęcia, zdjęcia z następstw przedstawiają uderzenie zniszczonego autobusu pasażerskiego w Zaporożu Urzędnicy podali, że w piątek w rosyjskich atakach na Ukrainie zginęło dwadzieścia dziewięć osób, w tym w atakach na dwa autobusy i w zamachu bombowym w samochodzie w Kijowie, w którym zginęło trzech wyższych oficerów wojskowych.",
+        "Lokalny urzędnik podał, że w ataku na autobus pasażerski w południowym Zaporożu zginęło 20 osób, a 11 zostało rannych.",
+        "Prezydent Zełenski nazwał to „absolutnie szalonym, dzikim”."
+      ],
+      "extended_paragraphs": [
+        "Co najmniej 25 osób zginęło w strajkach autobusów w jednym mieście po tym, jak trzech wyższych rangą wojskowych zginęło w eksplozji samochodu w Kijowie",
+        "Źródło obrazu, DSNS / obwód zaporoski Tytuł zdjęcia, zdjęcia z następstw przedstawiają uderzenie zniszczonego autobusu pasażerskiego w Zaporożu",
+        "Urzędnicy podali, że w piątek w rosyjskich atakach na Ukrainie zginęło dwadzieścia dziewięć osób, w tym w atakach na dwa autobusy i w zamachu bombowym w samochodzie w Kijowie, w którym zginęło trzech wyższych oficerów wojskowych.",
+        "Lokalny urzędnik podał, że w ataku na autobus pasażerski w południowym Zaporożu zginęło 20 osób, a 11 zostało rannych. Prezydent Zełenski nazwał to „absolutnie szalonym, dzikim”.",
+        "Wcześniej w środę pięć osób zginęło w wyniku uderzenia minibusa w tym samym mieście."
+      ]
+    },
+    {
+      "id": "swiat-5-a6eac5",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "\"Jeśli Rosja się zgodzi\". Aleksandr Łukaszenka gotów pomóc Ukrainie",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:34",
+      "time": "19:53",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/atak-na-mosty-na-dnieprze-dwie-kluczowe-przeprawy-zagrozone/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/m7/m7r2nwppqibt9eeev4t6t6gbe5tyzi3g.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/jesli-rosja-sie-zgodzi-aleksandr-lukaszenka-gotow-pomoc-ukrainie/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/xq/xqyu7ybkfu6hdx1v5ontywuw4ad2ohwr.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Rosjanie zaatakowali dwie kluczowe przeprawy na rzece Dniepr - przekazały ukraińskie media.",
-        "W trakcie ataków zginęło kilka osób, a kilkanaście zostało rannych.",
-        "Ruch na Moście Południowym w Kijowie został częściowo przywrócony po godzinie 10:00 polskiego czasu."
+        "Jeśli Ukraińcy chcą sprzedawać zboże przez Białoruś, jeśli nie będzie to na niekorzyść Rosji i ona się zgodzi, zrobimy to - zadeklarował białoruski przywódca Alaksandr Łukaszenka.",
+        "Tłumaczył też, że spoglądanie w takiej sprawie w kierunku Moskwy, nie jest wyrazem zależności od Kremla tylko pragmatyzmu.",
+        "Dziennikarze zapytali Alaksandra Łukaszenkę o pojawiające się w mediach doniesienia dotyczące możliwości transportu ukraińskiego zboża przez terytorium Białorusi ."
       ],
       "extended_paragraphs": [
-        "Rosjanie zaatakowali dwie kluczowe przeprawy na rzece Dniepr - przekazały ukraińskie media. W trakcie ataków zginęło kilka osób, a kilkanaście zostało rannych. Ruch na Moście Południowym w Kijowie został częściowo przywrócony po godzinie 10:00 polskiego czasu.",
-        "Podczas zmasowanego ataku rakietowego i dronów w nocy z czwartku na piątek, wojska rosyjskie uderzyły w konstrukcję Mostu Centralnego na Dnieprze w miejscowości o tej samej nazwie.",
-        "Uszkodzona została także infrastruktura transportu elektrycznego - przekazał kanał Channel 5 powołując się na słowa zastępcy mera miasta Dniepr, Ihora Makowcewa.",
-        "Według niego w wyniku ataku wroga uszkodzona została sieć trakcyjna, a także trolejbusy. Pracownicy służb komunalnych i ratownicy przywrócili ruch na tej przeprawie.",
-        "Makowcew zauważył także, że w wyniku rosyjskich uderzeń w mieście są ofiary śmiertelne i około 10 rannych. Lokalne służby bezpieczeństwa przekazały, że zginęło dwoje emerytów w wieku 68 i 72 lat."
+        "Jeśli Ukraińcy chcą sprzedawać zboże przez Białoruś, jeśli nie będzie to na niekorzyść Rosji i ona się zgodzi, zrobimy to - zadeklarował białoruski przywódca Alaksandr Łukaszenka. Tłumaczył też, że spoglądanie w takiej sprawie w kierunku Moskwy, nie jest wyrazem zależności od Kremla tylko pragmatyzmu.",
+        "Dziennikarze zapytali Alaksandra Łukaszenkę o pojawiające się w mediach doniesienia dotyczące możliwości transportu ukraińskiego zboża przez terytorium Białorusi .",
+        "Przywódca tego kraju przekazał, jaka byłaby reakcja Mińska w przypadku podjęcia tematu przez władze w Kijowie .",
+        "Łukaszenka dodał, że rzeczywiście rozmowa o zbożu się odbyła, ale nie o ukraińskim. - Niektórzy mówili o amerykańskim zbożu, inni o zbożu emirackim. To są przyjaciele Rosji (odnosząc się do ZEA - red.) i nie sądzę, by tutaj pojawiły się jakiekolwiek problemy - stwierdził.",
+        "Łukaszenka tłumaczył, że takie podejście nie ma związku z zależnością od Moskwy, tylko z pragmatyzmem . - Jak musimy się chronić - jedziemy do Rosji. Więc jeśli Rosja czegoś potrzebuje, musimy pójść jej na kompromis - tłumaczył."
       ]
     },
     {
-      "id": "swiat-4-8f06d3",
+      "id": "swiat-6-e9a342",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1809,325 +1871,129 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Gadi Eisenkot nowym premierem Izraela – jak mogłoby to zmienić kraj?",
-      "original_title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "title": "Jedna osoba zginęła w „ukierunkowanym ataku na społeczność muzułmańską” w meczecie w Milwaukee",
+      "original_title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "is_foreign": true,
       "lang": "EN",
-      "time": "00:12",
+      "time": "01:25",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Były szef wojskowy przewodził najbardziej zróżnicowanej koalicji w historii Izraela mającej na celu odsunięcie Benjamina Netanjahu od władzy.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Były szef wojskowy poprowadzi najbardziej zróżnicowaną koalicję w historii Izraela Uroczystości rozpoczęły się w Tel Awiwie jeszcze przed głosowaniem.",
-        "Był to moment, o którym część Izraela marzyła, a część się go obawiała."
+        "19-letni podejrzany, który został śmiertelnie postrzelony przez uzbrojonego mężczyznę, miał na sobie kamizelkę kuloodporną ze swastyką.",
+        "19-letni bandyta w kamizelce kuloodpornej ze swastyką śmiertelnie zastrzelił jedną osobę, a drugą ranił w ośrodku islamskim w amerykańskim stanie Wisconsin.",
+        "Podejrzany wysiadł z pojazdu przed meczetem w Milwaukee w piątkowe popołudnie i zaczął strzelać, po czym został zastrzelony przez „bohaterskiego” uzbrojonego mężczyznę – podała policja."
       ],
       "extended_paragraphs": [
-        "Były szef wojskowy przewodził najbardziej zróżnicowanej koalicji w historii Izraela mającej na celu odsunięcie Benjamina Netanjahu od władzy.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Były szef wojskowy poprowadzi najbardziej zróżnicowaną koalicję w historii Izraela",
-        "Uroczystości rozpoczęły się w Tel Awiwie jeszcze przed głosowaniem. Był to moment, o którym część Izraela marzyła, a część się go obawiała.",
-        "Zaledwie osiem głosów wystarczyło Gadiemu Eisenkotowi, aby odsunąć od władzy Benjamina Netanjahu – człowieka, którego podczas swojej kampanii wyborczej określił jako „antyprzywódcę”.",
-        "Nowa koalicja rządząca Eisenkota składa się z różnorodnych partii – świeckich i ultraortodoksyjnych, lewicowych, centrowych i prawicowych; mniejszościowa koalicja partii żydowskich, wspierana głosami izraelskich arabskich prawodawców."
-      ]
-    },
-    {
-      "id": "swiat-5-c3c55d",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 27 mln) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "27 mln"
-      ],
-      "title": "Awantura o budżet Kancelarii Prezydenta. Ostre słowa Boguckiego",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "08:12",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/awantura-o-budzet-kancelarii-prezydenta-ostre-slowa-boguckiego/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/64/647edzsi7523sgwvyo4huebpzbs8u1h1.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "- To nie jest kwestia mojego honoru.",
-        "To jest kwestia próby upokorzenia prezydenta Rzeczypospolitej.",
-        "I nie chodzi o nazwisko Karol Nawrocki, tylko chodzi o próbę upokorzenia urzędu - tak szef Kancelarii Prezydenta RP Zbigniew Bogucki skomentował w Graffiti próby ograniczenia budżetu KPRP."
-      ],
-      "extended_paragraphs": [
-        "- To nie jest kwestia mojego honoru. To jest kwestia próby upokorzenia prezydenta Rzeczypospolitej. I nie chodzi o nazwisko Karol Nawrocki, tylko chodzi o próbę upokorzenia urzędu - tak szef Kancelarii Prezydenta RP Zbigniew Bogucki skomentował w Graffiti próby ograniczenia budżetu KPRP. Nie wykluczył podjęcia rozmów z prezydium Senatu w tej sprawie.",
-        "Bogucki przekonywał w rozmowie z Wojciechem Dąbrowski, że ewentualne ograniczenie budżetu Kancelarii Prezydenta uderzy przede wszystkim w pracowników głowy państwa. Gra toczy się obecnie o około 27 mln złotych.",
-        "ZOBACZ: Zbigniew Bogucki kieruje prezydentem Nawrockim? Marek Sawicki: Oczywiście, że tak",
-        "- Zwracam się do moich pracowników, do ich rodzin, bo przecież to dotyczy szerszego kręgu. Zrobimy wszystko, żeby państwo nie ucierpieli w tej sytuacji . Jest, mówię, jakaś przynajmniej minimalna refleksja, żeby zrezygnować z tego zabierania pieniędzy pracownikom, ale oni (większość parlamentarna - red.) już to zrobili w zeszłym roku - przekonywał minister w programie \"Graffiti\".",
-        "- To jest taka próba politycznego głodzenia Kancelarii Prezydenta, mimo że prezydent został wybrany przez naród, jest najwyższym przedstawicielem narodu. Mimo, że koszty prowadzenia kancelarii rosną najwolniej , zarówno od 2015 roku w tym ujęciu, jak i rok do roku. Wszystkie pozostałe kancelarie podnoszą swoje budżety zdecydowanie mocniej. Mówię o Kancelarii Prezesa Rady Ministrów, Senatu i Sejmu - wyjaśnił urzędnik."
-      ]
-    },
-    {
-      "id": "swiat-6-b1f690",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Traktat wodny między Indiami a Bangladeszem wygasa, a porozumienia nie widać",
-      "original_title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:42",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Bangladesz oskarża Indie o zwlekanie z negocjacjami w sprawie odnowienia wygasającego w tym tygodniu traktatu o podziale wody.",
-        "Rzeka – znana jako Ganga w Indiach i Padma w Bangladeszu – jest nie tylko uważana za świętą przez społeczności po obu stronach granicy, ale ma kluczowe znaczenie dla ich gospodarki.",
-        "W 1996 r. kompromisem był Traktat Wodny Gangesu, regulujący podział wody w okresie od stycznia do maja."
-      ],
-      "extended_paragraphs": [
-        "Bangladesz oskarża Indie o zwlekanie z negocjacjami w sprawie odnowienia wygasającego w tym tygodniu traktatu o podziale wody.",
-        "Rzeka – znana jako Ganga w Indiach i Padma w Bangladeszu – jest nie tylko uważana za świętą przez społeczności po obu stronach granicy, ale ma kluczowe znaczenie dla ich gospodarki.",
-        "W 1996 r. kompromisem był Traktat Wodny Gangesu, regulujący podział wody w okresie od stycznia do maja. Podpisanie zapoczątkowało nową erę współpracy między sąsiadami.",
-        "Nikt nie twierdzi, że 30 lat później traktat nadawał się do zastosowania. Obydwa kraje zmagają się z wpływem zmian klimatycznych na dostępność wody w połączeniu z rosnącym popytem.",
-        "Ponieważ jednak traktat ma wygasnąć 12 grudnia, Bangladesz oskarża Indie, swojego sąsiada na górnym biegu rzeki, o wstrzymywanie dialogu w sprawie jego odnowienia lub nawet zastąpienia."
+        "19-letni podejrzany, który został śmiertelnie postrzelony przez uzbrojonego mężczyznę, miał na sobie kamizelkę kuloodporną ze swastyką.",
+        "19-letni bandyta w kamizelce kuloodpornej ze swastyką śmiertelnie zastrzelił jedną osobę, a drugą ranił w ośrodku islamskim w amerykańskim stanie Wisconsin.",
+        "Podejrzany wysiadł z pojazdu przed meczetem w Milwaukee w piątkowe popołudnie i zaczął strzelać, po czym został zastrzelony przez „bohaterskiego” uzbrojonego mężczyznę – podała policja.",
+        "Wierni zebrali się w Islamskim Centrum Dawah na nabożeństwie, gdy rozległy się strzały.",
+        "Szef policji w Milwaukee nazwał to „ukierunkowanym atakiem na społeczność muzułmańską”, co zabójca transmitował na żywo."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-1-f6205b",
+      "id": "sport-3-e8e225",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "\"Tego smutku nie da się usunąć\". Słynny trener wspomniał mecz Legii",
+      "title": "Joshua pokonał Fury'ego. Na tę walkę czekaliśmy 10 lat?!",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "10:54",
+      "time": "03:08",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1288761/tego-smutku-nie-da-sie-usunac-slynny-trener-wspomnial-mecz-legii",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/5c1a668ae2fcd2_65646488.jpg",
+      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288908/joshua-pokonal-furyego-na-te-walke-czekalismy-10-lat",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1cb9f42333f6_94032364.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": true,
       "summary_points": [
-        "Henning Berg wspomina dwumecz Legii Warszawa z Celtikiem z eliminacji Ligi Mistrzów 2014/15.",
-        "Polski klub wygrał oba mecze na boisku, lecz odpadł przez występ nieuprawnionego zawodnika.",
-        "Skomentuj Henning Berg wspomina dwumecz Legii Warszawa z Celtikiem z eliminacji Ligi Mistrzów 2014/15."
+        "Lata negocjacji, wzajemnych oskarżeń, niedotrzymanych obietnic i podgrzewania atmosfery.",
+        "Tyson Fury i Anthony Joshua wreszcie stanęli naprzeciwko siebie.",
+        "Tyle że w pewnym momencie nawet sędzia ringowy stracił cierpliwość."
       ],
       "extended_paragraphs": [
-        "Henning Berg wspomina dwumecz Legii Warszawa z Celtikiem z eliminacji Ligi Mistrzów 2014/15. Polski klub wygrał oba mecze na boisku, lecz odpadł przez występ nieuprawnionego zawodnika.",
-        "Skomentuj Henning Berg wspomina dwumecz Legii Warszawa z Celtikiem z eliminacji Ligi Mistrzów 2014/15. Polski klub wygrał oba mecze na boisku, lecz odpadł przez występ nieuprawnionego zawodnika.",
-        "Henning Berg prowadził Legię Warszawa , gdy stołeczny klub najpierw pokonał Celtic 4:1, a następnie wygrał rewanż 2:0. Wynik drugiego spotkania anulowano po pojawieniu się na murawie Bartosza Bereszyńskiego, który nie był uprawniony do gry.",
-        "Legia straciła awans do rundy play-off Ligi Mistrzów przez walkower przyznany Celticowi. W dwumeczu na boisku warszawianie prowadzili 6:1, ale decyzja organizacyjna przekreśliła ich przewagę. Klub musiał kontynuować rywalizację w Lidze Europy.",
-        "- Tego smutku nie da się usunąć - wspominał Berg przed czwartkowym meczem Omonia - Celtic, który przegrał 2:3. Norweg podkreślił, że występy jego zespołu przeciwko szkockiej drużynie należały do najlepszych w historii tamtej ekipy."
+        "Lata negocjacji, wzajemnych oskarżeń, niedotrzymanych obietnic i podgrzewania atmosfery. Tyson Fury i Anthony Joshua wreszcie stanęli naprzeciwko siebie. Tyle że w pewnym momencie nawet sędzia ringowy stracił cierpliwość.",
+        "6 Komentarzy Lata negocjacji, wzajemnych oskarżeń, niedotrzymanych obietnic i podgrzewania atmosfery. Tyson Fury i Anthony Joshua wreszcie stanęli naprzeciwko siebie. Tyle że w pewnym momencie nawet sędzia ringowy stracił cierpliwość.",
+        "W 2015 roku Tyson Fury zdetronizował Władimira Kliczkę, a kilka miesięcy później Anthony Joshua zdobył swój pierwszy mistrzowski pas. Brytyjczycy mieli dwóch mistrzów świata w wadze ciężkiej i naturalnym krokiem wydawało się skonfrontowanie ich ze sobą. Nikt wówczas nie przypuszczał, że doprowadzenie do tej walki zajmie całą dekadę.",
+        "Najbliżej realizacji marzeń kibiców było w 2021 roku. Obaj pięściarze podpisali kontrakt na dwa pojedynki, a pierwszy z nich miał odbyć się w sierpniu w Arabii Saudyjskiej. Na przeszkodzie stanęło jednak orzeczenie amerykańskiego arbitra, który zobligował Fury'ego do stoczenia trzeciej walki z Deontayem Wilderem. Kolejna próba zorganizowania brytyjskiego megastarcia, podjęta jesienią 2022 roku, rozbiła się o termin podpisania kontraktu.",
+        "W międzyczasie obaj pięściarze po dwa razy przegrali z Ołeksandrem Usykiem, Joshua został znokautowany przez Daniela Dubois, a Fury ponownie ogłosił zakończenie kariery. Dopiero zaangażowanie saudyjskiego promotora Turkiego Alalshikha pozwoliło sfinalizować przedsięwzięcie. Na Principality Stadium w Cardiff stawką pojedynku był wakujący pas mistrza świata WBA w wadze ciężkiej. Choć obaj Brytyjczycy najlepsze lata mieli już prawdopodobnie za sobą, oczekiwania wobec widowiska pozostawały gigantyczne."
       ]
     },
     {
-      "id": "sport-2-3db288",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
+      "id": "sport-6-738883",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Rosenior, derby Paryża i wyścig o tytuł Ligue 1",
+      "original_title": "Rosenior, a Paris derby and the Ligue 1 title race",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:57",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b015/live/45ccaff0-f3f7-11f1-a443-271e54337b63.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Liam Rosenior poprowadzi swoją drużynę Paris FC w sobotę na spotkanie z rywalem PSG, a obie drużyny mają w planach mistrzostwo Ligue 1.",
+        "Przed sobotnimi derbami Paryża ratusz rozpoczął kampanię reklamową promującą mecz.",
+        "Jeden z plakatów przedstawia szaliki obu drużyn owinięte wokół Wieży Eiffla."
+      ],
+      "extended_paragraphs": [
+        "Liam Rosenior poprowadzi swoją drużynę Paris FC w sobotę na spotkanie z rywalem PSG, a obie drużyny mają w planach mistrzostwo Ligue 1.",
+        "Przed sobotnimi derbami Paryża ratusz rozpoczął kampanię reklamową promującą mecz.",
+        "Jeden z plakatów przedstawia szaliki obu drużyn owinięte wokół Wieży Eiffla. Podpis pod nim jest trafny, biorąc pod uwagę, że Paris St-Germain i Paris FC były kiedyś tym samym klubem, i odzwierciedla nowość tego spotkania oraz brak wrogości: „Dwie drużyny. Jedna paryska duma”.",
+        "Ogólnie rzecz biorąc, lokalne derby we francuskiej piłce nożnej są rzadkością, częściowo dlatego, że większość stadionów jest własnością władz lokalnych, które dzierżawią je jednemu klubowi. Do awansu Paris FC do Ligue 1 w 2025 roku stolica Francji nie widziała derbów najwyższej klasy rozgrywkowej mężczyzn od ponad trzydziestu lat. Teraz PSG ma konkurencję na wyciągnięcie ręki.",
+        "Ten kontrast z sąsiednimi krajami był szczególnie wyraźny w stolicy, gdzie piłkarski krajobraz pod PSG od dawna składał się z mozaiki niestabilnych klubów z niższych lig. Paris FC, będący odgałęzieniem fuzji, w wyniku której w 1970 roku powstało PSG, większość swojej historii spędził wędrując po ligach nieprofesjonalnych."
+      ]
+    },
+    {
+      "id": "sport-2-eee388",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "MEDIUM",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "207? 77? 42? Obliczanie, ile punktów można odjąć Man City",
-      "original_title": "207? 77? 42? Calculating how many points Man City could be deducted",
+      "title": "Joshua przewyższa Fury'ego, a antyklimatyczne starcie kończy się szyderstwami",
+      "original_title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
       "is_foreign": true,
       "lang": "EN",
-      "time": "09:48",
+      "time": "03:32",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3adb/live/ac030b10-f48e-11f1-95e4-7551c3b45a6e.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Jaką karę może spotkać Man City, jeśli jego apelacja przeciwko naruszeniom zasad dotyczących zysku i zrównoważonego rozwoju zakończy się niepowodzeniem?",
-        "piłki nożnej Opublikowano godzinę temu Przeglądając 958-stronicowy dokument, który na podstawie oceny panelu przedstawia skalę wykroczeń Manchesteru City, nasuwa się jedno pytanie.",
-        "Niezależna komisja może rozważyć wszystkie opcje, łącznie z odjęciem punktów, karami finansowymi, a nawet wydaleniem z Premier League."
+        "Anthony Joshua pokonuje pokonanego Tysona Fury'ego i zostaje trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff.",
+        "Anthony Joshua wyprzedził pokonanego Tysona Fury'ego i został trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff, a definiująca współczesną rywalizację brytyjskiego boksu zakończyła się chórem szyderstw.",
+        "37-latek zdobył wakujący „super” tytuł WBA przed 74 075 coraz bardziej sfrustrowanymi kibicami na stadionie Princety we wczesnych godzinach porannych w sobotę, gdy walka przygotowywana od dekady znacznie odbiegała od oczekiwań."
       ],
       "extended_paragraphs": [
-        "Jaką karę może spotkać Man City, jeśli jego apelacja przeciwko naruszeniom zasad dotyczących zysku i zrównoważonego rozwoju zakończy się niepowodzeniem?",
-        "Korespondent ds. piłki nożnej Opublikowano godzinę temu Przeglądając 958-stronicowy dokument, który na podstawie oceny panelu przedstawia skalę wykroczeń Manchesteru City, nasuwa się jedno pytanie.",
-        "Niezależna komisja może rozważyć wszystkie opcje, łącznie z odjęciem punktów, karami finansowymi, a nawet wydaleniem z Premier League.",
-        "Sprawa jest bezprecedensowa, więc trudno znaleźć jakikolwiek kontekst – poza jednym obszarem.",
-        "Jeśli chodzi o zasady dotyczące zysków i zrównoważonego rozwoju (PSR) Premier League, istnieje przynajmniej pewien punkt odniesienia, na którym można oprzeć się."
+        "Anthony Joshua pokonuje pokonanego Tysona Fury'ego i zostaje trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff.",
+        "Anthony Joshua wyprzedził pokonanego Tysona Fury'ego i został trzykrotnym mistrzem świata wagi ciężkiej podczas nieklimatycznego wieczoru w Cardiff, a definiująca współczesną rywalizację brytyjskiego boksu zakończyła się chórem szyderstw.",
+        "37-latek zdobył wakujący „super” tytuł WBA przed 74 075 coraz bardziej sfrustrowanymi kibicami na stadionie Princety we wczesnych godzinach porannych w sobotę, gdy walka przygotowywana od dekady znacznie odbiegała od oczekiwań.",
+        "Zdyscyplinowany Joshua przepracował Fury'ego, któremu brakowało płynności i jakiegokolwiek dostrzegalnego planu gry, kończąc rundy dzięki doskonałej szybkości pracy i celnym pojedynczym strzałom.",
+        "Pomimo tego, że jeden z sędziów niespodziewanie przyznał w konkursie remis, Joshua otrzymał zasłużoną decyzję większości z punktami 114-114, 116-112 i 116-112."
       ]
     },
     {
-      "id": "sport-3-2bb31f",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "\"Absurdalna przerwa\". Nikt nie odpocznie mniej od Jagiellonii",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "10:47",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1288748/absurdalna-przerwa-nikt-nie-odpocznie-mniej-od-jagiellonii",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1bd43a44e034_62872779.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "- Zażartowałem, bo co mi pozostało w tej sytuacji?",
-        "Cieszę się, że nie gramy w sobotę - mówi Adrian Siemieniec.",
-        "Trener Jagiellonii Białystok nie rozumie, dlaczego jego zespół musi grać w lidze już w niedzielę o godz. 12.15."
-      ],
-      "extended_paragraphs": [
-        "- Zażartowałem, bo co mi pozostało w tej sytuacji? Cieszę się, że nie gramy w sobotę - mówi Adrian Siemieniec. Trener Jagiellonii Białystok nie rozumie, dlaczego jego zespół musi grać w lidze już w niedzielę o godz. 12.15.",
-        "Skomentuj - Zażartowałem, bo co mi pozostało w tej sytuacji? Cieszę się, że nie gramy w sobotę - mówi Adrian Siemieniec. Trener Jagiellonii Białystok nie rozumie, dlaczego jego zespół musi grać w lidze już w niedzielę o godz. 12.15.",
-        "W czwartek Jagiellonia Białystok rywalizowała z Crystal Palace w Lidze Europy. Na tym jednak nie kończy się 2026 rok dla zespołu Adriana Siemieńca. Zostają jeszcze dwa spotkania: z Koroną Kielce i Pogonią Szczecin. To najbliższe zostało wyznaczone przez Ekstraklasę SA na niedzielę. To akurat nic sensacyjnego, natomiast kontrowersje budzi pora rozpoczęcia. Pierwszy gwizdek sędziego zaplanowano bowiem już na godz. 12.15, zatem czasu na regenerację i odpoczynek nie ma w zasadzie w ogóle.",
-        "Mecz z Crystal Palace zakończył się w czwartek o godz. 20.41. To oznacza, że do spotkania z Koroną są dokładnie 63 godziny i 34 minuty . A przecież trzeba jeszcze do Kielc dojechać. Nic dziwnego, że trener Siemieniec nie wypowiedział się ze zrozumieniem o decyzji Ekstraklasy.",
-        "- To jest absurdalna przerwa między meczami. Zażartowałem, bo co mi pozostało w tej sytuacji? Patrzę na szklankę do połowy pełną i cieszę się, że nie gramy w sobotę, bo to zawsze jedna noc więcej na regenerację . Trochę śmiechem-żartem, przerwa jest ekstremalnie krótka. Będziemy się teraz zastanawiać, co zrobić - mówił Siemieniec na konferencji prasowej."
-      ]
-    },
-    {
-      "id": "sport-4-c1d8a0",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Co super walka Fury-AJ mówi nam o przyszłości boksu",
-      "original_title": "What Fury-AJ superfight tells us about future of boxing",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:00",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4b34/live/6916eff0-f4a8-11f1-8a37-6ddfb44ce7fc.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Walka pomiędzy Tysonem Furym a Anthonym Joshuą jest reklamowana jako największa od pokolenia w brytyjskim boksie.",
-        "Redaktor sportowy BBC, Dan Roan, rozmawia z kluczowymi postaciami zaangażowanymi w tę sprawę i przygląda się zaangażowanym siłom.",
-        "Redaktor sportowy Opublikowano 10 grudnia 2026 r. Zaktualizowano 11 grudnia 2026 r. 00:00 GMT Jest zapowiadana jako największa walka brytyjskiego boksu od pokolenia."
-      ],
-      "extended_paragraphs": [
-        "Walka pomiędzy Tysonem Furym a Anthonym Joshuą jest reklamowana jako największa od pokolenia w brytyjskim boksie. Redaktor sportowy BBC, Dan Roan, rozmawia z kluczowymi postaciami zaangażowanymi w tę sprawę i przygląda się zaangażowanym siłom.",
-        "Redaktor sportowy Opublikowano 10 grudnia 2026 r. Zaktualizowano 11 grudnia 2026 r. 00:00 GMT Jest zapowiadana jako największa walka brytyjskiego boksu od pokolenia.",
-        "Zawodnicy wagi ciężkiej Tyson Fury i Anthony Joshua w końcu spotkają się w Cardiff w kulminacyjnym momencie rywalizacji, która stała się klasyczną sportową rywalizacją.",
-        "Jednak polityka i pieniądze towarzyszące temu doniosłemu wydarzeniu sportowemu mogą być równie intrygujące, jak dramat rozgrywający się na ringu.",
-        "Co więc walka Fury'ego z Joshuą mówi nam o przyszłym kierunku boksu i walce o władzę w sporcie?"
-      ]
-    },
-    {
-      "id": "sport-5-7932bc",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 6 mln) o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [
-        "6 mln"
-      ],
-      "title": "Walkę oglądało ponad 6 mln osób. Historyczny moment w Polsce",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "10:27",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/mma/1288751/walke-ogladalo-ponad-6-mln-osob-historyczny-moment-w-polsce",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1bcddea93894_79547178.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "5 grudnia 2009 roku Mariusz Pudzianowski stoczył swoją pierwszą walkę w MMA.",
-        "Jego trwający 43 sekundy pojedynek z Marcinem Najmanem na gali KSW 12 cieszył się ogromną popularnością i zapoczątkował boom na tę dyscyplinę w Polsce.",
-        "Skomentuj 5 grudnia 2009 roku Mariusz Pudzianowski stoczył swoją pierwszą walkę w MMA."
-      ],
-      "extended_paragraphs": [
-        "5 grudnia 2009 roku Mariusz Pudzianowski stoczył swoją pierwszą walkę w MMA. Jego trwający 43 sekundy pojedynek z Marcinem Najmanem na gali KSW 12 cieszył się ogromną popularnością i zapoczątkował boom na tę dyscyplinę w Polsce.",
-        "Skomentuj 5 grudnia 2009 roku Mariusz Pudzianowski stoczył swoją pierwszą walkę w MMA. Jego trwający 43 sekundy pojedynek z Marcinem Najmanem na gali KSW 12 cieszył się ogromną popularnością i zapoczątkował boom na tę dyscyplinę w Polsce.",
-        "To było starcie dwóch różnych światów. Z jednej strony Mariusz Pudzianowski, pięciokrotny mistrz świata strongman i wówczas jeden z najpopularniejszych sportowców w Polsce. Z drugiej natomiast wywodzący się z boksu Marcin Najman, który zaledwie rok wcześniej występował w kontrowersyjnym reality show \"Big Brother\".",
-        "Przewaga warunków fizycznych Pudzianowskiego była gigantyczna - dość powiedzieć, że podczas oficjalnego ważenia wniósł na wagę 125,8 kg, czyli o ponad 25 kg więcej niż jego rywal. Najman nadrabiał za to zadziornością - na jednej z konferencji prasowych wręczył przeciwnikowi paletki do badmintona, sugerując, że bardziej nadaje się do tego sportu niż do MMA.",
-        "Dla obu był to debiut w formule MMA. Pudzianowski miał za sobą amatorskie treningi sportów walki, natomiast Najman dysponował doświadczeniem wyniesionym z boksu i kickboxingu. Starcie, które elektryzowało całą Polskę, odbyło się 11 grudnia 2009 roku na warszawskim Torwarze podczas gali KSW 12."
-      ]
-    },
-    {
-      "id": "sport-6-7d3ea5",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Kiedy świat zatrzymał się na pierwszą bitwę o Anglię w Cardiff",
-      "original_title": "When the world stopped for Cardiff's first Battle of Britain",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "08:47",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c09d/live/ff238e90-f499-11f1-95e4-7551c3b45a6e.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Przed walką Tyson Fury z Anthonym Joshuą Cardiff było sceną niezwykłej historii walki o tytuł mistrza świata Franka Bruno i Lennoxa Lewisa w 1993 roku.",
-        "Większa część przygotowań do starcia pomiędzy Tysonem Furym a Anthonym Joshuą dotyczyła tego, kto pierwszy wyjdzie na ring.",
-        "Ostatnim razem, gdy dwóch brytyjskich mistrzów wagi ciężkiej spotkało się w stolicy Walii, bardziej martwili się, czy nie poślizgną się na miejscu."
-      ],
-      "extended_paragraphs": [
-        "Przed walką Tyson Fury z Anthonym Joshuą Cardiff było sceną niezwykłej historii walki o tytuł mistrza świata Franka Bruno i Lennoxa Lewisa w 1993 roku.",
-        "Większa część przygotowań do starcia pomiędzy Tysonem Furym a Anthonym Joshuą dotyczyła tego, kto pierwszy wyjdzie na ring.",
-        "Ostatnim razem, gdy dwóch brytyjskich mistrzów wagi ciężkiej spotkało się w stolicy Walii, bardziej martwili się, czy nie poślizgną się na miejscu.",
-        "Załóż torby na buty, koce między rundami i zmień płótno o 11. godzinie, gdy Frank Bruno i Lennox Lewis spotkali się w ciemności i mżawce wczesnych godzin porannych w Cardiff.",
-        "A gdyby deszcz padał tak samo mocno, jak tamtej nocy 33 lata temu, historia brytyjskiego boksu mogłaby wyglądać zupełnie inaczej."
-      ]
-    },
-    {
-      "id": "sport-7-490842",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Ma siedmioro dzieci. Wszystkim synom daje takie samo imię",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "10:18",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288744/ma-siedmioro-dzieci-wszystkim-synom-daje-takie-samo-imie",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1bc2ad90dd66_41189331.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "W nocy z piątku na sobotę Tyson Fury stoczy hitowy pojedynek z Anthonym Joshuą.",
-        "38-letni \"Gypsy King\" wszystkim swoim synom nadał to samo imię - Prince.",
-        "Skomentuj W nocy z piątku na sobotę Tyson Fury stoczy hitowy pojedynek z Anthonym Joshuą."
-      ],
-      "extended_paragraphs": [
-        "W nocy z piątku na sobotę Tyson Fury stoczy hitowy pojedynek z Anthonym Joshuą. 38-letni \"Gypsy King\" wszystkim swoim synom nadał to samo imię - Prince.",
-        "Skomentuj W nocy z piątku na sobotę Tyson Fury stoczy hitowy pojedynek z Anthonym Joshuą. 38-letni \"Gypsy King\" wszystkim swoim synom nadał to samo imię - Prince.",
-        "Były mistrz świata w wadze ciężkiej od czasów nastoletnich jest związany z młodszą o rok Paris. Para doczekała się siedmiorga dzieci: Venezueli (17 lat), Prince'a Johna Jamesa (15), Prince'a Tysona II (10), Valencii (9), Prince'a Adonisa Amaziaha (7), Atheny (5) i Prince'a Rico Parisa (3).",
-        "Tyson Fury posługuje się pseudonimem \"Gypsy King\", co należy tłumaczyć jako \"Król Cyganów\". A to z kolei bezpośrednio wpłynęło na imiona jego synów. - Jestem królem. Oni są książętami, dopóki nie zasłużą na własne imię (angielskie słowo \"prince\" oznacza właśnie \"księcia\" - przyp. red.) - mówił w 2020 roku w poświęconym mu serialu emitowanym przez brytyjską telewizję ITV1.",
-        "ZOBACZ WIDEO: \"Cyrk, wstyd, kompromitacja\". Nie gryzł się w język po walce o mistrzostwo świata"
-      ]
-    },
-    {
-      "id": "sport-8-a10187",
+      "id": "sport-1-f8dc46",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2135,129 +2001,225 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Czy Newcastle popełniło błąd wypuszczając Woltemade?",
-      "original_title": "Have Newcastle made a mistake letting Woltemade go?",
+      "title": "Pokonał Fury'ego i nagle zaczął przepraszać. Poruszające słowa Joshuy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "03:38",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288909/pokonal-furyego-i-nagle-zaczal-przepraszac-poruszajace-slowa-joshuy",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1cc1a748b714_19422447.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej.",
+        "Gdy otrzymał mikrofon, publicznie poprosił o wybaczenie.",
+        "Skomentuj Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej."
+      ],
+      "extended_paragraphs": [
+        "Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej. Gdy otrzymał mikrofon, publicznie poprosił o wybaczenie.",
+        "Skomentuj Anthony Joshua wygrał jedną z najważniejszych walk w swojej karierze, ale po ogłoszeniu werdyktu myślami był już zupełnie gdzie indziej. Gdy otrzymał mikrofon, publicznie poprosił o wybaczenie.",
+        "Na zwycięstwo nad Tysonem Furym Anthony Joshua pracował przez wiele miesięcy. W nocy z piątku na sobotę na Principality Stadium w Cardiff pokonał swojego rodaka większościową decyzją sędziów i po raz trzeci w karierze został mistrzem świata wagi ciężkiej. Przygotowania do tego pojedynku wiązały się jednak z ogromnym wyrzeczeniem w życiu prywatnym Brytyjczyka.",
+        "14 listopada Joshua po raz drugi został ojcem. Nicole Osbourne, z którą pięściarz ma również 11-letniego syna, urodziła córkę. Dziewczynka przyszła na świat trzy tygodnie przed planowanym terminem, gdy jej ojciec przebywał na obozie przygotowawczym w hiszpańskiej Marbelli.",
+        "Joshua zdecydował, że po raz pierwszy spotka się z dzieckiem dopiero po walce z Furym. Jeszcze kilka dni przed pojedynkiem przekonywał w rozmowie z Channel 4 News, że córka znajduje się pod doskonałą opieką matki. Jego decyzja spotkała się jednak z falą krytyki w mediach społecznościowych."
+      ]
+    },
+    {
+      "id": "sport-4-ad4d57",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Littler minął Kista i rozpoczął obronę tytułu mistrza świata",
+      "original_title": "Littler sweeps past Kist to start Worlds title defence",
       "is_foreign": true,
       "lang": "EN",
-      "time": "07:45",
+      "time": "22:52",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Podczas gdy Newcastle stara się zamienić szanse na zwycięstwa, Nick Woltemade robi wrażenie w Juventusie, klubie, do którego dołączył na zasadzie wypożyczenia od Magpies.",
-        "Źródło zdjęcia, EPA Tytuł zdjęcia Nick Woltemade ma na koncie dziewięć bramek dla Juventusu – sześć goli i trzy asysty „To wyjątkowy zawodnik” – mówi o Nicku Woltemade sześciokrotny zwycięzca Serie A ze Starą Damą.",
-        "Newcastle United musiało pogodzić się z kolejną bolesną porażką w derbach Tyne-Wear z Sunderlandem w chwili, gdy Woltemade strzelił gola i pomógł klubowi, do którego dołączył na wypożyczeniu we wrześniu, pokonać Udinese 4:0."
+        "Luke Littler rozpoczyna obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia Luke Littler dotarł do finału we wszystkich trzech swoich kampaniach w Mistrzostwach Świata Luke Littler rozpoczął obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
+        "19-latek stara się dołączyć do legendarnego Phila Taylora jako jedyny zawodnik, który wygrał turniej od trzech lat z rzędu – i nie mógł sobie wymarzyć lepszego startu."
       ],
       "extended_paragraphs": [
-        "Podczas gdy Newcastle stara się zamienić szanse na zwycięstwa, Nick Woltemade robi wrażenie w Juventusie, klubie, do którego dołączył na zasadzie wypożyczenia od Magpies.",
-        "Źródło zdjęcia, EPA Tytuł zdjęcia Nick Woltemade ma na koncie dziewięć bramek dla Juventusu – sześć goli i trzy asysty",
-        "„To wyjątkowy zawodnik” – mówi o Nicku Woltemade sześciokrotny zwycięzca Serie A ze Starą Damą.",
-        "Newcastle United musiało pogodzić się z kolejną bolesną porażką w derbach Tyne-Wear z Sunderlandem w chwili, gdy Woltemade strzelił gola i pomógł klubowi, do którego dołączył na wypożyczeniu we wrześniu, pokonać Udinese 4:0.",
-        "Pierwszy podkręcony strzał Niemca z wysokości 6 stóp i 6 cali z krawędzi pola karnego, który dał wynik na 2:0, był jego szóstym golem w 17 występach w Serie A i Lidze Europy, odkąd zamienił czarno-białe Newcastle na czarno-białe Juve."
+        "Luke Littler rozpoczyna obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia Luke Littler dotarł do finału we wszystkich trzech swoich kampaniach w Mistrzostwach Świata",
+        "Luke Littler rozpoczął obronę tytułu mistrza świata PDC od wygodnego zwycięstwa 3:0 nad Christianem Kistą.",
+        "19-latek stara się dołączyć do legendarnego Phila Taylora jako jedyny zawodnik, który wygrał turniej od trzech lat z rzędu – i nie mógł sobie wymarzyć lepszego startu.",
+        "Zagrożenie dla rozstawionego z numerem jeden było bardzo niewielkie, a jedynie przerwa w rzucie w trzecim secie na krótko zatrzymała jego szarżę do drugiej rundy."
+      ]
+    },
+    {
+      "id": "sport-5-6d5b28",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Polki muszą szukać punktów. Kiedy kolejny mecz na ME?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "01:31",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1288906/polki-musza-szukac-punktow-kiedy-kolejny-mecz-na-me",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1ca3f89f1929_92519945.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "W niedzielę (13 grudnia) polskie piłkarki ręczne zmierzą się z Chorwatkami w rundzie głównej mistrzostw Europy.",
+        "Obie drużyny wciąż czekają na pierwsze punkty w grupie II.",
+        "Spotkanie w Katowicach rozpocznie się o godz. 15:30."
+      ],
+      "extended_paragraphs": [
+        "W niedzielę (13 grudnia) polskie piłkarki ręczne zmierzą się z Chorwatkami w rundzie głównej mistrzostw Europy. Obie drużyny wciąż czekają na pierwsze punkty w grupie II. Spotkanie w Katowicach rozpocznie się o godz. 15:30.",
+        "Skomentuj W niedzielę (13 grudnia) polskie piłkarki ręczne zmierzą się z Chorwatkami w rundzie głównej mistrzostw Europy. Obie drużyny wciąż czekają na pierwsze punkty w grupie II. Spotkanie w Katowicach rozpocznie się o godz. 15:30.",
+        "Reprezentacja Polski awansowała do rundy głównej mistrzostw Europy piłkarek ręcznych dzięki zwycięstwom nad Ukrainą i Wyspami Owczymi. W piątek (11 grudnia) przegrała jednak z aktualnymi wicemistrzyniami świata - Niemkami (24:36). W tabeli grupy II uwzględniono także wcześniejszą porażkę z Francuzkami (17:30).",
+        "Biało-Czerwone mają teraz jeden dzień przerwy. W niedzielę o godz. 15:30 zagrają w katowickim Spodku z Chorwatkami, które podobnie jak nasze szczypiornistki nie zdobyły jeszcze punktów na tym etapie rywalizacji.",
+        "W Brnie reprezentacja Chorwacji pokonała Austrię (26:25) i Czechy (26:18), a następnie uległa Holandii (23:38). Zmagania w rundzie głównej rozpoczęła natomiast od porażki ze Szwecją (18:24)."
+      ]
+    },
+    {
+      "id": "sport-7-65b77a",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Wilder brutalnie znokautowany! Zrobił to dobrze znany Polakom pięściarz",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "01:27",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1288907/wilder-brutalnie-znokautowany-zrobil-to-dobrze-znany-polakom-piesciarz",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b1ca2d4235024_37344682.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut.",
+        "W rolach głównych wystąpili dwaj pięściarze, którzy w przeszłości dali się we znaki Polakom.",
+        "Skomentuj Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut."
+      ],
+      "extended_paragraphs": [
+        "Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut. W rolach głównych wystąpili dwaj pięściarze, którzy w przeszłości dali się we znaki Polakom.",
+        "Skomentuj Jeszcze zanim Tyson Fury i Anthony Joshua pojawili się w ringu, kibice zgromadzeni na stadionie w Cardiff obejrzeli efektowny nokaut. W rolach głównych wystąpili dwaj pięściarze, którzy w przeszłości dali się we znaki Polakom.",
+        "Blisko 38 kilogramów różnicy dzieliło Deontaya Wildera i Martina Bakole podczas czwartkowego ważenia. Amerykanin wniósł na wagę nieco ponad 100 kg, podczas gdy reprezentant Demokratycznej Republiki Konga ważył aż 138 kg. Obaj mieli coś do udowodnienia.",
+        "Polskim kibicom tych pięściarzy przedstawiać nie trzeba. W styczniu 2016 roku Wilder brutalnie znokautował Artura Szpilkę w dziewiątej rundzie walki o mistrzostwo świata WBC. Trzy lata później Bakole przyjechał do katowickiego Spodka, gdzie rozprawił się z Mariuszem Wachem. Kongijczyk zwyciężył przez techniczny nokaut w ósmej rundzie, zdobywając pas międzynarodowego mistrza Polski.",
+        "41-letni Wilder przystępował do pojedynku w Cardiff po dwóch zwycięstwach z rzędu i całkiem obiecująco rozpoczął starcie z Bakole. Amerykanin był aktywniejszy w pierwszej rundzie, ale jego uderzenia nie robiły większego wrażenia na znacznie cięższym przeciwniku. Kongijczyk konsekwentnie napierał."
+      ]
+    },
+    {
+      "id": "sport-8-cfabe9",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "O której godzinie są obwodnice? Wszystko, co musisz wiedzieć o meczu Fury kontra Joshua",
+      "original_title": "What time are the ringwalks? All you need to know about Fury v Joshua",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:38",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7e76/live/406cd0d0-e727-11f1-914b-6d226d813a52.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Wszystko, co musisz wiedzieć o walce o tytuł mistrza świata wagi superciężkiej WBA pomiędzy Tysonem Furym i Anthonym Joshuą w Cardiff.",
+        "Tyson Fury i Anthony Joshua w końcu spotkają się w jednej z największych walk w historii brytyjskiego boksu na stadionie Princeity w Cardiff we wczesnych godzinach porannych w sobotę, 12 grudnia.",
+        "Przez ponad dekadę fani marzyli o zobaczeniu dwóch gigantów wagi ciężkiej na wspólnym ringu."
+      ],
+      "extended_paragraphs": [
+        "Wszystko, co musisz wiedzieć o walce o tytuł mistrza świata wagi superciężkiej WBA pomiędzy Tysonem Furym i Anthonym Joshuą w Cardiff.",
+        "Tyson Fury i Anthony Joshua w końcu spotkają się w jednej z największych walk w historii brytyjskiego boksu na stadionie Princeity w Cardiff we wczesnych godzinach porannych w sobotę, 12 grudnia.",
+        "Przez ponad dekadę fani marzyli o zobaczeniu dwóch gigantów wagi ciężkiej na wspólnym ringu.",
+        "Były wezwania, obelgi, nieudane negocjacje i niezliczona ilość sytuacji, gdy wydawało się, że do walki nigdy nie dojdzie.",
+        "38-letni Fury i 37-letni Joshua zdominowali brytyjski krajobraz wagi ciężkiej przez większą część ostatniej dekady, zdobywając tytuły mistrza świata, wyprzedając stadiony i stając się dwiema największymi gwiazdami boksu."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-6-e475b0",
+      "id": "rynki-2-b890fd",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
       "market_impact": "HIGH",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe.",
-      "key_metrics": [],
-      "title": "Oto pięć najważniejszych wniosków z decyzji Fed i konferencji prasowej Warsha",
-      "original_title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 4,25%, 70%).",
+      "key_metrics": [
+        "4,25%",
+        "70%"
+      ],
+      "title": "Goolsbee z Fed martwi się, że inflacja „pogarsza się”; Waller nalega na dalsze podwyżki",
+      "original_title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "is_foreign": true,
       "lang": "EN",
-      "time": "22:10",
+      "time": "19:52",
       "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&amp;w=1920&amp;h=1080",
+      "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
       "lead_story": true,
       "summary_points": [
-        "W środę Rezerwa Federalna ogłosiła podwyżkę stóp procentowych o ćwierć punktu procentowego W środę Rezerwa Federalna ogłosiła podwyżkę stóp procentowych o ćwierć punktu procentowego, a prezes Kevin Warsh podał kilka wskazówek na temat swojego myślenia i tego, co czeka bank centralny.",
-        "Jastrzębia niespodzianka podwyżki: Chociaż rynki w pełni odbiły się na podwyżce stóp, ukłon w kierunku dwóch kolejnych podwyżek w 2027 r. – i potencjalnej trzeciej – był co najmniej pewnym zaskoczeniem, biorąc pod uwagę niedawną miękkość rynku pracy i rosnące przekonanie, że inflacja może uciekać.",
-        "Przepraszamy, Panie Prezydencie: Decyzja ta była dramatyczna po tym, jak CNBC ujawniło informację, że Natalie Harp, bliska zaufana prezydenta Donalda Trumpa, wysłała e-maile do członków Rady Gubernatorów Fed – z wyjątkiem Warsha – z prośbą o naleganie na obniżenie stóp procentowych."
+        "Goolsbee jako niepokojące obszary wymienił inflację w sektorze usług i pozycje powiązane z rozwojem sztucznej inteligencji.",
+        "Prezes Rezerwy Federalnej w Chicago, Austan Goolsbee, wyraził w piątek obawy, że inflacja w niektórych krytycznych obszarach może się pogorszyć.",
+        "Podobnie gubernator Fed Christopher Waller zalecał czujność i dalsze podwyżki stóp procentowych, aby kontynuować walkę z presją cenową."
       ],
       "extended_paragraphs": [
-        "W środę Rezerwa Federalna ogłosiła podwyżkę stóp procentowych o ćwierć punktu procentowego",
-        "Jastrzębia niespodzianka podwyżki: Chociaż rynki w pełni odbiły się na podwyżce stóp, ukłon w kierunku dwóch kolejnych podwyżek w 2027 r. – i potencjalnej trzeciej – był co najmniej pewnym zaskoczeniem, biorąc pod uwagę niedawną miękkość rynku pracy i rosnące przekonanie, że inflacja może uciekać.",
-        "Przepraszamy, Panie Prezydencie: Decyzja ta była dramatyczna po tym, jak CNBC ujawniło informację, że Natalie Harp, bliska zaufana prezydenta Donalda Trumpa, wysłała e-maile do członków Rady Gubernatorów Fed – z wyjątkiem Warsha – z prośbą o naleganie na obniżenie stóp procentowych. Fed nie tylko podwyższył stopy procentowe, ale potwierdził także jasny komunikat, że presja prezydenta nie ma zastosowania. Tymczasem Warsh wydawał się niewzruszony. „Prezydent, przywódcy Kongresu, sekretarz skarbu, oni mogą wyrażać swoje poglądy na cały szereg spraw, w tym na temat polityki pieniężnej. Nie denerwuje mnie to, raczej niepokoi. Ciekawi mnie ich zdanie”.",
-        "Dziękuję, z gospodarką wszystko w porządku: Warsh wypowiadał się dość poważnie w przemówieniu otwierającym swoją konferencję prasową, a większość przemówienia wychwalała męskość gospodarczą. Prezes stwierdził, że pomimo niskiego wzrostu płac, rynek pracy ma się dobrze. Warsh powiedział, że gospodarka rozwija się „w dużym tempie”, choć zauważył rosnącą niepewność „częściowo wynikającą z rozwoju sytuacji geopolitycznej”.",
-        "Z wyjątkiem inflacji: Rzeczywiście, inflacja pozostaje gospodarczym wrogiem publicznym nr 1 w książce Warsha, który ponownie potwierdził zobowiązanie Fed do opanowania jej. Inflacja „pogarsza dobre samopoczucie ludzi, czyniąc ją jednym z najbardziej regresywnych i niesprawiedliwych obciążeń dla naszych rodaków. Cóż, my w Fed pracujemy nad tym, aby coś z tym zrobić” – powiedział."
+        "Goolsbee jako niepokojące obszary wymienił inflację w sektorze usług i pozycje powiązane z rozwojem sztucznej inteligencji.",
+        "Prezes Rezerwy Federalnej w Chicago, Austan Goolsbee, wyraził w piątek obawy, że inflacja w niektórych krytycznych obszarach może się pogorszyć. Podobnie gubernator Fed Christopher Waller zalecał czujność i dalsze podwyżki stóp procentowych, aby kontynuować walkę z presją cenową.",
+        "„W najlepszym wypadku postęp inflacji został zahamowany” – stwierdził Goolsbee podczas sesji pytań i odpowiedzi podczas 40. dorocznego sympozjum Fed w Chicago dotyczącego perspektyw gospodarczych. „Pod wieloma względami sytuacja się pogarsza i pogarsza się w zakłócających obszarach, takich jak usługi, które zwykle nie znikają szybko”.",
+        "Komentarze pojawiają się dwa dni po jednomyślnym głosowaniu Federalnego Komitetu Otwartego Rynku za podniesieniem podstawowej stopy procentowej o ćwierć punktu procentowego do docelowego zakresu 4–4,25%, co stanowi drugą taką podwyżkę od września.",
+        "Przed spotkaniem Waller nalegał na potencjalną podwyżkę o pół punktu. Stwierdził jednak, że wspólne wskazanie komisji w sprawie kierunku stóp procentowych upewniło go, że ruch o ćwierć punktu na tym posiedzeniu wystarczy."
       ]
     },
     {
-      "id": "rynki-8-515e1e",
+      "id": "rynki-3-a4d1d2",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 1,4 miliarda dolarów, 700 milionów dolarów) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "1,4 miliarda dolarów",
-        "700 milionów dolarów"
-      ],
-      "title": "Nissan zainwestuje 1,4 miliarda dolarów w amerykańskie fabryki nowych hybrydowych SUV-ów i ciężarówek",
-      "original_title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "09:00",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/106887438-1621878020988-abniss.jpg?v=1796940711&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Finance",
-      "lead_story": false,
-      "summary_points": [
-        "W ramach planu przydzielono 700 milionów dolarów dwóm fabrykom w Tennessee i 700 milionów dolarów zakładowi montażowemu Nissana w Canton w stanie Mississippi.",
-        "DETROIT — Nissan Motor ogłosił w piątek plany zainwestowania 1,4 miliarda dolarów w swoich fabrykach w USA do 2030 r. w celu modernizacji zakładów pod kątem nowych pojazdów i silników, w tym modeli hybrydowych.",
-        "Planowana inwestycja obejmuje przeznaczenie prawie 700 milionów dolarów na dwie fabryki hybrydowych SUV-ów w Tennessee i wydanie kolejnych 700 milionów dolarów na fabrykę w Canton w stanie Mississippi, która będzie produkować pięć przyszłych SUV-ów i ciężarówek Nissan i Infiniti z nadwoziem na ramie, w tym wskrzeszony SUV Xterra i średniej wielkości pickup Frontier."
-      ],
-      "extended_paragraphs": [
-        "W ramach planu przydzielono 700 milionów dolarów dwóm fabrykom w Tennessee i 700 milionów dolarów zakładowi montażowemu Nissana w Canton w stanie Mississippi.",
-        "DETROIT — Nissan Motor ogłosił w piątek plany zainwestowania 1,4 miliarda dolarów w swoich fabrykach w USA do 2030 r. w celu modernizacji zakładów pod kątem nowych pojazdów i silników, w tym modeli hybrydowych.",
-        "Planowana inwestycja obejmuje przeznaczenie prawie 700 milionów dolarów na dwie fabryki hybrydowych SUV-ów w Tennessee i wydanie kolejnych 700 milionów dolarów na fabrykę w Canton w stanie Mississippi, która będzie produkować pięć przyszłych SUV-ów i ciężarówek Nissan i Infiniti z nadwoziem na ramie, w tym wskrzeszony SUV Xterra i średniej wielkości pickup Frontier.",
-        "Japoński producent samochodów powiedział, że oczekuje się, że inwestycja stworzy około 1500 nowych miejsc pracy w obu stanach.",
-        "Nissan poinformował również, że przesunie oczekiwaną produkcję ogłoszonego wcześniej terenowego SUV-a Xterra z końca 2028 r. na lato 2029 r., aby dać więcej „czasu na zrobienie tego dobrze”."
-      ]
-    },
-    {
-      "id": "rynki-1-890221",
-      "entity_tag": "CD Projekt (GPW: CDR)",
-      "sector": "Gaming & Tech",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących CD Projekt (GPW: CDR) (Gaming & Tech) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [],
-      "title": "CD Projekt RED pozytywnie zaprezentował się na TGA (opinia)",
+      "title": "Trigon DM obniżył cenę docelową akcji Bioceltix do 105,5 zł",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:04",
+      "time": "19:54",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/CD-Projekt-RED-pozytywnie-zaprezentowal-sie-na-TGA-opinia-9243475.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Trigon-DM-obnizyl-cene-docelowa-akcji-Bioceltix-do-105-5-zl-9243910.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "CD Projekt RED pozytywnie zaprezentował się na tegorocznej gali The Game Awards, pokazując siłę swoich franczyz i ich potencjał komercyjny - oceniają analitycy.",
-        "Obszar tematyczny: Gaming & Tech (CD Projekt (GPW: CDR)).",
-        "Wydarzenie sklasyfikowano w sektorze: Gaming & Tech (wpływ: MEDIUM)."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "CD Projekt RED pozytywnie zaprezentował się na tegorocznej gali The Game Awards, pokazując siłę swoich franczyz i ich potencjał komercyjny - oceniają analitycy.",
-        "Kontekst sektorowy (Gaming & Tech — CD Projekt (GPW: CDR)): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie."
       ]
     },
     {
-      "id": "rynki-2-b9d0c4",
+      "id": "rynki-4-b9d0c4",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -2293,7 +2255,65 @@
       ]
     },
     {
-      "id": "rynki-3-325862",
+      "id": "rynki-5-2c1229",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Trigon DM podwyższył cenę docelową akcji Mirbudu do 15,5 zł (popr.)",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:18",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Trigon-DM-podwyzszyl-cene-docelowa-akcji-Mirbudu-do-15-5-zl-popr-9243898.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
+      ],
+      "extended_paragraphs": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-7-c1d45b",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Trigon DM wznowił wydawanie rekomendacji dla Mirbudu od zalecenia \"trzymaj\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:08",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Trigon-DM-wznowil-wydawanie-rekomendacji-dla-Mirbudu-od-zalecenia-trzymaj-9243891.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
+      ],
+      "extended_paragraphs": [
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-1-5e2e46",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2301,28 +2321,28 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Software Mansion został partnerem Bielik.AI",
+      "title": "PKP Cargo ma decyzję UTK ws. wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "10:16",
+      "time": "22:22",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Software-Mansion-zostal-partnerem-Bielik-AI-9243452.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/PKP-Cargo-ma-decyzje-UTK-ws-wykorzystania-zdolnosci-przepustowej-w-rozkladzie-jazdy-2026-2027-9243939.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Software Mansion, technologiczna spółka notowana na NewConnect, została partnerem Bielik.AI - projektu, który rozwija polskie modele językowe - podał Software Mansion w komunikacie prasowym.",
-        "Współpraca obejmuje wykorzystanie narzędzi tworzonych przez Software Mansion oraz wymianę doświadczeń w zakresie wdrażania rozwiązań AI.",
+        "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
         "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Software Mansion, technologiczna spółka notowana na NewConnect, została partnerem Bielik.AI - projektu, który rozwija polskie modele językowe - podał Software Mansion w komunikacie prasowym. Współpraca obejmuje wykorzystanie narzędzi tworzonych przez Software Mansion oraz wymianę doświadczeń w zakresie wdrażania rozwiązań AI.",
+        "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-4-a07f5c",
+      "id": "rynki-6-a07f5c",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "LOW",
@@ -2354,65 +2374,35 @@
       ]
     },
     {
-      "id": "rynki-5-da39f9",
-      "entity_tag": "CD Projekt (GPW: CDR)",
-      "sector": "Gaming & Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół CD Projekt (GPW: CDR) (Gaming & Tech) (kluczowe liczby: 2,4 proc., 3 proc., 3.971 pkt) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "2,4 proc.",
-        "3 proc.",
-        "3.971 pkt"
-      ],
-      "title": "WIG20 spada o 2,4 proc. i jest najniżej od kilku miesięcy; CD Projekt RED z najwyższymi obrotami",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:48",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/WIG20-spada-o-2-4-proc-i-jest-najnizej-od-kilku-miesiecy-CD-Projekt-RED-z-najwyzszymi-obrotami-9243441.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "WIG20 spada o 2,4 proc. do 3.971 pkt. Ostatni raz wskaźnik był tak nisko pod koniec sierpnia.",
-        "Najmocniej w indeksie, po ponad 3 proc., zniżkują Orlen, mBank i Allegro, a najwyższe obroty notuje CD Projekt RED.",
-        "Kluczowe wartości wskazane w publikacji: 2,4 proc., 3 proc., 3.971 pkt."
-      ],
-      "extended_paragraphs": [
-        "WIG20 spada o 2,4 proc. do 3.971 pkt. Ostatni raz wskaźnik był tak nisko pod koniec sierpnia. Najmocniej w indeksie, po ponad 3 proc., zniżkują Orlen, mBank i Allegro, a najwyższe obroty notuje CD Projekt RED.",
-        "Kontekst sektorowy (Gaming & Tech — CD Projekt (GPW: CDR)): Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 2,4 proc., 3 proc., 3.971 pkt."
-      ]
-    },
-    {
-      "id": "rynki-7-e27b16",
+      "id": "rynki-8-af5a46",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [],
-      "title": "CI Games zapowiada premierę gry Lords of the Fallen II na 29 kwietnia 2027 roku (opis)",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:16",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/CI-Games-zapowiada-premiere-gry-Lords-of-the-Fallen-II-na-29-kwietnia-2027-roku-opis-9243426.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "title": "FDA zatwierdza pigułkę Foundayo firmy Eli Lilly na cukrzycę typu 2, rozszerzając jej zastosowanie poza otyłość",
+      "original_title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:43",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
-        "CI Games zapowiedziało, że premiera gry Lords of the Fallen II planowana jest na 29 kwietnia 2027 roku.",
-        "Podczas gali The Game Awards w Los Angeles spółka zaprezentowała nowy zwiastun gry.",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
+        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
+        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
+        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo."
       ],
       "extended_paragraphs": [
-        "CI Games zapowiedziało, że premiera gry Lords of the Fallen II planowana jest na 29 kwietnia 2027 roku. Podczas gali The Game Awards w Los Angeles spółka zaprezentowała nowy zwiastun gry.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Agencja po raz pierwszy dopuściła Foundayo do kontroli wagi w kwietniu.",
+        "Żywności i Leków zatwierdziła w piątek pigułkę GLP-1 firmy Eli Lilly o nazwie Foundayo na cukrzycę typu 2 – jest to posunięcie, które zwiększy zasięg leku w USA.",
+        "W kwietniu agencja po raz pierwszy dopuściła lek Foundayo do stosowania w celu kontroli masy ciała, co uczyniło go drugą pigułką GLP-1 przeznaczoną specjalnie na otyłość, która pojawiła się na rynku amerykańskim, po konkurencyjnym leku firmy Novo. Jednak piątkowa decyzja otwiera nową, dużą grupę pacjentów dla Foundayo, co prawdopodobnie zwiększy jej wykorzystanie.",
+        "Na pytanie, czy dla Foundayo większa szansa jest otyłość czy cukrzyca typu 2, Ken Custer, prezes Lilly Cardiometabolic Health, powiedział: „Myślę, że obie stwarzają duże możliwości”.",
+        "„Prawdopodobnie połowa rynku lub połowa wolumenu będzie dostępna w Typie 2” – dodał."
       ]
     }
   ]

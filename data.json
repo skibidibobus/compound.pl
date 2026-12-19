@@ -2,8 +2,8 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.352",
-    "last_updated": "2026-12-18 23:47",
+    "edition": "#2026.353",
+    "last_updated": "2026-12-19 02:59",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$45,788",
-      "change": "+2.44%",
+      "price": "$46,780",
+      "change": "+5.15%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,517",
-      "change": "+5.75%",
+      "price": "$1,555",
+      "change": "+9.49%",
       "is_positive": true
     },
     {
@@ -910,7 +910,39 @@
   ],
   "rynki": [
     {
-      "id": "rynki-4-1f6af0",
+      "id": "rynki-2-042936",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Amerykański żołnierz skazany za oszustwo drogą elektroniczną w sprawie zakładów Polymarket w związku z nalotem Maduro",
+      "original_title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:35",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Gannon Ken Van Dyke został uniewinniony z czterech innych zarzutów związanych z transakcjami, o dokonanie których był oskarżony.",
+        "Żołnierz sił specjalnych armii oskarżony o zawieranie transakcji na platformie prognostycznej Polymarket w związku z amerykańskim nalotem, w wyniku którego pojmano wenezuelskiego przywódcę Nicolása Maduro, został w piątek skazany za oszustwo drogą elektroniczną.",
+        "W kwietniu Gannon Ken Van Dyke został oskarżony o oszustwo drogą elektroniczną, nielegalne wykorzystanie poufnych informacji rządowych, kradzież niepublicznych informacji rządowych, oszustwa związane z towarami i dokonanie nielegalnej transakcji pieniężnej."
+      ],
+      "extended_paragraphs": [
+        "Gannon Ken Van Dyke został uniewinniony z czterech innych zarzutów związanych z transakcjami, o dokonanie których był oskarżony.",
+        "Żołnierz sił specjalnych armii oskarżony o zawieranie transakcji na platformie prognostycznej Polymarket w związku z amerykańskim nalotem, w wyniku którego pojmano wenezuelskiego przywódcę Nicolása Maduro, został w piątek skazany za oszustwo drogą elektroniczną.",
+        "W kwietniu Gannon Ken Van Dyke został oskarżony o oszustwo drogą elektroniczną, nielegalne wykorzystanie poufnych informacji rządowych, kradzież niepublicznych informacji rządowych, oszustwa związane z towarami i dokonanie nielegalnej transakcji pieniężnej.",
+        "W piątek ława przysięgłych sądu federalnego na Manhattanie ostatecznie uniewinniła go od czterech z tych zarzutów, wszystkich z wyjątkiem oszustw drogą elektroniczną.",
+        "Van Dyke został oskarżony o wykorzystanie w serwisie Polymarket tajnych informacji na temat operacji USA w Wenezueli. Prokuratorzy twierdzą, że transakcje te przyniosły Van Dyke'owi zysk w wysokości ponad 400 000 dolarów."
+      ]
+    },
+    {
+      "id": "rynki-6-1f6af0",
       "entity_tag": "NBP / RPP",
       "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
@@ -927,7 +959,7 @@
       "source_url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Słynna „dot plot” banku centralnego stoi przed niepewną przyszłością.",
         "Jeden z kluczowych wskaźników Rezerwy Federalnej określający, dokąd według niej zmierzają stopy procentowe, może w przyszłym roku przejść gruntowną zmianę – jeśli w ogóle uda mu się przetrwać.",
@@ -942,39 +974,7 @@
       ]
     },
     {
-      "id": "rynki-6-6d5f40",
-      "entity_tag": "Fed (USA)",
-      "sector": "Banki Centralne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [],
-      "title": "Prezes Fed w Nowym Jorku Williams twierdzi, że inflacja napędzana sztuczną inteligencją prawdopodobnie będzie wymagać wyższych stóp procentowych",
-      "original_title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "19:54",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Williams powiedział CNBC w wywiadzie na żywo, że sztuczna inteligencja tworzy popyt w gospodarce, który podnosi ceny.",
-        "Prezes Rezerwy Federalnej Nowego Jorku, John Williams, powiedział w piątek, że sztuczna inteligencja tworzy popyt w gospodarce, który powoduje wzrost cen i prawdopodobnie będzie wymagał wyższych stóp procentowych.",
-        "„Obserwujemy dość znaczący i trwalszy szok popytowy wynikający z inwestycji i wydatków związanych ze sztuczną inteligencją, co znacznie podnosi ceny dla konsumentów i przedsiębiorstw” – powiedział podczas wystąpienia w programie „Squawk Box” CNBC."
-      ],
-      "extended_paragraphs": [
-        "Williams powiedział CNBC w wywiadzie na żywo, że sztuczna inteligencja tworzy popyt w gospodarce, który podnosi ceny.",
-        "Prezes Rezerwy Federalnej Nowego Jorku, John Williams, powiedział w piątek, że sztuczna inteligencja tworzy popyt w gospodarce, który powoduje wzrost cen i prawdopodobnie będzie wymagał wyższych stóp procentowych.",
-        "„Obserwujemy dość znaczący i trwalszy szok popytowy wynikający z inwestycji i wydatków związanych ze sztuczną inteligencją, co znacznie podnosi ceny dla konsumentów i przedsiębiorstw” – powiedział podczas wystąpienia w programie „Squawk Box” CNBC. „Myślę, że to doprowadzi do większej presji inflacyjnej w ciągu najbliższych kilku lat”.",
-        "To zdanie stawia Williamsa w zgodzie z poglądami niektórych jego kolegów decydentów, takich jak prezes Fed w Chicago Austan Goolsbee, który wyraził podobne odczucia w czwartkowym wywiadzie dla CNBC.",
-        "Stawia to go jednak w sprzeczności z Białym Domem, który uważa, że ​​szoki podażowe, takie jak te spowodowane wojną w Iranie i cłami, wygasają i powinny pozwolić Fed na złagodzenie swojego nastawienia w polityce pieniężnej."
-      ]
-    },
-    {
-      "id": "rynki-2-ed9e02",
+      "id": "rynki-4-ed9e02",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -1360,12 +1360,12 @@
       "lead_story": false,
       "summary_points": [
         "Konkurencji i Rynków stwierdził, że nielegalny kartel w branży budowlanej sfałszował oferty przetargowe na projekty publiczne.",
-        "Źródło zdjęcia, Getty Creative Autor: Lucy Hooker Reporterka biznesowa Opublikowano 18 grudnia 2026 r., 12:20 GMT Jak wynika z tymczasowych ustaleń organu regulacyjnego ds.",
+        "Źródło zdjęcia, Getty Creative Autor: Lucy Hooker Reporterka biznesowa Opublikowano 18 grudnia 2026 r., zgodnie z tymczasowymi ustaleniami organu regulacyjnego ds.",
         "konkurencji, podatnicy zostali obciążeni wielomilionowymi kosztami projektów publicznych, w tym szpitali i szkół, z powodu nielegalnego kartelu działającego w sektorze budowlanym."
       ],
       "extended_paragraphs": [
         "Urząd ds. Konkurencji i Rynków stwierdził, że nielegalny kartel w branży budowlanej sfałszował oferty przetargowe na projekty publiczne.",
-        "Źródło zdjęcia, Getty Creative Autor: Lucy Hooker Reporterka biznesowa Opublikowano 18 grudnia 2026 r., 12:20 GMT Jak wynika z tymczasowych ustaleń organu regulacyjnego ds. konkurencji, podatnicy zostali obciążeni wielomilionowymi kosztami projektów publicznych, w tym szpitali i szkół, z powodu nielegalnego kartelu działającego w sektorze budowlanym.",
+        "Źródło zdjęcia, Getty Creative Autor: Lucy Hooker Reporterka biznesowa Opublikowano 18 grudnia 2026 r., zgodnie z tymczasowymi ustaleniami organu regulacyjnego ds. konkurencji, podatnicy zostali obciążeni wielomilionowymi kosztami projektów publicznych, w tym szpitali i szkół, z powodu nielegalnego kartelu działającego w sektorze budowlanym.",
         "Urząd ds. Konkurencji i Rynków (CMA) stwierdził, że dochodzenie wykazało, że oferty zostały sfałszowane „na masową skalę”, co miało wpływ na ponad 1100 przetargów, w tym na prace w domach opieki, uniwersytetach, centrach handlowych i mieszkalnictwie.",
         "CMA twierdzi, że kontrahenci wzmocnili swoją nielegalną sieć, organizując wycieczki zagraniczne, wydarzenia sportowe i lunche w restauracji serwującej steki.",
         "Dodała, że ​​firmy „dołożyły znacznych starań”, aby ukryć swoją działalność, korzystając z usług szyfrowania wiadomości i telefonów komórkowych."
@@ -1440,7 +1440,7 @@
       ]
     },
     {
-      "id": "tech-2-dc66b9",
+      "id": "tech-2-d70809",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "HIGH",
@@ -1448,27 +1448,27 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Gwiazda a16z, Martin Casado, o tym, dlaczego nie powinniśmy bać się apokalipsy bezpieczeństwa AI",
-      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "title": "Liderzy cyberbezpieczeństwa nie są w porządku",
+      "original_title": "Cybersecurity leaders are not alright",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:43",
+      "time": "02:45",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "source_url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Martin Casado, gwiazda inwestycji w sztuczną inteligencję Andreessena Horowitza, mówi o wszystkich rzeczach, które go niepokoją w związku ze sztuczną inteligencją (a ma swoją listę), że cyberbezpieczeństwo go nie przeraża.",
-        "gwiazda a16z Martin Casado o tym, dlaczego nie powinniśmy bać się apokalipsy bezpieczeństwa AI Julie Bort 15:43 PST · 18 grudnia 2026 Niezaprzeczalnym faktem jest, że laboratoria sztucznej inteligencji wydały miliardy dolarów na rozwój, między innymi na zbudowanie najniebezpieczniejszego hakera na świecie.",
-        "Obecnie znajdujemy się w środku apokalipsy cyberbezpieczeństwa związanej ze sztuczną inteligencją, która powoduje, że dyrektorzy ds."
+        "Ogromny wzrost liczby cyberataków opartych na sztucznej inteligencji zaalarmował, zaniepokoił i przeraził CISO w związku z ich zdolnością do obrony przed atakami cyberprzestępczymi i rządowymi.",
+        "Niektórzy uważają, że najgorsze dopiero przed nami.",
+        "Liderzy cyberbezpieczeństwa nie czują się dobrze Zack Whittaker 18:45 PST · 18 grudnia 2026 Osiem miesięcy temu pojawiły się wczesne ostrzeżenia o apokalipsie cyberbezpieczeństwa AI na horyzoncie."
       ],
       "extended_paragraphs": [
-        "Martin Casado, gwiazda inwestycji w sztuczną inteligencję Andreessena Horowitza, mówi o wszystkich rzeczach, które go niepokoją w związku ze sztuczną inteligencją (a ma swoją listę), że cyberbezpieczeństwo go nie przeraża.",
-        "gwiazda a16z Martin Casado o tym, dlaczego nie powinniśmy bać się apokalipsy bezpieczeństwa AI Julie Bort 15:43 PST · 18 grudnia 2026 Niezaprzeczalnym faktem jest, że laboratoria sztucznej inteligencji wydały miliardy dolarów na rozwój, między innymi na zbudowanie najniebezpieczniejszego hakera na świecie.",
-        "Obecnie znajdujemy się w środku apokalipsy cyberbezpieczeństwa związanej ze sztuczną inteligencją, która powoduje, że dyrektorzy ds. bezpieczeństwa informacji w firmach są oburzeni wzrostem liczby ataków wykorzystujących sztuczną inteligencję i przerażeni tym, co jeszcze ma nadejść.",
-        "Jednak Martin Casado, gwiazda inwestycji w sztuczną inteligencję Andreessena Horowitza, powiedział, że ze wszystkich rzeczy, które go niepokoją w związku ze sztuczną inteligencją (a ma swoją listę), cyberbezpieczeństwo go nie przeraża.",
-        "„Cyberbezpieczeństwo jest ogólnie bardzo poważnym problemem” – Casado powiedział TechCrunch w niedawnym wywiadzie. \"Według ciebie, dzięki sztucznej inteligencji każdy może być najlepszym hakerem na świecie, ale każdy może być też najlepszym obrońcą na świecie. Dlatego powiedziałbym, co następuje: cyberbezpieczeństwo wiąże się z bardzo niskim ryzykiem. Cyberbezpieczeństwo to coś, do czego jesteśmy bardzo dobrze przygotowani. Jako branża jesteśmy bardzo dobrze wyposażeni. \""
+        "Ogromny wzrost liczby cyberataków opartych na sztucznej inteligencji zaalarmował, zaniepokoił i przeraził CISO w związku z ich zdolnością do obrony przed atakami cyberprzestępczymi i rządowymi. Niektórzy uważają, że najgorsze dopiero przed nami.",
+        "Liderzy cyberbezpieczeństwa nie czują się dobrze Zack Whittaker 18:45 PST · 18 grudnia 2026 Osiem miesięcy temu pojawiły się wczesne ostrzeżenia o apokalipsie cyberbezpieczeństwa AI na horyzoncie. Dziś rozpoczęła się już pierwsza fala włamań, a w przyszłym roku ataki mają się nasilić.",
+        "Prawie tuzina liderów ds. bezpieczeństwa z korporacji, firm technologicznych i komunikacyjnych, obrony cyberbezpieczeństwa i reagowania na incydenty, którzy rozmawiali ze mną, użyło różnych słów – „wyczerpany”, „przytłoczony” i „przerażony” – aby opisać uniwersalne doświadczenie. Liczba cyberataków na firmy ma niespotykaną dotąd skalę. Wygląda na to, że wszyscy są zmęczeni, wyczerpani psychicznie i wypaleni.",
+        "Obrońcy na pierwszej linii frontu opisują tragiczną rzeczywistość, którą pogarsza brak zasobów, struktur przywództwa w firmach i ciągły zalew ataków wykorzystujących sztuczną inteligencję.",
+        "W 2026 r. ataki hakerskie powodowały awarie i przestoje w bankach, instytucjach finansowych i gigantach ubezpieczeniowych, a także w rządach, funduszach emerytalnych, agencjach wywiadowczych i poza nimi, w miarę jak incydenty technologiczne stawały się coraz bardziej powszechne i zauważalne. Niektórzy obawiają się, że najgorsze cyberataki i awarie mają dopiero nadejść, ponieważ lata rosnącego wykorzystania przestarzałej technologii i obojętności korporacji na cyberbezpieczeństwo, w połączeniu z rozprzestrzenianiem się zaawansowanych, autonomicznych narzędzi hakerskich opartych na sztucznej inteligencji, sprawiły, że przeprowadzanie szkodliwych włamań i naruszeń danych stało się łatwiejsze niż kiedykolwiek."
       ]
     },
     {
@@ -1504,73 +1504,69 @@
       ]
     },
     {
-      "id": "tech-4-0200d4",
+      "id": "tech-4-d5df64",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 10 miliardów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "10 miliardów dolarów"
+      ],
+      "title": "Czego Colossal nie powiedział o swoich strasznych wilkach",
+      "original_title": "What Colossal didn’t say about its dire wolves",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "01:10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Historia strasznego wilka rozpada się.",
+        "Czego Colossal nie powiedział o swoich strasznych wilkach Connie Loizos 17:10 PST · 18 grudnia 2026 Nowo opublikowane dochodzenie New York Timesa ujawnia luki w historii Colossal Biosciences o trzech „strasznych wilkach”, którą odsłoniła w zeszłym roku, co było debiutem, który poruszył wyobraźnię kraju.",
+        "Startup z siedzibą w Dallas o wartości 10 miliardów dolarów oświadczył, że wskrzesił wymarłe gatunki, wykorzystując DNA ze skamielin strasznych wilków do 20-krotnej edycji szarych wilków."
+      ],
+      "extended_paragraphs": [
+        "Czego Colossal nie powiedział o swoich strasznych wilkach Connie Loizos 17:10 PST · 18 grudnia 2026 Nowo opublikowane dochodzenie New York Timesa ujawnia luki w historii Colossal Biosciences o trzech „strasznych wilkach”, którą odsłoniła w zeszłym roku, co było debiutem, który poruszył wyobraźnię kraju.",
+        "Startup z siedzibą w Dallas o wartości 10 miliardów dolarów oświadczył, że wskrzesił wymarłe gatunki, wykorzystując DNA ze skamielin strasznych wilków do 20-krotnej edycji szarych wilków. Twierdzenie to niemal natychmiast wywołało pytania w społeczności naukowej, biorąc pod uwagę miliony różnic genetycznych między strasznymi wilkami i szarymi wilkami. Teraz, dzięki zgłoszeniom patentowym, „Los Angeles Times” odkrył, że dwa z trzech wilków mają tylko pięć edycji, wszystkie pochodzą z genetyki psa, a żadna nie pochodzi z DNA starożytnego strasznego wilka.",
+        "Colossal powiedział „The Times”, że jego patenty nie obejmują „pełnego zestawu zmian u żadnego zwierzęcia”. Tymczasem były dyrektor, który był współtwórcą patentów, James Kehler, twierdzi, że tak.",
+        "Trzeci wilk rzeczywiście otrzymał zmiany inspirowane strasznym wilkiem, ale został sklonowany z komórek samca, rozwinął się w samicę w łonie matki i urodził się z owrzodzeniami skóry, podobnie jak siostra, o której Colossal nigdy nie mówił publicznie i która zmarła 10 dni po urodzeniu.",
+        "Raport jest aktualny, biorąc pod uwagę, że na początku tego miesiąca firma zaprezentowała dwa nowe szczenięta „strasznego wilka” i że zmiany potrzebne do ich stworzenia zostały zaczerpnięte z tego samego zestawu, który stworzył pierwsze trzy zwierzęta, mimo że według doniesień „Los Angeles Times” te trzy zwierzęta nie są do siebie podobne."
+      ]
+    },
+    {
+      "id": "tech-6-dc66b9",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 322 miliony dolarów, 1 miliarda dolarów, 38,3%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "322 miliony dolarów",
-        "1 miliarda dolarów",
-        "38,3%"
-      ],
-      "title": "Z portfela UC wynika, że zyski Sequoii utrzymują się na stałym poziomie, w przeciwieństwie do większości jej konkurentów",
-      "original_title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Gwiazda a16z, Martin Casado, o tym, dlaczego nie powinniśmy bać się apokalipsy bezpieczeństwa AI",
+      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "is_foreign": true,
       "lang": "EN",
-      "time": "22:30",
+      "time": "23:43",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
+      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "W przypadku przedsięwzięcia jeden wielki fundusz rzadko gwarantuje następny, a rozstanie z menadżerem jest o wiele trudniejsze, niż się wydaje.",
-        "Stopy zwrotu Sequoia utrzymują się na stałym poziomie, większość jej konkurentów nie, z portfela UC wynika, że ​​Connie Loizos 14:30 PST · 18 grudnia 2026 r. Sequoia Capital przetrwała kilka trudnych lat.",
-        "Zeszłej jesieni Roelof Botha został nagle wybrany na stanowisko starszego stewarda firmy, a stery przejęli Pat Grady i Alfred Lin."
+        "Martin Casado, gwiazda inwestycji w sztuczną inteligencję Andreessena Horowitza, mówi o wszystkich rzeczach, które go niepokoją w związku ze sztuczną inteligencją (a ma swoją listę), że cyberbezpieczeństwo go nie przeraża.",
+        "gwiazda a16z Martin Casado o tym, dlaczego nie powinniśmy bać się apokalipsy bezpieczeństwa AI Julie Bort 15:43 PST · 18 grudnia 2026 Niezaprzeczalnym faktem jest, że laboratoria sztucznej inteligencji wydały miliardy dolarów na rozwój, między innymi na zbudowanie najniebezpieczniejszego hakera na świecie.",
+        "Obecnie znajdujemy się w środku apokalipsy cyberbezpieczeństwa związanej ze sztuczną inteligencją, która powoduje, że dyrektorzy ds."
       ],
       "extended_paragraphs": [
-        "W przypadku przedsięwzięcia jeden wielki fundusz rzadko gwarantuje następny, a rozstanie z menadżerem jest o wiele trudniejsze, niż się wydaje.",
-        "Stopy zwrotu Sequoia utrzymują się na stałym poziomie, większość jej konkurentów nie, z portfela UC wynika, że ​​Connie Loizos 14:30 PST · 18 grudnia 2026 r. Sequoia Capital przetrwała kilka trudnych lat. Zeszłej jesieni Roelof Botha został nagle wybrany na stanowisko starszego stewarda firmy, a stery przejęli Pat Grady i Alfred Lin. Tej jesieni firma ograniczyła znaczną część ekspansji, którą budowała przez dwie dekady, zamykając program akceleracyjny Arc i program scout, zamykając biuro w Londynie i łącząc zespoły początkowe i zespoły rozwijające się.",
-        "Jednak spojrzenie na portfel private equity Uniwersytetu Kalifornijskiego na dzień 30 czerwca sugeruje, że jego osiągnięcia nie uległy zmianie, łącznie z niektórymi funduszami wzrostu, z których się wycofał. Inwestor Trace Cohen opublikował dane w piątek rano.",
-        "Zwroty Sequoia na Uniwersytecie Kalifornijskim również są niezwykłym jasnym punktem. Pozostała część ujawnienia pokazuje, jak trudno jest wybrać firmy typu venture, które zapewniają ciągłość dostaw, co rodzi stare i niewygodne pytanie dla instytucji finansujących przedsięwzięcia: po co w dalszym ciągu wypisywać czeki?",
-        "Zacznij od funduszy na wczesnym etapie, gdzie 54-letnia Sequoia zbudowała swoją nazwę. Są mocne, co nie jest zaskakujące. Udziały UC w spółce Sequoia US Venture XVI z 2018 r. zamieniły każdego dolara na 5,70 dolara, a wartość funduszu US Venture XVII na rok 2020 wynosi 3,84 dolara za zainwestowanego dolara, co oznacza 38,3% rocznego zwrotu po uwzględnieniu opłat. Fundusze wzrostu Sequoia to raczej mieszanka mieszana. US Growth VIII (rocznik 2018) kosztuje 1,81 dolara za dolara, a US Growth IX (2020) – 1,38 dolara, co jest rozczarowujące w porównaniu z pojazdami na wczesnym etapie. Jednak wzrost przyniósł także największe zwycięstwo Sequoia w historii Uniwersytetu Kalifornijskiego, gdyż szkoła przekazała 322 miliony dolarów na rzecz Sequoia Capital Global Growth III, funduszu na rok 2018, obecnie wartego 3,71 dolara za dolara, co daje roczny zwrot na poziomie 26,8%."
-      ]
-    },
-    {
-      "id": "tech-6-f9a57e",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 1 miliarda dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "1 miliarda dolarów"
-      ],
-      "title": "EFF wzywa Google, aby pozwolił wszystkim wyłączyć sztuczną inteligencję w wyszukiwarce, uruchamia rozszerzenie usuwające sztuczną inteligencję",
-      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:19",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "praw cyfrowych wprowadziła także bezpłatne rozszerzenie przeglądarki, które usuwa podsumowania generowane przez sztuczną inteligencję z Google i Bing.",
-        "EFF wzywa Google, aby pozwolił wszystkim wyłączyć sztuczną inteligencję w wyszukiwarce, uruchamia rozszerzenie usuwające sztuczną inteligencję Sarah Perez 14:19 PST · 18 grudnia 2026 r. W ramach ugody o wartości 1 miliarda dolarów z Federalną Komisją Handlu Stanów Zjednoczonych Google oświadczył w tym tygodniu, że umożliwi szkołom wyłączanie funkcji sztucznej inteligencji bez utraty dostępu do wyszukiwarki Google.",
-        "Teraz Electronic Frontier Foundation (EFF), organizacja non-profit zajmująca się prawami cyfrowymi, naciska na technologicznego giganta, aby pozwolił wszystkim innym podjąć tę samą decyzję samodzielnie."
-      ],
-      "extended_paragraphs": [
-        "Grupa ds. praw cyfrowych wprowadziła także bezpłatne rozszerzenie przeglądarki, które usuwa podsumowania generowane przez sztuczną inteligencję z Google i Bing.",
-        "EFF wzywa Google, aby pozwolił wszystkim wyłączyć sztuczną inteligencję w wyszukiwarce, uruchamia rozszerzenie usuwające sztuczną inteligencję Sarah Perez 14:19 PST · 18 grudnia 2026 r. W ramach ugody o wartości 1 miliarda dolarów z Federalną Komisją Handlu Stanów Zjednoczonych Google oświadczył w tym tygodniu, że umożliwi szkołom wyłączanie funkcji sztucznej inteligencji bez utraty dostępu do wyszukiwarki Google. Teraz Electronic Frontier Foundation (EFF), organizacja non-profit zajmująca się prawami cyfrowymi, naciska na technologicznego giganta, aby pozwolił wszystkim innym podjąć tę samą decyzję samodzielnie. W międzyczasie oferuje nowe rozszerzenie, które usuwa przeglądy AI z wyszukiwarki.",
-        "W czwartek EFF nazwała wysiłki Google mające na celu integrację sztucznej inteligencji z wyszukiwarką przykładem „wybierania preferencji przez monopolistę”, co oznacza, że ​​według niego Google wykorzystuje swoją ogromną wyszukiwarkę, aby zablokować klientów we własnym ekosystemie.",
-        "Dzięki sztucznej inteligencji użytkownicy mogą uzyskiwać odpowiedzi bezpośrednio od samego Google, bez konieczności odwiedzania stron internetowych, do których prowadzi ich wyszukiwarka – zauważa EFF. (Google robił to również przed sztuczną inteligencją, korzystając z paneli wiedzy, które pobierały fragmenty informacji z Internetu, aby odpowiadać na pytania użytkowników bezpośrednio we własnej witrynie).",
-        "Chociaż na rynku dostępne są alternatywy dla wyszukiwarki Google – DuckDuckGo i Brave Search pozwalają użytkownikom wyłączać funkcje sztucznej inteligencji – Google nie oferuje podobnej opcji. Dlatego EFF zbudował taki."
+        "Martin Casado, gwiazda inwestycji w sztuczną inteligencję Andreessena Horowitza, mówi o wszystkich rzeczach, które go niepokoją w związku ze sztuczną inteligencją (a ma swoją listę), że cyberbezpieczeństwo go nie przeraża.",
+        "gwiazda a16z Martin Casado o tym, dlaczego nie powinniśmy bać się apokalipsy bezpieczeństwa AI Julie Bort 15:43 PST · 18 grudnia 2026 Niezaprzeczalnym faktem jest, że laboratoria sztucznej inteligencji wydały miliardy dolarów na rozwój, między innymi na zbudowanie najniebezpieczniejszego hakera na świecie.",
+        "Obecnie znajdujemy się w środku apokalipsy cyberbezpieczeństwa związanej ze sztuczną inteligencją, która powoduje, że dyrektorzy ds. bezpieczeństwa informacji w firmach są oburzeni wzrostem liczby ataków wykorzystujących sztuczną inteligencję i przerażeni tym, co jeszcze ma nadejść.",
+        "Jednak Martin Casado, gwiazda inwestycji w sztuczną inteligencję Andreessena Horowitza, powiedział, że ze wszystkich rzeczy, które go niepokoją w związku ze sztuczną inteligencją (a ma swoją listę), cyberbezpieczeństwo go nie przeraża.",
+        "„Cyberbezpieczeństwo jest ogólnie bardzo poważnym problemem” – Casado powiedział TechCrunch w niedawnym wywiadzie. \"Według ciebie, dzięki sztucznej inteligencji każdy może być najlepszym hakerem na świecie, ale każdy może być też najlepszym obrońcą na świecie. Dlatego powiedziałbym, co następuje: cyberbezpieczeństwo wiąże się z bardzo niskim ryzykiem. Cyberbezpieczeństwo to coś, do czego jesteśmy bardzo dobrze przygotowani. Jako branża jesteśmy bardzo dobrze wyposażeni. \""
       ]
     },
     {
@@ -1716,23 +1712,23 @@
       "original_title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "is_foreign": true,
       "lang": "EN",
-      "time": "22:41",
+      "time": "23:54",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Wyrok nastąpił po emocjonującym dniu w sądzie, podczas którego rodzina Briana Thompsona szczegółowo opowiedziała o swoim złamanym sercu, a Mangione szczegółowo przeprosił w związku z ukierunkowanym zabójstwem.",
-        "Luigi Mangione został skazany na ponad 35 lat więzienia federalnego za prześladowanie i zabójstwo Briana Thompsona, dyrektora UnitedHealthcare.",
+        "Przed wydaniem wyroku rodzina Briana Thompsona złożyła pełne łez zeznania, a Mangione szczegółowo przeprosił w związku z ukierunkowanym zabójstwem.",
+        "Podpis pod rysunkiem, Obejrzyj: Emocjonalne świadectwo i przeprosiny: Informacje o wyroku Luigiego Mangione Luigi Mangione został skazany na ponad 35 lat więzienia federalnego za prześladowanie i zabójstwo Briana Thompsona, dyrektora UnitedHealthcare.",
         "Wyrok wydany w Nowym Jorku zakończył emocjonujący dzień w sądzie, podczas którego sędzia wysłuchał poruszających zeznań rodziny Thompsona na temat złamanego serca po jego śmierci oraz szczegółowych przeprosin samego Mangione."
       ],
       "extended_paragraphs": [
-        "Wyrok nastąpił po emocjonującym dniu w sądzie, podczas którego rodzina Briana Thompsona szczegółowo opowiedziała o swoim złamanym sercu, a Mangione szczegółowo przeprosił w związku z ukierunkowanym zabójstwem.",
+        "Przed wydaniem wyroku rodzina Briana Thompsona złożyła pełne łez zeznania, a Mangione szczegółowo przeprosił w związku z ukierunkowanym zabójstwem.",
+        "Podpis pod rysunkiem, Obejrzyj: Emocjonalne świadectwo i przeprosiny: Informacje o wyroku Luigiego Mangione",
         "Luigi Mangione został skazany na ponad 35 lat więzienia federalnego za prześladowanie i zabójstwo Briana Thompsona, dyrektora UnitedHealthcare.",
         "Wyrok wydany w Nowym Jorku zakończył emocjonujący dzień w sądzie, podczas którego sędzia wysłuchał poruszających zeznań rodziny Thompsona na temat złamanego serca po jego śmierci oraz szczegółowych przeprosin samego Mangione.",
-        "W sierpniu 28-latek przyznał się do zarzutów o prześladowanie w związku z zabójstwem w 2024 r., co stało się punktem zapalnym w debacie na temat rosnących kosztów opieki zdrowotnej w USA.",
-        "„Ta sprawa to historia wielkiego cierpienia” – stwierdziła sędzia okręgowa USA Margaret Garnett, wydając wyrok."
+        "W sierpniu 28-latek przyznał się do zarzutów o prześladowanie w związku z zabójstwem w 2024 r., co stało się punktem zapalnym w debacie na temat rosnących kosztów opieki zdrowotnej w USA."
       ]
     },
     {
@@ -1748,7 +1744,7 @@
       "original_title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:17",
+      "time": "00:12",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
@@ -1932,38 +1928,6 @@
       ]
     },
     {
-      "id": "sport-7-cc8371",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "\"Jedyny na świecie\". Szpilka rozbroił przed walką o pas",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:53",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/mma/1290076/jedyny-na-swiecie-szpilka-rozbroil-przed-walka-o-pas",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b25aa49b77574_22335282.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Artur Szpilka stanie przed szansą zdobycia pierwszego mistrzowskiego pasa w MMA.",
-        "Przed walką ze Stefanem Vojcakiem zawodnik KSW, w rozmowie z Mateuszem Borkiem, przypomniał o swojej nietypowej drodze sportowej.",
-        "Skomentuj Artur Szpilka stanie przed szansą zdobycia pierwszego mistrzowskiego pasa w MMA."
-      ],
-      "extended_paragraphs": [
-        "Artur Szpilka stanie przed szansą zdobycia pierwszego mistrzowskiego pasa w MMA. Przed walką ze Stefanem Vojcakiem zawodnik KSW, w rozmowie z Mateuszem Borkiem, przypomniał o swojej nietypowej drodze sportowej.",
-        "Skomentuj Artur Szpilka stanie przed szansą zdobycia pierwszego mistrzowskiego pasa w MMA. Przed walką ze Stefanem Vojcakiem zawodnik KSW, w rozmowie z Mateuszem Borkiem, przypomniał o swojej nietypowej drodze sportowej.",
-        "Anna Szpilka nie ukrywa zadowolenia z możliwości walki o kolejny mistrzowski tytuł. Tym razem były pięściarz powalczy o tymczasowy pas KSW w wadze ciężkiej. W nagraniu opublikowanym przez Kanał Sportowy, w portalu społecznościowym X, zawodnik rozmawiał z Mateuszem Borkiem i zwrócił uwagę na wyjątkowy charakter swojej sportowej drogi.",
-        "- Powiem Wam tak, jestem chyba jedynym na świecie, który walczył o mistrzostwo świata w boksie i będzie walczył w MMA, więc tak naprawdę mega się cieszę. Z walki na walkę pokazuję, że troszeczkę tego MMA umiem więcej i mam nadzieję, że starczy na Stefana. Stefan I see You - powiedział Szpilka do mikrofonu.",
-        "37-latek w przeszłości należał do czołówki polskich pięściarzy. W styczniu 2016 roku stanął do walki z Deontayem Wilderem o mistrzostwo świata federacji WBC w wadze ciężkiej. Pojedynek zakończył się porażką Polaka przez nokaut. Kilka lat później Szpilka rozpoczął karierę w MMA , a kolejnymi zwycięstwami stopniowo budował swoją pozycję w nowej dyscyplinie."
-      ]
-    },
-    {
       "id": "sport-8-3369d2",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
@@ -1999,7 +1963,71 @@
       ]
     },
     {
-      "id": "sport-1-7d3f23",
+      "id": "sport-1-f93fa9",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Czekali 221 dni. Wielkie przełamanie w Superlidze",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "01:44",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1290083/czekali-221-dni-wielkie-przelamanie-w-superlidze",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b25e151399a93_34782738.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Piotrkowianin Piotrków Trybunalski zdobył pierwsze punkty w sezonie.",
+        "Czerwona latarnia Lotto Superligi Mężczyzn w 14.",
+        "kolejce pokonała trzeciego w tabeli KGHM Chrobrego Głogów."
+      ],
+      "extended_paragraphs": [
+        "Piotrkowianin Piotrków Trybunalski zdobył pierwsze punkty w sezonie. Czerwona latarnia Lotto Superligi Mężczyzn w 14. kolejce pokonała trzeciego w tabeli KGHM Chrobrego Głogów. Po remisie 29:29 triumfowała w rzutach karnych 4:2.",
+        "Skomentuj Piotrkowianin Piotrków Trybunalski zdobył pierwsze punkty w sezonie. Czerwona latarnia Lotto Superligi Mężczyzn w 14. kolejce pokonała trzeciego w tabeli KGHM Chrobrego Głogów. Po remisie 29:29 triumfowała w rzutach karnych 4:2.",
+        "11 maja Piotrkowianin Piotrków Trybunalski pokonał KS Lotto Puławy 40:37 i zapewnił sobie udział w barażach o utrzymanie w elicie. W piątek (18 grudnia) minęło 221 dni od tamtego spotkania.",
+        "W obecnym sezonie szczypiorniści przegrali bowiem wszystkie 13 wcześniejszych meczów. Niewiele wskazywało na to, że fatalną serię przerwą w starciu z KGHM Chrobrym Głogów. Ich rywale mieli za sobą cztery triumfy z rzędu, a we wrześniu rozbili Piotrkowianina 41:21.",
+        "ZOBACZ WIDEO: Serena Williams czy Iga Świątek? Maja Chwalińska wskazała najlepszą tenisistkę XXI wieku"
+      ]
+    },
+    {
+      "id": "sport-2-69aafb",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Dzień później Anglia pokazała przebłyski nowej ery",
+      "original_title": "A day later, England show glimpses of new era",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:41",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2f29/live/2b632350-fb32-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Podczas gdy występ Anglii pierwszego dnia pierwszego testu przeciwko Republice Południowej Afryki był typowo Bazballowy, drugi dzień nawiązywał do ery Joe Roota i Stephena Fleminga, mówi Stephan Shemilt.",
+        "krykieta w The Wanderers Opublikowano 7 godzin temu Jeśli szukałeś zmian w porównaniu z erą Bazballa, pierwszego dnia pierwszego testu Anglii w Republice Południowej Afryki nie był odpowiednim miejscem, aby je znaleźć.",
+        "Występ Anglii był typowy dla Bazballers."
+      ],
+      "extended_paragraphs": [
+        "Podczas gdy występ Anglii pierwszego dnia pierwszego testu przeciwko Republice Południowej Afryki był typowo Bazballowy, drugi dzień nawiązywał do ery Joe Roota i Stephena Fleminga, mówi Stephan Shemilt.",
+        "Korespondent ds. krykieta w The Wanderers Opublikowano 7 godzin temu Jeśli szukałeś zmian w porównaniu z erą Bazballa, pierwszego dnia pierwszego testu Anglii w Republice Południowej Afryki nie był odpowiednim miejscem, aby je znaleźć.",
+        "Występ Anglii był typowy dla Bazballers. Trochę dramatu, trochę chaosu, szalone otwarcie, po którym nastąpił szalony upadek.",
+        "Nie, na oznaki ewolucji pod okiem trenera Stephena Fleminga i kapitana Joe Roota trzeba było poczekać do drugiego dnia w Johannesburgu, kiedy nowa Anglia ujawniła trochę o sobie. Turyści przejechali przez Afrykę Południową na dystansie 150 przejazdów i zakończyli wyścig z pewnością zwycięską przewagą wynoszącą 310 przejazdów.",
+        "Wiele napisano o tym, jak Fleming, niegdyś znakomity kapitan Nowej Zelandii, wyciągnął z Root najlepszego kapitana."
+      ]
+    },
+    {
+      "id": "sport-3-7d3f23",
       "entity_tag": "Sport Światowy",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2031,39 +2059,7 @@
       ]
     },
     {
-      "id": "sport-2-69aafb",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Dzień później Anglia pokazała przebłyski nowej ery",
-      "original_title": "A day later, England show glimpses of new era",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "19:41",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2f29/live/2b632350-fb32-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Podczas gdy występ Anglii pierwszego dnia pierwszego testu przeciwko Republice Południowej Afryki był typowo Bazballowy, drugi dzień nawiązywał do ery Joe Roota i Stephena Fleminga, mówi Stephan Shemilt.",
-        "Korespondent krykieta w The Wanderers Opublikowano 4 godziny temu Jeśli szukałeś zmian z ery Bazballa, pierwszego dnia pierwszego testu Anglii w Republice Południowej Afryki nie był właściwym miejscem, aby je znaleźć.",
-        "Występ Anglii był typowy dla Bazballers."
-      ],
-      "extended_paragraphs": [
-        "Podczas gdy występ Anglii pierwszego dnia pierwszego testu przeciwko Republice Południowej Afryki był typowo Bazballowy, drugi dzień nawiązywał do ery Joe Roota i Stephena Fleminga, mówi Stephan Shemilt.",
-        "Korespondent krykieta w The Wanderers Opublikowano 4 godziny temu Jeśli szukałeś zmian z ery Bazballa, pierwszego dnia pierwszego testu Anglii w Republice Południowej Afryki nie był właściwym miejscem, aby je znaleźć.",
-        "Występ Anglii był typowy dla Bazballers. Trochę dramatu, trochę chaosu, szalone otwarcie, po którym nastąpił szalony upadek.",
-        "Nie, na oznaki ewolucji pod okiem trenera Stephena Fleminga i kapitana Joe Roota trzeba było poczekać do drugiego dnia w Johannesburgu, kiedy nowa Anglia ujawniła trochę o sobie. Turyści przejechali przez Afrykę Południową na dystansie 150 przejazdów i zakończyli wyścig z pewnością zwycięską przewagą wynoszącą 310 przejazdów.",
-        "Wiele napisano o tym, jak Fleming, niegdyś znakomity kapitan Nowej Zelandii, wyciągnął z Root najlepszego kapitana."
-      ]
-    },
-    {
-      "id": "sport-3-7061fd",
+      "id": "sport-5-7061fd",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2095,7 +2091,39 @@
       ]
     },
     {
-      "id": "sport-5-756866",
+      "id": "sport-6-4259fd",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Nyoni – nastoletni pomocnik, który uratował Liverpoolowi fortunę",
+      "original_title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:19",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Nastoletni pomocnik Liverpoolu Trey Nyoni opowiada, jak w tym sezonie przekroczył własne oczekiwania, strzelając „idealnego gola” i pracując pod okiem Andoniego Iraoli.",
+        "Reporter piłkarski Opublikowano 9 godzin temu Trey Nyoni w swoim opisie był pewny siebie i bezpośredni.",
+        "„Dla mnie to idealny gol” – powiedział pomocnik Liverpoolu po zdobyciu pierwszego gola na Anfield."
+      ],
+      "extended_paragraphs": [
+        "Nastoletni pomocnik Liverpoolu Trey Nyoni opowiada, jak w tym sezonie przekroczył własne oczekiwania, strzelając „idealnego gola” i pracując pod okiem Andoniego Iraoli.",
+        "Reporter piłkarski Opublikowano 9 godzin temu Trey Nyoni w swoim opisie był pewny siebie i bezpośredni.",
+        "„Dla mnie to idealny gol” – powiedział pomocnik Liverpoolu po zdobyciu pierwszego gola na Anfield.",
+        "To był niezapomniany cios, ponieważ 19-latek minął trzech zawodników Bournemouth, po czym w dobrym stylu zakończył środowe zwycięstwo 4:2 w ćwierćfinale Carabao Cup.",
+        "Niedługo potem Nyoni pokazano film przedstawiający podobną bramkę strzeloną przez Marcela Desailly’ego dla AC Milan, gdy drużyna AC Milan pokonała Barcelonę w finale Ligi Mistrzów w 1994 roku."
+      ]
+    },
+    {
+      "id": "sport-7-756866",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
@@ -2125,43 +2153,43 @@
         "Całe zdarzenie miało miejsce w ośrodku Ciutat Esportiva Joan Gamper podczas treningu pierwszego zespołu Barcelony . Profil na Instagramie katalońskiego klubu La Liga podpisał nagranie wymownym hasłem: \"Hansi cię wspiera, Gavi\" .",
         "Kamera uwieczniła zabawną i niezwykle sympatyczną scenę. 22-letni Gavi bez wahania oparł nogę i pozwolił, by Hansi Flick zajął się jego rozwiązanym butem. Gdy sznurówki były już starannie zawiązane, niemiecki trener przyciągnął piłkarza do serdecznego uścisku."
       ]
-    },
-    {
-      "id": "sport-6-4259fd",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Nyoni – nastoletni pomocnik, który uratował Liverpoolowi fortunę",
-      "original_title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:19",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Nastoletni pomocnik Liverpoolu Trey Nyoni opowiada, jak w tym sezonie przekroczył własne oczekiwania, strzelając „idealnego gola” i pracując pod okiem Andoniego Iraoli.",
-        "Reporter piłkarski Opublikowano 6 godzin temu Trey Nyoni w swoim opisie był pewny siebie i bezpośredni.",
-        "„Dla mnie to idealny gol” – powiedział pomocnik Liverpoolu po zdobyciu pierwszego gola na Anfield."
-      ],
-      "extended_paragraphs": [
-        "Nastoletni pomocnik Liverpoolu Trey Nyoni opowiada, jak w tym sezonie przekroczył własne oczekiwania, strzelając „idealnego gola” i pracując pod okiem Andoniego Iraoli.",
-        "Reporter piłkarski Opublikowano 6 godzin temu Trey Nyoni w swoim opisie był pewny siebie i bezpośredni.",
-        "„Dla mnie to idealny gol” – powiedział pomocnik Liverpoolu po zdobyciu pierwszego gola na Anfield.",
-        "To był niezapomniany cios, ponieważ 19-latek minął trzech zawodników Bournemouth, po czym w dobrym stylu zakończył środowe zwycięstwo 4:2 w ćwierćfinale Carabao Cup.",
-        "Niedługo potem Nyoni pokazano film przedstawiający podobną bramkę strzeloną przez Marcela Desailly’ego dla AC Milan, gdy drużyna AC Milan pokonała Barcelonę w finale Ligi Mistrzów w 1994 roku."
-      ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-4-1f6af0",
+      "id": "rynki-2-042936",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Amerykański żołnierz skazany za oszustwo drogą elektroniczną w sprawie zakładów Polymarket w związku z nalotem Maduro",
+      "original_title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:35",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Gannon Ken Van Dyke został uniewinniony z czterech innych zarzutów związanych z transakcjami, o dokonanie których był oskarżony.",
+        "Żołnierz sił specjalnych armii oskarżony o zawieranie transakcji na platformie prognostycznej Polymarket w związku z amerykańskim nalotem, w wyniku którego pojmano wenezuelskiego przywódcę Nicolása Maduro, został w piątek skazany za oszustwo drogą elektroniczną.",
+        "W kwietniu Gannon Ken Van Dyke został oskarżony o oszustwo drogą elektroniczną, nielegalne wykorzystanie poufnych informacji rządowych, kradzież niepublicznych informacji rządowych, oszustwa związane z towarami i dokonanie nielegalnej transakcji pieniężnej."
+      ],
+      "extended_paragraphs": [
+        "Gannon Ken Van Dyke został uniewinniony z czterech innych zarzutów związanych z transakcjami, o dokonanie których był oskarżony.",
+        "Żołnierz sił specjalnych armii oskarżony o zawieranie transakcji na platformie prognostycznej Polymarket w związku z amerykańskim nalotem, w wyniku którego pojmano wenezuelskiego przywódcę Nicolása Maduro, został w piątek skazany za oszustwo drogą elektroniczną.",
+        "W kwietniu Gannon Ken Van Dyke został oskarżony o oszustwo drogą elektroniczną, nielegalne wykorzystanie poufnych informacji rządowych, kradzież niepublicznych informacji rządowych, oszustwa związane z towarami i dokonanie nielegalnej transakcji pieniężnej.",
+        "W piątek ława przysięgłych sądu federalnego na Manhattanie ostatecznie uniewinniła go od czterech z tych zarzutów, wszystkich z wyjątkiem oszustw drogą elektroniczną.",
+        "Van Dyke został oskarżony o wykorzystanie w serwisie Polymarket tajnych informacji na temat operacji USA w Wenezueli. Prokuratorzy twierdzą, że transakcje te przyniosły Van Dyke'owi zysk w wysokości ponad 400 000 dolarów."
+      ]
+    },
+    {
+      "id": "rynki-6-1f6af0",
       "entity_tag": "NBP / RPP",
       "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
@@ -2178,7 +2206,7 @@
       "source_url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Słynna „dot plot” banku centralnego stoi przed niepewną przyszłością.",
         "Jeden z kluczowych wskaźników Rezerwy Federalnej określający, dokąd według niej zmierzają stopy procentowe, może w przyszłym roku przejść gruntowną zmianę – jeśli w ogóle uda mu się przetrwać.",
@@ -2193,39 +2221,7 @@
       ]
     },
     {
-      "id": "rynki-6-6d5f40",
-      "entity_tag": "Fed (USA)",
-      "sector": "Banki Centralne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [],
-      "title": "Prezes Fed w Nowym Jorku Williams twierdzi, że inflacja napędzana sztuczną inteligencją prawdopodobnie będzie wymagać wyższych stóp procentowych",
-      "original_title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "19:54",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Williams powiedział CNBC w wywiadzie na żywo, że sztuczna inteligencja tworzy popyt w gospodarce, który podnosi ceny.",
-        "Prezes Rezerwy Federalnej Nowego Jorku, John Williams, powiedział w piątek, że sztuczna inteligencja tworzy popyt w gospodarce, który powoduje wzrost cen i prawdopodobnie będzie wymagał wyższych stóp procentowych.",
-        "„Obserwujemy dość znaczący i trwalszy szok popytowy wynikający z inwestycji i wydatków związanych ze sztuczną inteligencją, co znacznie podnosi ceny dla konsumentów i przedsiębiorstw” – powiedział podczas wystąpienia w programie „Squawk Box” CNBC."
-      ],
-      "extended_paragraphs": [
-        "Williams powiedział CNBC w wywiadzie na żywo, że sztuczna inteligencja tworzy popyt w gospodarce, który podnosi ceny.",
-        "Prezes Rezerwy Federalnej Nowego Jorku, John Williams, powiedział w piątek, że sztuczna inteligencja tworzy popyt w gospodarce, który powoduje wzrost cen i prawdopodobnie będzie wymagał wyższych stóp procentowych.",
-        "„Obserwujemy dość znaczący i trwalszy szok popytowy wynikający z inwestycji i wydatków związanych ze sztuczną inteligencją, co znacznie podnosi ceny dla konsumentów i przedsiębiorstw” – powiedział podczas wystąpienia w programie „Squawk Box” CNBC. „Myślę, że to doprowadzi do większej presji inflacyjnej w ciągu najbliższych kilku lat”.",
-        "To zdanie stawia Williamsa w zgodzie z poglądami niektórych jego kolegów decydentów, takich jak prezes Fed w Chicago Austan Goolsbee, który wyraził podobne odczucia w czwartkowym wywiadzie dla CNBC.",
-        "Stawia to go jednak w sprzeczności z Białym Domem, który uważa, że ​​szoki podażowe, takie jak te spowodowane wojną w Iranie i cłami, wygasają i powinny pozwolić Fed na złagodzenie swojego nastawienia w polityce pieniężnej."
-      ]
-    },
-    {
-      "id": "rynki-2-ed9e02",
+      "id": "rynki-4-ed9e02",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",

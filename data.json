@@ -3,9 +3,9 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.354",
-    "last_updated": "2026-12-20 15:58",
+    "last_updated": "2026-12-20 19:45",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
-    "polish_articles_count": 12,
+    "polish_articles_count": 18,
     "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
@@ -81,17 +81,17 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$46,393",
-      "change": "-1.85%",
+      "price": "$46,888",
+      "change": "-0.28%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,533",
-      "change": "-1.83%",
-      "is_positive": false
+      "price": "$1,553",
+      "change": "+0.30%",
+      "is_positive": true
     },
     {
       "symbol": "WIG20",
@@ -1163,7 +1163,79 @@
   ],
   "makro": [
     {
-      "id": "makro-2-85bea1",
+      "id": "makro-1-db3700",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Sztuczna Inteligencja” (kluczowe liczby: 13 proc., 25 proc., 120 proc.) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "13 proc.",
+        "25 proc.",
+        "120 proc."
+      ],
+      "title": "Najbogatsi ludzie świata mają jeszcze więcej pieniędzy. Padł nowy rekord",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "09:57",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-08/najbogatsi-ludzie-swiata-maja-jeszcze-wiecej-pieniedzy-padl-nowy-rekord/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/u4/u46jhdnu6pb8y2natrgyi1vxv4g57jsz.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": true,
+      "summary_points": [
+        "Na świecie jest już ponad trzy tysiące miliarderów, a ponad dwie trzecie z nich dorobiło się majątku własnymi siłami.",
+        "Najnowszy raport przygotowany przez szwajcarski bank UBS pokazuje, że liczba miliarderów rośnie najszybciej od pięciu lat, a w elitarnym gronie jest coraz więcej kobiet.",
+        "Bogacze mają też coraz więcej."
+      ],
+      "extended_paragraphs": [
+        "Na świecie jest już ponad trzy tysiące miliarderów, a ponad dwie trzecie z nich dorobiło się majątku własnymi siłami. Najnowszy raport przygotowany przez szwajcarski bank UBS pokazuje, że liczba miliarderów rośnie najszybciej od pięciu lat, a w elitarnym gronie jest coraz więcej kobiet. Bogacze mają też coraz więcej. Ich łączny majątek wzrósł w ciągu ostatniego roku o zawrotną kwotę.",
+        "Szczególnie ciekawą grupą opisaną w raporcie są miliarderzy angażujący się w przełomowe przedsięwzięcia, z ang. moonshoot billionaires . UBS naliczył ich 440. Inwestują oni w ambitne, ale obarczone wysokim ryzykiem projekty w takich dziedzinach jak sztuczna inteligencja, eksploracja przestrzeni kosmicznej czy badania nad długowiecznością .",
+        "Z wyliczeń raportu Billionaire Ambitions Report 2026 dla UBS wynika, że w 2026 roku na 47 rynkach objętych analizą były 3302 osoby z majątkiem przekraczającym miliard dolarów amerykańskich . To o 13 proc. więcej niż przed rokiem. Jeszcze bardziej imponujący jest wzrost łącznego majątku miliarderów, obecnie szacowanego na prawie 20 bln dolarów , czyli o 25 proc. więcej niż rok wcześniej i nawet o 120 proc. więcej niż w 2017 roku.",
+        "Gdzie żyją najbogatsi ludzie świata? W samych Stanach Zjednoczonych jest ponad tysiąc miliarderów, a kolejnych 562 to mieszkańcy Chin . W Europie największą liczbą krezusów mogą pochwalić się Niemcy (193), a na kolejnych pozycjach znalazły się Szwajcaria (91) oraz Wielka Brytania (90).",
+        "W 2025 roku 374 kobiety posiadały fortunę o wartości ponad miliarda dolarów. Rok później było ich już 447, a ich łączny majątek przekraczał 2,4 bln dolarów . Co ciekawe, ponad połowa miliarderek zamieszkuje dziś w Azji, a średnia wieku wśród najbogatszych przedsiębiorczyń wynosi 63 lata ."
+      ]
+    },
+    {
+      "id": "makro-3-a1f15d",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 51 mld zł, 19 mld zł, 8 tys. zł) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "51 mld zł",
+        "19 mld zł",
+        "8 tys. zł"
+      ],
+      "title": "Wzrosną emerytury. Po uchwaleniu budżetu są nowe wyliczenia",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "11:06",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-08/emerytury-wzrosna-w-2027-roku-po-uchwaleniu-budzetu-sa-nowe-wyliczenia/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/6i/6ig6f41rycycmw99xkn2dy6ngr2eppg5.png",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": false,
+      "summary_points": [
+        "W uchwalonej niedawno przez Sejm ustawie budżetowej na 2027 rok zabezpieczono ponad 51 mld zł na marcową waloryzację emerytur i rent oraz wypłatę 13.",
+        "Wyższe świadczenia otrzyma już w styczniu część seniorów pobierających rentę wdowią, a od marca wszyscy emeryci i renciści.",
+        "Koszt waloryzacji świadczeń emerytalno-rentowych, która nastąpi 1 marca 2027 r., oszacowano na ok. 19 mld zł."
+      ],
+      "extended_paragraphs": [
+        "W uchwalonej niedawno przez Sejm ustawie budżetowej na 2027 rok zabezpieczono ponad 51 mld zł na marcową waloryzację emerytur i rent oraz wypłatę 13. i 14. emerytury. Wyższe świadczenia otrzyma już w styczniu część seniorów pobierających rentę wdowią, a od marca wszyscy emeryci i renciści.",
+        "Koszt waloryzacji świadczeń emerytalno-rentowych, która nastąpi 1 marca 2027 r., oszacowano na ok. 19 mld zł. Według założeń planu finansowego Funduszu Ubezpieczeń Społecznych (załącznik do ustawy budżetowej) emerytury i renty mogą wzrosnąć o 3,96 proc.",
+        "Przy prognozowanym wskaźniku najniższa emerytura wzrośnie z 1978,49 zł do 2056,84 zł brutto. Na konta osób pobierających ustawowe minimalne świadczenie trafi 1871,72 zł netto, czyli o 71,29 zł więcej niż obecnie.",
+        "ZOBACZ: Były mechanik pobiera blisko 8 tys. zł emerytury. Na wysokie świadczenie miał swój sposób",
+        "Według danych ZUS przeciętna emerytura we wrześniu 2026 r. wyniosła 4525,41 zł brutto. Świadczenie w tej wysokości po waloryzacji zwiększy się o 179,21 zł, do 4704,62 zł brutto (ok. 4016 zł netto)."
+      ]
+    },
+    {
+      "id": "makro-4-85bea1",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1183,22 +1255,56 @@
       "source_url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Krajowy organ regulacyjny ds.",
         "gier twierdzi, że występują tu także „niekonwencjonalne relacje” nieodpowiednie dla dzieci.",
-        "Źródło obrazu, Rockstar Games Autor: Tinshui Yeung Opublikowano 6 godzin temu Iran zakazał sprzedaży i dystrybucji Grand Theft Auto VI (GTA 6) ze względu na treści zawierające przemoc i nagość, podał krajowy organ regulacyjny ds."
+        "Źródło obrazu, Rockstar Games Autor: Tinshui Yeung Opublikowano 20 grudnia 2026 r., 09:37 GMT Iran zakazał sprzedaży i dystrybucji Grand Theft Auto VI (GTA 6) ze względu na treści zawierające przemoc i nagość, podał krajowy organ regulacyjny ds."
       ],
       "extended_paragraphs": [
         "Krajowy organ regulacyjny ds. gier twierdzi, że występują tu także „niekonwencjonalne relacje” nieodpowiednie dla dzieci.",
-        "Źródło obrazu, Rockstar Games Autor: Tinshui Yeung Opublikowano 6 godzin temu Iran zakazał sprzedaży i dystrybucji Grand Theft Auto VI (GTA 6) ze względu na treści zawierające przemoc i nagość, podał krajowy organ regulacyjny ds. gier.",
+        "Źródło obrazu, Rockstar Games Autor: Tinshui Yeung Opublikowano 20 grudnia 2026 r., 09:37 GMT Iran zakazał sprzedaży i dystrybucji Grand Theft Auto VI (GTA 6) ze względu na treści zawierające przemoc i nagość, podał krajowy organ regulacyjny ds. gier.",
         "Reza Ahmadi, zastępca dyrektora irańskiej Narodowej Fundacji Gier Komputerowych, powiedział, że gra zawierała także treści o charakterze seksualnym, zażywanie narkotyków i „niekonwencjonalne relacje” nieodpowiednie dla dzieci.",
         "Wydane na całym świecie w listopadzie GTA 6 wygenerowało rekordową sprzedaż pierwszego dnia w wysokości 3,8 miliarda dolarów (2,9 miliarda funtów), co czyni go największą premierą rozrywkową w historii.",
         "Na początku tego miesiąca Irak również zakazał gry ze względu na obawy dotyczące „moralności publicznej”, natomiast Jordania podobno rozważa takie samo posunięcie."
       ]
     },
     {
-      "id": "makro-4-d4e9b0",
+      "id": "makro-5-ef0343",
+      "entity_tag": "GUS / Makro Polska",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 3,5 proc.) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "3,5 proc."
+      ],
+      "title": "Polska dogoniła azjatycką potęgę. \"Financial Times\" przypomina słowa Wałęsy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "12:36",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-07/polska-dogonila-azjatycka-potege-financial-times-przypomina-slowa-walesy/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/wu/wuc174wv714vrusvg6zhrvr8pqxj2tqj.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": false,
+      "summary_points": [
+        "Rozwój Polski zasługuje na większą uwagę - wskazuje Financial Times, odnosząc się do rozwoju polskiej gospodarki.",
+        "W artykule wskazano, że Polska dogoniła gospodarczo Japonię, a jej stały wzrost pozwala myśleć o wyprzedzeniu przed ten kraj również Wielkiej Brytanii.",
+        "Z doświadczeń Polski płyną wnioski dla innych gospodarek - zaznacza brytyjski dziennik."
+      ],
+      "extended_paragraphs": [
+        "Rozwój Polski zasługuje na większą uwagę - wskazuje Financial Times, odnosząc się do rozwoju polskiej gospodarki. W artykule wskazano, że Polska dogoniła gospodarczo Japonię, a jej stały wzrost pozwala myśleć o wyprzedzeniu przed ten kraj również Wielkiej Brytanii. Z doświadczeń Polski płyną wnioski dla innych gospodarek - zaznacza brytyjski dziennik.",
+        "\"Rozwój Polski zasługuje na większą uwagę\" - wskazuje \"Financial Times\", odnosząc się do rozwoju polskiej gospodarki. W artykule wskazano, że Polska dogoniła gospodarczo Japonię, a jej stały wzrost pozwala myśleć o wyprzedzeniu przed ten kraj również Wielkiej Brytanii. \"Z doświadczeń Polski płyną wnioski dla innych gospodarek\" - zaznacza brytyjski dziennik.",
+        "\"Financial Times\" przypomina słowa byłego prezydenta Lecha Wałęsy, który przed laty zapowiadał zbudowanie w Polsce \"drugiej Japonii\". Zauważa, że na początku lat 90. PKB Polski na osobę z uwzględnieniem parytetu siły nabywczej wynosił około jednej trzeciej japońskiego , a teraz - dzięki temu, że Polska przez ostatnie ćwierćwiecze notowała wzrost średnio 3,5 proc. rocznie - się zrównały.",
+        "Jako przykład potwierdzający, że ten \"bardziej stabilny niż spektakularny\" wzrost bywa niedostrzegany, \"FT\" przywołuje 400-stronicowy raport byłego prezesa Europejskiego Banku Centralnego Mario Draghiego z 2024 roku na temat przyszłości europejskiej konkurencyjności. Polska została w nim wspomniana zaledwie cztery razy i to wyłącznie w przypisach - zauważa dziennik. Jak ocenia, \"rozwój Polski zasługuje na większą uwagę \".",
+        "Wyjaśnia, że bolesne, ale skuteczne odejście od gospodarki planowej w ramach reform Leszka Balcerowicza i późniejsze wpisanie limitu długu publicznego do konstytucji stworzyły podstawy makroekonomicznej stabilizacji , co w połączeniu z elastycznym kursem walutowym pomogło gospodarce przetrwać wstrząsy. Z kolei reforma edukacji wyposażyła Polaków w umiejętności niezbędne do odniesienia sukcesu w warunkach gospodarki rynkowej - pisze \"FT\" - a polscy licealiści osiągają wyniki znacznie powyżej średniej OECD w międzynarodowych testach z matematyki, nauk ścisłych i czytania."
+      ]
+    },
+    {
+      "id": "makro-7-d4e9b0",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1234,7 +1340,7 @@
       ]
     },
     {
-      "id": "makro-1-a35824",
+      "id": "makro-2-a35824",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1255,12 +1361,12 @@
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Boty AI wykonują połączenia telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
+        "Boty AI wykonują rozmowy telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
         "To jest od lat nagrana na giełdzie wiadomość, witająca sfrustrowanych ludzi na liniach telefonicznych obsługi klienta.",
         "Ale teraz duże i małe firmy zajmujące się sztuczną inteligencją mają boty, które wykonują te połączenia w naszym imieniu – a miliony zaczęły z nich korzystać."
       ],
       "extended_paragraphs": [
-        "Boty AI wykonują połączenia telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
+        "Boty AI wykonują rozmowy telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
         "To jest od lat nagrana na giełdzie wiadomość, witająca sfrustrowanych ludzi na liniach telefonicznych obsługi klienta.",
         "Ale teraz duże i małe firmy zajmujące się sztuczną inteligencją mają boty, które wykonują te połączenia w naszym imieniu – a miliony zaczęły z nich korzystać.",
         "Wybiera numer i wykonuje połączenie telefoniczne za pomocą syntetycznego głosu, a także ustala, jak odpowiedzieć, szybko analizując, co mówi prawdziwa osoba na końcu linii – wszystko zgodnie z Twoimi wstępnymi instrukcjami.",
@@ -1268,7 +1374,7 @@
       ]
     },
     {
-      "id": "makro-3-72da1a",
+      "id": "makro-6-72da1a",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1302,35 +1408,67 @@
   ],
   "tech": [
     {
-      "id": "tech-4-f89654",
+      "id": "tech-3-88b92f",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Sygnalista FAA twierdzi, że wdrożenie sztucznej inteligencji powoduje, że kontrolerzy ruchu lotniczego są „zdezorientowani i sfrustrowani”",
-      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "20:43",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-      "image_source": "Fot. / Źródło: TechCrunch",
+      "title": "Matematyczny problem LEGO pozostawał niepokonany od 2004 roku. Teraz wszystko się zmieniło",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:02",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/matematyka-problem-lego-liczba-konfiguracji",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/lego-klocki-1.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": true,
       "summary_points": [
-        "Kontroler ruchu lotniczego pracujący w Federalnej Administracji Lotniczej powiedział, że „pośpieszna integracja” narzędzia sztucznej inteligencji zwanego systemem SMART wprawiła jego kolegów w stan „zdezorientowania i sfrustrowania”.",
-        "Krytykę wystosował Michael Rejent , który niedawno upublicznił swoje skargi w ujawnieniu informacji dla sygnalistów przed Kongresem .",
-        "W ujawnieniu opisano wiele incydentów tej jesieni, w których zalecenia SMART rzekomo były sprzeczne z zaleceniami lokalnych ekspertów, co doprowadziło do wspomnianego zamieszania i frustracji."
+        "Klocki LEGO skrywają zaskakująco wiele matematycznych tajemnic.",
+        "Søren Eilers, profesor z Uniwersytetu Kopenhaskiego, po dwóch dekadach starań rozwiązał jeden z takich problemów.",
+        "Udało mu się dokładnie obliczyć, na ile różnych sposobów można połączyć ze sobą 11 klasycznych klocków LEGO o wymiarach 2 × 4."
       ],
       "extended_paragraphs": [
-        "Kontroler ruchu lotniczego pracujący w Federalnej Administracji Lotniczej powiedział, że „pośpieszna integracja” narzędzia sztucznej inteligencji zwanego systemem SMART wprawiła jego kolegów w stan „zdezorientowania i sfrustrowania”.",
-        "Krytykę wystosował Michael Rejent , który niedawno upublicznił swoje skargi w ujawnieniu informacji dla sygnalistów przed Kongresem . W ujawnieniu opisano wiele incydentów tej jesieni, w których zalecenia SMART rzekomo były sprzeczne z zaleceniami lokalnych ekspertów, co doprowadziło do wspomnianego zamieszania i frustracji.",
-        "Prawnicy Rejent napisali, że chociaż nie kwestionuje on, że system SMART może być „potencjalnie korzystny”, utrzymuje, że został on „wdrożony w pośpiechu w sposób powodujący większe zamieszanie i dodatkową pracę dla kontrolerów ruchu lotniczego w terenie, co zwiększa ryzyko dla pasażerów”.",
-        "Tymczasem „The New York Times” donosi, że administrator FAA Bryan Bedford nalegał na system, w którym sztuczna inteligencja mogłaby przejąć pewne obowiązki w zakresie kontroli ruchu lotniczego, w tym nadzór nad samolotami na dużych wysokościach.",
-        "W zeszłym miesiącu FAA nałożyła ogólnokrajowy przystanek naziemny, odwołując i opóźniając tysiące lotów. Urzędnicy obwinili rutynową konserwację, a Bedford stwierdził, że „nie ma dowodów na cokolwiek nikczemnego i zero dowodów na cokolwiek związanego ze sztuczną inteligencją”."
+        "Klocki LEGO skrywają zaskakująco wiele matematycznych tajemnic. Søren Eilers, profesor z Uniwersytetu Kopenhaskiego, po dwóch dekadach starań rozwiązał jeden z takich problemów. O co chodzi? Udało mu się dokładnie obliczyć, na ile różnych sposobów można połączyć ze sobą 11 klasycznych klocków LEGO o wymiarach 2 × 4. Wynik jest trudny do wyobrażenia, wszak mówimy o […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Matematyczny problem LEGO pozostawał niepokonany od 2004 roku. Teraz wszystko się zmieniło \" ? Dodaj CHIP.pl do preferowanych źródeł w Google O co chodzi? Udało mu się dokładnie obliczyć, na ile różnych sposobów można połączyć ze sobą 11 klasycznych klocków LEGO o wymiarach 2 × 4. Wynik jest trudny do wyobrażenia, wszak mówimy o ponad 8,36 tryliona możliwości. Do przeprowadzenia obliczeń potrzebna była moc superkomputera, a w opracowaniu odpowiednich programów pomogła również sztuczna inteligencja.",
+        "Historia tego matematycznego zagadnienia sięga 2004 roku. Wówczas Eilers zauważył, że producent LEGO posługiwał się nieprawidłową wartością opisującą elastyczność klasycznego klocka 2 × 4 w swoich materiałach technicznych. Odkrycie pozornie niewielkiego błędu doprowadziło do znacznie ciekawszego pytania: ile różnych konstrukcji można stworzyć, wykorzystując określoną liczbę identycznych klocków?",
+        "Nie chodziło przy tym o liczbę przypadkowych wież czy prostych układów. Badacze chcieli policzyć wszystkie możliwe sposoby łączenia elementów, uwzględniając ich rzeczywistą geometrię i mechanizm mocowania za pomocą wypustek oraz otworów. Problem okazał się wyjątkowo skomplikowany. Każdy kolejny klocek zmienia bowiem liczbę dostępnych możliwości. Jego położenie, liczba punktów połączenia z pozostałymi elementami i geometria całej konstrukcji wpływają na to, jakie ruchy można wykonać w następnym kroku.",
+        "W przeciwieństwie do rzutu monetą, gdzie każdy kolejny wynik jest niezależny od poprzedniego, w przypadku LEGO każda decyzja konstrukcyjna zmienia cały układ. Nie istnieje więc prosty wzór, który pozwalałby szybko wyznaczyć ostateczny wynik. Przez lata kolejne zespoły badawcze stopniowo zwiększały liczbę elementów, dla których udawało się dokładnie wyznaczyć wszystkie możliwe kombinacje."
+      ]
+    },
+    {
+      "id": "tech-5-dea573",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "W tym pancernym smartfonie wymienisz baterię bez wyłączania go. Samsung dołoży też 10 lat wsparcia",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/galaxy-xcover8-pro-scan-specyfikacja-plotki",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/galaxy-xcover8-pro-scan-5-1600x772.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Wiele osób może nie wiedzieć, ale Samsung to nie tylko składaki, seria Galaxy S czy bijące rekordy popularności Galaxy A.",
+        "W ofercie producenta jest także mniej typowa linia XCover.",
+        "To smartfony projektowane z myślą o pracy w trudniejszych warunkach, a nie o tym, żeby efektownie prezentować się na stoliku w kawiarni."
+      ],
+      "extended_paragraphs": [
+        "Wiele osób może nie wiedzieć, ale Samsung to nie tylko składaki, seria Galaxy S czy bijące rekordy popularności Galaxy A. W ofercie producenta jest także mniej typowa linia XCover. To smartfony projektowane z myślą o pracy w trudniejszych warunkach, a nie o tym, żeby efektownie prezentować się na stoliku w kawiarni. Najnowsze przecieki i grafiki […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Najnowsze przecieki i grafiki opublikowane przez SammyGuru sugerują, że Koreańczycy chcą nieco posprzątać takie stanowisko pracy, zamykając wiele funkcji w jednym pancernym smartfonie Galaxy XCover8 Pro Scan (kod modelu SM-G778B).",
+        "To następca biznesowego modelu Galaxy XCover7 Pro, który tym razem idzie o krok dalej. Nie próbuje już udawać zwykłego telefonu z doczepioną przystawką. Od początku ma być projektowany tak, by zastąpić część wyspecjalizowanych urządzeń wykorzystywanych przez firmy logistyczne, sklepy i magazyny. Oczywiście na razie mówimy o przeciekach, a nie oficjalnej prezentacji, ale ujawnione możliwości wyglądają naprawdę interesująco.",
+        "Tym, co najbardziej wyróżnia ten model, jest wszechstronność. Zamiast nosić przy pasku kilka osobnych sprzętów, pracownik ma dostać urządzenie łączące różne technologie identyfikacji i odczytu danych. Pierwszą z nich jest skaner laserowy, który pozwala sczytywać kody kreskowe z paczek, pudełek czy produktów bez konieczności celowania aparatem fotograficznym. To istotna różnica, szczególnie gdy podczas jednej zmiany trzeba obsłużyć setki lub tysiące przesyłek.",
+        "Drugim rozwiązaniem jest czytnik UHF RFID zintegrowany z układem Qualcomm Dragonwing Q-6690. Technologia RFID pozwala odczytywać dane z kompatybilnych znaczników radiowych, a więc nie wymaga każdorazowego kierowania urządzenia na konkretny kod kreskowy. Ma to ułatwić sprawdzanie stanów magazynowych, identyfikowanie towarów czy lokalizowanie oznaczonych sprzętów. W zależności od zastosowanych etykiet i warunków pracy możliwe jest odczytywanie wielu oznaczonych przedmiotów bez podchodzenia do każdego z osobna."
       ]
     },
     {
@@ -1369,106 +1507,7 @@
       ]
     },
     {
-      "id": "tech-5-1e9b94",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 114,67%, -70%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "114,67%",
-        "-70%"
-      ],
-      "title": "Kupujesz samochód z określoną mocą, a aktualizacja może ci ją odebrać. Kierowcy BYD mają dość",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "12:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/byd-seal-06-ograniczenie-mocy",
-      "image_url": "https://konto.chip.pl/uploads/2026/06/byd-dolphin-g-dm-i-5.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "O ile jestem w stanie zrozumieć, że samochód z czasem traci część swoich osiągów ze względu na zużycie podzespołów, o tyle trudno mi zaakceptować wizję utraty tych osiągów przez aktualizację oprogramowania.",
-        "Zwykle to jednak właściciel samochodu decyduje się na taką ingerencję w oprogramowanie sterownika.",
-        "Dziś podobnych zmian może dokonywać sam producent samochodu bez naszej wiedzy i to nawet wtedy, kiedy ten stoi zaparkowany w naszym garażu."
-      ],
-      "extended_paragraphs": [
-        "O ile jestem w stanie zrozumieć, że samochód z czasem traci część swoich osiągów ze względu na zużycie podzespołów, o tyle trudno mi zaakceptować wizję utraty tych osiągów przez aktualizację oprogramowania. Z takim problemem mają aktualnie do czynienia chińscy właściciele hybrydowego BYD Seal 06 DM-i, których skargi zwracają uwagę na jedną z mniej przyjemnych stron […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Sam chiptuning kojarzy się kierowcom przede wszystkim z wykrzesaniem z silnika dodatkowych koni mechanicznych bez konieczności wymiany podzespołów. Zwykle to jednak właściciel samochodu decyduje się na taką ingerencję w oprogramowanie sterownika. Dziś podobnych zmian może dokonywać sam producent samochodu bez naszej wiedzy i to nawet wtedy, kiedy ten stoi zaparkowany w naszym garażu.",
-        "Według chińskiej platformy Qichemen w listopadzie 2026 roku indeks skarg dotyczących BYD Seal 06 wzrósł aż o 114,67% względem października, zapewniając mu trzecie miejsce w niechlubnym rankingu samochodów klasy średniej. Był to już czwarty miesiąc wzrostów z rzędu, choć w tym samym czasie sytuacja w całym segmencie uległa poprawie. Według Qichemen za pogorszeniem wyniku BYD stoją głównie skargi na ograniczanie mocy silników elektrycznych po aktualizacjach typu OTA (Over-The-Air).",
-        "Czytaj też: Amerykanie wsadzili Samsunga do motocykla. Niejeden kierowca samochodu im pozazdrości",
-        "W zależności od wersji BYD Seal 06 DM-i z lat modelowych 2024 i 2025 dysponuje silnikiem elektrycznym o mocy 120 lub 160 kW (163 lub 218 KM), ale właściciele zgłaszają, że po aktualizacjach wskazania mocy spadają do zaledwie 75-90 kW (102-122 KM). Dotyczy to również nowszych wariantów. Jeden z właścicieli egzemplarza z roku modelowego 2027, wyposażonego w silnik elektryczny o mocy 175 kW (238 KM), odnotował maksymalnie 90 kW w elektrycznym trybie sportowym pomimo wysokiego poziomu naładowania akumulatora. Po przejściu na hybrydowy tryb sportowy wskazanie wzrosło jednak do 160 kW."
-      ]
-    },
-    {
-      "id": "tech-1-4c0445",
-      "entity_tag": "Apple (NASDAQ: AAPL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Test OPPO Find X10 Pro Max. 600 megapikseli i ani grama ostentacji",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:10",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/oppo-find-x10-pro-max-test-recenzja",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/oppo-find-x10-pro-max-18.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Na plecach OPPO Find X10 Pro Max trzy obiektywy wyglądają z daleka niemal identycznie i właśnie ta wizualna dyscyplina najlepiej zapowiada charakter całego urządzenia.",
-        "Przez cały okres testów telefon działał przewidywalnie i nie wymuszał na mnie kompromisów w zwykłym korzystaniu.",
-        "Kłopot pojawia się dopiero przy metce z ceną, bo na tym poziomie sama poprawność i wysoka kultura pracy mogą przestać wystarczać."
-      ],
-      "extended_paragraphs": [
-        "Na plecach OPPO Find X10 Pro Max trzy obiektywy wyglądają z daleka niemal identycznie i właśnie ta wizualna dyscyplina najlepiej zapowiada charakter całego urządzenia. Pod każdym z nich kryje się matryca o rozdzielczości 200 MP — główny aparat korzysta z nowego sensora 1/1,3 cala, natomiast ultraszeroki kąt i teleobiektyw pracują na większych niż zazwyczaj w […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Po takiej specyfikacji spodziewałem się efektownych fajerwerków, tymczasem Find X10 Pro Max przekonał mnie czymś rzadszym na flagowej półce — spokojem. Przez cały okres testów telefon działał przewidywalnie i nie wymuszał na mnie kompromisów w zwykłym korzystaniu. Kłopot pojawia się dopiero przy metce z ceną, bo na tym poziomie sama poprawność i wysoka kultura pracy mogą przestać wystarczać. Zapraszam Was do testu dopracowanego i pięknego flagowca, który w Europie każe sobie płacić pełną stawkę mimo kilku zauważalnych cięć.",
-        "Żeby dobrze ocenić sens istnienia Find X10 Pro Max, warto na początek uporządkować tegoroczne nazewnictwo marki. OPPO zrezygnowało z modelu Find X10 Pro, więc Pro Max przejmuje w praktyce rolę bezpośredniego następcy zeszłorocznego Find X9 Pro i nie tworzy żadnego nowego szczebla ponad nim, choć sam dopisek Max sugerowałby coś innego. Poniżej w katalogu stoi podstawowy Find X10, wyceniony w Polsce na 5499 zł za wersję 256 GB oraz 6399 zł za wariant 512 GB, wyposażony w ultraszeroki aparat 50 MP i słabszy układ Dimensity 9600M. Obok wciąż dostępny jest Find X9 Ultra, czyli bardziej wyspecjalizowany flagowiec fotograficzny z wbudowanym teleobiektywem 10x. Nowy Pro Max trafia zatem dokładnie w lukę między tańszym rodzeństwem a starszym modelem o większym zasięgu optycznym.",
-        "Między zwykłym Find X10 z pamięcią 512 GB a wariantem Pro Max różnica w cenie wynosi 600 zł. Za tę dopłatę zyskujecie nowszy główny sensor 1/1,3 cala, ultraszeroki kąt 200 MP w miejsce modułu 50 MP, wydajniejszy procesor oraz jaśniejszy teleobiektyw (f/2,1 zamiast f/2,6) i większy wyświetlacz. W obrębie samej oferty OPPO taka kalkulacja broni się bez trudu i skłania do sięgnięcia po wyższy wariant. Znacznie trudniej utrzymać jednak ten optymizm po wyjściu poza portfolio marki i zestawieniu ceny z bezpośrednią konkurencją.",
-        "Design to dla mnie bardzo istotny aspekt w smartfonach, bo jeśli mam codziennie nosić coś w kieszeni, trzymać go w dłoni w każdym miejscu i regularnie przykładać go do ucha, to chciałbym przy tym nie musieć się niczego wstydzić. I świetnie się składa, bo wzornictwo to jeden z najmocniejszych punktów Find X10 Pro Max. Przy trzech 200-megapikselowych aparatach z tyłu obudowy łatwo było popaść w przesadę, tymczasem OPPO postawiło na powściągliwą formę — płaskie boki, aluminiowa rama, gładkie plecki i duża, ale symetryczna wyspa aparatów tworzą spójną całość."
-      ]
-    },
-    {
-      "id": "tech-2-ee65e8",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Weto Kathy Hochul wygląda na dobrą wiadomość w sprawie zakazu ustalania cen monitoringu w Nowym Jorku",
-      "original_title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:26",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Nowy Jork uchwalił odrębny zakaz 12 grudnia.",
-        "Gubernator Nowego Jorku Kathy Hochul powiedziała, że zawetuje ustawę zakazującą ustalania cen za monitorowanie – praktyki, w ramach której klienci mogą być obciążani różnymi cenami w zależności od ich danych osobowych.",
-        "W oświadczeniu przekazanym „The New York Times” Hochul oświadczyła, że ​​chce chronić konsumentów przed „praktykami wyzysku”, ale argumentowała, że ​​„z tego samego powodu nie powinniśmy uniemożliwiać uczciwym firmom oferowania konsumentom realnych oszczędności”."
-      ],
-      "extended_paragraphs": [
-        "Nowy Jork uchwalił odrębny zakaz 12 grudnia.",
-        "Gubernator Nowego Jorku Kathy Hochul powiedziała, że zawetuje ustawę zakazującą ustalania cen za monitorowanie – praktyki, w ramach której klienci mogą być obciążani różnymi cenami w zależności od ich danych osobowych.",
-        "W oświadczeniu przekazanym „The New York Times” Hochul oświadczyła, że ​​chce chronić konsumentów przed „praktykami wyzysku”, ale argumentowała, że ​​„z tego samego powodu nie powinniśmy uniemożliwiać uczciwym firmom oferowania konsumentom realnych oszczędności”.",
-        "Nieco myląco, wygląda to na dobrą wiadomość dla przeciwników ustalania cen za inwigilację w Nowym Jorku, gdzie 12 grudnia przyjęto odrębny zakaz. Chociaż ogólnostanowy zakaz zniweczyłby prawo miasta, teraz zakaz nowojorski – który ma wejść w życie w grudniu 2027 r. – powinien móc obowiązywać bez zmian.",
-        "Ustawodawcy stanowi uchwalili zakaz w czerwcu, a w tym tygodniu podobno negocjowali poprawki zaproponowane przez Hochula. Wygląda na to, że negocjacje te zakończyły się fiaskiem."
-      ]
-    },
-    {
-      "id": "tech-3-1ff459",
+      "id": "tech-1-fb5871",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1476,100 +1515,160 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Stworzyli najmniejszą choinkę świata. Świeci dzięki fizyce kwantowej",
+      "title": "Świecące drewno „biohybrydowe”. Szwajcarscy naukowcy wykorzystali naturalną bioluminescencję grzybów",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "13:00",
+      "time": "19:00",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/stworzyli-najmniejsza-choinke-fizyka-kwantowa",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/najmniejsza-choinka.jpg",
+      "source_url": "https://www.chip.pl/2026/12/swiecace-drewno-biohybrydowe-szwajcarscy-naukowcy-wykorzystali-naturalna-bioluminescencje-grzybow",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/swiecacy-drewniany-naszyjnik.jpg-1600x900.webp",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Czy można wyhodować choinkę, której nie da się zobaczyć gołym okiem nawet przy największym wysiłku?",
-        "Ta niedawno powstała ma zaledwie 1,3 nanometra wysokości i składa się z jednej cząsteczki zbudowanej z 56 atomów.",
-        "Co więcej, jej autorzy sprawili, że wygląda, jakby rozświetlały ją kolorowe lampki."
+        "Badacze znaleźli jednak praktyczne obejście tego problemu – przechowywanie nieużywanych przedmiotów w cieczy działa niczym ładowanie telefonu, co pozwoliło Schwarzemu utrzymać świecenie próbek przez ponad dwa lata.",
+        "W przyszłości naukowcy planują ponadto ograniczać kolonizację grzyba wyłącznie do warstw powierzchniowych lub nienośnych, pozostawiając nienaruszony rdzeń dla zachowania wytrzymałości konstrukcyjnej.",
+        "Wbrew pierwszym skojarzeniom z efektami katastrof jądrowych, świecące drewno „biohybrydowe” – które może znaleźć zastosowanie choćby w nocnych ozdobach ogrodowych czy przyciągającej wzrok biżuterii – ma całkowicie naturalne pochodzenie."
       ],
       "extended_paragraphs": [
-        "Czy można wyhodować choinkę, której nie da się zobaczyć gołym okiem nawet przy największym wysiłku? Jak najbardziej! Ta niedawno powstała ma zaledwie 1,3 nanometra wysokości i składa się z jednej cząsteczki zbudowanej z 56 atomów. Co więcej, jej autorzy sprawili, że wygląda, jakby rozświetlały ją kolorowe lampki. Wszystko dzięki właściwościom kwantowym elektronów. Dla porównania: aby […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Stworzyli najmniejszą choinkę świata. Świeci dzięki fizyce kwantowej \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Dla porównania: aby uzyskać szerokość odpowiadającą grubości ludzkiego włosa, trzeba byłoby ustawić obok siebie około 50 tysięcy takich molekularnych drzewek. Konstrukcja otrzymała nazwę Christmascene . Nie jest to jedynie świąteczna ciekawostka. Projekt pokazuje, jak daleko zaszła współczesna nanotechnologia w kontrolowaniu materii na poziomie pojedynczych atomów.",
-        "Czytaj też: Aktywna przędza materii ożywionej. Model wyjaśnia wzorce łamiące trzecią zasadę dynamiki Newtona",
-        "Christmascene jest pojedynczą cząsteczką składającą się z 39 atomów węgla i 17 atomów wodoru. Jej strukturę zaprojektowano tak, aby przypominała tradycyjną jodłę. Uczeni wykorzystali do tego charakterystyczne układy pierścieni węglowych, połączonych w kształt przypominający świąteczne drzewko. Za projektem stoją naukowcy z Portugalii, Szwajcarii oraz Niemiec.",
-        "Co ciekawe, pomysł narodził się podczas przygotowywania świątecznej kartki dla instytutu badawczego. João Henriques, doktorant zajmujący się fizyką, wraz ze swoim opiekunem Joaquínem Fernándezem-Rossierem stworzył pierwotnie jedynie schemat molekularnej choinki. Dopiero później zespół postanowił sprawdzić, czy można rzeczywiście zbudować taką strukturę."
+        "Choć wizja publicznych ogrodów rozświetlonych miękkim, zielonym blaskiem drewnianych ławek, płotów czy płyt chodnikowych brzmi niezwykle obiecująco, przekształcenie takiego materiału w trwałe przedmioty użytkowe wiąże się z poważnym wyzwaniem technologicznym: aby świecenie nie zgasło, zarówno samo drewno, jak i zasiedlający je grzyb muszą pozostać żywe oraz odpowiednio nawodnione, przez co tradycyjne metody obróbki budowlanej całkowicie […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak tłumaczy Francis Schwarze, biotechnolog ze szwajcarskiego instytutu badawczego Empa i główny autor badań opublikowanych na łamach czasopisma Matter & Light , całkowite wyschnięcie klocka powoduje obumarcie grzybni i zanik światła. Badacze znaleźli jednak praktyczne obejście tego problemu – przechowywanie nieużywanych przedmiotów w cieczy działa niczym ładowanie telefonu, co pozwoliło Schwarzemu utrzymać świecenie próbek przez ponad dwa lata. W przyszłości naukowcy planują ponadto ograniczać kolonizację grzyba wyłącznie do warstw powierzchniowych lub nienośnych, pozostawiając nienaruszony rdzeń dla zachowania wytrzymałości konstrukcyjnej.",
+        "Wbrew pierwszym skojarzeniom z efektami katastrof jądrowych, świecące drewno „biohybrydowe” – które może znaleźć zastosowanie choćby w nocnych ozdobach ogrodowych czy przyciągającej wzrok biżuterii – ma całkowicie naturalne pochodzenie.",
+        "Zjawisko to , znane jako foxfire (tzw. błędne ogniki lub próchno świętojańskie), polega na wytwarzaniu przez niektóre gatunki grzybów upiornego, zielonego światła na drodze bioluminescencji podczas rozkładu materii drzewnej. Najstarszy potwierdzony opis tego procesu pochodzi od samego Arystotelesa sprzed 2400 lat, co zdaniem Schwarza wciąż potrafi wywołać mistyczne wrażenie podczas bezpośredniego kontaktu z żywym okazem w ciemnym lesie.",
+        "Aby zbadać, w jaki sposób właściwości różnych gatunków drzew wpływają na intensywność bioluminescencji, zespół z Empa przeprowadził serię eksperymentów z udziałem czterech gatunków: jesionu wyniosłego, buka zwyczajnego, klonu pospolitego oraz sosny zwyczajnej."
       ]
     },
     {
-      "id": "tech-6-2d60c4",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "tech-2-f0a024",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Czy Anthropic ogranicza badania nad sztuczną inteligencją ze względu na bezpieczeństwo — czy też po to, by „rzepnąć kolana” swoim konkurentom?",
-      "original_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "title": "Niedoceniane przyjemności radia internetowego",
+      "original_title": "The underrated pleasures of an internet radio",
       "is_foreign": true,
       "lang": "EN",
-      "time": "20:05",
+      "time": "18:34",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "source_url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Anthropic powiedział: „Spodziewamy się, że to podejście będzie niepopularne”.",
-        "Czy Anthropic ogranicza badania nad sztuczną inteligencją ze względu na bezpieczeństwo — czy też po to, by „rzepnąć kolana” swoim konkurentom?",
-        "Anthony Ha 12:05 PST · 19 grudnia 2026 r. Kiedy współzałożyciel firmy Anthropic, Sam McCandlish, ogłosił w piątek nowe ograniczenia dotyczące wykorzystania modeli firmy do badań nad sztuczną inteligencją, napisał: „Spodziewamy się, że to podejście będzie niepopularne”."
+        "Każdemu, kto cierpi na wypalenie cyfrowe, radio internetowe oferuje możliwość słuchania tysięcy stacji na całym świecie bez ekranu Niedoceniane przyjemności radia internetowego Lucas Ropek 10:34 PST · 20 grudnia 2026 W roku 2026 radio może wydawać się przestarzałą technologią, której dalsze istnienie jest zaskakującą tajemnicą.",
+        "Dlaczego w dobie TikToka, Spotify, Instagrama i YouTube ktokolwiek miałby zawracać sobie głowę formatem transmisji, którego rozkwit przypadał na lata przed II wojną światową?",
+        "A jednak – z jakiegoś powodu – radio to nadal fajna rzecz, a także solidny pomysł na prezent, jeśli wciąż nie możesz znaleźć prezentu świątecznego w ostatniej chwili."
       ],
       "extended_paragraphs": [
-        "Anthropic powiedział: „Spodziewamy się, że to podejście będzie niepopularne”.",
-        "Czy Anthropic ogranicza badania nad sztuczną inteligencją ze względu na bezpieczeństwo — czy też po to, by „rzepnąć kolana” swoim konkurentom? Anthony Ha 12:05 PST · 19 grudnia 2026 r. Kiedy współzałożyciel firmy Anthropic, Sam McCandlish, ogłosił w piątek nowe ograniczenia dotyczące wykorzystania modeli firmy do badań nad sztuczną inteligencją, napisał: „Spodziewamy się, że to podejście będzie niepopularne”.",
-        "Wydaje się, że jego oczekiwania zostały spełnione – przynajmniej sądząc po reakcjach w mediach społecznościowych, w których liczne posty oskarżały firmę o zachowania antykonkurencyjne. (Inżynier AI Tejas Kumar faktycznie zebrał 374 odpowiedzi w X, Hacker News i Reddit; według jego obliczeń 291 postów było przeciwko decyzji Anthropic, a tylko osiem było za nią).",
-        "W swoim ogłoszeniu McCandlish powiedział, że w kolejnej wersji Opus – jednego z najbardziej zaawansowanych modeli Anthropic – firma „zablokuje badania nad szkoleniem wstępnym, pierwszym etapem budowania dużych modeli językowych”.",
-        "Użytkownicy zostaną poinformowani, gdy ich praca zostanie zablokowana, powiedział McCandlish, i będą mieli możliwość kontynuowania pracy przy użyciu starszego modelu. Twierdził również, że firma nie „blokuje wszystkich badań nad sztuczną inteligencją” – więc jeśli próbujesz zbudować modele finansowe lub narzędzia do zapobiegania oszustwom, nie należy tego blokować, chociaż przyznał, że „blokady nie będą idealne i mogą oznaczać pewne prace, których nie chcieliśmy blokować, zwłaszcza te związane ze szkoleniami LLM”."
+        "Każdemu, kto cierpi na wypalenie cyfrowe, radio internetowe oferuje możliwość słuchania tysięcy stacji na całym świecie bez ekranu",
+        "Niedoceniane przyjemności radia internetowego Lucas Ropek 10:34 PST · 20 grudnia 2026 W roku 2026 radio może wydawać się przestarzałą technologią, której dalsze istnienie jest zaskakującą tajemnicą. Dlaczego w dobie TikToka, Spotify, Instagrama i YouTube ktokolwiek miałby zawracać sobie głowę formatem transmisji, którego rozkwit przypadał na lata przed II wojną światową?",
+        "A jednak – z jakiegoś powodu – radio to nadal fajna rzecz, a także solidny pomysł na prezent, jeśli wciąż nie możesz znaleźć prezentu świątecznego w ostatniej chwili. Osobom zmęczonym ekranem i wypaleniem cyfrowym radio może zaoferować bardziej pasywne wrażenia słuchowe bez ekranu — takie, które może być przyjemną zmianą tempa dla słuchaczy, którzy nieustannie muszą dokonywać aktywnych wyborów dotyczących rodzaju treści, z którymi chcą się zapoznać.",
+        "Około pięć lat temu dostałem w prezencie radio internetowe Ocean Digital WR-100 FM i nadal korzystam z niego praktycznie co tydzień.",
+        "Radia internetowe oczywiście nie przypominają (technologicznie) radia tradycyjnego. Zwykłe radio wykorzystuje dziwaczną magię fal elektromagnetycznych do odbierania niewidzialnych sygnałów przesyłanych w powietrzu przez stacje radiowe. Tymczasem radio internetowe wykorzystuje Wi-Fi jedynie do łączenia się z Internetem i odbiera cyfrowe strumienie oferowane obecnie przez większość stacji radiowych."
       ]
     },
     {
-      "id": "tech-7-a9f016",
+      "id": "tech-4-e76153",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Timothée Chalamet zamyka SNL, prosząc o poręcze AI",
+      "original_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:26",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Timothée Chalamet zakończył swój czwarty występ w programie „Saturday Night Live” bombą atomową i apelem do branży sztucznej inteligencji.",
+        "Timothée Chalamet zamyka SNL prośbą o poręcze AI Anthony Ha 9:26 PST · 20 grudnia 2026 Aktor Timothée Chalamet zakończył swój czwarty występ w programie „Saturday Night Live” bombą F i apelem do branży sztucznej inteligencji.",
+        "W tym sezonie szkice karykaturujące dyrektorów technologicznych, takich jak dyrektor generalny Nvidii Jensen Huang, stały się stałym elementem SNL — prawdopodobnie najzabawniejsze i najbardziej gryzące było wrażenie Jane Wickline na temat dyrektora generalnego Anthropic, Dario Amodei, i jego przewidywań dotyczących zagłady sztucznej inteligencji."
+      ],
+      "extended_paragraphs": [
+        "Timothée Chalamet zakończył swój czwarty występ w programie „Saturday Night Live” bombą atomową i apelem do branży sztucznej inteligencji.",
+        "Timothée Chalamet zamyka SNL prośbą o poręcze AI Anthony Ha 9:26 PST · 20 grudnia 2026 Aktor Timothée Chalamet zakończył swój czwarty występ w programie „Saturday Night Live” bombą F i apelem do branży sztucznej inteligencji.",
+        "W tym sezonie szkice karykaturujące dyrektorów technologicznych, takich jak dyrektor generalny Nvidii Jensen Huang, stały się stałym elementem SNL — prawdopodobnie najzabawniejsze i najbardziej gryzące było wrażenie Jane Wickline na temat dyrektora generalnego Anthropic, Dario Amodei, i jego przewidywań dotyczących zagłady sztucznej inteligencji.",
+        "Ale nie było żadnych żartów, które podważyłyby pozornie nieskryptowane ostrzeżenie Chalameta, które nie było częścią szkicu i pojawiło się na samym końcu programu, gdy mówił dobranoc obsadzie i publiczności.",
+        "„Nie chcę psuć nastroju, ale to ważna platforma” – powiedział. \"Nie jestem ekspertem w tym temacie. Nie mam żadnych podstaw moralnych. Ale ludzie, którzy są ekspertami w sprawach sztucznej inteligencji, mówią, że potrzebujemy poręczy. \""
+      ]
+    },
+    {
+      "id": "tech-6-bed053",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Mobilność TechCrunch: od sklepu z piwem po biznes ciężarówek bez kierowcy",
+      "original_title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:05",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Witamy ponownie w TechCrunch Mobility, Twoim centrum przyszłości transportu i, teraz bardziej niż kiedykolwiek, roli, jaką odgrywa w nim sztuczna inteligencja.",
+        "TechCrunch Mobility: od piwa po firmę zajmującą się ciężarówkami bez kierowcy Kirsten Korosec 9:05 PST · 20 grudnia 2026 Witamy ponownie w TechCrunch Mobility, Twoim centrum przyszłości transportu i, teraz bardziej niż kiedykolwiek, roli, jaką odgrywa w nim sztuczna inteligencja.",
+        "Aby otrzymać to w swojej skrzynce odbiorczej, zarejestruj się tutaj bezpłatnie — po prostu kliknij TechCrunch Mobility!"
+      ],
+      "extended_paragraphs": [
+        "Witamy ponownie w TechCrunch Mobility, Twoim centrum przyszłości transportu i, teraz bardziej niż kiedykolwiek, roli, jaką odgrywa w nim sztuczna inteligencja.",
+        "TechCrunch Mobility: od piwa po firmę zajmującą się ciężarówkami bez kierowcy Kirsten Korosec 9:05 PST · 20 grudnia 2026 Witamy ponownie w TechCrunch Mobility, Twoim centrum przyszłości transportu i, teraz bardziej niż kiedykolwiek, roli, jaką odgrywa w nim sztuczna inteligencja. Aby otrzymać to w swojej skrzynce odbiorczej, zarejestruj się tutaj bezpłatnie — po prostu kliknij TechCrunch Mobility!",
+        "W tym miesiącu sztuczna inteligencja Kodiak osiągnęła ważny kamień milowy, wyciągając ludzkiego kierowcę bezpieczeństwa z kabiny autonomicznej ciężarówki w ramach realizacji komercyjnych dostaw towarów bez kierowcy dla Ikei.",
+        "Chciałem podzielić się przemyśleniami założyciela i dyrektora generalnego Dona Burnette’a na temat firmy, planów na przyszłość i branży, które nie znalazły się w moim artykule. Na przykład, gdy zapytałem Burnette’a, czy kiedykolwiek zastanawiał się, czy Kodiak osiągnie ten cel bez kierowcy, opowiedział, że jednym z największych wyzwań było udowodnienie, że technologia jest wystarczająco bezpieczna. Zamieściłem jego cytat na ten temat w swoim artykule. Ale potem kontynuował, mówiąc: \"Zespół podjął heroiczny wysiłek, zwłaszcza aby dotrzymać wyznaczonego sobie terminu, co było bardzo, bardzo dużym wyzwaniem. Ale tak, dla mnie to już 18 lat pracy, wiesz, kulminacja pracy całego mojego życia. Wciąż trochę do mnie dociera\".",
+        "\"Tak naprawdę zacząłem intensywnie myśleć o ciężarówkach aż do 2015 roku, rok przed Otto. Większość ludzi zapomniała lub nigdy się nie dowiedziała. Nie byłem przedsiębiorcą. Nie należałem do osób, które myślą: «Zmienię branżę» i tym podobne. Byłem jak maniak technologii, profesor w trakcie tworzenia i tak naprawdę nie wiedziałem, co chcę robić ani jak to zrobić. Nie znałem żadnych zasad tej gry. Po prostu kochałem technologii i pomyślałem, że dzięki niej możemy uratować życie."
+      ]
+    },
+    {
+      "id": "tech-7-956448",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 1,5 mln, 5 mln) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "1,5 mln",
-        "5 mln"
-      ],
-      "title": "James Bond powróci szybciej, niż myśleliśmy. I nie chodzi tu o nowy film",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Starship gotowy do startu. Dzisiaj kluczowe będzie złapanie boostera",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "13:15",
+      "time": "18:54",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/james-bond-powroci-szybciej-niz-myslelismy-i-nie-chodzi-tu-o-nowy-film",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/07/first-light-1.jpg",
+      "source_url": "https://antyweb.pl/starship-gotowy-do-startu-dzisiaj-kluczowe-bedzie-zlapanie-boostera",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/07/starship-flight-13_02.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Nie minęło nawet siedem miesięcy od premiery „007 First Light”, a twórcy jednej z najlepiej ocenianych gier tego roku już zapowiedzieli kolejną przygodę Jamesa Bonda.",
-        "Powrót agenta Jej Królewskiej Mości do świata gier wideo był wart czekania kilkunastu lat.",
-        "Za nowego Jamesa Bonda odpowiada duńskie studio IO Interactive, które przez lata rozwijało serię „Hitman”."
+        "Wszystkie oczy miłośników technologii kosmicznych skierowane są dzisiaj na południowy Teksas, gdzie SpaceX prowadzi odliczanie do szesnastego lotu testowego systemu Starship.",
+        "Dzisiejszy lot to ostatnia w tym roku próba Starshipa i jednocześnie najbardziej ambitny test w dotychczasowej historii SpaceX.",
+        "Głównym celem misji nr 16 jest dokonanie podwójnego przechwycenia obu stopni rakiety za pomocą mechanicznych ramion wieży startowej podczas jednego lotu."
       ],
       "extended_paragraphs": [
-        "Nie minęło nawet siedem miesięcy od premiery „007 First Light”, a twórcy jednej z najlepiej ocenianych gier tego roku już zapowiedzieli kolejną przygodę Jamesa Bonda. Warto czekać!",
-        "Powrót agenta Jej Królewskiej Mości do świata gier wideo był wart czekania kilkunastu lat. Za nowego Jamesa Bonda odpowiada duńskie studio IO Interactive, które przez lata rozwijało serię „Hitman”. Ruch ten okazał się strzałem w dziesiątkę. W ciągu zaledwie 24 godzin od premiery „ 007 First Light ” rozeszło się w nakładzie 1,5 mln egzemplarzy, a po tygodniu wynik ten był już niemal dwukrotnie wyższy. Dziś twórcy chwalą się, że po nowe przygody agenta 007 sięgnęło ponad 5 mln osób i jest najszybciej sprzedającą się produkcją w historii IO Interactive, a przy okazji najwyżej ocenianą grą studia na Metacritic i OpenCritic. Do tego dochodzi nominacja do tytułu gry roku w ramach tegorocznej edycji The Game Awards oraz statuetka za najlepszą grę na TIGA Awards 2026. Trudno się więc dziwić, że Amazon MGM Studios zdecydowało się kontynuować współpracę z Duńczykami.",
-        "IO Interactive oficjalnie potwierdziło rozpoczęcie prac nad kolejną odsłoną przygód brytyjskiego szpiega. Studio ponownie będzie odpowiadało zarówno za produkcję, jak i wydanie gry. Deweloperzy zamierzają rozwinąć elementy rozgrywki, które przypadły do gustu miłośnikom pierwszej części oraz wprowadzić jeszcze więcej nowości, które przyciągną zarówno fanów, jak i nowych odbiorców, którzy mają szansę zainteresować się przygodami Jamesa Bonda.",
-        "Co ciekawe, choć Amazon równolegle pracuje nad nowym filmem o Jamesie Bondzie, w którego wcieli się Robert Pattinson , obie produkcje będą od siebie niezależne fabularnie. Jak zdradził w rozmowie z Variety Hakan Abrak, szef IO Interactive, historia przedstawiona w kolejnej grze będzie zupełnie inna od tej, którą zobaczymy w kinach. Duńczycy chcą rozwijać własną wizję bohatera, w którego w „007 First Light” wcielił się Patrick Gibson, grającego młodego Jamesa Bonda, stawiającego pierwsze kroki w roli agenta. Kiedy doczekamy się premiery? Na tę chwilę twórcy nie zdradzili nawet przybliżonego terminu debiutu gry. Biorąc jednak pod uwagę skalę przedsięwzięcia, na kontynuację możemy poczekać jeszcze kilka lat. Na otarcie łez ekipa z IO ma dla obecnych graczy jeszcze kilka niespodzianek.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → „007 First Light” nie powiedziało ostatniego słowa. W grze będzie co robić Na szczęście IO Interactive ma jeszcze sporo planów związanych z pierwszą częścią. W lutym 2027 roku zadebiutuje „Crown of Aleph”, pierwsza z kilku zaplanowanych na przyszły rok dodatkowych misji w ramach serii Misji 00. Bond będzie musiał ustalić, kto czyha na życie króla piratów, w którego ponownie wcieli się Lenny Kravitz. W zamian otrzyma informacje mogące pomóc w odnalezieniu zaginionej Isoli Vale. Na graczy czekają m.in. pościgi po pustyni na motocyklach. Do obsady dołączy również Doja Cat w roli Neenee, ochroniarki Bawmy. Z kolei 18 marca 2027 roku „007 First Light” trafi w końcu na Nintendo Switch 2, niemal rok po premierze na PC, PlayStation 5 oraz XBOX Series X|S, która odbyła się 27 maja 2026 roku."
+        "Wszystkie oczy miłośników technologii kosmicznych skierowane są dzisiaj na południowy Teksas, gdzie SpaceX prowadzi odliczanie do szesnastego lotu testowego systemu Starship.",
+        "Dzisiejszy lot to ostatnia w tym roku próba Starshipa i jednocześnie najbardziej ambitny test w dotychczasowej historii SpaceX. Głównym celem misji nr 16 jest dokonanie podwójnego przechwycenia obu stopni rakiety za pomocą mechanicznych ramion wieży startowej podczas jednego lotu. Pierwszy stopień, czyli booster Super Heavy, ma powrócić na stanowisko startowe już około 6,5 minuty po starcie. W tym samym czasie górny stopień, czyli statek Starship, wejdzie na orbitę na wysokość około 275 kilometrów, gdzie umieści 24 satelity Starlink i przeprowadzi serię testów osłony termicznej. Statek pozostanie w kosmosie przez blisko dobę, a dokładniej około 22,5 godziny, aby w poniedziałkowy wieczór powrócić na Ziemię i również wylądować w ramionach wieży, podobnie jak to miało miejsce miesiąc temu.",
+        "Aby lepiej zrozumieć drogę, która doprowadziła inżynierów do tego momentu, warto sięgnąć po opublikowany wczoraj przez SpaceX dokument zatytułowany \" Don't Panic \". W tym blisko półgodzinnym materiale twórcy pokazują kulisy misji nr 15 oraz walkę o podjęcie próby powrotu do Starbase. Okazuje się, że wcale nie było to takie oczywiste, a jedna z kluczowych kwestii była osłona termiczna. Starship w trakcie startu stracił jedną ceramiczną płytkę, które na szczęście nie była w newralgicznym miejscu. Jak wynika z dokumentu, SpaceX bardzo drobiazgowo podchodzi do stanu osłony termicznej i ma wytypowane miejsca, w których jakakolwiek awaria będzie oznaczała porzucenie próby powrotu na stanowisko startowe. Miejmy nadzieje, że tym razem wszystko pójdzie idealnie.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Jeżeli dzisiejsza próba zakończy się sukcesem, SpaceX zamknie 2026 rok w imponującym stylu, udowadniając, że pełny odzysk największej rakiety w dziejach przestał być jedynie koncepcją, a stał się technologiczną rzeczywistością."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-2-35e2ba",
+      "id": "swiat-4-35e2ba",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
@@ -1597,11 +1696,43 @@
         "Źródło zdjęcia, Ministerstwo Obrony Ukrainy Tytuł zdjęcia: Most był nieustannie celem ukraińskiego ognia",
         "Dalsze strajki na kluczowym moście łączącym Rosję z okupowanym Krymem „całkowicie wstrzymały” ruch kolejowy na półwysep, oznajmił Sztab Generalny Ukrainy.",
         "W oświadczeniu podano, że siły ukraińskie przeprowadziły w nocy „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej.",
-        "Zamieszkany w Rosji szef regionu powiedział, że Ukraina wystrzeliła podczas nalotu ponad 200 dronów i rakiet. Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń."
+        "Zamieszkujący w Rosji szef regionu powiedział, że Ukraina wystrzeliła podczas nalotu ponad 200 dronów i rakiet. Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń."
       ]
     },
     {
-      "id": "swiat-1-6c534b",
+      "id": "swiat-1-896743",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Problemy w ukraińskiej armii. Większość F-16 nie nadaje się do użycia",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:46",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-20/problemy-w-ukrainskiej-armii-wiekszosc-f-16-nie-nadaje-sie-do-uzycia/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ap/apwrn3uhirbti2v5gvv1jg6si1mutxmv.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Ukraińska armia może korzystać jedynie z kilku spośród 43 przekazanych jej myśliwców F-16 - alarmują holenderskie media.",
+        "Powodem mają być opóźnienia w konwersacji samolotów, za którą odpowiada Belgia.",
+        "Minister obrony Holandii zapowiedziała podjęcie odpowiednich działań."
+      ],
+      "extended_paragraphs": [
+        "Ukraińska armia może korzystać jedynie z kilku spośród 43 przekazanych jej myśliwców F-16 - alarmują holenderskie media. Powodem mają być opóźnienia w konwersacji samolotów, za którą odpowiada Belgia. Minister obrony Holandii zapowiedziała podjęcie odpowiednich działań.",
+        "Spośród wszystkich F-16 ofiarowanych ukraińskiej armii przez Danię i Holandię, do użytku nadaje się obecnie mniej niż 10 . 20 maszyn czeka na gruntowny przegląd, do którego zobowiązało się belgijskie przedsiębiorstwo Sabena. Miał on potrwać 12 tygodni. Minęło już 40 jednak tygodni , a Kijów wciąż nie doczekał się umówionej konserwacji.",
+        "Firma naprawcza wskazuje, że problem leży w małej dostępności części zamiennych. Wersję tę potwierdził również ustępujący belgijski minister obrony Theo Francken .",
+        "Ze względu na złożoność prac konserwacyjnych strona ukraińska nie jest w stanie przeprowadzić napraw samodzielnie. Do tego niesprawne, ale potencjalnie groźne w przyszłości maszyny, stać mogłyby się łatwą zdobyczą dla rosyjskiego agresora.",
+        "W związku z tym przeglądy realizowane są w Belgii . Każdy myśliwiec jest poddawany gruntownej inspekcji, a uszkodzone elementy naprawiane po każdych 300 godzinach lotu."
+      ]
+    },
+    {
+      "id": "swiat-2-6c534b",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1613,7 +1744,7 @@
       "original_title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "is_foreign": true,
       "lang": "EN",
-      "time": "14:38",
+      "time": "17:57",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -1622,18 +1753,18 @@
       "summary_points": [
         "Protest zwolenników tej grupy zbrojnej odbywa się w czasie najgorszej konfrontacji z państwem libańskim od prawie dwóch dekad.",
         "W miarę nasilenia się konfliktu z rządem dziesiątki tysięcy zwolenników libańskiej szyickiej grupy zbrojnej Hezbollah przyłączyły się do protestu w centrum Bejrutu.",
-        "Tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem – w pobliżu siedziby rządu."
+        "Tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem w pobliżu siedziby rządu."
       ],
       "extended_paragraphs": [
         "Protest zwolenników tej grupy zbrojnej odbywa się w czasie najgorszej konfrontacji z państwem libańskim od prawie dwóch dekad.",
         "W miarę nasilenia się konfliktu z rządem dziesiątki tysięcy zwolenników libańskiej szyickiej grupy zbrojnej Hezbollah przyłączyły się do protestu w centrum Bejrutu.",
-        "Tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem – w pobliżu siedziby rządu. Co najmniej jedna osoba zginęła po oddaniu strzałów w pobliżu wiecu.",
-        "Protest odbywa się w czasie najgorszej konfrontacji tej grupy z państwem libańskim od prawie dwóch dekad.",
-        "Jest to następstwem decyzji rządu o rozbrojeniu Hezbollahu – w ramach porozumienia między Libanem a Izraelem, za pośrednictwem USA na początku tego roku z zewnątrz, które grupa szyicka potępiła jako kapitulację."
+        "Tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem w pobliżu siedziby rządu. Co najmniej jedna osoba zginęła po oddaniu strzałów, gdy tłumy opuszczały wiec.",
+        "Protest odbywa się w czasie najgorszej konfrontacji ugrupowania z państwem libańskim od prawie dwudziestu lat oraz w następstwie decyzji rządu o rozbrojeniu Hezbollahu.",
+        "Jest to również następstwem porozumienia między Libanem a Izraelem, wynegocjowanego z zewnątrz przez USA na początku tego roku, które grupa szyicka potępiła jako kapitulację. Biuro prezydenta Libanu odrzuciło oskarżenia jako „bezpodstawne”."
       ]
     },
     {
-      "id": "swiat-3-50f15f",
+      "id": "swiat-3-f06212",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1641,8 +1772,72 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Premier Izraela Eisenkot mówi, że rząd „nie podda się”, gdy protesty przybiorą gwałtowny charakter",
-      "original_title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "W tym kraju nie zagrają w \"GTA VI\". Państwo wprowadza oficjalny zakaz",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:34",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-20/w-tym-kraju-nie-zagraja-w-gta-vi-panstwo-wprowadza-oficjalny-zakaz/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ei/eiaxu8t9i2oeq489w3d574vv7neypzhs.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Najnowsza odsłona serii stanowiących światowy fenomen gier komputerowych GTA VI została oficjalnie zakazana w Iranie.",
+        "Decydenci tłumaczą to postanowienie kontrowersyjnymi treściami, jakie pojawiają się w tytule.",
+        "Wcześniej podobne postanowienie zapadło w Iraku, a już wkrótce fala bana na GTA może przetoczyć się przez kolejne kraje."
+      ],
+      "extended_paragraphs": [
+        "Najnowsza odsłona serii stanowiących światowy fenomen gier komputerowych GTA VI została oficjalnie zakazana w Iranie. Decydenci tłumaczą to postanowienie kontrowersyjnymi treściami, jakie pojawiają się w tytule. Wcześniej podobne postanowienie zapadło w Iraku, a już wkrótce fala bana na GTA może przetoczyć się przez kolejne kraje.",
+        "W niedzielę Narodowa Fundacja Gier Komputerowych Iranu wydała decyzję dotyczącą zakazu sprzedaży i dystrybucji \"GTA VI\" . Reza Ahmadi - zastępca dyrektora instytucji, przekazał w swoim wystąpieniu, że postanowienie podyktowane jest obawami związanymi z jej negatywnym wpływem na małoletnich.",
+        "Wskazywał, że gracz styka się w tytule z \"intensywną i realistyczną przemocą\" i ma do czynienia z humorem i językiem nieodpowiednim dla osób niepełnoletnich.",
+        "Reza Ahmadi wskazywał, że sposób przedstawienia działalności przestępczej w \"GTA VI\" może mieć szkodliwe konsekwencje na interpretowanie takiej aktywności przez nastolatków i dzieci młodsze. Zwrócił też uwagę na fakt, że w grze występują nagość, treści o charakterze seksualnym, a nawet - jak to określił - \"niekonwencjonalne relacje\" .",
+        "Co ciekawe, Iran nie jest pierwszym krajem, który wprowadził zakaz sprzedaży gry. Wcześniej na taki krok zdecydował się Irak . Na początku grudnia Bagdad poinformował o zablokowaniu możliwości dystrybucji \"GTA VI\" w kraju ze względu na \"sceny i treści symulujące popełnianie przestępstw, napaści i aktów przemocy, a także materiały naruszające moralność publiczną\"."
+      ]
+    },
+    {
+      "id": "swiat-5-703b6b",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Putin ostrzegał Trumpa przed G20. \"To będzie dla ciebie niewygodne\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:20",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-20/putin-ostrzegal-trumpa-przed-g20-to-bedzie-niewygodne/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/n6/n6n19j81d8x4mvszrurjm65d9nzcyimw.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Putin ostrzegał Trumpa, że jego wystąpienie online podczas szczytu G20 może wywołać napięcia - przekazał rzecznik Kremla Dmitrij Pieskow.",
+        "Według słów przedstawiciela rosyjskiego prezydenta amerykański przywódca stwierdził, że sobie z tym poradzi.",
+        "Do przemowy Władimira Putina wyemitowanej podczas spotkania przywódców państw G20 powrócono na antenie rosyjskich mediów państwowych."
+      ],
+      "extended_paragraphs": [
+        "Putin ostrzegał Trumpa, że jego wystąpienie online podczas szczytu G20 może wywołać napięcia - przekazał rzecznik Kremla Dmitrij Pieskow. Według słów przedstawiciela rosyjskiego prezydenta amerykański przywódca stwierdził, że sobie z tym poradzi.",
+        "Do przemowy Władimira Putina wyemitowanej podczas spotkania przywódców państw G20 powrócono na antenie rosyjskich mediów państwowych. Goszczący Dmitrija Pieskowa propagandysta Paweł Zarubin z portalu Wjesti usłyszał od swego rozmówcy, że rosyjski przywódca miał świadomość, że jego wystąpienie może wywołać negatywne reakcje po stronie liderów państw Zachodu.",
+        "- Putin powiedział Trumpowi, że będzie to dla niego (Trumpa - red.), jako gospodarza, niewygodne - relacjonował rzecznik Kremla.",
+        "W odpowiedzi na ostrzeżenia Putina Trump - według słów Pieskowa - miał odpowiedzieć, że sobie z tym \"poradzi\" . Przedstawiciel rosyjskiego przywódcy przypomniał też, że amerykański prezydent jeszcze przed rozpoczęciem szczytu wzywał do \"okazania szacunku\" rosyjskiej delegacji.",
+        "- Słyszeliśmy, jak apelował o powściągliwość i przyzwoitość. Widzieliśmy, że wszystko jest wystarczająco przyzwoite - tak przyzwoite, jak tylko może być - przekonywał Pieskow."
+      ]
+    },
+    {
+      "id": "swiat-6-5f720e",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Premier Izraela Eisenkot mówi, że rząd „nie podda się” po tym, jak protesty przybrały gwałtowny charakter",
+      "original_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "is_foreign": true,
       "lang": "EN",
       "time": "11:14",
@@ -1652,12 +1847,12 @@
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Tysiące ludzi wyszło na ulice Tel Awiwu po wezwaniach byłego premiera Benjamina Netanjahu.",
+        "Tysiące osób wyszło na ulice Tel Awiwu po wezwaniach byłego premiera Benjamina Netanjahu.",
         "Podpis pod rysunkiem, Obejrzyj: Protestujący wychodzą na ulice Tel Awiwu przeciwko nowemu rządowi Izraelski premier Gadi Eisenkot powiedział swojemu gabinetowi „nie poddamy się przemocy” po tym, jak kilkudziesięciu funkcjonariuszy policji zostało rannych w antyrządowych protestach wspieranych przez byłego premiera Benjamina Netanjahu.",
         "Tysiące prawicowych demonstrantów wyszło w nocy na ulice Tel Awiwu, a niektórzy z nich tupali zdjęcia nowego premiera Izraela lub skandowali „śmierć Arabom”."
       ],
       "extended_paragraphs": [
-        "Tysiące ludzi wyszło na ulice Tel Awiwu po wezwaniach byłego premiera Benjamina Netanjahu.",
+        "Tysiące osób wyszło na ulice Tel Awiwu po wezwaniach byłego premiera Benjamina Netanjahu.",
         "Podpis pod rysunkiem, Obejrzyj: Protestujący wychodzą na ulice Tel Awiwu przeciwko nowemu rządowi",
         "Izraelski premier Gadi Eisenkot powiedział swojemu gabinetowi „nie poddamy się przemocy” po tym, jak kilkudziesięciu funkcjonariuszy policji zostało rannych w antyrządowych protestach wspieranych przez byłego premiera Benjamina Netanjahu.",
         "Tysiące prawicowych demonstrantów wyszło w nocy na ulice Tel Awiwu, a niektórzy z nich tupali zdjęcia nowego premiera Izraela lub skandowali „śmierć Arabom”.",
@@ -1665,7 +1860,7 @@
       ]
     },
     {
-      "id": "swiat-4-adc7b3",
+      "id": "swiat-7-adc7b3",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1699,231 +1894,139 @@
   ],
   "sport": [
     {
-      "id": "sport-1-99e994",
-      "entity_tag": "Sport & Biznes",
+      "id": "sport-3-82a5b6",
+      "entity_tag": "Sport Światowy",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Przed nim tylko Wenger i Ferguson. Kapitalny wyczyn słynnego trenera",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy (kluczowe liczby: 22,8 proc., 49,5 proc., 21,8 proc.) o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [
+        "22,8 proc.",
+        "49,5 proc.",
+        "21,8 proc."
+      ],
+      "title": "Zapytali kibiców Chicago Fire o transfer roku. Tak ocenili Lewandowskiego",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:52",
+      "time": "19:09",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290339/przed-nim-tylko-wenger-i-ferguson-kapitalny-wyczyn-slynnego-trenera",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b27f975c87e02_76467861.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290366/zapytali-kibicow-chicago-fire-o-transfer-roku-tak-ocenili-lewandowskiego",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b19a9574ae651_72797306.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": true,
       "summary_points": [
-        "David Moyes dołączył do Sir Alexa Fergusona i Arsene’a Wengera, osiągając granicę 500 spotkań ligowych jako trener jednego klubu.",
-        "Jubileusz szkoleniowca Evertonu przypadł na trudny moment sezonu.",
-        "Skomentuj David Moyes dołączył do Sir Alexa Fergusona i Arsene’a Wengera, osiągając granicę 500 spotkań ligowych jako trener jednego klubu."
+        "Robert Lewandowski zdobył 22,8 proc. głosów w wyborze transferu roku Chicago Fire.",
+        "Kibice wyżej ocenili Mbekezeliego Mbokaziego, który zgarnął 49,5 proc. wskazań.",
+        "2 Komentarze Robert Lewandowski zdobył 22,8 proc. głosów w wyborze transferu roku Chicago Fire."
       ],
       "extended_paragraphs": [
-        "David Moyes dołączył do Sir Alexa Fergusona i Arsene’a Wengera, osiągając granicę 500 spotkań ligowych jako trener jednego klubu. Jubileusz szkoleniowca Evertonu przypadł na trudny moment sezonu.",
-        "Skomentuj David Moyes dołączył do Sir Alexa Fergusona i Arsene’a Wengera, osiągając granicę 500 spotkań ligowych jako trener jednego klubu. Jubileusz szkoleniowca Evertonu przypadł na trudny moment sezonu.",
-        "David Moyes osiągnął ten wynik w niedzielnym meczu z Nottingham Forest. Wcześniej, niespełna miesiąc temu, pobił klubowy rekord Harry’ego Cattericka, prowadząc Everton po raz 592. we wszystkich rozgrywkach.",
-        "Pierwsza kadencja Szkota na Goodison Park przyniosła drużynie regularne występy w walce o europejskie puchary mimo ograniczonego budżetu. Po powrocie do klubu musi przede wszystkim stabilizować zespół osłabiony zmianami kadrowymi i ograniczeniami finansowymi.",
-        "Everton rozpoczynał listopadową przerwę reprezentacyjną na 6. miejscu. Po pięciu ligowych spotkaniach bez zwycięstwa spadł na 13. pozycję i miał sześć punktów przewagi nad strefą spadkową. W tym okresie między innymi przegrał wysoko z Brentford (0:4) i zremisował z Fulham 2:2."
+        "Robert Lewandowski zdobył 22,8 proc. głosów w wyborze transferu roku Chicago Fire. Kibice wyżej ocenili Mbekezeliego Mbokaziego, który zgarnął 49,5 proc. wskazań.",
+        "2 Komentarze Robert Lewandowski zdobył 22,8 proc. głosów w wyborze transferu roku Chicago Fire. Kibice wyżej ocenili Mbekezeliego Mbokaziego, który zgarnął 49,5 proc. wskazań.",
+        "Robert Lewandowski rozegrał w barwach Chicago Fire 25 spotkań we wszystkich rozgrywkach. Strzelił 11 goli i zaliczył cztery asysty, ale jego zespół zakończył udział w play-offach Major League Soccer już w pierwszej rundzie.",
+        "W plebiscycie na transfer roku zwyciężył Mbekezeli Mbokazi . Reprezentant Republiki Południowej Afryki, sprowadzony z Orlando Pirates, otrzymał 49,5 proc. głosów. Robert Lewandowski zajął drugie miejsce z wynikiem 22,8 proc., a trzeci był Saletros, którego poparło 21,8 proc. uczestników. Robin Lod zdobył 5,9 proc. wskazań.",
+        "Mbokazi został także wybrany najlepszym defensorem i najlepszym młodym piłkarzem Chicago Fire. \"Mbokazi został tym samym pierwszym piłkarzem w czteroletniej historii MIR97 Awards, który zdobył trzy różne nagrody w jednym sezonie\" - podkreślili organizatorzy plebiscytu."
       ]
     },
     {
-      "id": "sport-4-440550",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Czy Tribe podjęło decyzję o selekcji? Oceny graczy SA-Anglia",
-      "original_title": "Has Tribe created selection decision? SA-England player ratings",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:04",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Plemię Asa dołączyło do reprezentacji Anglii dopiero rano w dniu pierwszego testu przeciwko Republice Południowej Afryki, ale dwa efektowne i opanowane uderzenia mogły skłonić Stephena Fleminga i Joe Roota do podjęcia decyzji.",
-        "Korespondent krykieta w Johannesburgu Opublikowano 53 minuty temu Anglia odniosła imponujące zwycięstwo w pierwszym teście w Republice Południowej Afryki, rozpoczynając w świetnym stylu panowanie Stephena Fleminga na stanowisku głównego trenera.",
-        "Emilio Gay: Pierwszego dnia wykorzystał słabą grę w kręgle w Republice Południowej Afryki, aby dać Anglii przewagę, której nie oddała."
-      ],
-      "extended_paragraphs": [
-        "Plemię Asa dołączyło do reprezentacji Anglii dopiero rano w dniu pierwszego testu przeciwko Republice Południowej Afryki, ale dwa efektowne i opanowane uderzenia mogły skłonić Stephena Fleminga i Joe Roota do podjęcia decyzji.",
-        "Korespondent krykieta w Johannesburgu Opublikowano 53 minuty temu Anglia odniosła imponujące zwycięstwo w pierwszym teście w Republice Południowej Afryki, rozpoczynając w świetnym stylu panowanie Stephena Fleminga na stanowisku głównego trenera.",
-        "Emilio Gay: Pierwszego dnia wykorzystał słabą grę w kręgle w Republice Południowej Afryki, aby dać Anglii przewagę, której nie oddała. Jego 84 powinno być dziewiczą toną testową. Będzie rozczarowany swoim strzałem, który wydostanie się w drugiej rundzie. 7",
-        "Ben Duckett: Podobnie jak Gay, miał na tyle sprytu, aby pierwszego ranka zagrać w kręgle w Afryce Południowej. Pech chciał przeciągnąć w drugiej rundzie. To był jego 50. test i musiał przyjąć rolę jednego z najstarszych graczy Anglii. 7",
-        "Plemię Asa: Wyniki 56 i 36 zwykle przyniosłyby ocenę 7, ale dodatkowy punkt otrzymuje się w kontekście debiutu w ostatniej minucie przeciwko mistrzom świata na wrogim Bullring. Czy zrobił wystarczająco dużo, aby dać Anglii decyzję o selekcji? 8"
-      ]
-    },
-    {
-      "id": "sport-8-42a27e",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Nowa Zelandia deklaruje, że zapewni ekscytujący mecz z Australią",
-      "original_title": "New Zealand declare to set up thrilling finish v Australia",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "09:05",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Nowa Zelandia stoi przed słynną wygraną z Australią w Adelajdzie po tym, jak w ostatnim dniu drugiego testu wyznaczyła gospodarzom cel na 351 punktów.",
-        "Nowa Zelandia oświadczyła późnym czwartym dniem, że zapewni potencjalnie ekscytujące zakończenie drugiego testu przeciwko Australii w Adelajdzie.",
-        "Black Caps zakończyli mecz wynikiem 329-8, ustalając dla gospodarzy cel na 351, zanim otwierający Travis Head i Matt Renshaw przetrwali trudną trzynastkę i na koniec osiągnęli wynik 9-0."
-      ],
-      "extended_paragraphs": [
-        "Nowa Zelandia stoi przed słynną wygraną z Australią w Adelajdzie po tym, jak w ostatnim dniu drugiego testu wyznaczyła gospodarzom cel na 351 punktów.",
-        "Nowa Zelandia oświadczyła późnym czwartym dniem, że zapewni potencjalnie ekscytujące zakończenie drugiego testu przeciwko Australii w Adelajdzie.",
-        "Black Caps zakończyli mecz wynikiem 329-8, ustalając dla gospodarzy cel na 351, zanim otwierający Travis Head i Matt Renshaw przetrwali trudną trzynastkę i na koniec osiągnęli wynik 9-0.",
-        "Nowa Zelandia uderzała ostrożnie przez cały dzień, bez większych ambicji, aby szybko przyspieszyć przebieg meczu, gdy otwierający Devon Conway trafił 86 ze 174 piłek, a Glenn Phillips 65 ze 99.",
-        "Mimo to pozostają faworytami do zapewnienia sobie pierwszego zwycięstwa w teście w Australii od 2011 roku, podczas gdy długi dzień gospodarzy na boisku pogorszył się z powodu dalszej obawy przed kontuzjami."
-      ]
-    },
-    {
-      "id": "sport-6-7d1c42",
+      "id": "sport-4-a33136",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
-      "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako MEDIUM.",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Styczniowe transfery Man Utd wymagają „mentalności do walki o utrzymanie”",
-      "original_title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "title": "Dół tabeli Man Utd na Boże Narodzenie – co mówi nam historia?",
+      "original_title": "Man Utd bottom of the table at Christmas - what does history tell us?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "06:37",
+      "time": "18:53",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Tony Pulis wyjaśnia, czego szef Manchesteru United Mauricio Pochettino potrzebuje od styczniowych transferów i dlaczego konieczne są również zmiany w stylu gry.",
-        "To była moja odpowiedź jednemu z prezesów, który zapytał mnie, czego potrzebuję od zawodników, których chcę sprowadzić do klubu borykającego się z trudnościami – i dokładnie to samo będzie dotyczyć Manchesteru United w styczniowym oknie transferowym.",
-        "Znalezienie zawodników z odpowiednią mentalnością, aby stoczyć walkę o utrzymanie w lidze, nigdy nie było łatwe – a dzisiaj też trudno ich znaleźć – ale dla Mauricio Pochettino nadal byliby na wagę złota."
+        "Manchester United w okresie świąt Bożego Narodzenia znajduje się na dnie tabeli Premier League, ale co historia mówi nam o znaczeniu świątecznego stołu?",
+        "Rekordowy 13-krotny zwycięzca Manchesteru United spędzi Boże Narodzenie na dole tabeli Premier League, podczas gdy Arsenal po raz kolejny uplasuje się na szczycie drzewa.",
+        "Gdy zbliżamy się do połowy sezonu, co duchy minionych Świąt mówią nam o swoich szansach na przetrwanie i sukces?"
       ],
       "extended_paragraphs": [
-        "Tony Pulis wyjaśnia, czego szef Manchesteru United Mauricio Pochettino potrzebuje od styczniowych transferów i dlaczego konieczne są również zmiany w stylu gry.",
-        "To była moja odpowiedź jednemu z prezesów, który zapytał mnie, czego potrzebuję od zawodników, których chcę sprowadzić do klubu borykającego się z trudnościami – i dokładnie to samo będzie dotyczyć Manchesteru United w styczniowym oknie transferowym.",
-        "Znalezienie zawodników z odpowiednią mentalnością, aby stoczyć walkę o utrzymanie w lidze, nigdy nie było łatwe – a dzisiaj też trudno ich znaleźć – ale dla Mauricio Pochettino nadal byliby na wagę złota.",
-        "Jedno jest dla mnie jasne po pierwszych pięciu meczach Pochettino w Premier League. W przypadku tej grupy zawodników otwarta strategia oparta na posiadaniu piłki po prostu nie zadziała, niezależnie od tego, czy niektórzy ludzie związani z klubem nadal wierzą, że jest to właściwy kierunek.",
-        "Tak naprawdę nie jestem pewien, czy ci indywidualiści zdają sobie sprawę, że drużyna United po prostu nie jest na to gotowa, mimo że próbując grać totalny futbol od tyłu do przodu, na początku weekendu stracili więcej bramek we wszystkich rozgrywkach – 46 – niż jakikolwiek inny klub z pięciu najlepszych lig Europy w tym sezonie."
+        "Manchester United w okresie świąt Bożego Narodzenia znajduje się na dnie tabeli Premier League, ale co historia mówi nam o znaczeniu świątecznego stołu?",
+        "Rekordowy 13-krotny zwycięzca Manchesteru United spędzi Boże Narodzenie na dole tabeli Premier League, podczas gdy Arsenal po raz kolejny uplasuje się na szczycie drzewa.",
+        "Gdy zbliżamy się do połowy sezonu, co duchy minionych Świąt mówią nam o swoich szansach na przetrwanie i sukces?",
+        "Opublikowano godzinę temu Koszmar Man Utd przed Świętami Bożego Narodzenia Mając zaledwie dwa zwycięstwa w pierwszych 16 meczach, Manchester United podczas Świąt Bożego Narodzenia po raz pierwszy od 1936 roku, kiedy spadł do drugiej ligi, zajmuje ostatnie miejsce w angielskiej najwyższej klasie rozgrywkowej.",
+        "Tylko cztery razy w ciągu 34 sezonów Premier League drużyna z drużyny przetrwała w Boże Narodzenie, a ostatnim z nich był mecz Wilków w sezonie 2022–2023."
       ]
     },
     {
-      "id": "sport-2-5d594c",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
+      "id": "sport-6-f90657",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Anglia rozpoczyna erę Fleminga od zwycięstwa w Republice Południowej Afryki",
-      "original_title": "England begin Fleming era with statement win in South Africa",
+      "title": "Moyes kwestionuje pragnienia, gdy sezon Evertonu wciąż się pogarsza",
+      "original_title": "Moyes questions desire as Everton's season continues to drift",
       "is_foreign": true,
       "lang": "EN",
-      "time": "14:42",
+      "time": "17:50",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Anglia unika pogody w Johannesburgu i pokonuje opór Temby Bavumy, aby zakończyć deklarację zwycięstwem w pierwszym teście przeciwko Republice Południowej Afryki.",
-        "Korespondent krykieta w The Wanderers Opublikowano 20 grudnia 2026 r., 14:35 GMT Zaktualizowano 1 godzinę temu Pierwszy test, The Wanderers (dzień czwarty z pięciu) Republika Południowej Afryki 150 (Baker 3-18) i 332 (Ackerman 124, Bavuma 81; Atkinson 4-51, Robinson 3-69) Anglia uniknęła pogody w Johannesburgu i pokonała opór Temby Bavumy, zapewniając zwycięstwo w pierwszym teście przeciwko Republice Południowej Afryki.",
-        "W końcu przypieczętowując 218 okrążeń triumf w ostatniej sesji czwartego dnia, Anglia w wielkim stylu rozpoczęła panowanie Stephena Fleminga na stanowisku głównego trenera."
+        "David Moyes kwestionuje chęć Evertonu, który poniósł porażkę w Nottingham Forest, przedłużając passę bez zwycięstwa.",
+        "Reporter piłkarski Opublikowano godzinę temu Rozgoryczony David Moyes kwestionował pragnienia Evertonu, gdy sezon Toffees groził dalszą frustracją.",
+        "Porażka z Nottingham Forest przedłużyła serię meczów bez zwycięstwa do sześciu, a Szkot zaliczył 500 meczów w Premier League jako menadżer Toffees."
       ],
       "extended_paragraphs": [
-        "Anglia unika pogody w Johannesburgu i pokonuje opór Temby Bavumy, aby zakończyć deklarację zwycięstwem w pierwszym teście przeciwko Republice Południowej Afryki.",
-        "Korespondent krykieta w The Wanderers Opublikowano 20 grudnia 2026 r., 14:35 GMT Zaktualizowano 1 godzinę temu Pierwszy test, The Wanderers (dzień czwarty z pięciu)",
-        "Republika Południowej Afryki 150 (Baker 3-18) i 332 (Ackerman 124, Bavuma 81; Atkinson 4-51, Robinson 3-69)",
-        "Anglia uniknęła pogody w Johannesburgu i pokonała opór Temby Bavumy, zapewniając zwycięstwo w pierwszym teście przeciwko Republice Południowej Afryki.",
-        "W końcu przypieczętowując 218 okrążeń triumf w ostatniej sesji czwartego dnia, Anglia w wielkim stylu rozpoczęła panowanie Stephena Fleminga na stanowisku głównego trenera."
+        "David Moyes kwestionuje chęć Evertonu, który poniósł porażkę w Nottingham Forest, przedłużając passę bez zwycięstwa.",
+        "Reporter piłkarski Opublikowano godzinę temu Rozgoryczony David Moyes kwestionował pragnienia Evertonu, gdy sezon Toffees groził dalszą frustracją.",
+        "Porażka z Nottingham Forest przedłużyła serię meczów bez zwycięstwa do sześciu, a Szkot zaliczył 500 meczów w Premier League jako menadżer Toffees.",
+        "63-letni Moyes ustanowił w zeszłym miesiącu nowy rekord w ogólnej liczbie rozegranych meczów w klubie – 593, a obecnie brakuje mu 600.",
+        "Zmierzy się on ze swoim byłym klubem Sunderland w drugi dzień świąt, a Everton ma cztery punkty przewagi nad Black Cats i sześć punktów przewagi nad strefą spadkową."
       ]
     },
     {
-      "id": "sport-3-f9c7b5",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
+      "id": "sport-7-568ffb",
+      "entity_tag": "Formuła 1",
+      "sector": "Motorsport",
+      "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Gattuso obdarował 180 osób. Prezenty przywiozła ciężarówka",
+      "title": "Tak świętowali tytuł rodaka w F1. Wrzawa we Włoszech",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "18:55",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290338/gattuso-obdarowal-180-osob-prezenty-przywiozla-ciezarowka",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b27f6a5314622_60874163.jpg",
+      "source_url": "https://sportowefakty.wp.pl/formula-1/1290381/tak-swietowali-tytul-rodaka-w-f1-wrzawa-we-wloszech",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2823aa49d159_52746977.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Gennaro Gattuso przywiózł do Formello ciężarówkę z prezentami dla piłkarzy, sztabu i pracowników Lazio.",
-        "Jego zespół kończy rok na szczycie Serie A.",
-        "Skomentuj Gennaro Gattuso przywiózł do Formello ciężarówkę z prezentami dla piłkarzy, sztabu i pracowników Lazio."
+        "Aż 73 lata czekali Włosi na kolejnego mistrza świata F1.",
+        "Nic więc dziwnego, że tysiące kibiców pojawiły się na torze Imola, by świętować sukces Andrei Kimiego Antonellego.",
+        "20-latek zgotował fanom prawdziwe widowisko."
       ],
       "extended_paragraphs": [
-        "Gennaro Gattuso przywiózł do Formello ciężarówkę z prezentami dla piłkarzy, sztabu i pracowników Lazio. Jego zespół kończy rok na szczycie Serie A.",
-        "Skomentuj Gennaro Gattuso przywiózł do Formello ciężarówkę z prezentami dla piłkarzy, sztabu i pracowników Lazio. Jego zespół kończy rok na szczycie Serie A.",
-        "Trener SS Lazio chciał w ten sposób podkreślić wyjątkowy czas dla rzymskiego klubu. Prezenty trafiły do 180 osób związanych z pierwszym zespołem i zapleczem sportowym.",
-        "Wśród upominków znalazło się 400 butelek wina z renomowanej winnicy oraz 200 panettone zamówionych w cukierni z Toskanii. \"Prezenty rozdano 180 piłkarzom, członkom sztabu technicznego i pracownikom klubu\" - podał dziennik \"Il Messaggero\".",
-        "Lazio po raz pierwszy od 27 lat spędza końcówkę roku na pierwszym miejscu w Serie A. W poprzednim takim przypadku, w sezonie zakończonym zdobyciem mistrzostwa, zespół prowadził Sven-Goran Eriksson."
+        "Aż 73 lata czekali Włosi na kolejnego mistrza świata F1. Nic więc dziwnego, że tysiące kibiców pojawiły się na torze Imola, by świętować sukces Andrei Kimiego Antonellego. 20-latek zgotował fanom prawdziwe widowisko.",
+        "Skomentuj Aż 73 lata czekali Włosi na kolejnego mistrza świata F1. Nic więc dziwnego, że tysiące kibiców pojawiły się na torze Imola, by świętować sukces Andrei Kimiego Antonellego. 20-latek zgotował fanom prawdziwe widowisko.",
+        "Włoskie flagi na trybunach i głośne okrzyki \"Antonelli, Antonelli\" - tak wyglądał tor im. Enzo i Dino Ferrarich w Imoli. Chociaż sezon 2026 w Formule 1 dobiegł już końca, tysiące kibiców postanowiły z bliska zobaczyć nowego mistrza świata.",
+        "Andrea Kimi Antonelli odwdzięczył się fanom za gorące przyjęcie. Kierowca Mercedesa wykonał na torze serię efektownych \"bączków\", po czym wysiadł z samochodu i pozdrowił wiwatujących kibiców.",
+        "Dla urodzonego w pobliskiej Bolonii zawodnika był to wyjątkowy moment. W listopadzie w wieku zaledwie 20 lat został najmłodszym mistrzem świata w historii F1. Tym samym pobił rekord Sebastiana Vettela . Niemiec w 2010 roku, gdy zdobywał pierwszy z czterech tytułów w barwach Red Bull Racing , miał 23 lata."
       ]
     },
     {
-      "id": "sport-5-8c17b5",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Agnieszka poślubiła Bułgara. Mówi, jak ją przyjęli teściowie",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:25",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/sportowybar/1290336/agnieszka-poslubila-bulgara-mowi-jak-ja-przyjeli-tesciowie",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/67b8b6940f9ef5_84833538.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Vladimir Zografski od lat reprezentuje Bułgarię w zawodach Pucharu Świata w skokach narciarskich.",
-        "Sportowiec ma jednak bardzo silne związki z Polską.",
-        "To właśnie w naszym kraju znalazł miłość swojego życia."
-      ],
-      "extended_paragraphs": [
-        "Vladimir Zografski od lat reprezentuje Bułgarię w zawodach Pucharu Świata w skokach narciarskich. Sportowiec ma jednak bardzo silne związki z Polską. To właśnie w naszym kraju znalazł miłość swojego życia.",
-        "1 Komentarz Vladimir Zografski od lat reprezentuje Bułgarię w zawodach Pucharu Świata w skokach narciarskich. Sportowiec ma jednak bardzo silne związki z Polską. To właśnie w naszym kraju znalazł miłość swojego życia.",
-        "Agnieszka Zografska pochodzi z Niegowy w województwie śląskim. Ukończyła studia na kierunku związanym z marketingiem na Uniwersytecie Ekonomicznym w Krakowie. W przeszłości pracowała w uczelnianej telewizji, a następnie związała się zawodowo z tworzeniem treści.",
-        "Od młodości interesowała się skokami narciarskimi. To właśnie zamiłowanie do tej dyscypliny sportu sprawiło, że jej drogi przecięły się z bułgarskim zawodnikiem. Po raz pierwszy spotkali się za pośrednictwem wspólnych znajomych, jednak wówczas przeszkodą w nawiązaniu bliższej relacji okazała się bariera językowa.",
-        "Przełomowym momentem w ich znajomości okazało się spotkanie w 2016 roku. Polka umówiła się wówczas ze skoczkiem na przeprowadzenie wywiadu. Po zakończeniu rozmowy Bułgar zaprosił ją na kolację."
-      ]
-    },
-    {
-      "id": "sport-7-defdaf",
+      "id": "sport-1-5bdca7",
       "entity_tag": "Sport Światowy",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1931,27 +2034,123 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Nie żyje Antti Niemi. Miał 43 lata",
+      "title": "Nie widzi, gdzie rzuca, a i tak wygrywa. Szokujące wyznanie Niemca",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:24",
+      "time": "19:11",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/hokej/1290330/nagla-smierc-zdobywcy-pucharu-stanleya-to-wielki-szok",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b27e84328ba84_85252967.jpg",
+      "source_url": "https://sportowefakty.wp.pl/dart/1290383/nie-widzi-gdzie-rzuca-a-i-tak-wygrywa-szokujace-wyznanie-niemca",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2827a2c021c1_26303041.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Antti Niemi, legendarny fiński bramkarz i triumfator Pucharu Stanleya z Chicago Blackhawks, zmarł nagle w swojej posiadłości.",
-        "Okoliczności oraz bezpośrednia przyczyna zgonu pozostają nieznane.",
-        "1 Komentarz Antti Niemi, legendarny fiński bramkarz i triumfator Pucharu Stanleya z Chicago Blackhawks, zmarł nagle w swojej posiadłości."
+        "Ricardo Pietreczko awansował do drugiej rundy mistrzostw świata w darcie, ale to nie jego zwycięstwo wzbudziło największe zainteresowanie.",
+        "Niemiec po spotkaniu przyznał, że ma problemy ze wzrokiem i nie zawsze widzi, w które pole trafia jego lotka.",
+        "Skomentuj Ricardo Pietreczko awansował do drugiej rundy mistrzostw świata w darcie, ale to nie jego zwycięstwo wzbudziło największe zainteresowanie."
       ],
       "extended_paragraphs": [
-        "Antti Niemi, legendarny fiński bramkarz i triumfator Pucharu Stanleya z Chicago Blackhawks, zmarł nagle w swojej posiadłości. Sportowiec miał 43 lata. Okoliczności oraz bezpośrednia przyczyna zgonu pozostają nieznane.",
-        "1 Komentarz Antti Niemi, legendarny fiński bramkarz i triumfator Pucharu Stanleya z Chicago Blackhawks, zmarł nagle w swojej posiadłości. Sportowiec miał 43 lata. Okoliczności oraz bezpośrednia przyczyna zgonu pozostają nieznane.",
-        "Doniesienia o tragedii przekazali dziennikarze \"Iltalehti\", powołując się na relację rodziny Anttiego Niemiego . - To wielki szok - powiedział teść byłego znakomitego hokeisty i zarazem były reprezentant kraju Timo Nummelin.",
-        "43-latek zmarł w sobotę (19 grudnia) w swoim domu w Vantaa w Finlandii. Jak podaje gazeta, przyczyna śmierci jest nadal niejasna.",
-        "Niemi przeszedł do historii jako pierwszy golkiper z Finlandii, który sięgnął po Puchar Stanleya - dokonał tego w barwach Chicago Blackhawks w 2010 r. Na taflach NHL spędził jedenaście sezonów, zaliczając 464 występy w sezonie zasadniczym. W 2014 r. zdobył z fińską kadrą brązowy medal zimowych igrzysk olimpijskich."
+        "Ricardo Pietreczko awansował do drugiej rundy mistrzostw świata w darcie, ale to nie jego zwycięstwo wzbudziło największe zainteresowanie. Niemiec po spotkaniu przyznał, że ma problemy ze wzrokiem i nie zawsze widzi, w które pole trafia jego lotka.",
+        "Skomentuj Ricardo Pietreczko awansował do drugiej rundy mistrzostw świata w darcie, ale to nie jego zwycięstwo wzbudziło największe zainteresowanie. Niemiec po spotkaniu przyznał, że ma problemy ze wzrokiem i nie zawsze widzi, w które pole trafia jego lotka.",
+        "Ricardo Pietreczko po raz czwarty w karierze występuje na mistrzostwach świata w londyńskim Alexandra Palace. W pierwszej rundzie przyszło mu się zmierzyć z rodakiem Danielem Klosem, dla którego był to debiut w tej imprezie. Choć \"Pikachu\" potrzebował aż dziewięciu lotek meczowych, ostatecznie zapewnił sobie awans.",
+        "Uwagę podczas niemieckiego pojedynku zwracało zachowanie Pietreczki. Zawodnik regularnie pytał sędziego o to, w które pole trafił oraz ile punktów pozostało mu do zamknięcia lega. Jak się później okazało, przyczyną były problemy ze wzrokiem. - Po prostu tego nie widzę. Powiedziałbym, że potrzebuję okularów - przyznał w rozmowie z DAZN.",
+        "ZOBACZ WIDEO: Serena Williams czy Iga Świątek? Maja Chwalińska wskazała najlepszą tenisistkę XXI wieku"
+      ]
+    },
+    {
+      "id": "sport-2-358986",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Anglia wciąż jest „daleka” pomimo zwycięstwa SA – Root",
+      "original_title": "England still 'miles off' despite SA win - Root",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:47",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aa5/live/18a88420-fca0-11f1-b58d-1b7a227a3a13.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Kapitan reprezentacji Anglii Joe Root twierdzi, że jego zespół wciąż jest „bardzo daleko” pomimo imponującego zwycięstwa nad Republiką Południowej Afryki w pierwszym teście w Johannesburgu.",
+        "krykieta w The Wanderers Opublikowano godzinę temu Kapitan reprezentacji Anglii Joe Root powiedział, że jego zespół wciąż jest „o wiele mil od celu”, pomimo imponującego zwycięstwa nad RPA w pierwszym teście w Johannesburgu.",
+        "Turyści poradzili sobie z nieobecnością trzech zawodników pierwszego wyboru w postaci Josha Tongue’a, Jacoba Bethella i Jamiego Smitha – ten ostatni oznaczał awaryjny debiut dla Asa Tribe – i pokonali Proteas 218 runami."
+      ],
+      "extended_paragraphs": [
+        "Kapitan reprezentacji Anglii Joe Root twierdzi, że jego zespół wciąż jest „bardzo daleko” pomimo imponującego zwycięstwa nad Republiką Południowej Afryki w pierwszym teście w Johannesburgu.",
+        "Korespondent ds. krykieta w The Wanderers Opublikowano godzinę temu Kapitan reprezentacji Anglii Joe Root powiedział, że jego zespół wciąż jest „o wiele mil od celu”, pomimo imponującego zwycięstwa nad RPA w pierwszym teście w Johannesburgu.",
+        "Turyści poradzili sobie z nieobecnością trzech zawodników pierwszego wyboru w postaci Josha Tongue’a, Jacoba Bethella i Jamiego Smitha – ten ostatni oznaczał awaryjny debiut dla Asa Tribe – i pokonali Proteas 218 runami.",
+        "Root opisał swój zespół jako słabszy przed testem, ale pokonał mistrzów świata i w wielkim stylu rozpoczął nową erę pod wodzą głównego trenera Stephena Fleminga.",
+        "Anglia prowadzi 1:0 w serii trzech meczów przed drugim testem na Centurion Park, który rozpoczyna się w drugi dzień świąt."
+      ]
+    },
+    {
+      "id": "sport-5-a1df1d",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Real naciska na zmianę stadionu? Wiceprezes odpowiedział jednym słowem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:03",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290382/real-naciska-na-zmiane-stadionu-wiceprezes-odpowiedzial-jednym-slowem",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2826fba5b2a2_16550472.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Real Madryt ma naciskać na trzecioligowca, by ten zrezygnował z prawa do gry na własnym stadionie w Pucharze Króla.",
+        "W Katalonii już ironizują, a w Madrycie stanowczo zaprzeczają.",
+        "W tle sztuczna murawa i problemy z VAR-em."
+      ],
+      "extended_paragraphs": [
+        "Real Madryt ma naciskać na trzecioligowca, by ten zrezygnował z prawa do gry na własnym stadionie w Pucharze Króla. W Katalonii już ironizują, a w Madrycie stanowczo zaprzeczają. W tle sztuczna murawa i problemy z VAR-em.",
+        "Skomentuj Real Madryt ma naciskać na trzecioligowca, by ten zrezygnował z prawa do gry na własnym stadionie w Pucharze Króla. W Katalonii już ironizują, a w Madrycie stanowczo zaprzeczają. W tle sztuczna murawa i problemy z VAR-em.",
+        "Po wyeliminowaniu dwóch przedstawicieli La Ligi - Rayo Vallecano i Malagi - piłkarze rewelacji tegorocznej edycji Pucharu Króla doczekali się wymarzonego przeciwnika. Na początku stycznia do barcelońskiej dzielnicy Gracia mają zawitać Królewscy. Jeszcze przed pierwszym gwizdkiem zrobiło się jednak sporo zamieszania.",
+        "Jak poinformował kataloński Esport3, powołując się na doniesienia \"Marki\", władze Realu Madryt miały rozpocząć naciski zmierzające do przeniesienia spotkania na inny obiekt. Powodem niezadowolenia Królewskich miała być sztuczna nawierzchnia na stadionie Nou Sardenya.",
+        "Podobne informacje przekazała \"La Vanguardia\", której dziennikarze powołali się na źródła w samym katalońskim klubie. Jako alternatywę wskazywano Narcis Sala, czyli stadion innego barcelońskiego trzecioligowca, UE Sant Andreu, który od połowy listopada dysponuje naturalną murawą."
+      ]
+    },
+    {
+      "id": "sport-8-3c5c38",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Spurs robią postępy w WSL, a Man Utd szuka siły do przodu",
+      "original_title": "Spurs make WSL strides as Man Utd seek forward power",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:12",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Tottenham poczynił duże postępy, zamykając się w pierwszej trójce Superligi Kobiet, a Manchester United jest zdeterminowany, aby im dorównać pomimo porażki w niedzielnym spotkaniu.",
+        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej w Leigh Sports Village Opublikowano godzinę temu Tottenham poczynił duże postępy, zbliżając się do pierwszej trójki w Superlidze Kobiet.",
+        "Zespół Martina Ho przeszedł do historii dzięki kluczowemu zwycięstwu 1:0 w Leigh Sports Village w niedzielę – było to pierwsze w historii klubu zwycięstwo nad Manchesterem United w WSL – i zrównał się punktami z trzecią w tabeli London City Lioness."
+      ],
+      "extended_paragraphs": [
+        "Tottenham poczynił duże postępy, zamykając się w pierwszej trójce Superligi Kobiet, a Manchester United jest zdeterminowany, aby im dorównać pomimo porażki w niedzielnym spotkaniu.",
+        "Reporterka BBC Sport dotycząca kobiecej piłki nożnej w Leigh Sports Village Opublikowano godzinę temu Tottenham poczynił duże postępy, zbliżając się do pierwszej trójki w Superlidze Kobiet.",
+        "Zespół Martina Ho przeszedł do historii dzięki kluczowemu zwycięstwu 1:0 w Leigh Sports Village w niedzielę – było to pierwsze w historii klubu zwycięstwo nad Manchesterem United w WSL – i zrównał się punktami z trzecią w tabeli London City Lioness.",
+        "The result caps a huge year for the club in which they have turned ambition into reality under Ho's management.",
+        "Spurs zajmują czwarte miejsce. Czy mają to wszystko, czego potrzeba, aby zająć miejsce w pierwszej trójce kwalifikacji europejskich? United zajmują piąte miejsce – jak daleko muszą jeszcze przebyć pod wodzą nowej trenerki Evy Olid?"
       ]
     }
   ],

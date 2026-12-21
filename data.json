@@ -3,9 +3,9 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.355",
-    "last_updated": "2026-12-21 01:45",
+    "last_updated": "2026-12-21 08:02",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
-    "polish_articles_count": 18,
+    "polish_articles_count": 12,
     "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
@@ -73,24 +73,24 @@
       "symbol": "ZŁOTO (g)",
       "name": "Złoto NBP (PLN/g)",
       "group": "commodities",
-      "price": "491.77 zł",
-      "change": "+0.20%",
-      "is_positive": true
+      "price": "486.88 zł",
+      "change": "-0.99%",
+      "is_positive": false
     },
     {
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$45,937",
-      "change": "-2.19%",
+      "price": "$45,948",
+      "change": "-1.23%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,517",
-      "change": "-3.01%",
+      "price": "$1,523",
+      "change": "-1.71%",
       "is_positive": false
     },
     {
@@ -910,6 +910,38 @@
   ],
   "rynki": [
     {
+      "id": "rynki-1-26a04f",
+      "entity_tag": "Asbis (GPW: ASB)",
+      "sector": "Dystrybucja IT",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Asbis (GPW: ASB) (Dystrybucja IT) (kluczowe liczby: 1,03 mld USD, 161 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "1,03 mld USD",
+        "161 proc."
+      ],
+      "title": "Asbis szacuje, że przychody w listopadzie wzrosły o 161 proc. rdr do ok. 1,03 mld USD (opis)",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "08:34",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Asbis-szacuje-ze-przychody-w-listopadzie-wzrosly-o-161-proc-rdr-do-ok-1-03-mld-USD-opis-9248099.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "Grupa Asbis szacuje, że w listopadzie 2026 r. wypracowała skonsolidowane przychody na poziomie ok. 1,03 mld USD i były one wyższe o 161 proc. od przychodów wypracowanych w listopadzie 2025 r. - poinformowała spółka w komunikacie.",
+        "Obszar tematyczny: Dystrybucja IT (Asbis (GPW: ASB)).",
+        "Kluczowe wartości wskazane w publikacji: 1,03 mld USD, 161 proc.."
+      ],
+      "extended_paragraphs": [
+        "Grupa Asbis szacuje, że w listopadzie 2026 r. wypracowała skonsolidowane przychody na poziomie ok. 1,03 mld USD i były one wyższe o 161 proc. od przychodów wypracowanych w listopadzie 2025 r. - poinformowała spółka w komunikacie.",
+        "Kontekst sektorowy (Dystrybucja IT — Asbis (GPW: ASB)): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,03 mld USD, 161 proc.."
+      ]
+    },
+    {
       "id": "rynki-2-042936",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
@@ -927,7 +959,7 @@
       "source_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Gannon Ken Van Dyke został uniewinniony z czterech innych zarzutów związanych z transakcjami, o dokonanie których był oskarżony.",
         "Żołnierz sił specjalnych armii oskarżony o zawieranie transakcji na platformie prognostycznej Polymarket w związku z amerykańskim nalotem, w wyniku którego pojmano wenezuelskiego przywódcę Nicolása Maduro, został w piątek skazany za oszustwo drogą elektroniczną.",
@@ -942,7 +974,7 @@
       ]
     },
     {
-      "id": "rynki-6-1f6af0",
+      "id": "rynki-5-1f6af0",
       "entity_tag": "NBP / RPP",
       "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
@@ -974,36 +1006,41 @@
       ]
     },
     {
-      "id": "rynki-1-0189a4",
+      "id": "rynki-8-6cb639",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Top picks Trigon DM w sektorze biotech to Ryvu Therapeutics i Medinice",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 0,85 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "0,85 proc."
+      ],
+      "title": "IMGW ostrzega przed marznącymi opadami, intensywnymi opadami śniegu i silnym wiatrem (aktl.)",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:20",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Top-picks-Trigon-DM-w-sektorze-biotech-to-Ryvu-Therapeutics-i-Medinice-9247831.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "time": "13:04",
+      "source": "Bankier Rynki",
+      "source_url": "https://www.bankier.pl/wiadomosc/IMGW-ostrzega-przed-marznacymi-opadami-intensywnymi-opadami-sniegu-i-silnym-wiatrem-aktl-9242943.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "image_url": "https://galeria.bankier.pl/p/4/9/2c9934c24cd077-948-568-126-0-3780-2268.jpg",
+      "image_source": "Fot. / Źródło: Bankier Rynki",
       "lead_story": false,
       "summary_points": [
-        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
+        "Instytut Meteorologii i Gospodarki Wodnej wydał dla siedmiu województw ostrzeżenia I stopnia przed marznącymi opadami.",
+        "W północnej i częściowo wschodniej Polsce obowiązywać będą ostrzeżenia I stopnia przed intensywnymi opadami śniegu, a na południu alerty przed silnym wiatrem.",
+        "Od 2027 roku polscy inwestorzy i oszczędzający zyskają nowe narzędzie – Osobiste Konto Inwestycyjne (OKI)."
       ],
       "extended_paragraphs": [
-        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Instytut Meteorologii i Gospodarki Wodnej wydał dla siedmiu województw ostrzeżenia I stopnia przed marznącymi opadami. W północnej i częściowo wschodniej Polsce obowiązywać będą ostrzeżenia I stopnia przed intensywnymi opadami śniegu, a na południu alerty przed silnym wiatrem.",
+        "Od 2027 roku polscy inwestorzy i oszczędzający zyskają nowe narzędzie – Osobiste Konto Inwestycyjne (OKI). To rachunek, na którym zyski ze sprzedaży instrumentów, dywidendy i odsetki są całkowicie zwolnione z 19-procentowego podatku Belki. W zamian pojawia się roczny podatek od średniej wartości aktywów zgromadzonych na koncie .",
+        "W 2027 roku jego stawka wynosi 0,85 proc. Podatek obejmuje nadwyżkę ponad ustawowe limity zwolnienia dla aktywów kwalifikowanych, ale także pełną wartość aktywów, które nie spełniają warunków do skorzystania ze zwolnienia. Łączny limit zwolnienia wynosi 100 000 zł, w tym maksymalnie 25 000 zł dla określonych aktywów oszczędnościowych , takich jak złotowe środki pieniężne na rachunkach, skarbowe obligacje oszczędnościowe i wybrane produkty zbiorowego inwestowania o najniższym poziomie ryzyka.",
+        "OKI nie jest kontem emerytalnym jak IKE czy IKZE. Środki można wypłacić w dowolnym momencie bez utraty preferencji podatkowych i bez warunków wieku. Można mieć kilka kont OKI w różnych instytucjach (dom maklerski, bank, TFI, etc.), ale limit zwolnienia jest jeden – liczony łącznie dla danego numeru PESEL. Najważniejsze pytanie, które zadaje sobie większość osób już inwestujących, brzmi jednak inaczej: co z pieniędzmi, które już pracują na zwykłych rachunkach maklerskich, w funduszach czy na lokatach? Przenieść je na OKI czy zostawić?",
+        "To wcale nie jest banalna decyzja. W niektórych przypadkach przeniesienie portfela na OKI może przynieść wymierne korzyści podatkowe. W innych będzie oznaczało niepotrzebne zapłacenie podatku, prowizji i narażenie się na ryzyko transakcyjne związane z ponownym zakupem tych samych instrumentów."
       ]
     },
     {
-      "id": "rynki-4-ed9e02",
+      "id": "rynki-3-ed9e02",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -1039,94 +1076,65 @@
       ]
     },
     {
-      "id": "rynki-3-c2f81a",
-      "entity_tag": "Orlen (GPW: PKN)",
-      "sector": "Energetyka & Paliwa",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Orlen przywrócił działanie wszystkich baz paliwowych; stacje obsługują płatności kartą (opis)",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:46",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Orlen-przywrocil-dzialanie-wszystkich-baz-paliwowych-stacje-obsluguja-platnosci-karta-opis-9247710.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Orlen przywrócił działanie wszystkich baz paliwowych zakłóconych przez czwartkowy cyberatak, a stacje obsługują płatności kartą - poinformował Orlen na platformie X.",
-        "Minister cyfryzacji Krzysztof Gawkowski poinformował, że w związku z intensyfikacją cyberataków instytucje państwa działają w stanie podwyższonej gotowości.",
-        "Wydarzenie sklasyfikowano w sektorze: Energetyka & Paliwa (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Orlen przywrócił działanie wszystkich baz paliwowych zakłóconych przez czwartkowy cyberatak, a stacje obsługują płatności kartą - poinformował Orlen na platformie X. Minister cyfryzacji Krzysztof Gawkowski poinformował, że w związku z intensyfikacją cyberataków instytucje państwa działają w stanie podwyższonej gotowości.",
-        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym."
-      ]
-    },
-    {
-      "id": "rynki-5-96a2ac",
+      "id": "rynki-4-ca6840",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Synthaverse sfinalizowało główne działania w ramach procesu refinansowania zadłużenia",
+      "title": "DM BDM podwyższa cenę docelową akcji Synthaverse do 1,94 zł",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:54",
+      "time": "06:32",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Synthaverse-sfinalizowalo-glowne-dzialania-w-ramach-procesu-refinansowania-zadluzenia-9247684.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "source_url": "https://www.bankier.pl/wiadomosc/DM-BDM-podwyzsza-cene-docelowa-akcji-Synthaverse-do-1-94-zl-9248059.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Synthaverse sfinalizowało główne działania w ramach procesu refinansowania zadłużenia - poinformowała spółka w komunikacie.",
+        "Analitycy DM BDM, w raporcie z 21 grudnia, nieznacznie podwyższyli cenę docelową dla akcji Synthaverse do 1,94 zł z 1,9 zł, podtrzymując rekomendację \"sprzedaj\".",
         "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "Synthaverse sfinalizowało główne działania w ramach procesu refinansowania zadłużenia - poinformowała spółka w komunikacie.",
+        "Analitycy DM BDM, w raporcie z 21 grudnia, nieznacznie podwyższyli cenę docelową dla akcji Synthaverse do 1,94 zł z 1,9 zł, podtrzymując rekomendację \"sprzedaj\".",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-7-bfb98e",
-      "entity_tag": "KNF",
-      "sector": "Nadzór Finansowy",
-      "market_impact": "LOW",
+      "id": "rynki-6-0189a4",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących KNF (Nadzór Finansowy) bez bezpośredniego szoku wycenowego.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "KNF podejrzewa manipulacje w obrocie akcjami Medcamp oraz Excellence",
+      "title": "Top picks Trigon DM w sektorze biotech to Ryvu Therapeutics i Medinice",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:30",
+      "time": "11:20",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/KNF-podejrzewa-manipulacje-w-obrocie-akcjami-Medcamp-oraz-Excellence-9247675.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "source_url": "https://www.bankier.pl/wiadomosc/Top-picks-Trigon-DM-w-sektorze-biotech-to-Ryvu-Therapeutics-i-Medinice-9247831.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Komisja Nadzoru Finansowego podejrzewa manipulacje w obrocie akcjami Medcamp oraz Excellence - podała Komisja w komunikacie.",
-        "Komisja złożyła do organów ścigania zawiadomienie o podejrzeniu popełnienia przestępstw manipulacji.",
-        "Wydarzenie sklasyfikowano w sektorze: Nadzór Finansowy (wpływ: LOW)."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "Komisja Nadzoru Finansowego podejrzewa manipulacje w obrocie akcjami Medcamp oraz Excellence - podała Komisja w komunikacie. Komisja złożyła do organów ścigania zawiadomienie o podejrzeniu popełnienia przestępstw manipulacji.",
-        "Kontekst sektorowy (Nadzór Finansowy — KNF): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-8-f903a3",
+      "id": "rynki-7-f903a3",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1163,75 +1171,39 @@
   ],
   "makro": [
     {
-      "id": "makro-1-db3700",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Sztuczna Inteligencja” (kluczowe liczby: 13 proc., 25 proc., 120 proc.) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "13 proc.",
-        "25 proc.",
-        "120 proc."
-      ],
-      "title": "Najbogatsi ludzie świata mają jeszcze więcej pieniędzy. Padł nowy rekord",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:57",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-08/najbogatsi-ludzie-swiata-maja-jeszcze-wiecej-pieniedzy-padl-nowy-rekord/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/u4/u46jhdnu6pb8y2natrgyi1vxv4g57jsz.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": true,
-      "summary_points": [
-        "Na świecie jest już ponad trzy tysiące miliarderów, a ponad dwie trzecie z nich dorobiło się majątku własnymi siłami.",
-        "Najnowszy raport przygotowany przez szwajcarski bank UBS pokazuje, że liczba miliarderów rośnie najszybciej od pięciu lat, a w elitarnym gronie jest coraz więcej kobiet.",
-        "Bogacze mają też coraz więcej."
-      ],
-      "extended_paragraphs": [
-        "Na świecie jest już ponad trzy tysiące miliarderów, a ponad dwie trzecie z nich dorobiło się majątku własnymi siłami. Najnowszy raport przygotowany przez szwajcarski bank UBS pokazuje, że liczba miliarderów rośnie najszybciej od pięciu lat, a w elitarnym gronie jest coraz więcej kobiet. Bogacze mają też coraz więcej. Ich łączny majątek wzrósł w ciągu ostatniego roku o zawrotną kwotę.",
-        "Szczególnie ciekawą grupą opisaną w raporcie są miliarderzy angażujący się w przełomowe przedsięwzięcia, z ang. moonshoot billionaires . UBS naliczył ich 440. Inwestują oni w ambitne, ale obarczone wysokim ryzykiem projekty w takich dziedzinach jak sztuczna inteligencja, eksploracja przestrzeni kosmicznej czy badania nad długowiecznością .",
-        "Z wyliczeń raportu Billionaire Ambitions Report 2026 dla UBS wynika, że w 2026 roku na 47 rynkach objętych analizą były 3302 osoby z majątkiem przekraczającym miliard dolarów amerykańskich . To o 13 proc. więcej niż przed rokiem. Jeszcze bardziej imponujący jest wzrost łącznego majątku miliarderów, obecnie szacowanego na prawie 20 bln dolarów , czyli o 25 proc. więcej niż rok wcześniej i nawet o 120 proc. więcej niż w 2017 roku.",
-        "Gdzie żyją najbogatsi ludzie świata? W samych Stanach Zjednoczonych jest ponad tysiąc miliarderów, a kolejnych 562 to mieszkańcy Chin . W Europie największą liczbą krezusów mogą pochwalić się Niemcy (193), a na kolejnych pozycjach znalazły się Szwajcaria (91) oraz Wielka Brytania (90).",
-        "W 2025 roku 374 kobiety posiadały fortunę o wartości ponad miliarda dolarów. Rok później było ich już 447, a ich łączny majątek przekraczał 2,4 bln dolarów . Co ciekawe, ponad połowa miliarderek zamieszkuje dziś w Azji, a średnia wieku wśród najbogatszych przedsiębiorczyń wynosi 63 lata ."
-      ]
-    },
-    {
-      "id": "makro-3-a1f15d",
+      "id": "makro-2-a1b013",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 51 mld zł, 19 mld zł, 8 tys. zł) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 465 milionów dolarów, 364 miliony funtów, 443 miliony dolarów) wspierający aktywność gospodarczą i siłę nabywczą.",
       "key_metrics": [
-        "51 mld zł",
-        "19 mld zł",
-        "8 tys. zł"
+        "465 milionów dolarów",
+        "364 miliony funtów",
+        "443 miliony dolarów"
       ],
-      "title": "Wzrosną emerytury. Po uchwaleniu budżetu są nowe wyliczenia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "11:06",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-08/emerytury-wzrosna-w-2027-roku-po-uchwaleniu-budzetu-sa-nowe-wyliczenia/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/6i/6ig6f41rycycmw99xkn2dy6ngr2eppg5.png",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
+      "title": "„Dunesday” pomaga pobić rekord kasowy w USA, zarabiając w weekend 465 milionów dolarów",
+      "original_title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "20:05",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": true,
       "summary_points": [
-        "W uchwalonej niedawno przez Sejm ustawie budżetowej na 2027 rok zabezpieczono ponad 51 mld zł na marcową waloryzację emerytur i rent oraz wypłatę 13.",
-        "Wyższe świadczenia otrzyma już w styczniu część seniorów pobierających rentę wdowią, a od marca wszyscy emeryci i renciści.",
-        "Koszt waloryzacji świadczeń emerytalno-rentowych, która nastąpi 1 marca 2027 r., oszacowano na ok. 19 mld zł."
+        "Avengers: Doomsday i Dune: Część trzecia łączą siły, aby zwiększyć weekendową sprzedaż biletów do kin w USA i Kanadzie, pomimo słabych recenzji filmu Disneya.",
+        "Avengers: Doomsday i Dune: Część trzecia zapewniły największy łączny weekend kasowy w historii Ameryki Północnej – monstrualna sprzedaż biletów na wszystkie filmy wynosząca 465 milionów dolarów (364 miliony funtów).",
+        "Łącznie w ten weekend para zarobiła 443 miliony dolarów z całkowitej sprzedaży na rynku amerykańskim i kanadyjskim."
       ],
       "extended_paragraphs": [
-        "W uchwalonej niedawno przez Sejm ustawie budżetowej na 2027 rok zabezpieczono ponad 51 mld zł na marcową waloryzację emerytur i rent oraz wypłatę 13. i 14. emerytury. Wyższe świadczenia otrzyma już w styczniu część seniorów pobierających rentę wdowią, a od marca wszyscy emeryci i renciści.",
-        "Koszt waloryzacji świadczeń emerytalno-rentowych, która nastąpi 1 marca 2027 r., oszacowano na ok. 19 mld zł. Według założeń planu finansowego Funduszu Ubezpieczeń Społecznych (załącznik do ustawy budżetowej) emerytury i renty mogą wzrosnąć o 3,96 proc.",
-        "Przy prognozowanym wskaźniku najniższa emerytura wzrośnie z 1978,49 zł do 2056,84 zł brutto. Na konta osób pobierających ustawowe minimalne świadczenie trafi 1871,72 zł netto, czyli o 71,29 zł więcej niż obecnie.",
-        "ZOBACZ: Były mechanik pobiera blisko 8 tys. zł emerytury. Na wysokie świadczenie miał swój sposób",
-        "Według danych ZUS przeciętna emerytura we wrześniu 2026 r. wyniosła 4525,41 zł brutto. Świadczenie w tej wysokości po waloryzacji zwiększy się o 179,21 zł, do 4704,62 zł brutto (ok. 4016 zł netto)."
+        "Avengers: Doomsday i Dune: Część trzecia łączą siły, aby zwiększyć weekendową sprzedaż biletów do kin w USA i Kanadzie, pomimo słabych recenzji filmu Disneya.",
+        "Avengers: Doomsday i Dune: Część trzecia zapewniły największy łączny weekend kasowy w historii Ameryki Północnej – monstrualna sprzedaż biletów na wszystkie filmy wynosząca 465 milionów dolarów (364 miliony funtów).",
+        "Łącznie w ten weekend para zarobiła 443 miliony dolarów z całkowitej sprzedaży na rynku amerykańskim i kanadyjskim.",
+        "Disney's Doomsday jest kontynuacją najbardziej dochodowego filmu wszechczasów, Avengers: Endgame, a Dune stanowi zakończenie obszernej trylogii science-fiction reżysera Denisa Villeneuve'a. Widzowie mogli zobaczyć oba filmy z tego tygodnia – wydarzenie nazwane przez fanów Dunesday.",
+        "Pojedynek porównano do bitwy „Barbenheimer” z 2023 r. – starcia komedii Barbie z dramatem historycznym „Oppenheimer”, który w weekend otwarcia zarobił w USA prawie 225 mln dolarów."
       ]
     },
     {
@@ -1270,77 +1242,7 @@
       ]
     },
     {
-      "id": "makro-5-ef0343",
-      "entity_tag": "GUS / Makro Polska",
-      "sector": "Makroekonomia",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 3,5 proc.) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "3,5 proc."
-      ],
-      "title": "Polska dogoniła azjatycką potęgę. \"Financial Times\" przypomina słowa Wałęsy",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "12:36",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-07/polska-dogonila-azjatycka-potege-financial-times-przypomina-slowa-walesy/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/wu/wuc174wv714vrusvg6zhrvr8pqxj2tqj.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Rozwój Polski zasługuje na większą uwagę - wskazuje Financial Times, odnosząc się do rozwoju polskiej gospodarki.",
-        "W artykule wskazano, że Polska dogoniła gospodarczo Japonię, a jej stały wzrost pozwala myśleć o wyprzedzeniu przed ten kraj również Wielkiej Brytanii.",
-        "Z doświadczeń Polski płyną wnioski dla innych gospodarek - zaznacza brytyjski dziennik."
-      ],
-      "extended_paragraphs": [
-        "Rozwój Polski zasługuje na większą uwagę - wskazuje Financial Times, odnosząc się do rozwoju polskiej gospodarki. W artykule wskazano, że Polska dogoniła gospodarczo Japonię, a jej stały wzrost pozwala myśleć o wyprzedzeniu przed ten kraj również Wielkiej Brytanii. Z doświadczeń Polski płyną wnioski dla innych gospodarek - zaznacza brytyjski dziennik.",
-        "\"Rozwój Polski zasługuje na większą uwagę\" - wskazuje \"Financial Times\", odnosząc się do rozwoju polskiej gospodarki. W artykule wskazano, że Polska dogoniła gospodarczo Japonię, a jej stały wzrost pozwala myśleć o wyprzedzeniu przed ten kraj również Wielkiej Brytanii. \"Z doświadczeń Polski płyną wnioski dla innych gospodarek\" - zaznacza brytyjski dziennik.",
-        "\"Financial Times\" przypomina słowa byłego prezydenta Lecha Wałęsy, który przed laty zapowiadał zbudowanie w Polsce \"drugiej Japonii\". Zauważa, że na początku lat 90. PKB Polski na osobę z uwzględnieniem parytetu siły nabywczej wynosił około jednej trzeciej japońskiego , a teraz - dzięki temu, że Polska przez ostatnie ćwierćwiecze notowała wzrost średnio 3,5 proc. rocznie - się zrównały.",
-        "Jako przykład potwierdzający, że ten \"bardziej stabilny niż spektakularny\" wzrost bywa niedostrzegany, \"FT\" przywołuje 400-stronicowy raport byłego prezesa Europejskiego Banku Centralnego Mario Draghiego z 2024 roku na temat przyszłości europejskiej konkurencyjności. Polska została w nim wspomniana zaledwie cztery razy i to wyłącznie w przypisach - zauważa dziennik. Jak ocenia, \"rozwój Polski zasługuje na większą uwagę \".",
-        "Wyjaśnia, że bolesne, ale skuteczne odejście od gospodarki planowej w ramach reform Leszka Balcerowicza i późniejsze wpisanie limitu długu publicznego do konstytucji stworzyły podstawy makroekonomicznej stabilizacji , co w połączeniu z elastycznym kursem walutowym pomogło gospodarce przetrwać wstrząsy. Z kolei reforma edukacji wyposażyła Polaków w umiejętności niezbędne do odniesienia sukcesu w warunkach gospodarki rynkowej - pisze \"FT\" - a polscy licealiści osiągają wyniki znacznie powyżej średniej OECD w międzynarodowych testach z matematyki, nauk ścisłych i czytania."
-      ]
-    },
-    {
-      "id": "makro-7-d4e9b0",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 3,8 miliarda dolarów, 2,9 miliarda funtów, 0,3%) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "3,8 miliarda dolarów",
-        "2,9 miliarda funtów",
-        "0,3%"
-      ],
-      "title": "Ogromny popyt na Grand Theft Auto VI zwiększa sprzedaż w sklepach",
-      "original_title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "10:28",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Zniżki z okazji Czarnego Piątku również pomogły zwiększyć popyt, a wolumen sprzedaży wzrósł w listopadzie o 0,3% w porównaniu z poprzednim miesiącem.",
-        "Zniżki z okazji Czarnego Piątku również pomogły w zwiększeniu popytu, a wolumen sprzedaży wzrósł w listopadzie o 0,3% w stosunku do poprzedniego miesiąca, jak podał Urząd Statystyk Krajowych (ONS).",
-        "Starsza statystyka ONS, Hannah Finselbach, powiedziała, że ​​opinie sprzedawców detalicznych wskazują, że dobrze sobie radzili z „grami i konsolami do gier po ostatnich premierach”."
-      ],
-      "extended_paragraphs": [
-        "Zniżki z okazji Czarnego Piątku również pomogły zwiększyć popyt, a wolumen sprzedaży wzrósł w listopadzie o 0,3% w porównaniu z poprzednim miesiącem.",
-        "Zniżki z okazji Czarnego Piątku również pomogły w zwiększeniu popytu, a wolumen sprzedaży wzrósł w listopadzie o 0,3% w stosunku do poprzedniego miesiąca, jak podał Urząd Statystyk Krajowych (ONS).",
-        "Starsza statystyka ONS, Hannah Finselbach, powiedziała, że ​​opinie sprzedawców detalicznych wskazują, że dobrze sobie radzili z „grami i konsolami do gier po ostatnich premierach”.",
-        "Grand Theft Auto VI odnotowało rekordową sprzedaż detaliczną w pierwszym pełnym dniu premiery, osiągając 3,8 miliarda dolarów (2,9 miliarda funtów), co czyni ją największą premierą rozrywki w historii.",
-        "W listopadzie ukazał się także remake The Legend of Zelda: Ocarina of Time, co według ONS również przyczyniło się do wzrostu sprzedaży w zeszłym miesiącu."
-      ]
-    },
-    {
-      "id": "makro-2-a35824",
+      "id": "makro-3-a35824",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1361,12 +1263,12 @@
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Boty AI wykonują rozmowy telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
+        "Boty AI wykonują połączenia telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
         "To jest od lat nagrana na giełdzie wiadomość, witająca sfrustrowanych ludzi na liniach telefonicznych obsługi klienta.",
         "Ale teraz duże i małe firmy zajmujące się sztuczną inteligencją mają boty, które wykonują te połączenia w naszym imieniu – a miliony zaczęły z nich korzystać."
       ],
       "extended_paragraphs": [
-        "Boty AI wykonują rozmowy telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
+        "Boty AI wykonują połączenia telefoniczne w imieniu milionów ludzi – ale jest ostrzeżenie.",
         "To jest od lat nagrana na giełdzie wiadomość, witająca sfrustrowanych ludzi na liniach telefonicznych obsługi klienta.",
         "Ale teraz duże i małe firmy zajmujące się sztuczną inteligencją mają boty, które wykonują te połączenia w naszym imieniu – a miliony zaczęły z nich korzystać.",
         "Wybiera numer i wykonuje połączenie telefoniczne za pomocą syntetycznego głosu, a także ustala, jak odpowiedzieć, szybko analizując, co mówi prawdziwa osoba na końcu linii – wszystko zgodnie z Twoimi wstępnymi instrukcjami.",
@@ -1374,7 +1276,7 @@
       ]
     },
     {
-      "id": "makro-6-72da1a",
+      "id": "makro-1-d01986",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1382,61 +1284,63 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
       "key_metrics": [],
-      "title": "Organ regulacyjny twierdzi, że kartel firm budowlanych zawyżał ceny szkół i szpitali",
-      "original_title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "title": "Zachowaj etykiety i sprzedaj od razu - jak zarobić na niechcianych prezentach świątecznych",
+      "original_title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "is_foreign": true,
       "lang": "EN",
-      "time": "12:20",
+      "time": "00:43",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Konkurencji i Rynków stwierdził, że nielegalny kartel w branży budowlanej sfałszował oferty przetargowe na projekty publiczne.",
-        "Źródło zdjęcia, Getty Creative Autor: Lucy Hooker Reporterka biznesowa Opublikowano 18 grudnia 2026 r., zgodnie z tymczasowymi ustaleniami organu regulacyjnego ds.",
-        "konkurencji, podatnicy zostali obciążeni wielomilionowymi kosztami projektów publicznych, w tym szpitali i szkół, z powodu nielegalnego kartelu działającego w sektorze budowlanym."
+        "Eksperci dzielą się swoimi wskazówkami – od utrzymywania etykiet w nienaruszonym stanie po unikanie oszustów internetowych.",
+        "Moglibyśmy zwrócić lub podarować przedmiot, ale istnieje inna możliwość: sprzedaż go na platformie używanej lub odsprzedaży.",
+        "Tutaj eksperci dzielą się wskazówkami, jak zarobić na niechcianych prezentach świątecznych, unikając jednocześnie pułapek."
       ],
       "extended_paragraphs": [
-        "Urząd ds. Konkurencji i Rynków stwierdził, że nielegalny kartel w branży budowlanej sfałszował oferty przetargowe na projekty publiczne.",
-        "Źródło zdjęcia, Getty Creative Autor: Lucy Hooker Reporterka biznesowa Opublikowano 18 grudnia 2026 r., zgodnie z tymczasowymi ustaleniami organu regulacyjnego ds. konkurencji, podatnicy zostali obciążeni wielomilionowymi kosztami projektów publicznych, w tym szpitali i szkół, z powodu nielegalnego kartelu działającego w sektorze budowlanym.",
-        "Urząd ds. Konkurencji i Rynków (CMA) stwierdził, że dochodzenie wykazało, że oferty zostały sfałszowane „na masową skalę”, co miało wpływ na ponad 1100 przetargów, w tym na prace w domach opieki, uniwersytetach, centrach handlowych i mieszkalnictwie.",
-        "CMA twierdzi, że kontrahenci wzmocnili swoją nielegalną sieć, organizując wycieczki zagraniczne, wydarzenia sportowe i lunche w restauracji serwującej steki.",
-        "Dodała, że ​​firmy „dołożyły znacznych starań”, aby ukryć swoją działalność, korzystając z usług szyfrowania wiadomości i telefonów komórkowych."
+        "Eksperci dzielą się swoimi wskazówkami – od utrzymywania etykiet w nienaruszonym stanie po unikanie oszustów internetowych.",
+        "Moglibyśmy zwrócić lub podarować przedmiot, ale istnieje inna możliwość: sprzedaż go na platformie używanej lub odsprzedaży.",
+        "Tutaj eksperci dzielą się wskazówkami, jak zarobić na niechcianych prezentach świątecznych, unikając jednocześnie pułapek.",
+        "Wiele osób nadal szuka okazji w okresie bezpośrednio po Bożym Narodzeniu, a inne wydają pieniądze na prezenty lub bony, mówi Jasmine Birtles, założycielka MoneyMagpie, witryny poświęconej finansom osobistym.",
+        "Jeśli więc masz zamiar coś sprzedać, zrób to „od razu” na platformach takich jak eBay, Vinted, Facebook Marketplace czy Gumtree."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-5-88b92f",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "tech-7-675815",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Matematyczny problem LEGO pozostawał niepokonany od 2004 roku. Teraz wszystko się zmieniło",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 100 tys. zł) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "100 tys. zł"
+      ],
+      "title": "Prawie 5 dni bez przelewów. Banki w tym roku mają długie święta",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:02",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/matematyka-problem-lego-liczba-konfiguracji",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/lego-klocki-1.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "time": "08:00",
+      "source": "Antyweb Innowacje",
+      "source_url": "https://antyweb.pl/prawie-5-dni-bez-przelewow-banki-w-tym-roku-maja-dlugie-swieta",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2025/12/mbank-2.jpg",
+      "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": true,
       "summary_points": [
-        "Klocki LEGO skrywają zaskakująco wiele matematycznych tajemnic.",
-        "Søren Eilers, profesor z Uniwersytetu Kopenhaskiego, po dwóch dekadach starań rozwiązał jeden z takich problemów.",
-        "Udało mu się dokładnie obliczyć, na ile różnych sposobów można połączyć ze sobą 11 klasycznych klocków LEGO o wymiarach 2 × 4."
+        "Nadchodzący tydzień w polskiej bankowości będzie wyjątkowo krótki i warto wziąć to pod uwagę przy planowaniu płatności.",
+        "Ponieważ Wigilia, 24 grudnia, jest dniem ustawowo wolnym od pracy, standardowe sesje rozliczeniowe zatrzymają się już w środę po południu.",
+        "Jeśli przegapisz właściwą godzinę, wysłane pieniądze dotrą do odbiorcy dopiero po pięciu dniach – w poniedziałek, 28 grudnia."
       ],
       "extended_paragraphs": [
-        "Klocki LEGO skrywają zaskakująco wiele matematycznych tajemnic. Søren Eilers, profesor z Uniwersytetu Kopenhaskiego, po dwóch dekadach starań rozwiązał jeden z takich problemów. O co chodzi? Udało mu się dokładnie obliczyć, na ile różnych sposobów można połączyć ze sobą 11 klasycznych klocków LEGO o wymiarach 2 × 4. Wynik jest trudny do wyobrażenia, wszak mówimy o […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Matematyczny problem LEGO pozostawał niepokonany od 2004 roku. Teraz wszystko się zmieniło \" ? Dodaj CHIP.pl do preferowanych źródeł w Google O co chodzi? Udało mu się dokładnie obliczyć, na ile różnych sposobów można połączyć ze sobą 11 klasycznych klocków LEGO o wymiarach 2 × 4. Wynik jest trudny do wyobrażenia, wszak mówimy o ponad 8,36 tryliona możliwości. Do przeprowadzenia obliczeń potrzebna była moc superkomputera, a w opracowaniu odpowiednich programów pomogła również sztuczna inteligencja.",
-        "Historia tego matematycznego zagadnienia sięga 2004 roku. Wówczas Eilers zauważył, że producent LEGO posługiwał się nieprawidłową wartością opisującą elastyczność klasycznego klocka 2 × 4 w swoich materiałach technicznych. Odkrycie pozornie niewielkiego błędu doprowadziło do znacznie ciekawszego pytania: ile różnych konstrukcji można stworzyć, wykorzystując określoną liczbę identycznych klocków?",
-        "Nie chodziło przy tym o liczbę przypadkowych wież czy prostych układów. Badacze chcieli policzyć wszystkie możliwe sposoby łączenia elementów, uwzględniając ich rzeczywistą geometrię i mechanizm mocowania za pomocą wypustek oraz otworów. Problem okazał się wyjątkowo skomplikowany. Każdy kolejny klocek zmienia bowiem liczbę dostępnych możliwości. Jego położenie, liczba punktów połączenia z pozostałymi elementami i geometria całej konstrukcji wpływają na to, jakie ruchy można wykonać w następnym kroku.",
-        "W przeciwieństwie do rzutu monetą, gdzie każdy kolejny wynik jest niezależny od poprzedniego, w przypadku LEGO każda decyzja konstrukcyjna zmienia cały układ. Nie istnieje więc prosty wzór, który pozwalałby szybko wyznaczyć ostateczny wynik. Przez lata kolejne zespoły badawcze stopniowo zwiększały liczbę elementów, dla których udawało się dokładnie wyznaczyć wszystkie możliwe kombinacje."
+        "Nadchodzący tydzień w polskiej bankowości będzie wyjątkowo krótki i warto wziąć to pod uwagę przy planowaniu płatności.",
+        "Ponieważ Wigilia, 24 grudnia, jest dniem ustawowo wolnym od pracy, standardowe sesje rozliczeniowe zatrzymają się już w środę po południu. Jeśli przegapisz właściwą godzinę, wysłane pieniądze dotrą do odbiorcy dopiero po pięciu dniach – w poniedziałek, 28 grudnia. Systemy bankowe w 2026 roku potrafią wiele, ale na okres świąteczno-noworoczny wciąż biorą sobie wolne. Dla zwykłego użytkownika oznacza to jedno: lepiej nie zostawiać opłacania rachunków ani świątecznych przelewów na ostatnią chwilę.",
+        "Standardowe przelewy międzybankowe w złotych rozlicza system Elixir obsługiwany przez Krajową Izbę Rozliczeniową (KIR). W zwykły dzień roboczy odbywają się trzy sesje: o 9:30, 13:30 oraz 16:00. W weekendy, Wigilię (24 grudnia), oba dni Bożego Narodzenia (25 i 26 grudnia) oraz w Nowy Rok (1 stycznia) system nie pracuje. Warto pamiętać o jeszcze jednym haczyku: godziny podane przez KIR to moment rozliczenia między bankami, ale poszczególne banki często mają własne, wcześniejsze godziny graniczne dla przyjmowania dyspozycji. Jeśli Twój bank zrezygnuje z ostatniej sesji lub wyślesz przelew chwilę za późno, pieniądze zejdą z konta, ale w systemie utkną aż do kolejnego dnia roboczego. W skrajnym przypadku może to być nawet 5 dni.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Środa, 23 grudnia - standardowo: sesje o 9:30, 13:30 i 16:00 24-27 grudnia - brak sesji (dni ustawowo wolne) Czwartek, 31 grudnia - skrócony dzień: tylko dwie sesje 9:30 i 13:30 Piątek, 1 stycznia (Nowy Rok) - brak sesji Jak nie zepsuć sobie świąt? Naturalnym kołem ratunkowym w święta jest Express Elixir (pozwalający przesłać do 100 tys. zł w kilka sekund, teoretycznie 24/7/365) oraz przelewy na telefon BLIK, które działają bez świątecznych przerw. Problem w tym, że infrastruktura poszczególnych banków też przechodzi okna serwisowe, więc warto wcześniej sprawdzić, czy właśnie w momencie pilnej potrzeby nie trafisz na blokadę.",
+        "Scenariusz jest prosty: wszystkie pilne płatności krajowe: rachunki, faktury czy przelewy, które muszą być zaksięgowane przed Wigilią najlepiej zlecić najpóźniej w środę, 23 grudnia przed południem (z zapasem przed ostatnią sesją KIR o 16:00). W razie nagłej potrzeby między świętami zostaje BLIK na numer telefonu lub upewnienie się, czy Twój bank i bank odbiorcy nie mają akurat przerwy w Express Elixir. W Sylwestra pamiętaj o magicznej godzinie - 13:30 - wszystko, co klikniesz później, przywita odbiorcę dopiero w poniedziałek, 4 stycznia 2027 roku."
       ]
     },
     {
@@ -1511,99 +1415,71 @@
       ]
     },
     {
-      "id": "tech-7-956448",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Starship gotowy do startu. Dzisiaj kluczowe będzie złapanie boostera",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:54",
-      "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/starship-gotowy-do-startu-dzisiaj-kluczowe-bedzie-zlapanie-boostera",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/07/starship-flight-13_02.jpg",
-      "image_source": "Fot. / Źródło: Antyweb Innowacje",
-      "lead_story": false,
-      "summary_points": [
-        "Wszystkie oczy miłośników technologii kosmicznych skierowane są dzisiaj na południowy Teksas, gdzie SpaceX prowadzi odliczanie do szesnastego lotu testowego systemu Starship.",
-        "Na 20 minut przed startem, niemal w połowie tankowania, SpaceX zrezygnowało z dzisiejszej próby z powodu wycieku w infrastrukturze naziemnej.",
-        "W związku z tym start został odwołany, paliwo wróci do zbiorników, a zespoły naziemne spróbują naprawić wyciek, aby podjąć drugą próbę jutro."
-      ],
-      "extended_paragraphs": [
-        "Wszystkie oczy miłośników technologii kosmicznych skierowane są dzisiaj na południowy Teksas, gdzie SpaceX prowadzi odliczanie do szesnastego lotu testowego systemu Starship.",
-        "Na 20 minut przed startem, niemal w połowie tankowania, SpaceX zrezygnowało z dzisiejszej próby z powodu wycieku w infrastrukturze naziemnej. W związku z tym start został odwołany, paliwo wróci do zbiorników, a zespoły naziemne spróbują naprawić wyciek, aby podjąć drugą próbę jutro. Dobra wiadomość jest taka, że zarówno w poniedziałek jak i wtorek, prognozy pogody są bardzo dobre, więc wszystko będzie zależało już tylko od sprawności stanowiska startowego.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Cel misji nr 16: pełny odzysk i orbita Dzisiejszy lot to ostatnia w tym roku próba Starshipa i jednocześnie najbardziej ambitny test w dotychczasowej historii SpaceX. Głównym celem misji nr 16 jest dokonanie podwójnego przechwycenia obu stopni rakiety za pomocą mechanicznych ramion wieży startowej podczas jednego lotu. Pierwszy stopień, czyli booster Super Heavy, ma powrócić na stanowisko startowe już około 6,5 minuty po starcie. W tym samym czasie górny stopień, czyli statek Starship, wejdzie na orbitę na wysokość około 275 kilometrów, gdzie umieści 24 satelity Starlink i przeprowadzi serię testów osłony termicznej. Statek pozostanie w kosmosie przez blisko dobę, a dokładniej około 22,5 godziny, aby w poniedziałkowy wieczór powrócić na Ziemię i również wylądować w ramionach wieży, podobnie jak to miało miejsce miesiąc temu.",
-        "Aby lepiej zrozumieć drogę, która doprowadziła inżynierów do tego momentu, warto sięgnąć po opublikowany wczoraj przez SpaceX dokument zatytułowany \" Don't Panic \". W tym blisko półgodzinnym materiale twórcy pokazują kulisy misji nr 15 oraz walkę o podjęcie próby powrotu do Starbase. Okazuje się, że wcale nie było to takie oczywiste, a jedna z kluczowych kwestii była osłona termiczna. Starship w trakcie startu stracił jedną ceramiczną płytkę, które na szczęście nie była w newralgicznym miejscu. Jak wynika z dokumentu, SpaceX bardzo drobiazgowo podchodzi do stanu osłony termicznej i ma wytypowane miejsca, w których jakakolwiek awaria będzie oznaczała porzucenie próby powrotu na stanowisko startowe. Miejmy nadzieje, że tym razem wszystko pójdzie idealnie.",
-        "Jeżeli dzisiejsza próba zakończy się sukcesem, SpaceX zamknie 2026 rok w imponującym stylu, udowadniając, że pełny odzysk największej rakiety w dziejach przestał być jedynie koncepcją, a stał się technologiczną rzeczywistością."
-      ]
-    },
-    {
-      "id": "tech-1-589a0a",
+      "id": "tech-1-77fd94",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Naukowcy dokonali pierwszego w historii pomiaru nowego rodzaju siły elektromagnetycznej",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 529 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "529 milionów"
+      ],
+      "title": "Czym była Gwiazda Betlejemska? Badania podważają jedną z najważniejszych historii Bożego Narodzenia",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "19:57",
+      "time": "07:54",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/nowy-rodzaj-sily-elektromagnetycznej-pomiar",
-      "image_url": "https://konto.chip.pl/uploads/2023/02/energia.jpg",
+      "source_url": "https://www.chip.pl/2026/12/czym-byla-gwiazda-betlejemska-nowe-ustalenia",
+      "image_url": "https://konto.chip.pl/uploads/2023/09/kosmos-niebo.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Przez dziesięciolecia fizycy podejrzewali, że w cieczach zawierających naładowane elektrycznie cząstki może pojawiać się dodatkowy rodzaj oddziaływania elektromagnetycznego.",
-        "Choć jego istnienie przewidywali teoretycznie już w latach 80.",
-        "XX wieku, dopiero teraz udało się przeprowadzić jego bezpośredni pomiar."
+        "Czy Gwiazda Betlejemska, która według biblijnej opowieści wskazała Mędrcom ze Wschodu drogę do nowo narodzonego Jezusa, rzeczywiście była obiektem widocznym na niebie?",
+        "Najnowsze ustalenia w tej sprawie mogą okazać się dla niej wyjątkowo przewrotne.",
+        "Ich autorzy piszą o tym na łamach npj Heritage Science, sugerując, że opis tego zjawiska w Ewangelii według św."
       ],
       "extended_paragraphs": [
-        "Przez dziesięciolecia fizycy podejrzewali, że w cieczach zawierających naładowane elektrycznie cząstki może pojawiać się dodatkowy rodzaj oddziaływania elektromagnetycznego. Choć jego istnienie przewidywali teoretycznie już w latach 80. XX wieku, dopiero teraz udało się przeprowadzić jego bezpośredni pomiar. Stoi za nim międzynarodowy zespół badawczy, który opisał swoje działania w Physical Review Letters. Jak wynika z publikacji, […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Naukowcy dokonali pierwszego w historii pomiaru nowego rodzaju siły elektromagnetycznej \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Stoi za nim międzynarodowy zespół badawczy, który opisał swoje działania w Physical Review Letters . Jak wynika z publikacji, chodzi o pomiar tzw. siły unoszącej elektrolepkościowej. Przeprowadzone badania pozwoliły lepiej zrozumieć, w jaki sposób ruch płynów i oddziaływania elektryczne wpływają na zachowanie mikroskopijnych cząstek.",
-        "Zjawisko to wystąpiło w elektrolicie, czyli cieczy zawierającej swobodnie poruszające się jony. W takim środowisku naładowane cząstki nie tylko przemieszczają się wraz z przepływającym płynem, ale dodatkowo oddziałują ze sobą za pośrednictwem sił elektromagnetycznych.",
-        "Czytaj też: Matematyczny problem LEGO pozostawał niepokonany od 2004 roku. Teraz wszystko się zmieniło",
-        "Już kilka dekad temu naukowcy zauważyli, że w określonych warunkach, na przykład gdy naładowana cząstka przesuwa się w pobliżu naładowanej powierzchni, może pojawić się dodatkowa siła skierowana prostopadle do kierunku ruchu. Nie jest ona zwykłym skutkiem elektrostatycznego odpychania dwóch ładunków o tym samym znaku. Jej źródłem są zaburzenia w rozmieszczeniu jonów oraz zmiany ciśnienia w otaczającym cząstkę płynie. Mechanizm ten pokazuje, iż oddziaływania elektryczne w cieczach mogą prowadzić do efektów, których nie da się wyjaśnić wyłącznie klasycznym obrazem elektrostatyki."
+        "Czy Gwiazda Betlejemska, która według biblijnej opowieści wskazała Mędrcom ze Wschodu drogę do nowo narodzonego Jezusa, rzeczywiście była obiektem widocznym na niebie? Najnowsze ustalenia w tej sprawie mogą okazać się dla niej wyjątkowo przewrotne. Ich autorzy piszą o tym na łamach npj Heritage Science, sugerując, że opis tego zjawiska w Ewangelii według św. Mateusza nie […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Ich autorzy piszą o tym na łamach npj Heritage Science , sugerując, że opis tego zjawiska w Ewangelii według św. Mateusza nie odpowiada zachowaniu żadnego znanego obiektu astronomicznego. W związku z tym pojawiła się teoria, jakoby Gwiazda Betlejemska mogła być przede wszystkim elementem narracji religijnej, a nie zapisem rzeczywistego wydarzenia na niebie.",
+        "Czytaj też: Chińscy astronomowie wykryli 30 bąbli w Drodze Mlecznej. To klucz do rozwikłania innej zagadki",
+        "Właśnie ten ostatni element okazał się największym problemem z punktu widzenia astronomii. Adair przeanalizował 529 milionów możliwych konfiguracji orbit obiektów astronomicznych, uwzględniając proponowane daty narodzin Jezusa między 12 a 1 rokiem p.n.e. W symulacjach uwzględnił między innymi komety, planety i inne potencjalne ciała niebieskie. Badacz sprawdzał, czy którykolwiek z nich mógł poruszać się w sposób odpowiadający opisowi z Ewangelii.",
+        "Wynik okazał się jednoznaczny: żadna z analizowanych konfiguracji nie spełniała wszystkich przyjętych warunków. Niektóre obiekty poruszały się zbyt wolno, inne nie znajdowały się we właściwym kierunku, a jeszcze inne nie mogły sprawiać wrażenia zatrzymujących się nad konkretnym miejscem. Adair przeprowadził również dodatkowe symulacje hipotetycznych obiektów przelatujących bardzo blisko Ziemi. Także one nie pozwoliły odtworzyć opisanego w Biblii zachowania."
       ]
     },
     {
-      "id": "tech-3-fb5871",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-3-9431e1",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Świecące drewno „biohybrydowe”. Szwajcarscy naukowcy wykorzystali naturalną bioluminescencję grzybów",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Azja & Pacyfik (Gospodarka Światowa) (kluczowe liczby: 13%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "13%"
+      ],
+      "title": "Chiny mają problem ze swoim pociągiem przyszłości. Zwykłe pociągi stały się za dobre",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "19:00",
+      "time": "04:35",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/swiecace-drewno-biohybrydowe-szwajcarscy-naukowcy-wykorzystali-naturalna-bioluminescencje-grzybow",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/swiecacy-drewniany-naszyjnik.jpg-1600x900.webp",
+      "source_url": "https://www.chip.pl/2026/12/chiny-hyperloop-kolej-duzych-predkosci-pociag",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/chiny-hyperloop-kolej-duzych-predkosci-pociag.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Badacze znaleźli jednak praktyczne obejście tego problemu – przechowywanie nieużywanych przedmiotów w cieczy działa niczym ładowanie telefonu, co pozwoliło Schwarzemu utrzymać świecenie próbek przez ponad dwa lata.",
-        "W przyszłości naukowcy planują ponadto ograniczać kolonizację grzyba wyłącznie do warstw powierzchniowych lub nienośnych, pozostawiając nienaruszony rdzeń dla zachowania wytrzymałości konstrukcyjnej.",
-        "Wbrew pierwszym skojarzeniom z efektami katastrof jądrowych, świecące drewno „biohybrydowe” – które może znaleźć zastosowanie choćby w nocnych ozdobach ogrodowych czy przyciągającej wzrok biżuterii – ma całkowicie naturalne pochodzenie."
+        "Chiński Hyperloop ma rozpędzać się do 1000 km/h i tym samym zawstydzać nawet samoloty pasażerskie.",
+        "Problem w tym, że Chińczycy tak dobrze radzą sobie z rozwijaniem tradycyjnej kolei, że za kilka lat mogą zacząć się zastanawiać, po co właściwie pakować pociągi do gigantycznych rur.",
+        "Już ponad trzy lata temu pisałem o chińskich planach stworzenia pociągów […] powrót Tech Testy Moto Nauka Publicystyka Grafika poglądowa Chcesz czytać więcej treści jak „ Chiny mają problem ze swoim pociągiem przyszłości."
       ],
       "extended_paragraphs": [
-        "Choć wizja publicznych ogrodów rozświetlonych miękkim, zielonym blaskiem drewnianych ławek, płotów czy płyt chodnikowych brzmi niezwykle obiecująco, przekształcenie takiego materiału w trwałe przedmioty użytkowe wiąże się z poważnym wyzwaniem technologicznym: aby świecenie nie zgasło, zarówno samo drewno, jak i zasiedlający je grzyb muszą pozostać żywe oraz odpowiednio nawodnione, przez co tradycyjne metody obróbki budowlanej całkowicie […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak tłumaczy Francis Schwarze, biotechnolog ze szwajcarskiego instytutu badawczego Empa i główny autor badań opublikowanych na łamach czasopisma Matter & Light , całkowite wyschnięcie klocka powoduje obumarcie grzybni i zanik światła. Badacze znaleźli jednak praktyczne obejście tego problemu – przechowywanie nieużywanych przedmiotów w cieczy działa niczym ładowanie telefonu, co pozwoliło Schwarzemu utrzymać świecenie próbek przez ponad dwa lata. W przyszłości naukowcy planują ponadto ograniczać kolonizację grzyba wyłącznie do warstw powierzchniowych lub nienośnych, pozostawiając nienaruszony rdzeń dla zachowania wytrzymałości konstrukcyjnej.",
-        "Wbrew pierwszym skojarzeniom z efektami katastrof jądrowych, świecące drewno „biohybrydowe” – które może znaleźć zastosowanie choćby w nocnych ozdobach ogrodowych czy przyciągającej wzrok biżuterii – ma całkowicie naturalne pochodzenie.",
-        "Zjawisko to , znane jako foxfire (tzw. błędne ogniki lub próchno świętojańskie), polega na wytwarzaniu przez niektóre gatunki grzybów upiornego, zielonego światła na drodze bioluminescencji podczas rozkładu materii drzewnej. Najstarszy potwierdzony opis tego procesu pochodzi od samego Arystotelesa sprzed 2400 lat, co zdaniem Schwarza wciąż potrafi wywołać mistyczne wrażenie podczas bezpośredniego kontaktu z żywym okazem w ciemnym lesie.",
-        "Aby zbadać, w jaki sposób właściwości różnych gatunków drzew wpływają na intensywność bioluminescencji, zespół z Empa przeprowadził serię eksperymentów z udziałem czterech gatunków: jesionu wyniosłego, buka zwyczajnego, klonu pospolitego oraz sosny zwyczajnej."
+        "Chiński Hyperloop ma rozpędzać się do 1000 km/h i tym samym zawstydzać nawet samoloty pasażerskie. Problem w tym, że Chińczycy tak dobrze radzą sobie z rozwijaniem tradycyjnej kolei, że za kilka lat mogą zacząć się zastanawiać, po co właściwie pakować pociągi do gigantycznych rur. Już ponad trzy lata temu pisałem o chińskich planach stworzenia pociągów […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Grafika poglądowa",
+        "Chcesz czytać więcej treści jak „ Chiny mają problem ze swoim pociągiem przyszłości. Zwykłe pociągi stały się za dobre \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Już ponad trzy lata temu pisałem o chińskich planach stworzenia pociągów szybszych od samolotów , a niespełna dwa lata temu o debiucie nowego najszybszego tradycyjnego pociągu świata . Wtedy też trudno było mi nie zachwycać się tym, co Chińczycy wyczyniają z koleją. Dziś zresztą nadal trudno, ale kiedy tak patrzę na postępy w obu tych przedsięwzięciach, to mam coraz większe wątpliwości co do przyszłości jednego z nich.",
+        "Wyobraźcie sobie, że wsiadacie do pociągu, macie do pokonania 1318 kilometrów i po czterech godzinach oraz ośmiu minutach jesteście już na miejscu. Właśnie tak od 28 grudnia 2026 roku będzie wyglądać najszybsza podróż między Pekinem a Szanghajem. Średnia prędkość? Prawie 319 km/h.",
+        "Czytaj też: Amerykanie testują pociąg elektryczny, który nie wymaga elektryfikacji. Co z tego wyniknie?"
       ]
     },
     {
@@ -1636,6 +1512,38 @@
         "Jednocześnie reżyser (który ma nakręcić dla Amazona nowy film o Jamesie Bondzie) upierał się, że „nie ocenia twórców filmowych korzystających ze sztucznej inteligencji” i dodał, że „nie ma nic dobrego, złego ani niczego”, dopóki technologia ta będzie wykorzystywana jako „narzędzie, przedłużenie ludzkiej kreatywności”.",
         "„Ale jeśli zastąpi to ludzką kreatywność, pojawia się problem” – kontynuował Villeneuve. \"To idea procesu... Jeśli stoję przed komputerem z podpowiedzią i coś piszę, nic tam nie ma. Nie ma nauki, nie ma wiedzy, nie ma doświadczenia życiowego. To po prostu niedomykanie rzeczy, które zostały zrobione wcześniej. \"",
         "„Dune Part Three” jest teraz częścią największego weekendu kasowego w historii – chociaż większość tych pieniędzy trafiła na „Avengers: Doomsday”, który również ma być wolny od sztucznej inteligencji."
+      ]
+    },
+    {
+      "id": "tech-5-589a0a",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Naukowcy dokonali pierwszego w historii pomiaru nowego rodzaju siły elektromagnetycznej",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:57",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/nowy-rodzaj-sily-elektromagnetycznej-pomiar",
+      "image_url": "https://konto.chip.pl/uploads/2023/02/energia.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Przez dziesięciolecia fizycy podejrzewali, że w cieczach zawierających naładowane elektrycznie cząstki może pojawiać się dodatkowy rodzaj oddziaływania elektromagnetycznego.",
+        "Choć jego istnienie przewidywali teoretycznie już w latach 80.",
+        "XX wieku, dopiero teraz udało się przeprowadzić jego bezpośredni pomiar."
+      ],
+      "extended_paragraphs": [
+        "Przez dziesięciolecia fizycy podejrzewali, że w cieczach zawierających naładowane elektrycznie cząstki może pojawiać się dodatkowy rodzaj oddziaływania elektromagnetycznego. Choć jego istnienie przewidywali teoretycznie już w latach 80. XX wieku, dopiero teraz udało się przeprowadzić jego bezpośredni pomiar. Stoi za nim międzynarodowy zespół badawczy, który opisał swoje działania w Physical Review Letters. Jak wynika z publikacji, […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Naukowcy dokonali pierwszego w historii pomiaru nowego rodzaju siły elektromagnetycznej \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Stoi za nim międzynarodowy zespół badawczy, który opisał swoje działania w Physical Review Letters . Jak wynika z publikacji, chodzi o pomiar tzw. siły unoszącej elektrolepkościowej. Przeprowadzone badania pozwoliły lepiej zrozumieć, w jaki sposób ruch płynów i oddziaływania elektryczne wpływają na zachowanie mikroskopijnych cząstek.",
+        "Zjawisko to wystąpiło w elektrolicie, czyli cieczy zawierającej swobodnie poruszające się jony. W takim środowisku naładowane cząstki nie tylko przemieszczają się wraz z przepływającym płynem, ale dodatkowo oddziałują ze sobą za pośrednictwem sił elektromagnetycznych.",
+        "Czytaj też: Matematyczny problem LEGO pozostawał niepokonany od 2004 roku. Teraz wszystko się zmieniło",
+        "Już kilka dekad temu naukowcy zauważyli, że w określonych warunkach, na przykład gdy naładowana cząstka przesuwa się w pobliżu naładowanej powierzchni, może pojawić się dodatkowa siła skierowana prostopadle do kierunku ruchu. Nie jest ona zwykłym skutkiem elektrostatycznego odpychania dwóch ładunków o tym samym znaku. Jej źródłem są zaburzenia w rozmieszczeniu jonów oraz zmiany ciśnienia w otaczającym cząstkę płynie. Mechanizm ten pokazuje, iż oddziaływania elektryczne w cieczach mogą prowadzić do efektów, których nie da się wyjaśnić wyłącznie klasycznym obrazem elektrostatyki."
       ]
     },
     {
@@ -1673,75 +1581,7 @@
   ],
   "swiat": [
     {
-      "id": "swiat-1-0f63a2",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 10 miliardów euro, 9 mld, 850 mln euro) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "10 miliardów euro",
-        "9 mld",
-        "850 mln euro"
-      ],
-      "title": "Ukraina otrzyma ogromne wsparcie. Zełenski podał kwotę",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "23:12",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-20/ukraina-otrzyma-ogromne-wsparcie-zelenski-podal-kwote/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/mk/mkiyw9kwyrs5h1kua14tpuf7hxky9hgk.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": true,
-      "summary_points": [
-        "Ukraina otrzyma blisko 10 miliardów euro wsparcia z Unii Europejskiej - przekazał w niedzielę Wołodymyr Zełenski.",
-        "Prezydent Ukrainy dodał, że większość kwoty zostanie przeznaczona na obronność.",
-        "Jak stwierdził, dzięki temu wsparciu jego kraj w pełni zabezpieczy tegoroczny budżet obronny."
-      ],
-      "extended_paragraphs": [
-        "Ukraina otrzyma blisko 10 miliardów euro wsparcia z Unii Europejskiej - przekazał w niedzielę Wołodymyr Zełenski. Prezydent Ukrainy dodał, że większość kwoty zostanie przeznaczona na obronność. Jak stwierdził, dzięki temu wsparciu jego kraj w pełni zabezpieczy tegoroczny budżet obronny.",
-        "Zełenski o wsparciu z Unii Europejskiej w wysokości blisko 10 miliardów euro poinformował na platformie Telegram. - Dziś odbyła się narada z Brukselą z udziałem ukraińskich dyplomatów. Przygotowujemy decyzję o wsparciu finansowym Ukrainy - ogłosił w opublikowanym oświadczeniu.",
-        "- Już w tym tygodniu mają nadejść nowe transze zarówno na obronę , jak i na wsparcie budżetowe . Liczymy na kwotę 9 mld 850 mln euro, z czego ponad osiem miliardów to płatność na obronę - dodał prezydent Ukrainy. Zełenski stwierdził, że dzięki temu Ukraina w pełni zabezpieczy tegoroczny budżet obronny.",
-        "Zełenski dodał także, że według stanu z pierwszej połowy grudnia wszystkie oddziały Sił Obrony na froncie miały już na koncie ponad 26 tys. zabitych rosyjskich żołnierzy.",
-        "- I to tylko z potwierdzeniem wideo. Oznacza to, że pod koniec miesiąca wynik powinien być dla wroga tak samo dotkliwy, jak w listopadzie . Ukraińskie pozycje na froncie, siła naszych pozycji, to nasz główny filar w dyplomacji, we wszystkich negocjacjach dotyczących gwarancji bezpieczeństwa i pokoju dla Ukrainy - zauważył."
-      ]
-    },
-    {
-      "id": "swiat-3-3e2c5c",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Nowy premier Izraela spotka się z Trumpem. Doradcy o szansie na przełom",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:38",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-20/nowy-premier-izraela-spotka-sie-z-trumpem-chca-wypracowac-wspolna-strategie/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/55/55zqfnut7hum2dsfmke53jvmkvr9uqh4.png",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Gadi Eisenkot spotka się we wtorek z Donaldem Trumpem.",
-        "Amerykański portal Axios poinformował w niedzielę, że nowy premier Izraela chce wypracować wspólną strategię, która określi czym jest zwycięstwo nad Iranem i w jaki sposób można je osiągnąć.",
-        "We wtorek Donald Trump przyjmie nowego premiera Izraela w swojej posiadłości Mar-a-Lago na Florydzie."
-      ],
-      "extended_paragraphs": [
-        "Gadi Eisenkot spotka się we wtorek z Donaldem Trumpem. Amerykański portal Axios poinformował w niedzielę, że nowy premier Izraela chce wypracować wspólną strategię, która określi czym jest zwycięstwo nad Iranem i w jaki sposób można je osiągnąć.",
-        "We wtorek Donald Trump przyjmie nowego premiera Izraela w swojej posiadłości Mar-a-Lago na Florydzie. Będzie to ich pierwsze osobiste spotkanie . Informując o wizycie, prezydent USA zapewnił, że ma bardzo dobre stosunki z Gadi Eisenkotem i będzie się z nim świetnie dogadywał.",
-        "Kilku najważniejszych doradców Trumpa, w tym wiceprezydent J.D. Vance, uważa, że Netanjahu całkowicie błędnie ocenił sytuację w kontekście wojny z Iranem, szczególnie jeśli chodzi o możliwość obalenia irańskiego reżimu. Inni są zdania, że były izraelski premier wielokrotnie próbował manipulować prezydentem USA na przestrzeni ostatnich dwóch lat.",
-        "Jak przekazali portalowi amerykańscy urzędnicy, doradcy Trumpa uważają, że zmiana przywództwa w Izraelu stwarza szansę na przełom w ciągu najbliższych sześciu miesięcy w rozwiązaniu szeregu nierozstrzygniętych konfliktów i napięć na granicach Izraela.",
-        "Wysoki rangą izraelski urzędnik powiedział portalowi, że nowy premier podkreśli podczas rozmowy z Trumpem, że jego nadrzędnym celem jest niedopuszczenie do uzyskania przez Iran zdolności do produkcji broni jądrowej ."
-      ]
-    },
-    {
-      "id": "swiat-4-35e2ba",
+      "id": "swiat-1-35e2ba",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
@@ -1753,23 +1593,57 @@
       "original_title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "is_foreign": true,
       "lang": "EN",
-      "time": "22:19",
+      "time": "06:32",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
       "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń.",
-        "Źródło zdjęcia, Ministerstwo Obrony Ukrainy Tytuł zdjęcia: Most był nieustannie celem ukraińskiego ognia Dalsze strajki na kluczowym moście łączącym Rosję z okupowanym Krymem „całkowicie wstrzymały” ruch kolejowy na półwysep, oznajmił Sztab Generalny Ukrainy.",
-        "W oświadczeniu podano, że siły ukraińskie przeprowadziły w nocy „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej."
+        "Źródło zdjęcia, Ministerstwo Obrony Ukrainy Tytuł zdjęcia: Most był nieustannie celem ukraińskiego ognia Sztab Generalny Ukrainy oświadczył, że „całkowicie wstrzymał” ruch kolejowy na okupowany Krym po kolejnych weekendowych strajkach na kluczowym moście łączącym półwysep z Rosją.",
+        "W niedzielnym oświadczeniu podano, że siły ukraińskie przeprowadziły „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej."
       ],
       "extended_paragraphs": [
         "Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń.",
         "Źródło zdjęcia, Ministerstwo Obrony Ukrainy Tytuł zdjęcia: Most był nieustannie celem ukraińskiego ognia",
-        "Dalsze strajki na kluczowym moście łączącym Rosję z okupowanym Krymem „całkowicie wstrzymały” ruch kolejowy na półwysep, oznajmił Sztab Generalny Ukrainy.",
-        "W oświadczeniu podano, że siły ukraińskie przeprowadziły w nocy „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej.",
-        "Zamieszkujący w Rosji szef regionu powiedział, że Ukraina wystrzeliła podczas nalotu ponad 200 dronów i rakiet. Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń."
+        "Sztab Generalny Ukrainy oświadczył, że „całkowicie wstrzymał” ruch kolejowy na okupowany Krym po kolejnych weekendowych strajkach na kluczowym moście łączącym półwysep z Rosją.",
+        "W niedzielnym oświadczeniu podano, że siły ukraińskie przeprowadziły „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej.",
+        "Zamieszkany w Rosji szef regionu powiedział, że Ukraina wystrzeliła podczas nalotu ponad 200 dronów i rakiet. Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń."
+      ]
+    },
+    {
+      "id": "swiat-4-dd891a",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "MEDIUM",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 18 milionów) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [
+        "18 milionów"
+      ],
+      "title": "USA przygotowują się na burzę, która może spowodować zakłócenia w podróżach w okresie świąt Bożego Narodzenia",
+      "original_title": "US braces for storm that could bring Christmas travel disruption",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "02:09",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "W tym tygodniu na horyzoncie mogą pojawić się deszcz, śnieg i silny wiatr, ponieważ miliony ludzi podróżują na Boże Narodzenie.",
+        "Synoptycy ostrzegają, że mieszkańcy Stanów Zjednoczonych podróżujący w okresie świąt Bożego Narodzenia mogą spotkać się z zakłóceniami związanymi z potężną zimową burzą na horyzoncie.",
+        "System, powstały na skutek spotkania zimnego powietrza arktycznego z ciepłym powietrzem tropikalnym, zacznie się rozwijać we wtorek i ma potrwać do piątku, w Boże Narodzenie."
+      ],
+      "extended_paragraphs": [
+        "W tym tygodniu na horyzoncie mogą pojawić się deszcz, śnieg i silny wiatr, ponieważ miliony ludzi podróżują na Boże Narodzenie.",
+        "Synoptycy ostrzegają, że mieszkańcy Stanów Zjednoczonych podróżujący w okresie świąt Bożego Narodzenia mogą spotkać się z zakłóceniami związanymi z potężną zimową burzą na horyzoncie.",
+        "System, powstały na skutek spotkania zimnego powietrza arktycznego z ciepłym powietrzem tropikalnym, zacznie się rozwijać we wtorek i ma potrwać do piątku, w Boże Narodzenie.",
+        "„To ciepło pomoże zwiększyć ryzyko wystąpienia trudnych warunków pogodowych i nadmiernych opadów w nadchodzącym świątecznym tygodniu” – stwierdziła Narodowa Służba Pogodowa (NWS) w swojej najnowszej prognozie.",
+        "Urzędnicy zajmujący się transportem w USA spodziewają się, że bieżący sezon wakacyjny będzie jednym z najintensywniejszych w transporcie lotniczym od 20 lat, a lotniska przejdą kontrolę około 18 milionów pasażerów."
       ]
     },
     {
@@ -1777,15 +1651,15 @@
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
       "title": "Dziesiątki tysięcy zwolenników Hezbollahu organizują masowe protesty w centrum Bejrutu",
       "original_title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "is_foreign": true,
       "lang": "EN",
-      "time": "17:57",
+      "time": "03:20",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
@@ -1793,111 +1667,47 @@
       "lead_story": false,
       "summary_points": [
         "Protest zwolenników tej grupy zbrojnej odbywa się w czasie najgorszej konfrontacji z państwem libańskim od prawie dwóch dekad.",
-        "W miarę nasilenia się konfliktu z rządem dziesiątki tysięcy zwolenników libańskiej szyickiej grupy zbrojnej Hezbollah przyłączyły się do protestu w centrum Bejrutu.",
-        "Tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem w pobliżu siedziby rządu."
+        "Dziesiątki tysięcy zwolenników libańskiej szyickiej grupy zbrojnej Hezbollah przyłączyły się do protestu w centrum Bejrutu w miarę nasilenia się impasu z rządem.",
+        "W niedzielę w pobliżu siedziby rządu tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem."
       ],
       "extended_paragraphs": [
         "Protest zwolenników tej grupy zbrojnej odbywa się w czasie najgorszej konfrontacji z państwem libańskim od prawie dwóch dekad.",
-        "W miarę nasilenia się konfliktu z rządem dziesiątki tysięcy zwolenników libańskiej szyickiej grupy zbrojnej Hezbollah przyłączyły się do protestu w centrum Bejrutu.",
-        "Tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem w pobliżu siedziby rządu. Co najmniej jedna osoba zginęła po oddaniu strzałów, gdy tłumy opuszczały wiec.",
+        "Dziesiątki tysięcy zwolenników libańskiej szyickiej grupy zbrojnej Hezbollah przyłączyły się do protestu w centrum Bejrutu w miarę nasilenia się impasu z rządem.",
+        "W niedzielę w pobliżu siedziby rządu tłumy machały żółtą flagą grupy i zdjęciami bojowników poległych w wojnach z Izraelem. Co najmniej jedna osoba zginęła po oddaniu strzałów, gdy tłumy opuszczały wiec.",
         "Protest odbywa się w czasie najgorszej konfrontacji ugrupowania z państwem libańskim od prawie dwudziestu lat oraz w następstwie decyzji rządu o rozbrojeniu Hezbollahu.",
-        "Jest to również następstwem porozumienia między Libanem a Izraelem, wynegocjowanego z zewnątrz przez USA na początku tego roku, które grupa szyicka potępiła jako kapitulację. Biuro prezydenta Libanu odrzuciło oskarżenie jako „bezpodstawne”."
+        "Jest to również następstwem porozumienia między Libanem a Izraelem, za pośrednictwem USA na początku tego roku z zewnątrz, które grupa szyicka potępiła jako kapitulację. Biuro prezydenta Libanu odrzuciło oskarżenie jako „bezpodstawne”."
       ]
     },
     {
-      "id": "swiat-5-896743",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
+      "id": "swiat-3-5c87b5",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Big Tech” (Alphabet (NASDAQ: GOOGL)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Problemy w ukraińskiej armii. Większość F-16 nie nadaje się do użycia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:46",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-20/problemy-w-ukrainskiej-armii-wiekszosc-f-16-nie-nadaje-sie-do-uzycia/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ap/apwrn3uhirbti2v5gvv1jg6si1mutxmv.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Ukraińska armia może korzystać jedynie z kilku spośród 43 przekazanych jej myśliwców F-16 - alarmują holenderskie media.",
-        "Powodem mają być opóźnienia w konwersacji samolotów, za którą odpowiada Belgia.",
-        "Minister obrony Holandii zapowiedziała podjęcie odpowiednich działań."
-      ],
-      "extended_paragraphs": [
-        "Ukraińska armia może korzystać jedynie z kilku spośród 43 przekazanych jej myśliwców F-16 - alarmują holenderskie media. Powodem mają być opóźnienia w konwersacji samolotów, za którą odpowiada Belgia. Minister obrony Holandii zapowiedziała podjęcie odpowiednich działań.",
-        "Spośród wszystkich F-16 ofiarowanych ukraińskiej armii przez Danię i Holandię, do użytku nadaje się obecnie mniej niż 10 . 20 maszyn czeka na gruntowny przegląd, do którego zobowiązało się belgijskie przedsiębiorstwo Sabena. Miał on potrwać 12 tygodni. Minęło już 40 jednak tygodni , a Kijów wciąż nie doczekał się umówionej konserwacji.",
-        "Firma naprawcza wskazuje, że problem leży w małej dostępności części zamiennych. Wersję tę potwierdził również ustępujący belgijski minister obrony Theo Francken .",
-        "Ze względu na złożoność prac konserwacyjnych strona ukraińska nie jest w stanie przeprowadzić napraw samodzielnie. Do tego niesprawne, ale potencjalnie groźne w przyszłości maszyny, stać mogłyby się łatwą zdobyczą dla rosyjskiego agresora.",
-        "W związku z tym przeglądy realizowane są w Belgii . Każdy myśliwiec jest poddawany gruntownej inspekcji, a uszkodzone elementy naprawiane po każdych 300 godzinach lotu."
-      ]
-    },
-    {
-      "id": "swiat-6-5f720e",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Premier Izraela Eisenkot mówi, że rząd „nie podda się” po tym, jak protesty przybrały gwałtowny charakter",
-      "original_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "title": "Studentka Stanforda oskarżona o gwałt wraca na zajęcia – wielu mieszkańców kampusu chce wiedzieć dlaczego",
+      "original_title": "Stanford student charged with rape is back in class - many on campus want to know why",
       "is_foreign": true,
       "lang": "EN",
-      "time": "11:14",
+      "time": "02:48",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Tysiące ludzi wyszło na ulice Tel Awiwu po wezwaniach byłego premiera Benjamina Netanjahu.",
-        "Podpis pod rysunkiem, Obejrzyj: Protestujący wychodzą na ulice Tel Awiwu przeciwko nowemu rządowi Izraelski premier Gadi Eisenkot powiedział swojemu gabinetowi „nie poddamy się przemocy” po tym, jak kilkudziesięciu funkcjonariuszy policji zostało rannych w antyrządowych protestach wspieranych przez byłego premiera Benjamina Netanjahu.",
-        "Tysiące prawicowych demonstrantów wyszło w nocy na ulice Tel Awiwu, a niektórzy z nich tupali zdjęcia nowego premiera Izraela lub skandowali „śmierć Arabom”."
+        "Orzeczenie to nadeszło po sprawie na innym elitarnym amerykańskim uniwersytecie, Cornell, która stała się wirusowa i ponownie wywołała ogólnokrajową dyskusję na temat napaści na tle seksualnym na kampusie.",
+        "Stanford, często zaliczany do trzech najlepszych uniwersytetów na świecie, może kosztować ponad 90 000 dolarów (70 500 funtów) rocznie na czesne i zakwaterowanie bez pomocy finansowej.",
+        "Wśród jej absolwentów znajdują się współzałożyciele Google, dyrektor generalny Nvidii Jensen Huang i sędziowie Sądu Najwyższego."
       ],
       "extended_paragraphs": [
-        "Tysiące ludzi wyszło na ulice Tel Awiwu po wezwaniach byłego premiera Benjamina Netanjahu.",
-        "Podpis pod rysunkiem, Obejrzyj: Protestujący wychodzą na ulice Tel Awiwu przeciwko nowemu rządowi",
-        "Izraelski premier Gadi Eisenkot powiedział swojemu gabinetowi „nie poddamy się przemocy” po tym, jak kilkudziesięciu funkcjonariuszy policji zostało rannych w antyrządowych protestach wspieranych przez byłego premiera Benjamina Netanjahu.",
-        "Tysiące prawicowych demonstrantów wyszło w nocy na ulice Tel Awiwu, a niektórzy z nich tupali zdjęcia nowego premiera Izraela lub skandowali „śmierć Arabom”.",
-        "Netanjahu określił protesty przeciwko koalicyjnemu rządowi Eisenkota – utworzonemu przy wsparciu partii arabskich – jako „walkę” o swój dom, dodając, że rząd powinien mieć „solidną większość żydowską”."
-      ]
-    },
-    {
-      "id": "swiat-7-adc7b3",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Serbia zwraca się o pomoc międzynarodową w celu zbadania eksplozji w fabryce",
-      "original_title": "Serbia seeks international help to investigate factory explosion",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "02:00",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Serbia twierdzi, że nie wyklucza żadnej przyczyny eksplozji, w której zginęło 16 osób, choć twierdzi, że urzędnicy amerykańscy obwiniają rosyjskich szpiegów.",
-        "Źródło zdjęcia, Reuters Joanna Hynds Opublikowano 20 grudnia 2026 r. Serbia zwraca się o pomoc międzynarodową w dochodzeniu w sprawie ogromnej eksplozji w fabryce pod Belgradem, w której tydzień temu zginęło 16 osób, a ponad 1700 zostało rannych.",
-        "Tymczasowy prezydent Aleksandar Čupić po sobotnim spotkaniu najwyższego organu bezpieczeństwa kraju powiedział, że serbscy prokuratorzy po raz pierwszy weszli na zniszczone miejsce w czwartek i nie wykluczają żadnej możliwej przyczyny."
-      ],
-      "extended_paragraphs": [
-        "Serbia twierdzi, że nie wyklucza żadnej przyczyny eksplozji, w której zginęło 16 osób, choć twierdzi, że urzędnicy amerykańscy obwiniają rosyjskich szpiegów.",
-        "Źródło zdjęcia, Reuters Joanna Hynds Opublikowano 20 grudnia 2026 r. Serbia zwraca się o pomoc międzynarodową w dochodzeniu w sprawie ogromnej eksplozji w fabryce pod Belgradem, w której tydzień temu zginęło 16 osób, a ponad 1700 zostało rannych.",
-        "Tymczasowy prezydent Aleksandar Čupić po sobotnim spotkaniu najwyższego organu bezpieczeństwa kraju powiedział, że serbscy prokuratorzy po raz pierwszy weszli na zniszczone miejsce w czwartek i nie wykluczają żadnej możliwej przyczyny.",
-        "Z doniesień amerykańskich mediów wynika, że ​​wywiad USA uważa, że ​​za eksplozję odpowiedzialna była rosyjska agencja wywiadu wojskowego, znana jako GRU.",
-        "Rzeczniczka Rosji powiedziała, że ​​Moskwa jest oburzona sugestiami dotyczącymi „rosyjskich powiązań” ze śmiercionośnym wybuchem."
+        "Orzeczenie to nadeszło po sprawie na innym elitarnym amerykańskim uniwersytecie, Cornell, która stała się wirusowa i ponownie wywołała ogólnokrajową dyskusję na temat napaści na tle seksualnym na kampusie.",
+        "Stanford, często zaliczany do trzech najlepszych uniwersytetów na świecie, może kosztować ponad 90 000 dolarów (70 500 funtów) rocznie na czesne i zakwaterowanie bez pomocy finansowej. Wśród jej absolwentów znajdują się współzałożyciele Google, dyrektor generalny Nvidii Jensen Huang i sędziowie Sądu Najwyższego.",
+        "„Ten uniwersytet, sama nazwa, całkowicie zmienia twoją ścieżkę kariery. Jeśli więc przydarzy ci się coś złego, nie możesz po prostu wyjechać” – powiedział BBC jeden ze studentów.",
+        "To problem, z którym borykają się niektórzy studenci, gdy wyszło na jaw, że obecny student, oskarżony o zgwałcenie kolegi w 2022 roku i stojący przed procesem o gwałt, został w tym semestrze wpuszczony na kampus.",
+        "Leo Rossitter, lat 24, student ekonomii i informatyki, został oskarżony przez prokuratorów w hrabstwie Santa Clara o gwałt z użyciem siły, penetrację seksualną z użyciem siły i kopulację oralną z użyciem siły na innym, już byłym studentu. Zaprzecza wszelkim zarzutom, a jego proces ma się rozpocząć 26 kwietnia przyszłego roku."
       ]
     }
   ],
@@ -1911,7 +1721,7 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Man Utd na dole tabeli na Boże Narodzenie – co mówi nam historia?",
+      "title": "Dół tabeli Man Utd na Boże Narodzenie – co mówi nam historia?",
       "original_title": "Man Utd bottom of the table at Christmas - what does history tell us?",
       "is_foreign": true,
       "lang": "EN",
@@ -1931,104 +1741,43 @@
         "Podpis pod rysunkiem: Liderzy Arsenalu pokonali Manchester United 3:2 i na Boże Narodzenie pozostawili ich na dnie tabeli",
         "Rekordowy 13-krotny zwycięzca Manchesteru United spędzi Boże Narodzenie na dole tabeli Premier League, podczas gdy Arsenal po raz kolejny uplasuje się na szczycie drzewa.",
         "Gdy zbliżamy się do połowy sezonu, co duchy minionych Świąt mówią nam o swoich szansach na przetrwanie i sukces?",
-        "Opublikowano 7 godzin temu Koszmar Man Utd przed Świętami Bożego Narodzenia Mając zaledwie dwa zwycięstwa w pierwszych 16 meczach, Manchester United podczas Świąt Bożego Narodzenia po raz pierwszy od 1936 roku, kiedy spadł do drugiej ligi, zajmuje ostatnie miejsce w angielskiej najwyższej klasie rozgrywkowej."
+        "Opublikowano 13 godzin temu Koszmar Man Utd przed Świętami Bożego Narodzenia Mając zaledwie dwa zwycięstwa w pierwszych 16 meczach, Manchester United podczas Świąt Bożego Narodzenia po raz pierwszy od 1936 roku, kiedy spadł do drugiej ligi, zajmuje ostatnie miejsce w angielskiej najwyższej klasie rozgrywkowej."
       ]
     },
     {
-      "id": "sport-1-3c8610",
+      "id": "sport-5-9853ce",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Znamy półfinałowe pary Pucharu Ligi Angielskiej. W finale może dojść do hitu",
+      "title": "\"Awaryjne lądowanie\". Polka wyznała, co ją spotkało",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:26",
+      "time": "07:59",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290407/znamy-polfinalowe-pary-pucharu-ligi-angielskiej-w-finale-moze-dojsc-do-hitu",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/69aca02b238859_67632328.jpg",
+      "source_url": "https://sportowefakty.wp.pl/tenis/1290431/awaryjne-ladowanie-polka-wyznala-co-ja-spotkalo",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b28d7cdeb8f25_22974672.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Dwóch wielkich faworytów pozostało w walce o Puchar Ligi Angielskiej.",
-        "Los sprawił, że możemy być świadkami hitowego finału.",
-        "Skomentuj Dwóch wielkich faworytów pozostało w walce o Puchar Ligi Angielskiej."
+        "Magda Linette ma za sobą nieplanowaną wizytę na Islandii.",
+        "Samolot, którym podróżowała Polka, musiał awaryjnie lądować, o czym nasza tenisistka poinformowała za pośrednictwem mediów społecznościowych.",
+        "Skomentuj Magda Linette ma za sobą nieplanowaną wizytę na Islandii."
       ],
       "extended_paragraphs": [
-        "Dwóch wielkich faworytów pozostało w walce o Puchar Ligi Angielskiej. Los sprawił, że możemy być świadkami hitowego finału.",
-        "Skomentuj Dwóch wielkich faworytów pozostało w walce o Puchar Ligi Angielskiej. Los sprawił, że możemy być świadkami hitowego finału.",
-        "W półfinałowych parach Everton wpadł na Manchester City, zaś Liverpool zmierzy się z Crystal Palace.",
-        "Na tym etapie przewidziano już dwumecze, a ich pierwszymi gospodarzami będą \"The Toffees\" i \"The Reds\".",
-        "Taki układ rywalizacji oznacza, że jeśli nie dojdzie do niespodzianek, to w finale na Wembley naprzeciw siebie mogą stanąć Manchester City i Liverpool."
+        "Magda Linette ma za sobą nieplanowaną wizytę na Islandii. Samolot, którym podróżowała Polka, musiał awaryjnie lądować, o czym nasza tenisistka poinformowała za pośrednictwem mediów społecznościowych.",
+        "Skomentuj Magda Linette ma za sobą nieplanowaną wizytę na Islandii. Samolot, którym podróżowała Polka, musiał awaryjnie lądować, o czym nasza tenisistka poinformowała za pośrednictwem mediów społecznościowych.",
+        "Magda Linette podzieliła się z kibicami wrażeniami z niespodziewanego pobytu na Islandii . Poznanianka znalazła się w tym kraju w wyniku zmiany trasy lotu, a nie, jak to zazwyczaj bywa w przypadku profesjonalnych sportowców, z uwagi na turniej czy zgrupowanie.",
+        "\"Wsiadając do samolotu, zwykle wiem, gdzie i kiedy wyląduję... Moja pierwsza wizyta na Islandii zaczęła się od awaryjnego lądowania i tak zamiast dotrzeć do celu, spędziłam kilka dni w miejscu, którego zupełnie nie miałam w planach\" - napisała Polka na Instagramie.",
+        "Wiele wskazuje na to, że Linette była pasażerką rejsu AF92 linii Air France z Paryża do Miami. W piątek (18 grudnia) załoga Boeinga 777 zmieniła kurs nad Atlantykiem po uruchomieniu alarmu w luku bagażowym. Jak poinformował przewoźnik w komunikacie przekazanym agencji AFP, na pokładzie znajdowały się łącznie 309 osób - 293 pasażerów i 16 członków personelu."
       ]
     },
     {
-      "id": "sport-3-1aaddd",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Niemiec zareagował na plotki o Lewandowskim. \"Powinni rozważyć zrobienie wyjątku\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:02",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290406/niemiec-zareagowal-na-plotki-o-lewandowskim-powinni-rozwazyc-zrobienie-wyjatku",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b28505379b280_68070670.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Doniesienia o możliwym powrocie Roberta Lewandowskiego do Bayernu Monachium wywołały reakcję Chucka Smitha.",
-        "Publicysta portalu Bavarian Football Works uważa, że bawarski klub powinien poważnie rozważyć ponowne sprowadzenie polskiego napastnika.",
-        "3 Komentarze Doniesienia o możliwym powrocie Roberta Lewandowskiego do Bayernu Monachium wywołały reakcję Chucka Smitha."
-      ],
-      "extended_paragraphs": [
-        "Doniesienia o możliwym powrocie Roberta Lewandowskiego do Bayernu Monachium wywołały reakcję Chucka Smitha. Publicysta portalu Bavarian Football Works uważa, że bawarski klub powinien poważnie rozważyć ponowne sprowadzenie polskiego napastnika.",
-        "3 Komentarze Doniesienia o możliwym powrocie Roberta Lewandowskiego do Bayernu Monachium wywołały reakcję Chucka Smitha. Publicysta portalu Bavarian Football Works uważa, że bawarski klub powinien poważnie rozważyć ponowne sprowadzenie polskiego napastnika.",
-        "Kontuzja Harry'ego Kane'a sprawiła, że Bayern Monachium musi radzić sobie bez swojego podstawowego napastnika. W kontekście potencjalnego wzmocnienia ofensywy Bawarczyków pojawiło się nazwisko Roberta Lewandowskiego . Jak informował Florian Plettenberg ze Sky Sport, w klubie dyskutowano na temat Polaka, choć obecnie nie jest on celem transferowym na zimowe okno.",
-        "Do tych doniesień odniósł się Chuck Smith z portalu Bavarian Football Works. Publicysta uważa, że mimo zaawansowanego wieku reprezentanta Polski władze Bayernu nie powinny rezygnować z pomysłu jego sprowadzenia. \"Bayern Monachium powinien poważnie rozważyć zrobienie wyjątku\" - napisał.",
-        "Zdaniem Smitha największym atutem Lewandowskiego jest to, że doskonale zna realia panujące w Monachium. Polak przez osiem sezonów zdobywał bramki i sięgał po trofea w barwach bawarskiego klubu. Publicysta przekonuje, że doświadczony napastnik nie potrzebowałby wiele czasu na aklimatyzację i mógłby wypełnić lukę powstałą po kontuzji Kane'a."
-      ]
-    },
-    {
-      "id": "sport-4-300f8a",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Arsenal ma przewagę w rywalizacji pięcioma golami i na Boże Narodzenie pozostawia Man Utd na dnie tabeli",
-      "original_title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "20:03",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Obecni mistrzowie Arsenalu utrzymają się w zwycięstwie 3:2 nad Manchesterem United i odzyskają sześciopunktową przewagę na szczycie Premier League i przed Bożym Narodzeniem wyprzedzą drużynę Mauricio Pochettino.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną.",
-        "Wydarzenie sklasyfikowano w sektorze: Sport Międzynarodowy (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Obecni mistrzowie Arsenalu utrzymają się w zwycięstwie 3:2 nad Manchesterem United i odzyskają sześciopunktową przewagę na szczycie Premier League i przed Bożym Narodzeniem wyprzedzą drużynę Mauricio Pochettino.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną"
-      ]
-    },
-    {
-      "id": "sport-5-cf3e61",
+      "id": "sport-1-04e128",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2036,31 +1785,159 @@
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Koszmar Feyenoordu. Moder nie pomógł",
+      "title": "Niecodzienne sceny. Piłkarze nagle padli na murawę. Oto powód",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:59",
+      "time": "08:01",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290405/koszmar-feyenoordu-moder-nie-pomogl",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b284e1fc2a669_56402617.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290429/niecodzienne-sceny-pilkarze-nagle-padli-na-murawe-oto-powod",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b28db584d5894_70573191.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Feyenoord Rotterdam wciąż pogrążony w kryzysie.",
-        "Zespół Jakuba Modera poniósł dotkliwą porażkę w 17.",
-        "kolejce Eredivisie, przegrywając z FC Twente 1:4."
+        "Do niecodziennych scen doszło podczas meczu piłkarskiego w Beninie.",
+        "Na murawie pojawił się rój pszczół, a zawodnicy i sędzia musieli położyć się na ziemi.",
+        "Spotkanie zostało przerwane."
       ],
       "extended_paragraphs": [
-        "Feyenoord Rotterdam wciąż pogrążony w kryzysie. Zespół Jakuba Modera poniósł dotkliwą porażkę w 17. kolejce Eredivisie, przegrywając z FC Twente 1:4. Powody do zadowolenia mają za to dwaj inni Polacy.",
-        "Skomentuj Feyenoord Rotterdam wciąż pogrążony w kryzysie. Zespół Jakuba Modera poniósł dotkliwą porażkę w 17. kolejce Eredivisie, przegrywając z FC Twente 1:4. Powody do zadowolenia mają za to dwaj inni Polacy.",
-        "Krzysztof Kurowski i Michał Rosiak znaleźli się w wyjściowej jedenastce ekipy z Enschede. Spotkanie nie rozpoczęło się jednak po ich myśli. Już w 9. minucie miejscowych na prowadzenie wyprowadził Gjivai Zechiel. Pół godziny po pierwszym gwizdku drugi z naszych rodaków obejrzał żółtą kartkę.",
-        "W przerwie Sipke Hulshoff zdecydował się wprowadzić na murawę reprezentanta Polski, który zastąpił Charlesa Vanhoutte'a. Zaledwie trzy minuty po wznowieniu gry gospodarze musieli sobie radzić w osłabieniu. Drugą żółtą kartkę obejrzał Shaqueel van Persie, syn słynnego Robina.",
-        "Goście bezlitośnie wykorzystali przewagę liczebną. W odstępie dziesięciu minut dwukrotnie do siatki trafił Daouda Weidmann. Później sposób na pokonanie bramkarza znaleźli również Younes Taha i Kristian Hlynsson."
+        "Do niecodziennych scen doszło podczas meczu piłkarskiego w Beninie. Na murawie pojawił się rój pszczół, a zawodnicy i sędzia musieli położyć się na ziemi. Spotkanie zostało przerwane.",
+        "Skomentuj Do niecodziennych scen doszło podczas meczu piłkarskiego w Beninie. Na murawie pojawił się rój pszczół, a zawodnicy i sędzia musieli położyć się na ziemi. Spotkanie zostało przerwane.",
+        "Piłkarze Espoir FC de Savalou podejmowali Djeffa FC w ramach rozgrywek najwyższej klasy rozgrywkowej w Beninie . W 40. minucie, przy prowadzeniu gospodarzy 1:0, na boisku niespodziewanie pojawił się rój pszczół .",
+        "Zawodnicy natychmiast padli na murawę. Niektórzy próbowali oddalić się od owadów, czołgając się lub przetaczając po trawie. Następnie ruszyli w kierunku ławek rezerwowych . Arbiter był zmuszony przerwać rywalizację (zobacz wideo poniżej).",
+        "Gdy rój pszczół opuścił boisko, sędzia dał sygnał do wznowienia spotkania. Piłkarze oraz członkowie sztabów szkoleniowych wrócili na murawę, a mecz udało się dokończyć bez kolejnych zakłóceń."
       ]
     },
     {
-      "id": "sport-6-3999b7",
+      "id": "sport-3-0efb52",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Domeny Widzewa przeniesione do Panattoni w Luksemburgu. Mamy komentarz klubu",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "08:00",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290341/domeny-widzewa-przeniesione-do-panattoni-w-luksemburgu-mamy-komentarz-klubu",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b27ff178b97a8_28237737.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Domeny internetowe Widzewa odnalazłem w Luksemburgu.",
+        "Klub wyjaśnia sytuację i uspokaja.",
+        "Skomentuj Domeny internetowe Widzewa odnalazłem w Luksemburgu."
+      ],
+      "extended_paragraphs": [
+        "Domeny internetowe Widzewa odnalazłem w Luksemburgu. Co się dzieje? - pyta kibic Widzewa. Klub wyjaśnia sytuację i uspokaja.",
+        "Skomentuj Domeny internetowe Widzewa odnalazłem w Luksemburgu. Co się dzieje? - pyta kibic Widzewa. Klub wyjaśnia sytuację i uspokaja.",
+        "Gdy 11 lat temu klub z al. Piłsudskiego w Łodzi powstał jak feniks z popiołów po bankructwie i upadku, nie miał właściwie nic: stadionu, boisk, sprzętu, drużyny, nawet koszulek i piłek. Nie miał też prawa do nazwy, dlatego - za sprawą grupy kibiców - odrodził się jako Reaktywacja Tradycji Sportowych (zamiast Robotnicze Towarzystwo Sportowe) Widzew.",
+        "Prawa do herbu i domen internetowych miał syndyk. Prawnicy, a prywatnie fani klubu, długo walczyli o ich odzyskanie. Trzeba było zapłacić, ale udało się. Zdecydowano, że ktokolwiek w przyszłości nie byłby właścicielem Widzewa, to tradycji i historii, sztandaru, herbu, wszystkiego, co ważne, chronić będzie Stowarzyszenie RTS.",
+        "Od marca 2025 roku większościowy pakiet widzewskiej spółki ma Robert Dobrzycki, szef firmy Panattoni, jednego z największych na świecie deweloperów nieruchomości przemysłowych i logistycznych. To również kibic Widzewa od kilku dekad. Dobrzycki wielokrotnie deklarował poszanowanie dla historii, tradycji i tożsamości klubu. - Chcę poprawić sposób funkcjonowania Widzewa, a nie zmienić to, czym Widzew jest. Historia, tradycja i społeczność tego Klubu są dla mnie bardzo ważne - to cytat z jego najnowszego wywiadu dla oficjalnej strony Widzewa, widzew.com ."
+      ]
+    },
+    {
+      "id": "sport-4-aa5fb9",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Greaves tworzy historię swoim powrotem i zwycięstwami Littlera",
+      "original_title": "Greaves makes history with comeback & Littler wins",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:33",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/28fa/live/1759eba0-fcc2-11f1-b63c-8d24fe593558.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Beau Greaves dokonała niesamowitego powrotu i stała się drugą kobietą, która dotarła do trzeciej rundy Mistrzostw Świata PDC, podczas gdy obrońca tytułu Luke Littler kontynuuje swoją pogoń za trzecim z rzędu tytułem.",
+        "Beau Greaves dokonała niesamowitego powrotu, stając się drugą kobietą, która dotarła do trzeciej rundy Mistrzostw Świata PDC, podczas gdy obrońca tytułu Luke Littler kontynuował swoją pogoń za trzecim z rzędu tytułem.",
+        "Greaves wyszła z dwóch setów z Niemką Gabrielem Clemensem, aby naśladować Fallon Sherrock, która w swoim debiucie w turnieju w 2020 roku wygrała dwa mecze."
+      ],
+      "extended_paragraphs": [
+        "Beau Greaves dokonała niesamowitego powrotu i stała się drugą kobietą, która dotarła do trzeciej rundy Mistrzostw Świata PDC, podczas gdy obrońca tytułu Luke Littler kontynuuje swoją pogoń za trzecim z rzędu tytułem.",
+        "Beau Greaves dokonała niesamowitego powrotu, stając się drugą kobietą, która dotarła do trzeciej rundy Mistrzostw Świata PDC, podczas gdy obrońca tytułu Luke Littler kontynuował swoją pogoń za trzecim z rzędu tytułem.",
+        "Greaves wyszła z dwóch setów z Niemką Gabrielem Clemensem, aby naśladować Fallon Sherrock, która w swoim debiucie w turnieju w 2020 roku wygrała dwa mecze.",
+        "22-latek z Doncaster zaliczył sensacyjny efekt wybielania w pierwszej rundzie przeciwko ósmemu rozstawionemu Jamesowi Wade'owi i zaliczył tutaj kolejny inspirujący występ.",
+        "Musiała to jednak zrobić na własnej skórze, gdyż były półfinalista Clemens początkowo wyszedł na prowadzenie, aby uciszyć tłum."
+      ]
+    },
+    {
+      "id": "sport-6-0b3295",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Profesjonalna i zdyscyplinowana Anglia jest właśnie tym, czego potrzebowano - Agnew",
+      "original_title": "Professional & disciplined England is just what was needed - Agnew",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "06:23",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e226/live/27604720-fc8f-11f1-9ed3-398e6ca8259e.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Stephen Fleming i Joe Root zapewnili profesjonalny i zdyscyplinowany występ, na jaki Anglia liczyła podczas pierwszego zwycięstwa testowego nad Republiką Południowej Afryki, pisze Jonathan Agnew.",
+        "Korespondent BBC Cricket Opublikowano godzinę temu To bardzo wcześnie, ale dla nowego reżimu wyjazd do Johannesburga i pokonanie Republiki Południowej Afryki w pierwszym meczu jest oczywiście wspaniałym osiągnięciem.",
+        "Zwycięstwo Anglii w pierwszym teście było jednym z ich najlepszych w ostatnim czasie na wyjeździe."
+      ],
+      "extended_paragraphs": [
+        "Stephen Fleming i Joe Root zapewnili profesjonalny i zdyscyplinowany występ, na jaki Anglia liczyła podczas pierwszego zwycięstwa testowego nad Republiką Południowej Afryki, pisze Jonathan Agnew.",
+        "Korespondent BBC Cricket Opublikowano godzinę temu To bardzo wcześnie, ale dla nowego reżimu wyjazd do Johannesburga i pokonanie Republiki Południowej Afryki w pierwszym meczu jest oczywiście wspaniałym osiągnięciem.",
+        "Zwycięstwo Anglii w pierwszym teście było jednym z ich najlepszych w ostatnim czasie na wyjeździe.",
+        "Ale, co równie istotne, był to dokładnie taki rodzaj profesjonalnego występu, jakiego oczekiwaliśmy pod wodzą Joe Roota i nowego trenera Stephena Fleminga – takiego występu oczekiwaliśmy od dwóch spokojnych i wyważonych mężczyzn.",
+        "Podczas przygotowań nie obyło się bez głupich komentarzy. Na boisku było mniej ekstrawaganckich momentów, które stały się kijem do pokonania reżimu Bazballa – pod wodzą Bena Stokesa i Brendona McCulluma."
+      ]
+    },
+    {
+      "id": "sport-7-bafdbb",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "\"Ustawiało przebieg meczu\". Winiarski mówi, dlaczego Polacy przegrali finał KMŚ",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "07:52",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/siatkowka/1290409/ustawialo-przebieg-meczu-winiarski-mowi-dlaczego-polacy-przegrali-final-kms",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b28d9c1cc0752_48414112.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Aluron CMC Warta Zawiercie przegrała w finale KMŚ z Sir Sicoma Monini Perugia (0:3).",
+        "- Jestem dumny z drużyny, bo każdy zostawił na boisku wszystko, co miał - mówi trener Zawiercian Michał Winiarski po historycznym srebrnym medalu.",
+        "Skomentuj Aluron CMC Warta Zawiercie przegrała w finale KMŚ z Sir Sicoma Monini Perugia (0:3)."
+      ],
+      "extended_paragraphs": [
+        "Aluron CMC Warta Zawiercie przegrała w finale KMŚ z Sir Sicoma Monini Perugia (0:3). - Jestem dumny z drużyny, bo każdy zostawił na boisku wszystko, co miał - mówi trener Zawiercian Michał Winiarski po historycznym srebrnym medalu.",
+        "Skomentuj Aluron CMC Warta Zawiercie przegrała w finale KMŚ z Sir Sicoma Monini Perugia (0:3). - Jestem dumny z drużyny, bo każdy zostawił na boisku wszystko, co miał - mówi trener Zawiercian Michał Winiarski po historycznym srebrnym medalu.",
+        "Aluron CMC Warta Zawiercie w finale Klubowych Mistrzostw Świata siatkarzy nie sprostała Sir Sicoma Monini Perugia . Zanosiło się na wyjątkowo zacięte spotkanie, ale mistrzowie Włoch kontrolowali je od początku do końca. Starcie zakończyło się zwycięstwem drużyny z Perugii 3:0.",
+        "- Niedzielne spotkanie decydowało się na zagrywce i skuteczności w akcjach po słabym przyjęciu. Perugia wywarła tak dużą presję, że przez całe spotkanie musieliśmy grać z piłką daleko od siatki. Mieliśmy swoje momenty, ale zwłaszcza w pierwszym secie nie wykorzystaliśmy kilku akcji na wysokiej piłce, co może zmieniłoby obraz meczu. Wygrał zespół absolutnie lepszy - opowiada trener Zawiercian Michał Winiarski .",
+        "- Źle wchodziliśmy w sety. Od samego początku rywale wypracowywali przewagę. Mocne strzały na zagrywce ustawiały przebieg meczu. My mieliśmy dobre akcje, ale nie trafialiśmy zagrywką, gdy chcieliśmy zaryzykować - dodaje trener Aluron CMC Warty Zawiercie."
+      ]
+    },
+    {
+      "id": "sport-8-3999b7",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
@@ -2093,73 +1970,41 @@
         "O'Neil zastąpił Kierana McKennę, który ustąpił ze stanowiska, aby spędzić więcej czasu z rodziną, w czerwcu, gdy Ipswich przygotowywało się do powrotu na najwyższy poziom.",
         "Ipswich zapłaciło w czerwcu około 4,3 miliona funtów za sprowadzenie O'Neila ze Strasburga, a następnie wydało 169,3 miliona funtów na letni rynek transferowy."
       ]
-    },
-    {
-      "id": "sport-7-8447c2",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Bezmyślność rywali pomogła Realowi Madryt",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:51",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1289343/bezmyslnosc-rywali-pomogla-realowi-madryt",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b283d32b1daa8_52736142.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Real Madryt w swoim ostatnim w 2026 roku występie sięgnął po kolejne zwycięstwo w La Lidze.",
-        "Królewscy pokonali na wyjeździe Deportivo A Coruna 3:0.",
-        "Skomentuj Real Madryt w swoim ostatnim w 2026 roku występie sięgnął po kolejne zwycięstwo w La Lidze."
-      ],
-      "extended_paragraphs": [
-        "Real Madryt w swoim ostatnim w 2026 roku występie sięgnął po kolejne zwycięstwo w La Lidze. Królewscy pokonali na wyjeździe Deportivo A Coruna 3:0.",
-        "Skomentuj Real Madryt w swoim ostatnim w 2026 roku występie sięgnął po kolejne zwycięstwo w La Lidze. Królewscy pokonali na wyjeździe Deportivo A Coruna 3:0.",
-        "Sobotnia wygrana FC Barcelony z Realem Sociedad sprawiła, że Real Madryt chcąc zachować szanse na mistrzostwo Hiszpanii musiał pokonać na boisku rywala dobrze spisującego beniaminka Deportivo A Coruna.",
-        "W potyczkę lepiej weszli podopieczni Jose Mourinho. Już w pierwszej akcji strzał Kyliana Mbappe z czeterch metrów kapitalnie nogą wybronił Leo Roman. W 11. minucie Francuz trafił do bramki miejscowych, jednak ze spalonego.",
-        "Od tego momentu coraz groźniejsi byli gracze Deportivo. W 12. minucie Diego Villares uderzył głową obok słupka. Po trzech minutach strzał Bila Nsongo obronił Thibaut Courtois. W 18. minucie Belg zachował się kolejny raz bardzo dobrze odbijając kolejną próbę Nsongo."
-      ]
-    },
-    {
-      "id": "sport-8-035625",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Man Utd osiągnął dno, ale „katastrofa” Pochettino z pewnością była tylko przejściowa",
-      "original_title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:04",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Główny trener Mauricio Pochettino i kapitan Bruno Fernandes są przekonani, że Manchester United nie spadnie z ligi, mimo że po raz pierwszy od 1936 roku w Boże Narodzenie spędzą ostatnie dni w najwyższej klasie rozgrywkowej.",
-        "Główny reporter wiadomości piłkarskich Opublikowano 4 godziny temu W sezonie naznaczonym twierdzeniami, że Manchester United sięgnął dna, a teraz rzeczywiście to zrobił.",
-        "Porażka 3:2 z Arsenalem oznaczała, że podopieczni Mauricio Pochettino po raz pierwszy od 1936 roku spędzą Boże Narodzenie na podium najwyższej klasy rozgrywkowej."
-      ],
-      "extended_paragraphs": [
-        "Główny trener Mauricio Pochettino i kapitan Bruno Fernandes są przekonani, że Manchester United nie spadnie z ligi, mimo że po raz pierwszy od 1936 roku w Boże Narodzenie spędzą ostatnie dni w najwyższej klasie rozgrywkowej.",
-        "Główny reporter wiadomości piłkarskich Opublikowano 4 godziny temu W sezonie naznaczonym twierdzeniami, że Manchester United sięgnął dna, a teraz rzeczywiście to zrobił.",
-        "Porażka 3:2 z Arsenalem oznaczała, że podopieczni Mauricio Pochettino po raz pierwszy od 1936 roku spędzą Boże Narodzenie na podium najwyższej klasy rozgrywkowej.",
-        "Dla kontekstu: zaledwie dwa tygodnie po abdykacji króla Edwarda VIII Stanleyowi Baldwinowi brakowało ponad pięciu miesięcy do ustąpienia ze stanowiska premiera i zastąpienia go przez Neville'a Chamberlaina.",
-        "Tylko cztery z 34 drużyn znalazły się na najniższym poziomie w Boże Narodzenie w erze Premier League i przetrwały – ostatnia z nich, Wolves, w sezonie 2022–2023 rozegrała tylko 14 meczów w porównaniu do obecnych 16 meczów United ze względu na Puchar Świata w połowie sezonu."
-      ]
     }
   ],
   "gielda": [
+    {
+      "id": "rynki-1-26a04f",
+      "entity_tag": "Asbis (GPW: ASB)",
+      "sector": "Dystrybucja IT",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Asbis (GPW: ASB) (Dystrybucja IT) (kluczowe liczby: 1,03 mld USD, 161 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "1,03 mld USD",
+        "161 proc."
+      ],
+      "title": "Asbis szacuje, że przychody w listopadzie wzrosły o 161 proc. rdr do ok. 1,03 mld USD (opis)",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "08:34",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Asbis-szacuje-ze-przychody-w-listopadzie-wzrosly-o-161-proc-rdr-do-ok-1-03-mld-USD-opis-9248099.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "Grupa Asbis szacuje, że w listopadzie 2026 r. wypracowała skonsolidowane przychody na poziomie ok. 1,03 mld USD i były one wyższe o 161 proc. od przychodów wypracowanych w listopadzie 2025 r. - poinformowała spółka w komunikacie.",
+        "Obszar tematyczny: Dystrybucja IT (Asbis (GPW: ASB)).",
+        "Kluczowe wartości wskazane w publikacji: 1,03 mld USD, 161 proc.."
+      ],
+      "extended_paragraphs": [
+        "Grupa Asbis szacuje, że w listopadzie 2026 r. wypracowała skonsolidowane przychody na poziomie ok. 1,03 mld USD i były one wyższe o 161 proc. od przychodów wypracowanych w listopadzie 2025 r. - poinformowała spółka w komunikacie.",
+        "Kontekst sektorowy (Dystrybucja IT — Asbis (GPW: ASB)): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,03 mld USD, 161 proc.."
+      ]
+    },
     {
       "id": "rynki-2-042936",
       "entity_tag": "Rynek Kapitałowy",
@@ -2178,7 +2023,7 @@
       "source_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Gannon Ken Van Dyke został uniewinniony z czterech innych zarzutów związanych z transakcjami, o dokonanie których był oskarżony.",
         "Żołnierz sił specjalnych armii oskarżony o zawieranie transakcji na platformie prognostycznej Polymarket w związku z amerykańskim nalotem, w wyniku którego pojmano wenezuelskiego przywódcę Nicolása Maduro, został w piątek skazany za oszustwo drogą elektroniczną.",
@@ -2193,7 +2038,7 @@
       ]
     },
     {
-      "id": "rynki-6-1f6af0",
+      "id": "rynki-5-1f6af0",
       "entity_tag": "NBP / RPP",
       "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
@@ -2225,36 +2070,41 @@
       ]
     },
     {
-      "id": "rynki-1-0189a4",
+      "id": "rynki-8-6cb639",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Top picks Trigon DM w sektorze biotech to Ryvu Therapeutics i Medinice",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 0,85 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "0,85 proc."
+      ],
+      "title": "IMGW ostrzega przed marznącymi opadami, intensywnymi opadami śniegu i silnym wiatrem (aktl.)",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:20",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Top-picks-Trigon-DM-w-sektorze-biotech-to-Ryvu-Therapeutics-i-Medinice-9247831.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "time": "13:04",
+      "source": "Bankier Rynki",
+      "source_url": "https://www.bankier.pl/wiadomosc/IMGW-ostrzega-przed-marznacymi-opadami-intensywnymi-opadami-sniegu-i-silnym-wiatrem-aktl-9242943.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "image_url": "https://galeria.bankier.pl/p/4/9/2c9934c24cd077-948-568-126-0-3780-2268.jpg",
+      "image_source": "Fot. / Źródło: Bankier Rynki",
       "lead_story": false,
       "summary_points": [
-        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
+        "Instytut Meteorologii i Gospodarki Wodnej wydał dla siedmiu województw ostrzeżenia I stopnia przed marznącymi opadami.",
+        "W północnej i częściowo wschodniej Polsce obowiązywać będą ostrzeżenia I stopnia przed intensywnymi opadami śniegu, a na południu alerty przed silnym wiatrem.",
+        "Od 2027 roku polscy inwestorzy i oszczędzający zyskają nowe narzędzie – Osobiste Konto Inwestycyjne (OKI)."
       ],
       "extended_paragraphs": [
-        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Instytut Meteorologii i Gospodarki Wodnej wydał dla siedmiu województw ostrzeżenia I stopnia przed marznącymi opadami. W północnej i częściowo wschodniej Polsce obowiązywać będą ostrzeżenia I stopnia przed intensywnymi opadami śniegu, a na południu alerty przed silnym wiatrem.",
+        "Od 2027 roku polscy inwestorzy i oszczędzający zyskają nowe narzędzie – Osobiste Konto Inwestycyjne (OKI). To rachunek, na którym zyski ze sprzedaży instrumentów, dywidendy i odsetki są całkowicie zwolnione z 19-procentowego podatku Belki. W zamian pojawia się roczny podatek od średniej wartości aktywów zgromadzonych na koncie .",
+        "W 2027 roku jego stawka wynosi 0,85 proc. Podatek obejmuje nadwyżkę ponad ustawowe limity zwolnienia dla aktywów kwalifikowanych, ale także pełną wartość aktywów, które nie spełniają warunków do skorzystania ze zwolnienia. Łączny limit zwolnienia wynosi 100 000 zł, w tym maksymalnie 25 000 zł dla określonych aktywów oszczędnościowych , takich jak złotowe środki pieniężne na rachunkach, skarbowe obligacje oszczędnościowe i wybrane produkty zbiorowego inwestowania o najniższym poziomie ryzyka.",
+        "OKI nie jest kontem emerytalnym jak IKE czy IKZE. Środki można wypłacić w dowolnym momencie bez utraty preferencji podatkowych i bez warunków wieku. Można mieć kilka kont OKI w różnych instytucjach (dom maklerski, bank, TFI, etc.), ale limit zwolnienia jest jeden – liczony łącznie dla danego numeru PESEL. Najważniejsze pytanie, które zadaje sobie większość osób już inwestujących, brzmi jednak inaczej: co z pieniędzmi, które już pracują na zwykłych rachunkach maklerskich, w funduszach czy na lokatach? Przenieść je na OKI czy zostawić?",
+        "To wcale nie jest banalna decyzja. W niektórych przypadkach przeniesienie portfela na OKI może przynieść wymierne korzyści podatkowe. W innych będzie oznaczało niepotrzebne zapłacenie podatku, prowizji i narażenie się na ryzyko transakcyjne związane z ponownym zakupem tych samych instrumentów."
       ]
     },
     {
-      "id": "rynki-4-ed9e02",
+      "id": "rynki-3-ed9e02",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -2290,94 +2140,65 @@
       ]
     },
     {
-      "id": "rynki-3-c2f81a",
-      "entity_tag": "Orlen (GPW: PKN)",
-      "sector": "Energetyka & Paliwa",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Orlen przywrócił działanie wszystkich baz paliwowych; stacje obsługują płatności kartą (opis)",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:46",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Orlen-przywrocil-dzialanie-wszystkich-baz-paliwowych-stacje-obsluguja-platnosci-karta-opis-9247710.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Orlen przywrócił działanie wszystkich baz paliwowych zakłóconych przez czwartkowy cyberatak, a stacje obsługują płatności kartą - poinformował Orlen na platformie X.",
-        "Minister cyfryzacji Krzysztof Gawkowski poinformował, że w związku z intensyfikacją cyberataków instytucje państwa działają w stanie podwyższonej gotowości.",
-        "Wydarzenie sklasyfikowano w sektorze: Energetyka & Paliwa (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Orlen przywrócił działanie wszystkich baz paliwowych zakłóconych przez czwartkowy cyberatak, a stacje obsługują płatności kartą - poinformował Orlen na platformie X. Minister cyfryzacji Krzysztof Gawkowski poinformował, że w związku z intensyfikacją cyberataków instytucje państwa działają w stanie podwyższonej gotowości.",
-        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym."
-      ]
-    },
-    {
-      "id": "rynki-5-96a2ac",
+      "id": "rynki-4-ca6840",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Synthaverse sfinalizowało główne działania w ramach procesu refinansowania zadłużenia",
+      "title": "DM BDM podwyższa cenę docelową akcji Synthaverse do 1,94 zł",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:54",
+      "time": "06:32",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Synthaverse-sfinalizowalo-glowne-dzialania-w-ramach-procesu-refinansowania-zadluzenia-9247684.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "source_url": "https://www.bankier.pl/wiadomosc/DM-BDM-podwyzsza-cene-docelowa-akcji-Synthaverse-do-1-94-zl-9248059.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Synthaverse sfinalizowało główne działania w ramach procesu refinansowania zadłużenia - poinformowała spółka w komunikacie.",
+        "Analitycy DM BDM, w raporcie z 21 grudnia, nieznacznie podwyższyli cenę docelową dla akcji Synthaverse do 1,94 zł z 1,9 zł, podtrzymując rekomendację \"sprzedaj\".",
         "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "Synthaverse sfinalizowało główne działania w ramach procesu refinansowania zadłużenia - poinformowała spółka w komunikacie.",
+        "Analitycy DM BDM, w raporcie z 21 grudnia, nieznacznie podwyższyli cenę docelową dla akcji Synthaverse do 1,94 zł z 1,9 zł, podtrzymując rekomendację \"sprzedaj\".",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-7-bfb98e",
-      "entity_tag": "KNF",
-      "sector": "Nadzór Finansowy",
-      "market_impact": "LOW",
+      "id": "rynki-6-0189a4",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących KNF (Nadzór Finansowy) bez bezpośredniego szoku wycenowego.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "KNF podejrzewa manipulacje w obrocie akcjami Medcamp oraz Excellence",
+      "title": "Top picks Trigon DM w sektorze biotech to Ryvu Therapeutics i Medinice",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:30",
+      "time": "11:20",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/KNF-podejrzewa-manipulacje-w-obrocie-akcjami-Medcamp-oraz-Excellence-9247675.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "source_url": "https://www.bankier.pl/wiadomosc/Top-picks-Trigon-DM-w-sektorze-biotech-to-Ryvu-Therapeutics-i-Medinice-9247831.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Komisja Nadzoru Finansowego podejrzewa manipulacje w obrocie akcjami Medcamp oraz Excellence - podała Komisja w komunikacie.",
-        "Komisja złożyła do organów ścigania zawiadomienie o podejrzeniu popełnienia przestępstw manipulacji.",
-        "Wydarzenie sklasyfikowano w sektorze: Nadzór Finansowy (wpływ: LOW)."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "Komisja Nadzoru Finansowego podejrzewa manipulacje w obrocie akcjami Medcamp oraz Excellence - podała Komisja w komunikacie. Komisja złożyła do organów ścigania zawiadomienie o podejrzeniu popełnienia przestępstw manipulacji.",
-        "Kontekst sektorowy (Nadzór Finansowy — KNF): Informacja o charakterze równoważnym lub sprawozdawczym."
+        "Analitycy Trigon DM, w raporcie z 11 grudnia, jako swoje top picks w sektorze biotech wskazali Ryvu i Medinice, zakładając przeważanie akcji Bioceltix i Captor, neutralne podejście do Molecure i Scope Fluidics, a niedoważanie akcji PolTREG.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-8-f903a3",
+      "id": "rynki-7-f903a3",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",

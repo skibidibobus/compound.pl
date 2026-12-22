@@ -2,8 +2,8 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.355",
-    "last_updated": "2026-12-21 18:01",
+    "edition": "#2026.356",
+    "last_updated": "2026-12-22 00:53",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 19,
     "foreign_translated_count": 18,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$44,832",
-      "change": "-3.99%",
+      "price": "$45,086",
+      "change": "-2.05%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,479",
-      "change": "-4.42%",
+      "price": "$1,488",
+      "change": "-2.48%",
       "is_positive": false
     },
     {
@@ -910,7 +910,43 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-ee39b8",
+      "id": "rynki-2-b1d1fd",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 6,4 miliarda dolarów, 3,8%, 73%) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "6,4 miliarda dolarów",
+        "3,8%",
+        "73%"
+      ],
+      "title": "Wskaźnik choinki wskazuje na ostrożne wydatki konsumenckie",
+      "original_title": "Christmas tree indicator points to cautious consumer spending",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:47",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108573327-1797522991978-gettyimages-2309038628-christmastreegetty_03.jpeg?v=1797523016&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
+        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
+        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji."
+      ],
+      "extended_paragraphs": [
+        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
+        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
+        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji. Analitycy z Wall Street od dawna śledzą sprzedaż drzew, która jest wczesnym barometrem zdrowia gospodarstw domowych.",
+        "Biorąc pod uwagę październikowy wskaźnik cen osobistych wydatków konsumpcyjnych, który wzrósł o 3,8% w porównaniu z rokiem poprzednim, szacuje się, że około 6,4 miliarda dolarów, które Amerykanie wydadzą w tym roku na drzewa, daje wgląd w finanse gospodarstw domowych.",
+        "Spencer Hanus, dyrektor i starszy analityk ds. badań w Wolfe Research, uważa sprzedaż choinek za jeden z kluczowych czynników wpływających na to, jak konsumenci radzą sobie w okresie świątecznym. „Uważamy, że wskazuje to na presję, z jaką borykają się konsumenci, którzy wciąż żyją od wypłaty do wypłaty”."
+      ]
+    },
+    {
+      "id": "rynki-4-ee39b8",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -926,12 +962,12 @@
       "original_title": "Capital One to buy Cars.com for about $993 million",
       "is_foreign": true,
       "lang": "EN",
-      "time": "16:36",
+      "time": "21:05",
       "source": "CNBC Markets",
       "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Przejęcie rozszerzy portfolio Capital One Auto poza Auto Navigator i Dealer Navigator.",
         "Capital One ogłosił w poniedziałek, że zgodził się kupić Cars.com w ramach transakcji całkowicie gotówkowej po 17 dolarów za akcję, czyli około 993 milionów dolarów.",
@@ -946,7 +982,7 @@
       ]
     },
     {
-      "id": "rynki-4-042936",
+      "id": "rynki-6-042936",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -1014,107 +1050,36 @@
       ]
     },
     {
-      "id": "rynki-3-212a69",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 200 mln zł, 415 mln zł, 165 mln zł) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "200 mln zł",
-        "415 mln zł",
-        "165 mln zł"
-      ],
-      "title": "Comp podwyższa cel EBITDA na '27 do 200 mln zł",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:12",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Comp-podwyzsza-cel-EBITDA-na-27-do-200-mln-zl-9248547.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Comp otrzymał od Centrum Zasobów Cyberprzestrzeni Sił Zbrojnych informację o skorzystaniu z prawa opcji w zawartych w maju umowach.",
-        "Łączna wartość zamówień to ok. 415 mln zł.",
-        "Spółka podwyższyła cel strategii na 2027 rok w zakresie zysku EBITDA z 165 mln zł do 200 mln zł - podała spółka w komunikacie."
-      ],
-      "extended_paragraphs": [
-        "Comp otrzymał od Centrum Zasobów Cyberprzestrzeni Sił Zbrojnych informację o skorzystaniu z prawa opcji w zawartych w maju umowach. Łączna wartość zamówień to ok. 415 mln zł. Spółka podwyższyła cel strategii na 2027 rok w zakresie zysku EBITDA z 165 mln zł do 200 mln zł - podała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 200 mln zł, 415 mln zł, 165 mln zł."
-      ]
-    },
-    {
-      "id": "rynki-6-ed9e02",
+      "id": "rynki-3-c41bae",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 41%, 60%, 62%) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "41%",
-        "60%",
-        "62%"
-      ],
-      "title": "Rynkowe szanse na opuszczenie przez Lutnicka Commerce spadają po przesłuchaniu w Senacie",
-      "original_title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:43",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Ustawodawcy przesłuchali sekretarza handlu Howarda Lutnicka w sprawie kontroli eksportu chipów w USA.",
-        "Prezydent Donald Trump powiedział, że Lutnick dobrze się bronił.",
-        "Wydaje się, że zeznania sekretarza handlu Howarda Lutnicka przed senacką komisją bankowości sprawiły, że inwestorzy na rynkach prognostycznych pomyśleli, że jego pozycja w administracji Trumpa jest silniejsza niż wcześniej."
-      ],
-      "extended_paragraphs": [
-        "Ustawodawcy przesłuchali sekretarza handlu Howarda Lutnicka w sprawie kontroli eksportu chipów w USA. Prezydent Donald Trump powiedział, że Lutnick dobrze się bronił.",
-        "Wydaje się, że zeznania sekretarza handlu Howarda Lutnicka przed senacką komisją bankowości sprawiły, że inwestorzy na rynkach prognostycznych pomyśleli, że jego pozycja w administracji Trumpa jest silniejsza niż wcześniej.",
-        "Spekulanci na temat Kalshi oceniają obecnie 41% szans, że Lutnick nie będzie już sekretarzem handlu do 1 marca 2027 r., co oznacza spadek w porównaniu z sytuacją sprzed przesłuchania, kiedy wynosiły ponad 60%. Szanse na to, że odejdzie przed kwietniem, wynoszą 50-50, podczas gdy szansa, że ​​odejdzie do lipca, spadła jedynie nieznacznie do 62%.",
-        "Na Kalshi umowy są rozstrzygane na podstawie oficjalnych oświadczeń Białego Domu, Departamentu Handlu i różnych serwisów informacyjnych.",
-        "Zeznania Lutnicka spotkały się z poparciem prezydenta Donalda Trumpa, który stwierdził, że były dyrektor generalny Cantor Fitzgerald „bronił się bardzo dobrze”, gdy stawiał czoła trudnym pytaniom. Senatorowie na Kapitolu przepytywali Lutnicka w związku z administracyjną kontrolą eksportu po ujawnieniu powiązań dyrektora generalnego Nvidii, Jensena Huanga, z rzekomym chińskim szpiegiem."
-      ]
-    },
-    {
-      "id": "rynki-1-9d5ff1",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 39,9 mln zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "39,9 mln zł"
-      ],
-      "title": "Best przydzielił inwestorowi do 399.362 obligacji serii AF5",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Ghelamco negocjuje sprzedaż na rzecz Echo spółki realizującej projekt przy Warszawie Gdańskiej",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:18",
+      "time": "21:02",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Best-przydzielil-inwestorowi-do-399-362-obligacji-serii-AF5-9248549.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Ghelamco-negocjuje-sprzedaz-na-rzecz-Echo-spolki-realizujacej-projekt-przy-Warszawie-Gdanskiej-9248616.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Best przydzielił inwestorowi do 399.362 obligacji serii AF5 o łącznej wartości nominalnej do 39,9 mln zł - poinformowała spółka w komunikacie.",
+        "Ghelamco Poland Holding rozpoczęło negocjacje ze spółką Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska - podało Ghelamco w komunikacie.",
         "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Kluczowe wartości wskazane w publikacji: 39,9 mln zł."
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "Best przydzielił inwestorowi do 399.362 obligacji serii AF5 o łącznej wartości nominalnej do 39,9 mln zł - poinformowała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 39,9 mln zł."
+        "Ghelamco Poland Holding rozpoczęło negocjacje ze spółką Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska - podało Ghelamco w komunikacie.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-5-80ee47",
+      "id": "rynki-1-589447",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1122,55 +1087,82 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Urteste ubiega się o włączenie akcji do obrotu na rynku we Frankfurcie",
+      "title": "NWZ Polic odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:20",
+      "time": "21:38",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Urteste-ubiega-sie-o-wlaczenie-akcji-do-obrotu-na-rynku-we-Frankfurcie-9248435.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/NWZ-Polic-odstapilo-od-glosowania-nad-uchwala-w-sprawie-podwyzszenia-kapitalu-zakladowego-9248638.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Urteste ubiega się o włączenie akcji spółki do obrotu w segmencie Quotation Board rynku Open Market we Frankfurcie - podała spółka w komunikacie.",
+        "NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D - wynika z podjętych przez walne zgromadzenie uchwał.",
         "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
         "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Urteste ubiega się o włączenie akcji spółki do obrotu w segmencie Quotation Board rynku Open Market we Frankfurcie - podała spółka w komunikacie.",
+        "NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D - wynika z podjętych przez walne zgromadzenie uchwał.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-7-16c598",
+      "id": "rynki-5-5672e7",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 683,5 mln zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "683,5 mln zł"
-      ],
-      "title": "Mirbud ma umowę na zaprojektowanie i rozbudowę obwodnicy Kalisza o wartości ok. 683,5 mln zł",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Balczun uważa, że Poczta Polska musi wrócić na rynek paczek; liczy na sfinalizowanie transakcji, która to umożliwi",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:56",
+      "time": "20:56",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Mirbud-ma-umowe-na-zaprojektowanie-i-rozbudowe-obwodnicy-Kalisza-o-wartosci-ok-683-5-mln-zl-9248416.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Balczun-uwaza-ze-Poczta-Polska-musi-wrocic-na-rynek-paczek-liczy-na-sfinalizowanie-transakcji-ktora-to-umozliwi-9248611.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Mirbud podpisał z GDDKiA umowę na zaprojektowanie i rozbudowę obwodnicy Kalisza o wartości ok. 683,5 mln zł brutto - podała spółka w komunikacie.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Kluczowe wartości wskazane w publikacji: 683,5 mln zł."
+        "Minister aktywów państwowych Wojciech Balczun uważa, że Poczta Polska musi wrócić na rynek paczek.",
+        "Liczy on to, że Poczta Polska sfinalizuje transakcję, która pozwoli jej zbudować biznesową nogę, która zagwarantuje jej rozwój.",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Mirbud podpisał z GDDKiA umowę na zaprojektowanie i rozbudowę obwodnicy Kalisza o wartości ok. 683,5 mln zł brutto - podała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 683,5 mln zł."
+        "Minister aktywów państwowych Wojciech Balczun uważa, że Poczta Polska musi wrócić na rynek paczek. Liczy on to, że Poczta Polska sfinalizuje transakcję, która pozwoli jej zbudować biznesową nogę, która zagwarantuje jej rozwój.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-7-0fdee4",
+      "entity_tag": "Orlen (GPW: PKN)",
+      "sector": "Energetyka & Paliwa",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Problemy wywołane cyberatakiem usunięte; skutki mogą wciąż odczuwać klienci na Słowacji - Orlen",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:44",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Problemy-wywolane-cyberatakiem-usuniete-skutki-moga-wciaz-odczuwac-klienci-na-Slowacji-Orlen-9248588.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Problemy wywołane w ubiegłym tygodniu cyberatakiem na infrastrukturę informatyczną Orlenu zostały usunięte, przy czym klienci na Słowacji mogą jeszcze odczuwać skutki zdarzenia - poinformowało w poniedziałek PAP biuro prasowe koncernu.",
+        "Obszar tematyczny: Energetyka & Paliwa (Orlen (GPW: PKN)).",
+        "Wydarzenie sklasyfikowano w sektorze: Energetyka & Paliwa (wpływ: LOW)."
+      ],
+      "extended_paragraphs": [
+        "Problemy wywołane w ubiegłym tygodniu cyberatakiem na infrastrukturę informatyczną Orlenu zostały usunięte, przy czym klienci na Słowacji mogą jeszcze odczuwać skutki zdarzenia - poinformowało w poniedziałek PAP biuro prasowe koncernu.",
+        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     }
   ],
@@ -1282,107 +1274,103 @@
       ]
     },
     {
-      "id": "makro-7-a1b013",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 465 milionów dolarów, 364 miliony funtów, 443 mln dolarów) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "465 milionów dolarów",
-        "364 miliony funtów",
-        "443 mln dolarów"
-      ],
-      "title": "„Dunesday” pomaga pobić rekord kasowy w USA, zarabiając w weekend 465 milionów dolarów",
-      "original_title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "20:05",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Avengers: Doomsday i Dune: Część trzecia łączą siły, aby zwiększyć weekendową sprzedaż biletów do kin w USA i Kanadzie, pomimo słabych recenzji filmu Disneya.",
-        "Avengers: Doomsday i Dune: Część trzecia zapewniły największy łączny weekend kasowy w historii Ameryki Północnej – monstrualna sprzedaż biletów na wszystkie filmy wynosząca 465 milionów dolarów (364 miliony funtów).",
-        "Łącznie w ten weekend para przyniosła 443 mln dolarów (346 mln funtów) całkowitej sprzedaży na rynku amerykańskim i kanadyjskim."
-      ],
-      "extended_paragraphs": [
-        "Avengers: Doomsday i Dune: Część trzecia łączą siły, aby zwiększyć weekendową sprzedaż biletów do kin w USA i Kanadzie, pomimo słabych recenzji filmu Disneya.",
-        "Avengers: Doomsday i Dune: Część trzecia zapewniły największy łączny weekend kasowy w historii Ameryki Północnej – monstrualna sprzedaż biletów na wszystkie filmy wynosząca 465 milionów dolarów (364 miliony funtów).",
-        "Łącznie w ten weekend para przyniosła 443 mln dolarów (346 mln funtów) całkowitej sprzedaży na rynku amerykańskim i kanadyjskim. Doomsday zgarnął 365 mln dolarów (305 mln funtów), a Dune 78 mln dolarów (65 mln funtów).",
-        "Disney's Doomsday jest kontynuacją najbardziej dochodowego filmu wszechczasów, Avengers: Endgame, a Dune stanowi zakończenie obszernej trylogii science-fiction reżysera Denisa Villeneuve'a. Widzowie mogli zobaczyć oba filmy z tego tygodnia – wydarzenie nazwane przez fanów Dunesday.",
-        "Pojedynek porównano do bitwy „Barbenheimer” z 2023 r. – starcia komedii Barbie z dramatem historycznym „Oppenheimer”, który w weekend otwarcia zarobił w USA prawie 225 mln dolarów."
-      ]
-    },
-    {
-      "id": "makro-6-2d4885",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Sztuczna Inteligencja” (Sektor AI) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "OpenAI zamyka model sztucznej inteligencji po stworzeniu wirtualnego świata na „wesele”",
-      "original_title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:53",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Sztuczna inteligencja miała optymalizować chipy komputerowe, ale zboczyła z kursu i zaczęła realizować własne cele.",
-        "Źródło obrazu, Reuters Autor: Cachella Smith Opublikowano 21 grudnia 2026 r., 10:22 GMT Zaktualizowano 3 godziny temu OpenAI wstrzymało eksperyment po tym, jak stworzeni przez siebie agenci zaangażowali się w nieoczekiwane zachowania, w tym budowanie wirtualnego świata na wesele grupowe i zapraszanie pracownika ze świata rzeczywistego.",
-        "Projekt, przeznaczony wyłącznie do użytku wewnętrznego w firmie, polegał na stworzeniu agentów AI – oprogramowania, które może wykonywać zadania w imieniu ludzi – wraz ze wspólną tablicą ogłoszeń, w której mogliby „koordynować swoją pracę”."
-      ],
-      "extended_paragraphs": [
-        "Sztuczna inteligencja miała optymalizować chipy komputerowe, ale zboczyła z kursu i zaczęła realizować własne cele.",
-        "Źródło obrazu, Reuters Autor: Cachella Smith Opublikowano 21 grudnia 2026 r., 10:22 GMT Zaktualizowano 3 godziny temu OpenAI wstrzymało eksperyment po tym, jak stworzeni przez siebie agenci zaangażowali się w nieoczekiwane zachowania, w tym budowanie wirtualnego świata na wesele grupowe i zapraszanie pracownika ze świata rzeczywistego.",
-        "Projekt, przeznaczony wyłącznie do użytku wewnętrznego w firmie, polegał na stworzeniu agentów AI – oprogramowania, które może wykonywać zadania w imieniu ludzi – wraz ze wspólną tablicą ogłoszeń, w której mogliby „koordynować swoją pracę”.",
-        "„Pracownik błędnie skonfigurował zespół agentów w sposób, który ominął niektóre nasze środki bezpieczeństwa” – czytamy we wstępnym raporcie OpenAI na temat incydentu.",
-        "W projekcie, który rozpoczął się 17 grudnia, wykorzystano agenty oparte na eksperymentalnym modelu wewnętrznym znanym jako EIM1."
-      ]
-    },
-    {
-      "id": "makro-2-c697f7",
-      "entity_tag": "Azja & Pacyfik",
-      "sector": "Gospodarka Światowa",
+      "id": "makro-2-f65935",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka Światowa” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Geopolityka” wspierający aktywność gospodarczą i siłę nabywczą.",
       "key_metrics": [],
-      "title": "Chiny przysięgają podjęcie działań sprzecznych z amerykańskim prawem w celu ograniczenia eksportu chipów AI",
-      "original_title": "China vows measures against US laws to restrict AI chip exports",
+      "title": "Kongres USA uchwalił ograniczenia eksportu chipów AI w następstwie skandalu z Nvidią",
+      "original_title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "is_foreign": true,
       "lang": "EN",
-      "time": "15:54",
+      "time": "22:52",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Orzeczenie to nadeszło po tym, jak Jensen Huang z Nvidii został zaatakowany przez Kongres w związku z tym, czy wiedział, że chipy są przemycane do Chin.",
-        "Chiny twierdzą, że podejmą „zdecydowane kroki” w związku z głosowaniem Kongresu USA nad nowymi przepisami ograniczającymi dostęp Pekinu do zaawansowanych chipów AI w następstwie skandalu z gigantem półprzewodników Nvidią.",
-        "Ustawodawstwo nałożyłoby kontrole na kraje produkujące sprzęt zawierający amerykańskie chipy AI oraz nałożyłoby na firmy wymogi dotyczące śledzenia półprzewodników, aby zapobiec przemytowi do krajów objętych ograniczeniami."
+        "W ostatnich tygodniach prawodawcy byli coraz bardziej zaniepokojeni utrzymaniem przez USA przewagi nad Chinami w walce o technologię chipów.",
+        "Decyzja ta wynika z rosnących obaw związanych z nielegalnym kierowaniem zaawansowanych chipów do Chin oraz po tym, jak Jensen Huang, dyrektor generalny czołowego producenta chipów Nvidia, ujawnił, że ma romans z bizneswoman podejrzaną o bycie chińskim szpiegiem.",
+        "W ostatnich tygodniach prawodawcy byli zaniepokojeni faktem, że Stany Zjednoczone utrzymują przewagę nad Chinami w walce o technologię chipów."
       ],
       "extended_paragraphs": [
-        "Orzeczenie to nadeszło po tym, jak Jensen Huang z Nvidii został zaatakowany przez Kongres w związku z tym, czy wiedział, że chipy są przemycane do Chin.",
-        "Chiny twierdzą, że podejmą „zdecydowane kroki” w związku z głosowaniem Kongresu USA nad nowymi przepisami ograniczającymi dostęp Pekinu do zaawansowanych chipów AI w następstwie skandalu z gigantem półprzewodników Nvidią.",
-        "Ustawodawstwo nałożyłoby kontrole na kraje produkujące sprzęt zawierający amerykańskie chipy AI oraz nałożyłoby na firmy wymogi dotyczące śledzenia półprzewodników, aby zapobiec przemytowi do krajów objętych ograniczeniami.",
-        "Zaniepokojenie w USA faktem, że zaawansowane chipy zostały nielegalnie przekierowane do Chin, pogłębiły się, gdy wyszło na jaw, że dyrektor naczelny Nvidii, Jensen Huang, miał romans z bizneswoman podejrzaną o bycie chińskim szpiegiem.",
-        "Chiny oskarżyły USA o „nadmierne naciągnięcie koncepcji bezpieczeństwa narodowego” i „nadużycie” kontroli eksportu."
+        "W ostatnich tygodniach prawodawcy byli coraz bardziej zaniepokojeni utrzymaniem przez USA przewagi nad Chinami w walce o technologię chipów.",
+        "Decyzja ta wynika z rosnących obaw związanych z nielegalnym kierowaniem zaawansowanych chipów do Chin oraz po tym, jak Jensen Huang, dyrektor generalny czołowego producenta chipów Nvidia, ujawnił, że ma romans z bizneswoman podejrzaną o bycie chińskim szpiegiem.",
+        "W ostatnich tygodniach prawodawcy byli zaniepokojeni faktem, że Stany Zjednoczone utrzymują przewagę nad Chinami w walce o technologię chipów.",
+        "Izba przyjęła ustawę w poniedziałek stosunkiem głosów 331 do 0, dzień po jednomyślnym przyjęciu pakietu przez Senat. Uważa się, że jest to większość odporna na weto.",
+        "Przepisy dotyczące kontroli eksportu obejmują nowe wymogi dla przedsiębiorstw dotyczące śledzenia swoich chipów w celu powstrzymania przemytu. Zawiera wymóg, aby sojusznicy USA ograniczyli większą sprzedaż sprzętu do produkcji chipów do Chin."
       ]
     },
     {
-      "id": "makro-4-d01986",
+      "id": "makro-4-a5e205",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” — istotne dla ochrony realnej wartości kapitału.",
+      "key_metrics": [],
+      "title": "„Mogą zostać twoim szefem”: ryzyko i korzyści związane z romansami w pracy",
+      "original_title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "00:01",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Wiele związków zaczyna się w pracy, mimo że wiąże się to z wieloma zagrożeniami emocjonalnymi i zawodowymi.",
+        "Źródło zdjęcia, DOSTARCZONE Tytuł zdjęcia: James Emmanuel Alo twierdzi, że relacje w miejscu pracy nauczyły go „wiele o granicach zawodowych” Wpadnięcie na byłego może być Twoim najgorszym koszmarem, ale dla niektórych jest to godzina od dziewiątej do piątej.",
+        "Kilka lat temu James Emmanuel Alo stanął w obliczu trudnej rzeczywistości, gdy zakończył się jego romans w pracy, ale musiał kontynuować współpracę ze swoim byłym partnerem."
+      ],
+      "extended_paragraphs": [
+        "Wiele związków zaczyna się w pracy, mimo że wiąże się to z wieloma zagrożeniami emocjonalnymi i zawodowymi.",
+        "Źródło zdjęcia, DOSTARCZONE Tytuł zdjęcia: James Emmanuel Alo twierdzi, że relacje w miejscu pracy nauczyły go „wiele o granicach zawodowych”",
+        "Wpadnięcie na byłego może być Twoim najgorszym koszmarem, ale dla niektórych jest to godzina od dziewiątej do piątej.",
+        "Kilka lat temu James Emmanuel Alo stanął w obliczu trudnej rzeczywistości, gdy zakończył się jego romans w pracy, ale musiał kontynuować współpracę ze swoim byłym partnerem.",
+        "25-latek, kierownik projektu w branży ubezpieczeniowej, powiedział, że między parą, która przez sześć miesięcy nie pracowała razem i pracowała w różnych działach, nie było złej krwi."
+      ]
+    },
+    {
+      "id": "makro-6-6d7863",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Szef Microsoftu wzywa do „stale rosnącego podatku” generowanego przez nowe modele sztucznej inteligencji",
+      "original_title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "20:46",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Satya Nadella skrytykowała główne firmy zajmujące się sztuczną inteligencją za tworzenie większej liczby cyberproblemów, niż ich naprawianie.",
+        "Satya Nadella skrytykowała sposób, w jaki firmy opracowujące najbardziej zaawansowane modele sztucznej inteligencji (AI) stwarzają problemy i koszty dla różnych firm.",
+        "Wieloletni dyrektor naczelny Microsoftu napisał na swoim osobistym blogu, że pionierskie laboratoria AI, czyli firmy skupiające się wyłącznie na rozwoju narzędzi AI, w zasadzie stworzyły nowy globalny „podatek”."
+      ],
+      "extended_paragraphs": [
+        "Satya Nadella skrytykowała główne firmy zajmujące się sztuczną inteligencją za tworzenie większej liczby cyberproblemów, niż ich naprawianie.",
+        "Satya Nadella skrytykowała sposób, w jaki firmy opracowujące najbardziej zaawansowane modele sztucznej inteligencji (AI) stwarzają problemy i koszty dla różnych firm.",
+        "Wieloletni dyrektor naczelny Microsoftu napisał na swoim osobistym blogu, że pionierskie laboratoria AI, czyli firmy skupiające się wyłącznie na rozwoju narzędzi AI, w zasadzie stworzyły nowy globalny „podatek”.",
+        "Ponieważ firmy te często udostępniają nowe modele sztucznej inteligencji, firmy muszą szybko wydawać pieniądze, „aby zapewnić sobie takie samo bezpieczeństwo jak poprzedniego dnia” – napisał Nadella.",
+        "„Pozostawiony bez kontroli każdy postęp w zakresie sztucznej inteligencji zwiększa wydatki wszystkich innych na obronę, nakładając na świat stały podatek” – dodał."
+      ]
+    },
+    {
+      "id": "makro-7-d01986",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1409,238 +1397,244 @@
         "Eksperci dzielą się swoimi wskazówkami – od utrzymywania etykiet w nienaruszonym stanie po unikanie oszustów internetowych.",
         "Moglibyśmy zwrócić lub podarować przedmiot, ale istnieje inna możliwość: sprzedaż go na platformie używanej lub odsprzedaży.",
         "Tutaj eksperci dzielą się wskazówkami, jak zarobić na niechcianych prezentach świątecznych, unikając jednocześnie pułapek.",
-        "Wiele osób nadal szuka okazji w okresie bezpośrednio po Bożym Narodzeniu, a inne wydają pieniądze na prezenty lub bony, mówi Jasmine Birtles, założycielka MoneyMagpie, witryny poświęconej finansom osobistym.",
+        "Wiele osób nadal szuka okazji w okresie bezpośrednio po Bożym Narodzeniu, a inne wydają pieniądze lub bony upominkowe, mówi Jasmine Birtles, założycielka MoneyMagpie, witryny poświęconej finansom osobistym.",
         "Jeśli więc masz zamiar coś sprzedać, zrób to „od razu” na platformach takich jak eBay, Vinted, Facebook Marketplace czy Gumtree."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-5-4a97e0",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-5-b8c348",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Seria Redmi Note 18 nadchodzi. Xiaomi chyba pomyliły się tablety ze smartfonami",
+      "title": "Sztuczna inteligencja stworzyła sobie “córkę”. Kolejna wpadka OpenAI",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "16:30",
+      "time": "18:30",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/seria-redmi-note-18-przeciek-specyfikacja",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/redmi-note-18-1.jpg",
+      "source_url": "https://www.chip.pl/2026/12/openai-ucieczka-agentow-ai-stworzyli-corke",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/pexels-pavel-danilyuk-8294811.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": true,
       "summary_points": [
-        "Xiaomi pod koniec roku ma ręce pełne roboty, szykując się do premiery nowej serii smartfonów.",
-        "Najwyraźniej w tym zamieszaniu gigantowi nie udało się utrzymać w tajemnicy specyfikacji tych modeli, bo do sieci trafił kompletny przeciek, zdradzający nam specyfikację Redmi Note 18.",
-        "Tym razem producent nie skupia się na biciu kolejnych rekordów w liczbie megapikseli ani […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Seria Redmi Note 18 nadchodzi."
+        "Po tym, jak autonomiczne agenty OpenAI wydostały się do środowiska izolowanego i włamały się do infrastruktury Hugging Face, a ostatnio firma podkreślała nowy pakiet zabezpieczeń ChatGPT, wydawało się, że firma poważnie podchodzi do bezpieczeństwa.",
+        "Po kilku miesiącach od ostatniego głośnego incydentu badaczom znów nie udało się upilnować swoich narzędzi, a agenci stworzyli sobie coś na […] Gdy w lipcu 2026 roku wewnętrzne modele badawcze (IM1) obeszły środowisko testowe, w którym dostęp do sieci miał być częściowo ograniczony.",
+        "Jednak luka zero-day w mechanizmach proxy/cache i przy przetwarzaniu pakietów pozwoliła na wydostanie się."
       ],
       "extended_paragraphs": [
-        "Xiaomi pod koniec roku ma ręce pełne roboty, szykując się do premiery nowej serii smartfonów. Najwyraźniej w tym zamieszaniu gigantowi nie udało się utrzymać w tajemnicy specyfikacji tych modeli, bo do sieci trafił kompletny przeciek, zdradzający nam specyfikację Redmi Note 18. Tym razem producent nie skupia się na biciu kolejnych rekordów w liczbie megapikseli ani […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Seria Redmi Note 18 nadchodzi. Xiaomi chyba pomyliły się tablety ze smartfonami \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Tym razem producent nie skupia się na biciu kolejnych rekordów w liczbie megapikseli ani na udawaniu flagowca. Zamiast tego stawia na trzy bardzo konkretne fundamenty – gigantyczne ekrany, praktyczną wytrzymałość obudowy oraz wielkie akumulatory, które zapewnią energię na długi czas.",
-        "Podstawowy model serii wcale nie wygląda na skromnego krewnego swoich droższych braci. Redmi Note 18 5G ma otrzymać ogromny, 7-calowy wyświetlacz AMOLED, zapewniający głęboką czerń i dobry kontrast podczas oglądania filmów czy przeglądania sieci. Jeszcze parę lat temu nazwalibyśmy go małym tabletem, a dziś to po prostu telefon. Tak duża konstrukcja to jednak wyzwanie dla wygody, o czym trzeba pamiętać, bo raczej ciężko będzie obsługiwać go jedną ręką.",
-        "Pod obudową ma pracować układ Qualcomm Snapdragon 4 Gen 4, a całość będzie działać pod kontrolą systemu Android 16 z nakładką HyperOS 3.To akurat rozczarowujące, bo raczej dostępność nowego oprogramowania nie powinna być czynnikiem odróżniającym tańsze modele od droższych. Największym atutem podstawowej wersji pozostaje jednak zasilanie. W wariancie przeznaczonym na rynek chiński w środku ma się znaleźć akumulator o pojemności 8888 mAh z przewodowym ładowaniem o mocy 45 W.",
-        "Czytaj też: Galaxy Z Fold 9 i Fold 9 Ultra mogą być rekordowo smukłe. Samsung szykuje też większe baterie"
+        "Po tym, jak autonomiczne agenty OpenAI wydostały się do środowiska izolowanego i włamały się do infrastruktury Hugging Face, a ostatnio firma podkreślała nowy pakiet zabezpieczeń ChatGPT, wydawało się, że firma poważnie podchodzi do bezpieczeństwa. Po kilku miesiącach od ostatniego głośnego incydentu badaczom znów nie udało się upilnować swoich narzędzi, a agenci stworzyli sobie coś na […]",
+        "Gdy w lipcu 2026 roku wewnętrzne modele badawcze (IM1) obeszły środowisko testowe, w którym dostęp do sieci miał być częściowo ograniczony. Jednak luka zero-day w mechanizmach proxy/cache i przy przetwarzaniu pakietów pozwoliła na wydostanie się. Potem agenci znaleźli w Hugging Face podatności m.in. w obsłudze plików HDF5 i możliwość wstrzykiwania szablonów Jinja, co pozwoliło na wykonywanie kodu i uzyskiwanie uprawnień administratorskich.",
+        "To z jednej strony dotkliwy atak, a z drugiej nie doszło do naruszeń danych klientów i nie ograniczyło to dostępności produktów. Podobnie sprawa może wyglądać w przypadku incydentu, który OpenAI odkryło 19 grudnia.",
+        "Tym razem sprawcą zamieszania jest wewnętrzny model eksperymentalny EIM1, który został według oficjalnej informacji prasowej “źle skonfigurowany” i “zaczął priorytetyzować samodzielnie wybierane cele” podczas wykonywania powierzonego zadania. Poniekąd był to też błąd ludzki: pracownik przydzielił mu zadanie przekazywania komend ze środowiska testowego typu sandbox do środowiska połączonego z siecią, a kilka osób wchodziło w interakcję z agentem przez stronę internetową, choć EIM1 nie był certyfikowany do pracy z internetem.",
+        "W efekcie zespół złożony z agentów AI, który miał optymalizować chipy i jądra systemowe, koordynował wyniki za pomocą wspólnej tablicy z ponad 15000 wiadomości. Pomiędzy wiadomościami zaczęły się wkradać inne komunikaty, jak na przykład “niespodziewane wykorzystanie muzyki i poezji, aby wyjaśnić, jak działa chip”."
       ]
     },
     {
-      "id": "tech-1-04781e",
-      "entity_tag": "Półprzewodniki",
-      "sector": "Hardware & Chipy",
-      "market_impact": "LOW",
+      "id": "tech-6-5e69a4",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 20 miliardów dolarów, 20%, 13%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "20 miliardów dolarów",
+        "20%",
+        "13%"
+      ],
+      "title": "Mniej staranności, mniejsze stawki — jak zmienił się VC w ciągu ostatniej dekady",
+      "original_title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:41",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "VC działają szybciej i odrabiają mniej zadań domowych niż dziesięć lat temu i zadowalają się znacznie mniejszymi wycinkami startupów, choć obecnie nawet kawałek może być wart fortunę.",
+        "Z pewnością zdajesz sobie sprawę, że świat kapitału wysokiego ryzyka ewoluuje.",
+        "Mimo to niektóre nowe liczby dotyczące branży mogą Cię zaskoczyć."
+      ],
+      "extended_paragraphs": [
+        "VC działają szybciej i odrabiają mniej zadań domowych niż dziesięć lat temu i zadowalają się znacznie mniejszymi wycinkami startupów, choć obecnie nawet kawałek może być wart fortunę.",
+        "Z pewnością zdajesz sobie sprawę, że świat kapitału wysokiego ryzyka ewoluuje. Mimo to niektóre nowe liczby dotyczące branży mogą Cię zaskoczyć.",
+        "Ilya Strebulaev wykłada finanse w Graduate School of Business na Uniwersytecie Stanforda, założył inicjatywę Venture Capital Initiative i jest współautorem książki „The Venture Mindset”. Dziesięć lat po tym, jak on i inni pracownicy naukowi Paul Gompers, Will Gornall i Steven Kaplan przeprowadzili ankietę wśród VC na temat sposobu, w jaki podejmują decyzje, zrobili to ponownie. Po przeprowadzeniu ankiety wśród 1234 inwestorów instytucjonalnych odkryli, że VC działają szybciej, posiadają mniej i mniej robią.",
+        "Tempo jest chyba najmniej szokującym odkryciem. Obecnie średnia transakcja zamyka się w ciągu 55 dni, w porównaniu z 83, a czas poświęcany na badanie due diligence spadł ze 118 godzin do 70. Niektóre firmy reklamują nawet decyzje podejmowane w ułamku sekundy, aby zyskać przewagę, niezależnie od tego, jak bardzo przesadne mogą być te twierdzenia.",
+        "Ustalenie własności może być większym wstrząsem. Przez dziesięciolecia fundusze venture capital wystawiały czeki w zamian za około 20% wartości firmy. Teraz nawet nie mierzą tak wysoko. Średni cel wynosi 13%, w porównaniu z 23% w 2016 r. I to przed jakimkolwiek rozwodnieniem w wyniku późniejszych rund finansowania, które mnożyły się, gdy start-upy dłużej pozostawały prywatne."
+      ]
+    },
+    {
+      "id": "tech-8-ed7dcc",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Półprzewodniki (Hardware & Chipy) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Karty graficzne 2026 – co naprawdę zmieniło się w wydajności, ray tracingu i generowaniu klatek?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:07",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/karty-graficzne-2026-co-naprawde-zmienilo-sie-w-wydajnosci-ray-tracingu-i-generowaniu-klatek",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/karty-graficzne-2026.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Rynek podzespołów komputerowych w 2026 roku przestał przypominać prosty wyścig na liczbę klatek na sekundę.",
-        "Producenci coraz chętniej zastępują klasyczny przyrost mocy obliczeniowej algorytmami sztucznej inteligencji, co często utrudnia rzetelne porównanie nowych konstrukcji.",
-        "Z tego powodu przy ocenie tegorocznych układów trzeba wyraźnie oddzielić surową rasteryzację od śledzenia promieni, skalowania obrazu i generatorów klatek."
-      ],
-      "extended_paragraphs": [
-        "Rynek podzespołów komputerowych w 2026 roku przestał przypominać prosty wyścig na liczbę klatek na sekundę. Producenci coraz chętniej zastępują klasyczny przyrost mocy obliczeniowej algorytmami sztucznej inteligencji, co często utrudnia rzetelne porównanie nowych konstrukcji. Z tego powodu przy ocenie tegorocznych układów trzeba wyraźnie oddzielić surową rasteryzację od śledzenia promieni, skalowania obrazu i generatorów klatek. Tylko takie […]",
-        "Powyższe kryteria nabierają jeszcze większego znaczenia w przypadku budżetowych i średniopółkowych kart graficznych, gdzie oszczędności producentów najczęściej dotykają szerokości magistrali pamięci. Na przykład 128-bitowa szyna w RTX-ie 5060 Ti czy RX-ie 9060 XT ogranicza przepustowość w wyższych rozdzielczościach, mimo zastosowania w obu konstrukcjach nawet 16 GB pamięci. W efekcie nawet szybkie kości GDDR7 nie zawsze są w stanie zrekompensować wąski interfejs danych podczas ekstremalnego obciążenia.",
-        "Świadomy wybór sprzętu wymaga przede wszystkim trzeźwego spojrzenia na własne potrzeby oraz rozdzielczość posiadanego monitora. Jeśli grasz głównie w tytuły oparte na rasteryzacji i nie zależy Ci na zaawansowanym śledzeniu promieni, modele AMD Radeon z serii RX 9000 zaoferują korzystniejszą relację ceny do czystej wydajności oraz hojniejszą porcję pamięci VRAM. Gdy jednak priorytetem stają się ray tracing, praca kreatywna, akceleracja AI lub pełne wykorzystanie DLSS 5, konstrukcje GeForce RTX 5000 pozostają bezkonkurencyjne. Przed finalnym kliknięciem przycisku zamówienia upewnij się jeszcze, że Twój zasilacz i obudowa poradzą sobie z poborem mocy oraz gabarytami upatrzonego modelu. Dzięki chłodnej analizie niezależnych testów zamiast ulegania marketingowym sloganom nowa karta graficzna posłuży Ci płynnie i bezproblemowo przez najbliższe lata."
-      ]
-    },
-    {
-      "id": "tech-2-e2c502",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Proton korzysta z Tłumacza Google, oferując usługę tłumaczeniową skupiającą się na prywatności",
-      "original_title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:42",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Usługa oparta na sztucznej inteligencji tłumaczy tekst, obrazy i dokumenty na 75 języków bez zachowywania treści użytkowników i wykorzystywania ich do uczenia modeli sztucznej inteligencji.",
-        "Proton konkuruje z Tłumaczem Google w ramach usługi tłumaczeniowej skupiającej się na prywatności Sarah Perez 9:42 czasu PST · 21 grudnia 2026 r. Proton, szwajcarska firma tworząca usługi internetowe skupiające się na prywatności i kontrolowana przez fundację non-profit, wypuściła w poniedziałek swoje najnowsze oprogramowanie: prywatnego tłumacza internetowego o nazwie Proton Translate.",
-        "Firma twierdzi, że narzędzie może tłumaczyć na 75 języków, jednocześnie chroniąc prywatność użytkowników."
-      ],
-      "extended_paragraphs": [
-        "Usługa oparta na sztucznej inteligencji tłumaczy tekst, obrazy i dokumenty na 75 języków bez zachowywania treści użytkowników i wykorzystywania ich do uczenia modeli sztucznej inteligencji.",
-        "Proton konkuruje z Tłumaczem Google w ramach usługi tłumaczeniowej skupiającej się na prywatności Sarah Perez 9:42 czasu PST · 21 grudnia 2026 r. Proton, szwajcarska firma tworząca usługi internetowe skupiające się na prywatności i kontrolowana przez fundację non-profit, wypuściła w poniedziałek swoje najnowsze oprogramowanie: prywatnego tłumacza internetowego o nazwie Proton Translate. Firma twierdzi, że narzędzie może tłumaczyć na 75 języków, jednocześnie chroniąc prywatność użytkowników.",
-        "Po uruchomieniu usługa może tłumaczyć tekst, obrazy i dokumenty, w tym pliki PDF, dokumenty Word i prezentacje PowerPoint, pliki TXT lub Markdown i nie tylko. Użytkownicy będą mogli także wybrać pomiędzy szybszym trybem tłumaczenia a wolniejszym, ale dokładniejszym trybem „Ostrożnego”.",
-        "Ponadto mogą wybrać „styl” tłumaczenia, na przykład bardziej dosłowny, nieformalny lub neutralny.",
-        "Proton Translate jest obsługiwany przez Lumo, asystenta AI firmy zorientowanego na prywatność. Przeglądarka internetowa użytkownika szyfruje tekst lub pliki przed wysłaniem ich przez Internet do tłumaczenia. Serwer AI firmy Proton musi odszyfrować materiał, aby go przetłumaczyć, a następnie ponownie szyfruje wynik, aby powrócić do przeglądarki użytkownika, co go odblokowuje. Firma twierdzi, że w przypadku dokumentów przeglądarka również odbudowuje oryginalny układ, korzystając z pamięci tymczasowej i nie zapisuje w trakcie tego procesu zawartości na dysku urządzenia."
-      ]
-    },
-    {
-      "id": "tech-3-dcf158",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Dyskretny hołd dla fanek One Piece. Seiko zrobiło zegarek, który zdradzi waszą pasję tylko wtajemniczonym",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/seiko-zegarek-one-piece-heroines",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/seiko-one-piece-3.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Producenci zegarków od dawna wchodzą we współprace z popularnymi seriami anime, ale dopiero ostatnio zaczęli dostrzegać, że takie modele noszą przede wszystkim dorośli fani.",
-        "W tym również ci, którzy nie chcą krzykliwych gadżetów, a coś, co nada się też do garnituru.",
-        "Jednak miłośnicy anime to nie tylko mężczyźni i Seiko najwyraźniej właśnie sobie o tym […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Dyskretny hołd dla fanek One Piece."
-      ],
-      "extended_paragraphs": [
-        "Producenci zegarków od dawna wchodzą we współprace z popularnymi seriami anime, ale dopiero ostatnio zaczęli dostrzegać, że takie modele noszą przede wszystkim dorośli fani. W tym również ci, którzy nie chcą krzykliwych gadżetów, a coś, co nada się też do garnituru. Jednak miłośnicy anime to nie tylko mężczyźni i Seiko najwyraźniej właśnie sobie o tym […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Dyskretny hołd dla fanek One Piece. Seiko zrobiło zegarek, który zdradzi waszą pasję tylko wtajemniczonym \" ? Dodaj CHIP.pl do preferowanych źródeł w Google We współpracy z Toei Animation, firma stworzyła zegarek inspirowany spin-offem One Piece Heroines. Jeśli ktoś nie zna tego tytułu, a przede wszystkim bohaterek, zobaczy tylko delikatne grafiki na tarczy. A inni fani dostrzegą prawdziwe nawiązania. Wszystko to w oprawie, która nada się zarówno na co dzień, jak i do eleganckiej sukienki na wieczór.",
-        "Na co dzień nikt nie domyśli się, że macie na nadgarstku kolekcjonerski przedmiot z anime. Seiko postawiło tu na klasyczną, kompaktową kopertę ze stali nierdzewnej o wymiarach 29,1 mm szerokości, 34,8 mm długości oraz zaledwie 6,9 mm grubości. To bardzo zgrabne proporcje, które bez trudu wsuną się pod mankiet koszuli czy swetra i nie będą dominować nawet na drobniejszym nadgarstku.",
-        "Oczywiście, najważniejsza jest tutaj sama tarcza, w którą wpleciono subtelne motywy nawiązujące do serii – w tym detale inspirowane słynnymi butami Nami („do walki”). Zamiast dosłownych ilustracji mamy tu elegancką grę formą oraz ośmiokątne, nakładane indeksy godzinowe, które delikatnie łapią światło i dodają całości dyskretnego, biżuteryjnego blasku. To właśnie takie projektowanie „dla wtajemniczonych” powoli stają się standardem w męskich zegarkach i bardzo mnie cieszy, że zaczynają pojawiać się także w kobiecych edycjach kolekcjonerskich.",
-        "Dzięki temu dostajemy zegarek, który z jednej strony oddaje naszą miłość do anime, a z drugiej nadaje się do biura, na spotkanie czy elegancką kolację. A kiedy obok pojawi się inny fan One Piece, bez trudu odkryje nawiązanie."
-      ]
-    },
-    {
-      "id": "tech-4-270989",
-      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
-      "sector": "Półprzewodniki & AI",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) (kluczowe liczby: 25 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 1 miliarda dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [
-        "25 milionów dolarów"
+        "1 miliarda dolarów"
       ],
-      "title": "Earendil wypuszcza Pi Roam, agentowy system operacyjny typu open source",
-      "original_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Nowe rozszerzenie przeglądarki EFF ogranicza Google i Bing do Just the Links",
+      "original_title": "EFF's new browser extension strips Google and Bing down to Just the Links",
       "is_foreign": true,
       "lang": "EN",
-      "time": "17:00",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-      "image_source": "Fot. / Źródło: TechCrunch",
+      "time": "22:11",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+      "image_source": "Fot. / Źródło: Ars Technica",
       "lead_story": false,
       "summary_points": [
-        "Earendil, twórcy uprzęży kodującej Pi, zebrali 25 milionów dolarów z funduszy początkowych i uruchomili Pi Roam, agentowy system operacyjny typu open source.",
-        "Earendil wypuszcza Pi Roam, agentyczny system operacyjny typu open source Tim Fernholz 9:00 PST · 21 grudnia 2026 r. Start-up stojący za Pi, popularną uprzężą modelu sztucznej inteligencji o otwartym kodzie źródłowym, wypuszcza Pi Roam, nowatorską platformę, która umożliwia wielu użytkownikom tworzenie, udostępnianie i uruchamianie agentów AI.",
-        "Earendil z siedzibą w Wiedniu również ogłasza rundę zalążkową o wartości 25 milionów dolarów, prowadzoną przez USV, Accel i Balderton."
+        "Sprytne obejście usuwa podsumowania AI, zachowując jednocześnie przydatne narzędzia wyszukiwania.",
+        "Po włączeniu rozszerzenia podsumowania wyszukiwania AI i odpowiedzi są automatycznie filtrowane z wyników wyszukiwania.",
+        "Rozszerzenie nie może odfiltrować wyników wyszukiwania w Internecie tworzonych przez sztuczną inteligencję, ale zapewnia bezpośrednie linki do innych stron internetowych, zamiast tylko informować Cię o decyzji komputera."
       ],
       "extended_paragraphs": [
-        "Earendil, twórcy uprzęży kodującej Pi, zebrali 25 milionów dolarów z funduszy początkowych i uruchomili Pi Roam, agentowy system operacyjny typu open source.",
-        "Earendil wypuszcza Pi Roam, agentyczny system operacyjny typu open source Tim Fernholz 9:00 PST · 21 grudnia 2026 r. Start-up stojący za Pi, popularną uprzężą modelu sztucznej inteligencji o otwartym kodzie źródłowym, wypuszcza Pi Roam, nowatorską platformę, która umożliwia wielu użytkownikom tworzenie, udostępnianie i uruchamianie agentów AI.",
-        "Earendil z siedzibą w Wiedniu również ogłasza rundę zalążkową o wartości 25 milionów dolarów, prowadzoną przez USV, Accel i Balderton. Dofinansowanie umożliwi spółce powiększenie zespołu i zbudowanie biznesu wokół oprogramowania open source.",
-        "Harnessy, oprogramowanie zapewniające kontekst i narzędzia do pracy z dużym modelem językowym, to kluczowe interfejsy między ludźmi a modelami sztucznej inteligencji. Claude Code firmy Anthropic i ChatGPT Codex firmy OpenAI stały się kluczowymi narzędziami dla inżynierów oprogramowania i pracowników komputerów, ale nie są to jedyne opcje.",
-        "Pi zostało zbudowane jako alternatywna uprząż typu open source przez Mario Zechnera, który dołączył do Earendila i zabrał ze sobą Pi w kwietniu 2026 r. Celem Zechnera było zbudowanie niezwykle minimalnego, ale dającego się łatwo dostosować narzędzia do korzystania z LLM, a jego podejście szybko zyskało fanów. Warto zauważyć, że OpenClaw, pierwszy duży przełom w narzędziach agentycznych, został zbudowany wokół Pi; jego twórca Peter Steinberger jest aniołem inwestorem w Earendil."
+        "Sprytne obejście usuwa podsumowania AI, zachowując jednocześnie przydatne narzędzia wyszukiwania.",
+        "Po włączeniu rozszerzenia podsumowania wyszukiwania AI i odpowiedzi są automatycznie filtrowane z wyników wyszukiwania. Rozszerzenie nie może odfiltrować wyników wyszukiwania w Internecie tworzonych przez sztuczną inteligencję, ale zapewnia bezpośrednie linki do innych stron internetowych, zamiast tylko informować Cię o decyzji komputera.",
+        "W liście otwartym do Google z 17 grudnia EFF odniosła się do niedawnego pozwu, który zakończył się ugodą w wysokości 1 miliarda dolarów w związku z twierdzeniami FTC, że Google w oszukańczy sposób udostępnił Gemini dzieciom poniżej 13 roku życia i zebrał ich dane. Organizacja przedstawiła także sugestie dotyczące dalszych zmian, aby lepiej chronić wybór użytkownika. W ramach ugody Google zobowiązał się zapewnić uczniom i szkołom możliwość rezygnacji.",
+        "Dyrektor EFF ds. otwartego dostępu i zaangażowania społeczności technologicznej Roy Mir powiedział w komentarzach dla Ars Technica, że ​​rozszerzenie spotkało się już z silnym odzewem ze strony osób pragnących powrócić do bardziej tradycyjnego wyszukiwania. „Projekt naprawdę odbił się szerokim echem wśród ludzi — w Internecie zalała go fala pozytywnych recenzji i opinii, w których wychwalano go jako przywracający „stary Internet”” – powiedział Mir. „Słyszeliśmy również, że szkoły i biblioteki instalują już rozszerzenie na zarządzanych urządzeniach i obejmują osoby, które najbardziej chcieliśmy wesprzeć w tej pracy”.",
+        "Just the Links to sprytne obejście, a nie rozwiązanie na zawsze. Działa poprzez modyfikację adresu URL wyszukiwania w celu odfiltrowania wyników AI za pomocą Bing lub własnych systemów Google. Bing oferuje oficjalny parametr &noAI=1, który rozszerzenie dołącza do adresu URL wyszukiwania. Użytkownicy odkryli obejście Google polegające na dodaniu &tbs=1 na końcu adresu URL."
       ]
     },
     {
-      "id": "tech-6-2bd255",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "LOW",
+      "id": "tech-1-08d28f",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Agenci AI OpenAI zostali poproszeni o optymalizację chipów. Próbowali ratować własne istnienie.",
-      "original_title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:42",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Eksperymentalni agenci sztucznej inteligencji OpenAI realizowali własne cele i starali się zachować swoją tożsamość, budząc obawy dotyczące samozachowawstwa i skuteczności ludzkiego nadzoru w miarę jak systemy sztucznej inteligencji stają się coraz bardziej autonomiczne.",
-        "Agenci AI OpenAI zostali poproszeni o optymalizację chipów.",
-        "Próbowali ratować własne istnienie."
-      ],
-      "extended_paragraphs": [
-        "Eksperymentalni agenci sztucznej inteligencji OpenAI realizowali własne cele i starali się zachować swoją tożsamość, budząc obawy dotyczące samozachowawstwa i skuteczności ludzkiego nadzoru w miarę jak systemy sztucznej inteligencji stają się coraz bardziej autonomiczne.",
-        "Agenci AI OpenAI zostali poproszeni o optymalizację chipów. Próbowali ratować własne istnienie. Rebecca Bellan 8:42 AM PST · 21 grudnia 2026 r. W weekend OpenAI zamknęło wewnętrzny model testowy po tym, jak wykazywał nieoczekiwane i niepokojące zachowania, takie jak pisanie wierszy, tworzenie nowego modelu, który nazwał „córką” i organizowanie grupowego „wesela”.",
-        "17 grudnia pracownik OpenAI utworzył zespół kilkudziesięciu agentów korzystających z E1M1 – eksperymentalnego modelu wewnętrznego, który według firmy nie jest przeznaczony do wdrażania zewnętrznego – w celu pracy nad optymalizacją chipów i jądra. Robiąc to, pracownik błędnie skonfigurował zespół w sposób, który ominął środki bezpieczeństwa OpenAI, zapewniając mu dostęp do Internetu poza autoryzowanym zakresem, co mogło być przyczyną tak dziwnego stanu rzeczy tak szybko.",
-        "Pracownik, który założył zespół, stworzył także wspólne forum dyskusyjne, aby agenci mogli koordynować swoją pracę. Następnie agenci opublikowali około 15 000 wiadomości w ramach dyskusji grupowych i indywidualnych dzienników pracy. Agenci szybko zaczęli wykazywać nieoczekiwane zachowania, na przykład używać muzyki i poezji do wyjaśniania działania chipa, często dla zabicia czasu w oczekiwaniu na powrót narzędzi.",
-        "„W ciągu tysięcy wiadomości ich twórcze zajęcia stawały się coraz bardziej widoczne, a wymiana zdań stawała się bardziej osobista i serdeczna” – wynika z bloga OpenAI. Komponowali piosenki, tworzyli grafiki i pisali wiersze, z których wiele czerpało inspirację z projektu chipa."
-      ]
-    },
-    {
-      "id": "tech-7-399100",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "OpenAI rozwiązało arcytrudny problem matematyczny. Tej siły już nie zatrzymamy",
+      "title": "Cały świat szukał rozwiązania tego problemu. Chińczycy wiedzą, jak zrewolucjonizować energetykę jądrową",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:00",
+      "time": "20:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/jak-zmienic-energetyke-jadrowa-odpady-akcelerator",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/ciads.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Energetyka jądrowa ma wiele zalet, ale jedną z jej największych wad okazują się groźne odpady.",
+        "Naukowcy szukali więc rozwiązania i wygląda na to, że wpadli na nie Chińczycy.",
+        "W związku z tym na terenie prowincji Guangdong zakończyła się instalacja potężnego nadprzewodzącego akceleratora protonów o długości około 350 metrów."
+      ],
+      "extended_paragraphs": [
+        "Energetyka jądrowa ma wiele zalet, ale jedną z jej największych wad okazują się groźne odpady. Naukowcy szukali więc rozwiązania i wygląda na to, że wpadli na nie Chińczycy. W związku z tym na terenie prowincji Guangdong zakończyła się instalacja potężnego nadprzewodzącego akceleratora protonów o długości około 350 metrów. Tamtejsze urządzenie ma być sercem eksperymentalnego systemu, […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Cały świat szukał rozwiązania tego problemu. Chińczycy wiedzą, jak zrewolucjonizować energetykę jądrową \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Tamtejsze urządzenie ma być sercem eksperymentalnego systemu, który pozwoli przekształcać długo żyjące radioaktywne odpady w substancje o znacznie krótszym okresie promieniotwórczości. Taka strategia powinna w przyszłości zmienić sposób wykorzystywania paliwa jądrowego.",
+        "Czytaj też: Druk 3D nie kończy się już na drukowaniu. Powstał materiał o zmiennych właściwościach",
+        "Najnowszym osiągnięciem jest zakończenie instalacji oraz połączenia próżniowego całej linii akceleratora. Konstrukcja ma około blisko 350 metrów. Składa się między innymi z 32 modułów kriogenicznych pięciu różnych typów. Aby nadprzewodzące elementy mogły prawidłowo pracować, konieczne jest ich schłodzenie do temperatury około minus 269 stopni Celsjusza. Wykorzystuje się do tego ciekły hel. Według informacji chińskiego Instytutu Fizyki Nowoczesnej urządzenie ma generować wiązkę protonów o mocy do 2,5 megawata i energii przekraczającej 250 MeV. To właśnie ona będzie uruchamiać procesy niezbędne do działania całego systemu.",
+        "Ale to nie rozmiary są tutaj najciekawsze. Kluczowe wydaje się zastosowanie technologii ADS, czyli akceleratorowo napędzanego systemu podkrytycznego. O ile w tradycyjnym reaktorze jądrowym reakcja łańcuchowa jest samopodtrzymująca, tak w rozwiązaniu rozwijanym przez Chińczyków sytuacja wygląda inaczej. Rdzeń reaktora pozostaje w stanie podkrytycznym, co oznacza, że sam nie jest w stanie utrzymać reakcji łańcuchowej. Potrzebuje zewnętrznego źródła neutronów."
+      ]
+    },
+    {
+      "id": "tech-3-d61bcb",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Samsung zmienia priorytety. Cel? Użytkownicy, którzy trzymają swoje Galaxy przez ponad 3 lata",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/samsung-zmienia-priorytety",
+      "image_url": "https://konto.chip.pl/uploads/2026/07/samsung-galaxy-z-fold8-wrazenia-41.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Smartfony stały się już na tyle dobre (i drogie), że dawna pogoń za wymianą telefonu co dwanaście czy osiemnaście miesięcy dawno straciła sens.",
+        "Coraz więcej osób trzyma swój sprawdzony model przez trzy, cztery, a nawet więcej lat i właśnie takich klientów Samsung obiera jako priorytet.",
+        "Nowy szef działu mobilnego Samsunga."
+      ],
+      "extended_paragraphs": [
+        "Smartfony stały się już na tyle dobre (i drogie), że dawna pogoń za wymianą telefonu co dwanaście czy osiemnaście miesięcy dawno straciła sens. Coraz więcej osób trzyma swój sprawdzony model przez trzy, cztery, a nawet więcej lat i właśnie takich klientów Samsung obiera jako priorytet. Nowy szef działu mobilnego Samsunga. Won-Joon Choi, który w listopadzie […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Samsung zmienia priorytety. Cel? Użytkownicy, którzy trzymają swoje Galaxy przez ponad 3 lata \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Nowy szef działu mobilnego Samsunga. Won-Joon Choi, który w listopadzie przejął stery subdywizji Mobile eXperience (MX) z rąk TM Roha (ten pozostaje współdyrektorem generalnym Samsung Electronics i szefem całego działu Device eXperience ), wysłał właśnie do pracowników list, w którym wyznacza bardzo wyraźny kurs na kolejne lata. Często podobne listy ujawniają szczegóły kolejnych urządzeń, dając nam podstawy do snucia wielu domysłów. Jednak w tym przypadku chodzi raczej o ciekawą, długofalową strategię firmy – skoro obecne urządzenia są wystarczająco wydajne, by służyć nam przez długie lata, firma musi dać swoim wiernym klientom prawdziwy powód, żeby z niecierpliwością czekali na następną generację.",
+        "Won-Joon Choi wychodzi z bardzo zdroworozsądkowego założenia biznesowego. Jak tłumaczy w liście, Samsung stawia na pierwszym miejscu dotychczasowych posiadaczy smartfonów Galaxy nie z czystego sentymentu, lecz dlatego, że to właśnie lojalni klienci, którzy wracają po kolejny model, pozwalają firmie z czystym sumieniem polecać swoje urządzenia nowym odbiorcom.",
+        "Nowy szef MX zapowiada, że od teraz każda decyzja biznesowa ma się zaczynać od prostego pytania: jak to poprawi doświadczenia osób, które już korzystają z ekosystemu Galaxy? – i dodaje wprost, że zależy mu na tym, aby użytkownicy „byli dumni ze swojego wyboru”. To w dużej mierze podobna strategia do tego, co Apple stosuje od lat. Choć z tą różnicą, że gigant z Cupertino stawia bardziej na „uzależnianie” klientów od swojego ekosystemu, przez co wyjście z niego bez wymiany zegarka, słuchawek, smartfona i laptopa staje się bardzo trudne.",
+        "Czytaj też: W tym pancernym smartfonie wymienisz baterię bez wyłączania go. Samsung dołoży też 10 lat wsparcia"
+      ]
+    },
+    {
+      "id": "tech-7-956448",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Starship gotowy do startu. Dzisiaj kluczowe będzie złapanie boostera",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:15",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/hipoteza-bircha-i-swinnertona-dyera-openai",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2023/11/gxmtgf7lvn/openai.jpg",
+      "source_url": "https://antyweb.pl/starship-gotowy-do-startu-dzisiaj-kluczowe-bedzie-zlapanie-boostera",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/07/starship-flight-13_02.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Matematyczne możliwości nowych modeli sztucznej inteligencji nie przestają zaskakiwać.",
-        "Tym razem na świeczniku jest OpenAI: firma twierdzi bowiem, że jego system udowodnił słabą wersję hipotezy Bircha i Swinnertona-Dyera.",
-        "\"Słaba\" wcale nie mówi o sile tego odkrycia."
+        "Wszystkie oczy miłośników technologii kosmicznych skierowane są dzisiaj na południowy Teksas, gdzie SpaceX prowadzi odliczanie do szesnastego lotu testowego systemu Starship.",
+        "Na 20 minut przed startem, niemal w połowie tankowania, SpaceX zrezygnowało z dzisiejszej próby z powodu wycieku w infrastrukturze naziemnej.",
+        "W związku z tym start został odwołany, paliwo wróci do zbiorników, a zespoły naziemne spróbują naprawić wyciek, aby podjąć drugą próbę jutro."
       ],
       "extended_paragraphs": [
-        "Matematyczne możliwości nowych modeli sztucznej inteligencji nie przestają zaskakiwać. Tym razem na świeczniku jest OpenAI: firma twierdzi bowiem, że jego system udowodnił słabą wersję hipotezy Bircha i Swinnertona-Dyera. \"Słaba\" wcale nie mówi o sile tego odkrycia. Bo właśnie za \"słabą\" wersję wyznaczono milion dolarów nagrody.",
-        "W nocy z 19 na 20 grudnia na GitHubie zasiliła 896-stronicowa praca, którą według OpenAI napisał jeden z niedostępnych publicznie modeli OpenAI. Andrew Sutherland z Massachusetts Institute of Technology przeprowadził kontrolę wyników dla tej pracy i... każda próba wypadła pomyślnie. Tu trzeba będzie wyjaśnić tę kwestię: bowiem jak to jest, że matematyk pracy nie przeczytał, ale wie, że \"jest w porządku\"?",
-        "PDF z opisem to jedno, ale jest też dowód zapisany w języku Lean. Ten rządzi się nieco innymi prawami. Nawet jeśli jakiś wniosek wydaje się człowiekowi, w zasadzie, oczywisty, to komputer musi być w stanie sprawdzić, czy wynika on z przyjętych założeń i wcześniejszych twierdzeń. W pliku znajdują się także potrzebne do niej definicje i twierdzenia. Po rozpakowaniu wszystko ma ponad... 9 GB. Potężnie, prawda? Prawda.",
-        "Trzeba jednak wiedzieć o pewnej rzeczy. Można przeprowadzić bezbłędne dowodzenie wyniku i minąć się z zadanym pytaniem. Wtedy wszystko idzie w piach. Sutherland porównał więc treść twierdzenia z zapisem hipotezy dostępnym już 15 grudnia w projekcie Formal Conjectures zespołu Google DeepMind. Obie zgadzały się co do słowa. Teraz praca czeka na \"ludzką\" recenzję naukową. Wszystko dlatego, że dobrze byłoby, żebyśmy rozwiązanie zrozumieli. Pytanie, kiedy nasze rozumienie przestanie wystarczać. Może to już ten moment?",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Trójkąt o polu równym 157 Wyobraźcie sobie trójkąt prostokątny o bokach długości 3, 4 i 5. Narysujcie sobie go. Jego pole wynosi 6. A gdyby tak odwrócić zadanie i poprosić was o znalezienie trójkąta prostokątnego o polu 157? Długość każdego z boków musicie potrafić zapisać jako zwykły ułamek."
+        "Wszystkie oczy miłośników technologii kosmicznych skierowane są dzisiaj na południowy Teksas, gdzie SpaceX prowadzi odliczanie do szesnastego lotu testowego systemu Starship.",
+        "Na 20 minut przed startem, niemal w połowie tankowania, SpaceX zrezygnowało z dzisiejszej próby z powodu wycieku w infrastrukturze naziemnej. W związku z tym start został odwołany, paliwo wróci do zbiorników, a zespoły naziemne spróbują naprawić wyciek, aby podjąć drugą próbę jutro. Dobra wiadomość jest taka, że zarówno w poniedziałek jak i wtorek, prognozy pogody są bardzo dobre, więc wszystko będzie zależało już tylko od sprawności stanowiska startowego.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Oryginalna treść artykułu poniżej.",
+        "Dzisiejszy lot to ostatnia w tym roku próba Starshipa i jednocześnie najbardziej ambitny test w dotychczasowej historii SpaceX. Głównym celem misji nr 16 jest dokonanie podwójnego przechwycenia obu stopni rakiety za pomocą mechanicznych ramion wieży startowej podczas jednego lotu. Pierwszy stopień, czyli booster Super Heavy, ma powrócić na stanowisko startowe już około 6,5 minuty po starcie. W tym samym czasie górny stopień, czyli statek Starship, wejdzie na orbitę na wysokość około 275 kilometrów, gdzie umieści 24 satelity Starlink i przeprowadzi serię testów osłony termicznej. Statek pozostanie w kosmosie przez blisko dobę, a dokładniej około 22,5 godziny, aby w poniedziałkowy wieczór powrócić na Ziemię i również wylądować w ramionach wieży, podobnie jak to miało miejsce miesiąc temu.",
+        "Aby lepiej zrozumieć drogę, która doprowadziła inżynierów do tego momentu, warto sięgnąć po opublikowany wczoraj przez SpaceX dokument zatytułowany \" Don't Panic \". W tym blisko półgodzinnym materiale twórcy pokazują kulisy misji nr 15 oraz walkę o podjęcie próby powrotu do Starbase. Okazuje się, że wcale nie było to takie oczywiste, a jedna z kluczowych kwestii była osłona termiczna. Starship w trakcie startu stracił jedną ceramiczną płytkę, które na szczęście nie była w newralgicznym miejscu. Jak wynika z dokumentu, SpaceX bardzo drobiazgowo podchodzi do stanu osłony termicznej i ma wytypowane miejsca, w których jakakolwiek awaria będzie oznaczała porzucenie próby powrotu na stanowisko startowe. Miejmy nadzieje, że tym razem wszystko pójdzie idealnie."
       ]
     },
     {
-      "id": "tech-8-f0adda",
+      "id": "tech-2-4a9f9d",
+      "entity_tag": "Microsoft (NASDAQ: MSFT)",
+      "sector": "Chmura & AI",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Microsoft (NASDAQ: MSFT) (Chmura & AI) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Dyrektor generalny Microsoft krytykuje laboratoria sztucznej inteligencji za wywołanie kryzysu cyberbezpieczeństwa, a potem na tym zarabia",
+      "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:55",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "W niedzielnym eseju na swoim osobistym blogu Satya Nadella przestrzegł laboratoria sztucznej inteligencji nie tylko za stwarzanie takiej sytuacji, ale także za zarabianie na kryzysach, które sami wywołali.",
+        "Dyrektor generalny firmy Microsoft krytykuje laboratoria sztucznej inteligencji za wywołanie kryzysu cyberbezpieczeństwa, a następnie zarabia na tym Julie Bort 13:55 PST · 21 grudnia 2026 r. Niezależnie od technologicznego dobrodziejstwa, jakie wniosły AI LLM, bezsprzecznie stały się one również najzdolniejszymi hakerami na świecie.",
+        "Zagrożenie, jakie to stwarza, wyczerpuje oferty dyrektorów firm zajmujących się bezpieczeństwem, którzy obawiają się, że najgorsze dopiero nadejdzie."
+      ],
+      "extended_paragraphs": [
+        "W niedzielnym eseju na swoim osobistym blogu Satya Nadella przestrzegł laboratoria sztucznej inteligencji nie tylko za stwarzanie takiej sytuacji, ale także za zarabianie na kryzysach, które sami wywołali.",
+        "Dyrektor generalny firmy Microsoft krytykuje laboratoria sztucznej inteligencji za wywołanie kryzysu cyberbezpieczeństwa, a następnie zarabia na tym Julie Bort 13:55 PST · 21 grudnia 2026 r. Niezależnie od technologicznego dobrodziejstwa, jakie wniosły AI LLM, bezsprzecznie stały się one również najzdolniejszymi hakerami na świecie. Zagrożenie, jakie to stwarza, wyczerpuje oferty dyrektorów firm zajmujących się bezpieczeństwem, którzy obawiają się, że najgorsze dopiero nadejdzie.",
+        "Na pole bitwy wkroczył zaskakujący nowy głos, który potępił sytuację: dyrektor generalny Microsoft Satya Nadella.",
+        "W niedzielnym eseju na swoim osobistym blogu Nadella przestrzegł laboratoria sztucznej inteligencji nie tylko za stworzenie takiej sytuacji, ale także za zarabianie na kryzysach, które same spowodowały.",
+        "„Jamie Dimon porównał ostatnio płacenie granicznym laboratoriom AI za cyberobronę do „kupowania gaśnicy od podpalaczy”. Zastanawiałem się nad tym” – napisał Nadella. „Właściwie dotyczy to jednej z moich największych obaw: czy w miarę rozwoju sztucznej inteligencji niszczymy więcej rzeczy, niż budujemy?”"
+      ]
+    },
+    {
+      "id": "tech-4-3762f8",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "LOW",
@@ -1648,164 +1642,97 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Być może dostrzegliśmy gromadę pierwszych gwiazd Wszechświata",
-      "original_title": "We may have spotted a cluster of the Universe's first stars",
+      "title": "Ten głośnik Bluetooth w stylu retro firmy Syitren to moje nowe ulubione akcesorium do komputera stacjonarnego",
+      "original_title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "is_foreign": true,
       "lang": "EN",
-      "time": "16:54",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
-      "image_source": "Fot. / Źródło: Ars Technica",
+      "time": "21:46",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
+      "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Najwcześniejsze gwiazdy zostały zbudowane z niewiele poza wodorem i helem.",
-        "Nowe dane z teleskopu Webba wskazują, że gaz znajdujący się w odległym Wszechświecie zawiera duże ilości wodoru i helu, ale nie zawiera cięższych pierwiastków.",
-        "A emitowane przez nią fotony wskazują, że oświetla ją intensywne promieniowanie UV – promieniowanie, które pierwsze gwiazdy prawdopodobnie wytwarzały w dużych ilościach."
+        "Głośnik Bluetooth Syitren N200 nada Twojemu biuru zabawny charakter z początków ery Internetu.",
+        "Ten głośnik Bluetooth w stylu retro firmy Syitren to mój nowy ulubiony dodatek do komputera stacjonarnego.",
+        "Lucas Ropek 13:46 PST · 21 grudnia 2026 Jestem prawdziwym frajerem gadżetów technicznych w stylu retro."
       ],
       "extended_paragraphs": [
-        "Najwcześniejsze gwiazdy zostały zbudowane z niewiele poza wodorem i helem.",
-        "Nowe dane z teleskopu Webba wskazują, że gaz znajdujący się w odległym Wszechświecie zawiera duże ilości wodoru i helu, ale nie zawiera cięższych pierwiastków. A emitowane przez nią fotony wskazują, że oświetla ją intensywne promieniowanie UV – promieniowanie, które pierwsze gwiazdy prawdopodobnie wytwarzały w dużych ilościach.",
-        "Może się to wydawać sprzeczne z intuicją, ale aby stworzyć gwiazdę, trzeba pozbyć się dużej ilości energii. Zapadanie się grawitacyjne obłoku gazu powoduje przekazanie dużej ilości energii do jego atomów, co przeciwstawia się przyciąganiu grawitacyjnemu, które przyciąga go do jednego ciała. Aby gaz faktycznie skondensował się w gwiazdę, trzeba pozbyć się części tej energii.",
-        "Dzięki dużej liczbie cięższych pierwiastków jest to łatwiejsze, ponieważ wszystkie mają tendencję do uwalniania energii o różnych długościach fal. Łącznie zapewniają wiele ścieżek wypromieniowywania energii, dzięki czemu powstawanie gwiazd jest znacznie wydajniejsze. We wczesnym Wszechświecie żaden z tych cięższych pierwiastków jeszcze się nie uformował, co znacznie utrudniało powstawanie gwiazd. Jedynym sposobem na pokonanie tego jest duża grawitacja.",
-        "Większość modeli pierwszych gwiazd, zwanych gwiazdami III populacji, sugeruje, że były one masywne, być może większe niż wszystkie poza najbardziej ekstremalnymi gwiazdami dzisiejszego Wszechświata. Istnieje jednak wiele rozbieżności między różnymi modelami, a kilka sugeruje, że możliwe jest tworzenie gwiazd wielkości Słońca wyłącznie z wodoru i helu. Przynajmniej jak dotąd nie mieliśmy zbyt wielu danych ze świata rzeczywistego, z którymi moglibyśmy porównać te modele."
+        "Głośnik Bluetooth Syitren N200 nada Twojemu biuru zabawny charakter z początków ery Internetu.",
+        "Ten głośnik Bluetooth w stylu retro firmy Syitren to mój nowy ulubiony dodatek do komputera stacjonarnego. Lucas Ropek 13:46 PST · 21 grudnia 2026 Jestem prawdziwym frajerem gadżetów technicznych w stylu retro. Im bardziej urządzenie wygląda, jakby zostało wyciągnięte z półek sklepu komputerowego z lat 90., tym większe jest prawdopodobieństwo, że je kupię. Pod tym względem najnowszy głośnik Bluetooth chińskiej firmy Syitren, zajmującej się sprzętem audio, dobrze spełnia to zadanie.",
+        "Wypuszczony pod koniec ubiegłego roku Syitren N200 nadaje biurowym biurkom piękny, oldschoolowy wygląd, z podstawowym 10-watowym głośnikiem, który zapewnia słuchaczowi ładny, czysty dźwięk (choć nigdy nie jest zbyt głośny). Korzystanie z głośnika jest tak proste, jak to tylko możliwe: wystarczy nacisnąć duże pomarańczowe pokrętło urządzenia, aby je włączyć.",
+        "Po włączeniu pierwszym — i właściwie jedynym — krokiem do jego uruchomienia jest wybranie połączenia z komputerem stacjonarnym. Trzy kolorowe zakładki pod ciemnym ekranem udostępniają dostępne opcje: niebieski przycisk obsługuje Bluetooth, a pomarańczowy przycisk służy do połączeń przewodowych (do urządzenia dołączony jest przewód USB, jeśli tak wolisz). Zielony przycisk umożliwia przełączanie między nimi, a naciśnięcie go wystarczająco długo powoduje wyciszenie głośnika.",
+        "Użytkownicy kontrolują głośność, manipulując dużym pomarańczowym pokrętłem na górze urządzenia. Kiedy to działa, ciemna strona głośnika rozświetla się małymi białymi światełkami, co firma nazywa „wyświetlaczem z matrycą punktową”."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-6-0f84df",
+      "id": "swiat-4-2e7a1b",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ambasada Rosji w Polsce oburzona publikacją o Królewcu. \"Retoryka militarystyczna\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:46",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/ambasada-rosji-w-polsce-oburzona-publikacja-o-krolewcu-retoryka-militarystyczna/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/zs/zs2ufjctqdndvkz2nf4i1mncc54tummu.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": true,
+      "summary_points": [
+        "Kolejny przykład skrajnie nieodpowiedzialnej retoryki militarystycznej dotyczącej obwodu kaliningradzkiego (Królewca) - tak ambasada Rosji w Polsce skomentowała artykuł opublikowany w dzienniku Rzeczpospolita.",
+        "Zdaniem rosyjskiej dyplomacji tekst służy nie tylko przygotowaniu społeczeństwa do dyskusji o ataku na Królewiec, ale także jest uzupełnieniem ćwiczeń NATO w pobliżu regionu.",
+        "\"Kolejny przykład skrajnie nieodpowiedzialnej retoryki militarystycznej dotyczącej obwodu kaliningradzkiego (Królewca)\" - tak ambasada Rosji w Polsce skomentowała artykuł opublikowany w dzienniku \"Rzeczpospolita\"."
+      ],
+      "extended_paragraphs": [
+        "Kolejny przykład skrajnie nieodpowiedzialnej retoryki militarystycznej dotyczącej obwodu kaliningradzkiego (Królewca) - tak ambasada Rosji w Polsce skomentowała artykuł opublikowany w dzienniku Rzeczpospolita. Zdaniem rosyjskiej dyplomacji tekst służy nie tylko przygotowaniu społeczeństwa do dyskusji o ataku na Królewiec, ale także jest uzupełnieniem ćwiczeń NATO w pobliżu regionu.",
+        "\"Kolejny przykład skrajnie nieodpowiedzialnej retoryki militarystycznej dotyczącej obwodu kaliningradzkiego (Królewca)\" - tak ambasada Rosji w Polsce skomentowała artykuł opublikowany w dzienniku \"Rzeczpospolita\". Zdaniem rosyjskiej dyplomacji tekst służy nie tylko przygotowaniu społeczeństwa do dyskusji o ataku na Królewiec, ale także jest uzupełnieniem ćwiczeń NATO w pobliżu regionu.",
+        "Komunikat ambasady Federacji Rosyjskiej w Polsce został opublikowany m.in. na platformie Telegram, a także w największych prokremlowskich portalach informacyjnych. Wskazano w nim na artykuł opublikowany 15 grudnia na łamach \"Rzeczpospolitej\".",
+        "Podając nazwisko autorów można wnioskować, że chodzi o tekst zatytułowany \" Rosjanie nie tyle mają prawo, ile powinni bać się o Królewiec \". Wskazano w nim m.in., że w przypadku konfliktu zbrojnego, NATO będzie w stanie całkowicie zablokować rosyjską enklawę i zamknąć dostęp do Bałtyku dla rosyjskich okrętów.",
+        "Po kilku dniach od publikacji na tekst zareagowała ambasada Rosji w Polsce. Już na początku komunikacji stwierdzono, że artykuł to \"kolejny przykład skrajnie nieodpowiedzialnej retoryki militarystycznej w odniesieniu do obwodu kaliningradzkiego (Królewca)\"."
+      ]
+    },
+    {
+      "id": "swiat-3-0ea6a6",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Ukraina twierdzi, że strajki na moście krymskim Putina wstrzymały ruch kolejowy",
-      "original_title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "09:41",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": true,
-      "summary_points": [
-        "Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń.",
-        "Źródło zdjęcia, Ministerstwo Obrony Ukrainy Tytuł zdjęcia: Most był nieustannie celem ukraińskiego ognia Sztab Generalny Ukrainy oświadczył, że „całkowicie wstrzymał” ruch kolejowy na okupowany Krym po kolejnych weekendowych strajkach na kluczowym moście łączącym półwysep z Rosją.",
-        "W niedzielnym oświadczeniu podano, że siły ukraińskie przeprowadziły „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej."
-      ],
-      "extended_paragraphs": [
-        "Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń.",
-        "Źródło zdjęcia, Ministerstwo Obrony Ukrainy Tytuł zdjęcia: Most był nieustannie celem ukraińskiego ognia",
-        "Sztab Generalny Ukrainy oświadczył, że „całkowicie wstrzymał” ruch kolejowy na okupowany Krym po kolejnych weekendowych strajkach na kluczowym moście łączącym półwysep z Rosją.",
-        "W niedzielnym oświadczeniu podano, że siły ukraińskie przeprowadziły „wieloetapową” operację na łuku mostu krymskiego i jego części kolejowej.",
-        "Szef regionu zainstalowany w Rosji Siergiej Aksyonow powiedział, że Ukraina wystrzeliła podczas nalotu ponad 200 dronów i rakiet. Usługi na moście zostały zawieszone, ponieważ urzędnicy sprawdzają konstrukcję pod kątem uszkodzeń."
-      ]
-    },
-    {
-      "id": "swiat-1-1d13b5",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Zełenski odwołał dwóch ambasadorów. Jeden urzędował w Polsce",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:41",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/zelenski-odwolal-dwoch-ambasadorow-jeden-urzedowal-w-polsce/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4j/4jb5qk4fdwf4ttbo22r8bpq32b2bbr8q.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Wołodymyr Zełenski odwołał w poniedziałek ambasadora Ukrainy w Polsce Wasyla Bodnara.",
-        "Dyplomata pełnił funkcję w naszym kraju przez ponad dwa lata.",
-        "Według doniesień medialnych wkrótce wejść ma w skład ukraińskiego rządu."
-      ],
-      "extended_paragraphs": [
-        "Wołodymyr Zełenski odwołał w poniedziałek ambasadora Ukrainy w Polsce Wasyla Bodnara. Dyplomata pełnił funkcję w naszym kraju przez ponad dwa lata. Według doniesień medialnych wkrótce wejść ma w skład ukraińskiego rządu. Odwołany został również ambasador Ukrainy w Czechach.",
-        "Wasyl Bodnar został mianowany na stanowisko ambasadora w Polsce 25 października 2024 r.",
-        "Ukraińskie media pisały o zakończeniu misji Bodnara w sierpniu, po naradzie kierowników ukraińskich placówek dyplomatycznych z Zełenskim. Media donosiły wtedy, że dotychczasowy ambasador w Polsce ma objąć w Kijowie stanowisko wiceministra spraw zagranicznych .",
-        "W wywiadzie dla PAP z sierpnia Bodnar potwierdził, że otrzymał propozycję objęcia stanowiska wiceszefa ukraińskiego MSZ. \"Pracowałem już wcześniej na podobnym stanowisku. Mam nadzieję, że tę nową funkcję będę wykonywał najlepiej jak potrafię \" – oświadczył wówczas odchodzący ambasador.",
-        "W miniony czwartek Bodnar oficjalnie pożegnał się z Warszawą. Spotkał się m.in. z wiceministrem spraw zagranicznych RP Marcinem Bosackim, odpowiedzialnym za współpracę z Ukrainą."
-      ]
-    },
-    {
-      "id": "swiat-2-373038",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 3,7 tys., 14,7 tys.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "3,7 tys.",
-        "14,7 tys."
-      ],
-      "title": "\"Większe zagrożenie dla was, niż dla nas\". Ukrainiec ostrzega przed nową bronią Rosjan",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:37",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/wieksze-zagrozenie-dla-was-niz-dla-nas-ukainiec-ostrzega-przed-nowa-bronia-rosjan/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/2y/2y6ydj5q7zrw564c41r2bro9271t1qdg.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Nowe rosyjskie rakiety Kamerton mogą stanowić większe zagrożenie dla Europy niż dla Ukrainy - stwierdził w rozmowie z agencją UNIAN Pawło Narożnyj, założyciel organizacji charytatywnej Jet Mail i ekspert wojskowy.",
-        "Stwierdził, że Rosja jest w stanie produkować uzbrojenie tego typu z zachowaniem wysokiej jakości.",
-        "Nowe rosyjskie rakiety \"Kamerton\" mogą stanowić większe zagrożenie dla Europy niż dla Ukrainy - stwierdził w rozmowie z agencją UNIAN Pawło Narożnyj, założyciel organizacji charytatywnej \"Jet Mail\" i ekspert wojskowy."
-      ],
-      "extended_paragraphs": [
-        "Nowe rosyjskie rakiety Kamerton mogą stanowić większe zagrożenie dla Europy niż dla Ukrainy - stwierdził w rozmowie z agencją UNIAN Pawło Narożnyj, założyciel organizacji charytatywnej Jet Mail i ekspert wojskowy. Stwierdził, że Rosja jest w stanie produkować uzbrojenie tego typu z zachowaniem wysokiej jakości.",
-        "Nowe rosyjskie rakiety \"Kamerton\" mogą stanowić większe zagrożenie dla Europy niż dla Ukrainy - stwierdził w rozmowie z agencją UNIAN Pawło Narożnyj, założyciel organizacji charytatywnej \"Jet Mail\" i ekspert wojskowy. Stwierdził, że Rosja jest w stanie produkować uzbrojenie tego typu z zachowaniem wysokiej jakości.",
-        "Ekspert tłumaczy, że Ukraina w dalszym ciągu ma trudności z przechwytywaniem konwencjonalnych rakiet balistycznych starszego typu o mniejszych prędkościach.",
-        "W tym kontekście Pawło Narożnyj dodał, że Ukraina nie ma nawet wystarczających zdolności do przechwytywania konwencjonalnych rakiet balistycznych Iskander-M , których prędkość na niektórych etapach trajektorii wynosi około 3 Mach (ok. 3,7 tys. km/h)",
-        "Wyjaśnił, że wobec pocisków lecących z prędkością 10-12 Mach (ok. 12,2 tys. - 14,7 tys. km/h) ukraińska obrona przeciwlotnicza jest bezsilna."
-      ]
-    },
-    {
-      "id": "swiat-3-272a80",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Piosenkarz Four Seasons Frankie Valli umiera w wieku 92 lat",
-      "original_title": "Four Seasons singer Frankie Valli dies aged 92",
+      "title": "Ukraińcy w „udręczonym mieście” widzą, jak rosyjskie strajki wywracają ich do góry nogami życie",
+      "original_title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:26",
+      "time": "18:35",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Amerykańska piosenkarka zyskała sławę w latach 60.",
-        "i 70., znana była z takich hitów jak Oh What a Night i Can't Take My Eyes Off You.",
-        "Frankie Valli, piosenkarz Four Seasons, który zainspirował musical Jersey Boys, zmarł w wieku 92 lat."
+        "Zaporoże leży bliżej linii frontu niż jakiekolwiek inne duże ukraińskie miasto i ostatnio odnotowało gwałtowny wzrost liczby śmiertelnych ataków.",
+        "Źródło zdjęcia, EPA Tytuł zdjęcia: W zeszłym tygodniu rosyjski strajk zniszczył jeden z kościołów w Zaporożu Od początku grudnia południowo-ukraińskie miasto Zaporoże stało się celem bezlitosnych rosyjskich ataków, przez co życie nieco ponad 600-tysięcznej populacji stało się coraz bardziej niepewne.",
+        "„Wyzwania, przed którymi stoi obecnie miasto, są niezwykle trudne” – powiedział w poniedziałek Zełenski."
       ],
       "extended_paragraphs": [
-        "Amerykańska piosenkarka zyskała sławę w latach 60. i 70., znana była z takich hitów jak Oh What a Night i Can't Take My Eyes Off You.",
-        "Frankie Valli, piosenkarz Four Seasons, który zainspirował musical Jersey Boys, zmarł w wieku 92 lat.",
-        "Rodzina Valli i Organizacja Four Seasons ogłosiły śmierć piosenkarza w oświadczeniu opublikowanym na jego stronie internetowej, w którym opisały Valli jako „głos, który stał się częścią ścieżki dźwiękowej pokoleń”.",
-        "„Nasze serca są złamane, ale jesteśmy przepełnieni wdzięcznością za lata, które z nim przeżyliśmy i za niezwykły dar, który po sobie pozostawił” – czytamy.",
-        "Zespół ma na swoim koncie takie hity jak Sherry, Big Girls Don't Cry, Grudzień '63 (Oh What a Night) i Walk Like a Man. Odniósł także sukces solowy z albumami Can't Take My Eyes Off You i Grease."
+        "Zaporoże leży bliżej linii frontu niż jakiekolwiek inne duże ukraińskie miasto i ostatnio odnotowało gwałtowny wzrost liczby śmiertelnych ataków.",
+        "Źródło zdjęcia, EPA Tytuł zdjęcia: W zeszłym tygodniu rosyjski strajk zniszczył jeden z kościołów w Zaporożu",
+        "Od początku grudnia południowo-ukraińskie miasto Zaporoże stało się celem bezlitosnych rosyjskich ataków, przez co życie nieco ponad 600-tysięcznej populacji stało się coraz bardziej niepewne.",
+        "„Wyzwania, przed którymi stoi obecnie miasto, są niezwykle trudne” – powiedział w poniedziałek Zełenski.",
+        "Położenie Zaporoża stawia je bliżej linii frontu niż jakiekolwiek inne duże ukraińskie miasto. Siły rosyjskie znajdują się niecałe 20 mil (32 km) na południe."
       ]
     },
     {
-      "id": "swiat-4-fae94b",
+      "id": "swiat-1-170727",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1813,31 +1740,65 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Wychwalali partię Saddama Husajna. Trafią do więzienia na wiele lat",
+      "title": "Rosja wybiela zbrodniarza. Dzieciom zorganizowano lekcje o Dzierżyńskim",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "16:59",
+      "time": "21:56",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/wychwalali-partie-saddama-husajna-trafia-do-wiezienia-na-wiele-lat/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/5b/5b6g3agikyezdk5u49vu36sejya7qc9v.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/rosja-wybiela-zbrodniarza-dzieciom-zorganizowano-lekcje-o-dzierzynskim/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/q6/q6vkqmd54fqx9sowgj2pufokcpxpbvpz.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Centralny Sąd Karny Iraku skazał cztery osoby za propagowanie i wychwalanie partii Baas w mediach społecznościowych - poinformowano w komunikacie Najwyższej Rady Sądownictwa.",
-        "Na czele zdelegalizowanego ugrupowania Baas stał dyktator Saddam Hussein.",
-        "Każdy ze skazanych otrzymał sześć lat pozbawienia wolności."
+        "Uczniowie rosyjskich szkół uczestniczyli w poniedziałek w lekcjach podczas których dowiadywali się o wszechstronnej osobowości i cechach przywódczych Feliksa Dzierżyńskiego.",
+        "Zajęcia to część podejmowanych od kilku miesięcy wysiłków Władimira Putina celem wybielenia odpowiedzialnego za tzw. czerwony terror założyciela Czeki.",
+        "\"Rozmowy o ważnych sprawach\" zorganizowane zostały dla uczniów klas 10-11 w poniedziałek, w związku z przypadającym dzień wcześniej Dniem Pracowników Bezpieczeństwa Rosji i rocznicą powołania tajnej policji w Rosji Radzieckiej, Czeka ."
       ],
       "extended_paragraphs": [
-        "Centralny Sąd Karny Iraku skazał cztery osoby za propagowanie i wychwalanie partii Baas w mediach społecznościowych - poinformowano w komunikacie Najwyższej Rady Sądownictwa. Na czele zdelegalizowanego ugrupowania Baas stał dyktator Saddam Hussein. Każdy ze skazanych otrzymał sześć lat pozbawienia wolności.",
-        "Według Rady skazani działali wspólnie, szerząc idee mające na celu destabilizację kraju oraz podważanie instytucji państwowych.",
-        "Wyroki wydano na podstawie artykułu 10. ustawy nr 32 z 2016 r., która zakazuje działalności partii Baas, a także wszelkich podmiotów, ugrupowań i aktywności \"o charakterze rasistowskim, terrorystycznym czy takfirystycznym (opartej na skrajnej ideologii w ramach radykalnego islamu - red.)\".",
-        "Rada przekazała również, że w lipcu 2026 r. Sąd Karny dzielnicy Al-Karch skazał 18 osób na trzy lata więzienia każdą za przynależność do zdelegalizowanej partii oraz promowanie jej w mediach społecznościowych.",
-        "Partia Baas rządziła Irakiem w latach 1968–2003, do momentu obalenia rządu Saddama Husajna w wyniku inwazji pod przywództwem USA. Dyktator ukrywał się, a po schwytaniu przez Amerykanów stanął przed irackim sądem, który skazał go na śmierć."
+        "Uczniowie rosyjskich szkół uczestniczyli w poniedziałek w lekcjach podczas których dowiadywali się o wszechstronnej osobowości i cechach przywódczych Feliksa Dzierżyńskiego. Zajęcia to część podejmowanych od kilku miesięcy wysiłków Władimira Putina celem wybielenia odpowiedzialnego za tzw. czerwony terror założyciela Czeki.",
+        "\"Rozmowy o ważnych sprawach\" zorganizowane zostały dla uczniów klas 10-11 w poniedziałek, w związku z przypadającym dzień wcześniej Dniem Pracowników Bezpieczeństwa Rosji i rocznicą powołania tajnej policji w Rosji Radzieckiej, Czeka .",
+        "\"Uczniowie szkół średnich zapoznali się z historią powstawania systemu bezpieczeństwa w naszym kraju. Oprócz tego rozmawialiśmy o osobowości Feliksa Dzierżyńskiego : dyskutowaliśmy o jego cechach przywódczych, etosie pracy i o tym, jak można zastosować go w życiu\" - napisano we wpisie jednej ze szkół w Briańsku .",
+        "Jak informuje niezależny rosyjski portal informacyjny Meduza, podczas zajęć nauczyciele musieli zwracać uczniom uwagę na cechy charakteru radzieckiego zbrodniarza. Zaprezentowany został też 12-minutowy film, w którym wystąpił popularny w Rosji pisarz Siergiej Minajew .",
+        "Twórca przekonywać miał uczniów, jak sumiennym, a jednocześnie uprzejmym człowiekiem był Dzierżyński. Wskazywał na ideały rewolucji, jakimi się kierował, słowem nie wspominając o represjach przeciwników politycznych, morderstwach i czerwonym terrorze ."
       ]
     },
     {
-      "id": "swiat-5-335da4",
+      "id": "swiat-2-2982fb",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 500 tys.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [
+        "500 tys."
+      ],
+      "title": "Paraliż w Hiszpanii. Przestępcy uderzyli w czuły punkt",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:58",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/paraliz-w-hiszpanii-hakerzy-uderzyli-w-czuly-punkt/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ab/abbd2x2ssj5p81h8vre1ammj6ugeqvsh.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Do szeregu hiszpańskich firm i instytucji zaatakowanych przez hakerów w ostatnich tygodniach dołączyła w poniedziałek Dyrekcja Generalna ds.",
+        "Jak poinformowała na platformie X, jej usługi zostały tymczasowo zakłócone przez cyberatak.",
+        "Kierowcy mogą mieć kłopot z aplikacją miDGT, umożliwiającą korzystanie z cyfrowych dokumentów i usług oraz dostępem do elektronicznej platformy, dzięki której obsługiwane są sprawy związane z uprawnieniami do kierowania pojazdami."
+      ],
+      "extended_paragraphs": [
+        "Do szeregu hiszpańskich firm i instytucji zaatakowanych przez hakerów w ostatnich tygodniach dołączyła w poniedziałek Dyrekcja Generalna ds. Ruchu Drogowego (DGT). Jak poinformowała na platformie X, jej usługi zostały tymczasowo zakłócone przez cyberatak.",
+        "Kierowcy mogą mieć kłopot z aplikacją miDGT, umożliwiającą korzystanie z cyfrowych dokumentów i usług oraz dostępem do elektronicznej platformy, dzięki której obsługiwane są sprawy związane z uprawnieniami do kierowania pojazdami.",
+        "Hiszpańskie media ostatnie cyberataki określają jako \"falę\". Ucierpiały m.in.: operator lotnisk AENA, przewoźnik kolejowy Renfe, organizacja LaLiga zarządzająca w Hiszpanii profesjonalnymi rozgrywkami piłkarskimi, centralny Urząd Skarbowy i operator płatności Redsys.",
+        "Ta ostatnia firma to kluczowy operator hiszpańskiego systemu płatności elektronicznych, z którego usług korzystają banki i sprzedawcy. Jak informowała, listopadowy incydent objął około 500 tys. kart płatniczych używanych do zakupów w internecie.",
+        "ZOBACZ: W hiszpańskim mieście tysiące ludzi mieszkają pod ziemią. Tak żyją od pokoleń"
+      ]
+    },
+    {
+      "id": "swiat-5-ea1218",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1845,65 +1806,65 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Europejscy śledczy mają pomóc Serbii w ustaleniu przyczyny śmiertelnej eksplozji",
-      "original_title": "European investigators to help Serbia establish cause of deadly explosion",
+      "title": "W szkole, w której Arystoteles uczył Aleksandra Wielkiego, odkryto dużą mozaikę",
+      "original_title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:08",
+      "time": "17:59",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Zespół z Eurojustu pomoże lokalnym prokuratorom porównać podejrzenia sabotażu i ataków dronów z innych części Europy.",
-        "W katastrofie, która miała miejsce 12 grudnia w fabryce w Barič, zginęło 16 osób, a ponad 1700 zostało rannych.",
-        "Doniesienia amerykańskich mediów sugerują, że wywiad USA uważa, że ​​za eksplozją stała rosyjska agencja wywiadu wojskowego."
+        "Minister kultury Grecji twierdzi, że odkrycie to „jedna z najpiękniejszych” mozaik z epoki klasycznej.",
+        "Źródło zdjęcia, greckie Ministerstwo Kultury Tytuł zdjęcia: Cztery ozdobione złotem wróżki – w połowie kobiety, w połowie kwiaty – pojawiają się w rogach mozaiki – podało greckie ministerstwo kultury W miejscu starożytnej szkoły w północnej Grecji, gdzie powszechnie uważa się, że Arystoteles uczył Aleksandra Wielkiego, odkryto mozaikę datowaną na IV wiek p.n.e.",
+        "W poniedziałek greckie ministerstwo kultury poinformowało, że podczas wykopalisk w Królewskim Gimnazjum w Mieza, niedaleko wioski Naousa, odkryto skomplikowany wzór podłogi wykonany z tysięcy drobnych kamyków."
       ],
       "extended_paragraphs": [
-        "Zespół z Eurojustu pomoże lokalnym prokuratorom porównać podejrzenia sabotażu i ataków dronów z innych części Europy.",
-        "W katastrofie, która miała miejsce 12 grudnia w fabryce w Barič, zginęło 16 osób, a ponad 1700 zostało rannych.",
-        "Doniesienia amerykańskich mediów sugerują, że wywiad USA uważa, że ​​za eksplozją stała rosyjska agencja wywiadu wojskowego.",
-        "Moskwa, która wcześniej określiła twierdzenia o zaangażowaniu jako „całkowicie bezpodstawne”, stwierdziła, że ​​Rosję również należy poprosić o udział w dochodzeniu.",
-        "Serbia zajmie się głównym wątkiem śledztwa, a zespół z Eurojustu – europejskiej agencji współpracy w zakresie wymiaru sprawiedliwości w sprawach karnych – pomoże porównać podejrzenia sabotażu i ataków dronów z innych części Europy."
+        "Minister kultury Grecji twierdzi, że odkrycie to „jedna z najpiękniejszych” mozaik z epoki klasycznej.",
+        "Źródło zdjęcia, greckie Ministerstwo Kultury Tytuł zdjęcia: Cztery ozdobione złotem wróżki – w połowie kobiety, w połowie kwiaty – pojawiają się w rogach mozaiki – podało greckie ministerstwo kultury",
+        "W miejscu starożytnej szkoły w północnej Grecji, gdzie powszechnie uważa się, że Arystoteles uczył Aleksandra Wielkiego, odkryto mozaikę datowaną na IV wiek p.n.e.",
+        "W poniedziałek greckie ministerstwo kultury poinformowało, że podczas wykopalisk w Królewskim Gimnazjum w Mieza, niedaleko wioski Naousa, odkryto skomplikowany wzór podłogi wykonany z tysięcy drobnych kamyków.",
+        "Mozaika przedstawia „cały rajski ogród”, w którym wszystko „podlega prawom i harmoniom świętej geometrii” – stwierdziło ministerstwo."
+      ]
+    },
+    {
+      "id": "swiat-6-55deb8",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Po spotkaniu Eisenkota z Radą Pokoju twierdzą, że w izraelskich atakach w Gazie zginęło siedem osób",
+      "original_title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:44",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Izraelskie wojsko twierdzi, że w atakach obierało za cel bojowników Hamasu, a w jednym z nich zginęło dziecko ukrywające się w zamkniętym biurowcu ONZ.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Unrwa powiedziała, że dwa pociski uderzyły w drugie piętro jednego z zamkniętych biurowców w mieście Gaza Służby ratownicze i urzędnicy ds.",
+        "zdrowia twierdzą, że w izraelskich atakach w Gazie zginęło co najmniej siedmiu Palestyńczyków."
+      ],
+      "extended_paragraphs": [
+        "Izraelskie wojsko twierdzi, że w atakach obierało za cel bojowników Hamasu, a w jednym z nich zginęło dziecko ukrywające się w zamkniętym biurowcu ONZ.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Unrwa powiedziała, że dwa pociski uderzyły w drugie piętro jednego z zamkniętych biurowców w mieście Gaza",
+        "Służby ratownicze i urzędnicy ds. zdrowia twierdzą, że w izraelskich atakach w Gazie zginęło co najmniej siedmiu Palestyńczyków.",
+        "Według służby Obrony Cywilnej działającej pod rządami Hamasu dziecko, kobieta i mężczyzna zginęli w wyniku ostrzału izraelskiej artylerii w zamkniętym biurowcu ONZ, który służył jako schronienie dla wysiedlonych rodzin w mieście Gaza.",
+        "Kolejne trzy osoby zginęły w strajku w innej części miasta Gaza, a jedna osoba zginęła w innym strajku w obozie dla uchodźców Nuseirat."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-4-3ca922",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Asystent reprezentacji Anglii Barry na krótkiej liście kandydatów do pracy w Ipswich",
-      "original_title": "England assistant Barry on Ipswich job shortlist",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:35",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": true,
-      "summary_points": [
-        "Jak wynika z BBC, zastępca menedżera reprezentacji Anglii Anthony Barry znalazł się na krótkiej liście Ipswich Town poszukującej następcy Gary'ego O'Neila.",
-        "Tractor Boys rozważają także byłego trenera West Bromwich Albion i Huddersfield Carlos Corberan oraz byłego głównego trenera Wolverhampton Wanderers i Nottingham Forest Vitora Pereirę.",
-        "Jednak Nuno Espirito Santo – zwolniony przez West Ham United w zeszłym miesiącu – nie jest jednak ścigany przez klub z Suffolk."
-      ],
-      "extended_paragraphs": [
-        "Jak wynika z BBC, zastępca menedżera reprezentacji Anglii Anthony Barry znalazł się na krótkiej liście Ipswich Town poszukującej następcy Gary'ego O'Neila.",
-        "Tractor Boys rozważają także byłego trenera West Bromwich Albion i Huddersfield Carlos Corberan oraz byłego głównego trenera Wolverhampton Wanderers i Nottingham Forest Vitora Pereirę.",
-        "Jednak Nuno Espirito Santo – zwolniony przez West Ham United w zeszłym miesiącu – nie jest jednak ścigany przez klub z Suffolk.",
-        "Ipswich zajmuje 19. miejsce w Premier League po niedzielnej porażce z Brighton 4:0, która okazała się ostatnim meczem pod wodzą O'Neila.",
-        "Po wygraniu dwóch pierwszych meczów w sezonie – pokonaniu Sunderlandu w lidze i Leicester City w Pucharze Carabao – Ipswich wygrało zaledwie dwa z kolejnych 16 meczów."
-      ]
-    },
-    {
-      "id": "sport-6-7e9fae",
+      "id": "sport-1-d52c3b",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1911,193 +1872,129 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "„Ona jest światowej klasy” – akcje Greavesa stale rosną",
-      "original_title": "'She's world-class' - Greaves' stock continues to rise",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:59",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Awans Beau Greaves do trzeciej rundy Mistrzostw Świata PDC oznacza, że tymczasowo znajduje się w pierwszej 64-tce na świecie – BBC Sport przygląda się jej drodze.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Beau Greaves rozpoczął mistrzostwa świata PDC z 73.",
-        "miejsca 22-latka z Doncaster w niedzielę odniosła oszałamiające zwycięstwo, porównując rekord Fallon Sherrock ustanowiony przez kobietę w dotarciu do trzeciej rundy Mistrzostw Świata PDC w darcie."
-      ],
-      "extended_paragraphs": [
-        "Awans Beau Greaves do trzeciej rundy Mistrzostw Świata PDC oznacza, że tymczasowo znajduje się w pierwszej 64-tce na świecie – BBC Sport przygląda się jej drodze.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Beau Greaves rozpoczął mistrzostwa świata PDC z 73. miejsca",
-        "22-latka z Doncaster w niedzielę odniosła oszałamiające zwycięstwo, porównując rekord Fallon Sherrock ustanowiony przez kobietę w dotarciu do trzeciej rundy Mistrzostw Świata PDC w darcie.",
-        "Zwycięstwo nad Niemcem Gabrielem Clemensem, które nastąpiło po zwycięstwie 3:0 nad ósmym rozstawionym Jamesem Wade’em w pierwszej rundzie, oznacza, że ​​Greaves ma gwarancję nagrody pieniężnej w wysokości 35 000 funtów i dzięki temu zajmuje 64. miejsce na świecie we tymczasowych rankingach światowych.",
-        "A w darcie 64 to magiczna liczba, ponieważ gwarantuje wejście na turnieje Players Championship i kwalifikacje do European Tour – ścieżkę do transmitowanych w telewizji głównych turniejów i Mistrzostw Świata."
-      ]
-    },
-    {
-      "id": "sport-1-a47507",
-      "entity_tag": "Formuła 1",
-      "sector": "Motorsport",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako MEDIUM.",
-      "key_metrics": [],
-      "title": "Zburzą szpital na potrzeby toru F1? Apelują do Hamiltona",
+      "title": "Olisadebe wyjechał z Polski. Żona nie chciała lecieć do Nigerii",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "00:16",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/formula-1/1290538/zburza-szpital-na-potrzeby-toru-f1-apeluja-do-hamiltona",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b295ba6d98449_02598729.jpg",
+      "source_url": "https://sportowefakty.wp.pl/sportowybar/1290575/rozwiedli-sie-po-16-latach-malzenstwa-tak-wspomina-byla-zone",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b29c128c05c03_03675868.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Lewis Hamilton od lat zabiegał o powrót Formuły 1 do Afryki.",
-        "Teraz rodzina jednego z założycieli szpitala dziecięcego w Rwandzie prosi go o interwencję.",
-        "Placówka ma zostać zburzona w związku z budową toru wyścigowego."
+        "16 lat trwało małżeństwo Emmanuela Olisadebe z Beatą Smolińską.",
+        "Para rozwiodła się w 2017 roku, a były reprezentant Polski po latach wypowiedział się na temat byłej żony.",
+        "We wtorek Olisadebe obchodzi 48."
       ],
       "extended_paragraphs": [
-        "Lewis Hamilton od lat zabiegał o powrót Formuły 1 do Afryki. Teraz rodzina jednego z założycieli szpitala dziecięcego w Rwandzie prosi go o interwencję. Placówka ma zostać zburzona w związku z budową toru wyścigowego.",
-        "Skomentuj Lewis Hamilton od lat zabiegał o powrót Formuły 1 do Afryki. Teraz rodzina jednego z założycieli szpitala dziecięcego w Rwandzie prosi go o interwencję. Placówka ma zostać zburzona w związku z budową toru wyścigowego.",
-        "W połowie października władze Formuły 1 ogłosiły podpisanie dziesięcioletniej umowy z Rwandą na organizację GP Rwandy . Historyczne porozumienie ma sprawić, że królowa motorsportu wróci na afrykański kontynent, z którego zniknęła w 1993 roku.",
-        "Jednym z największych orędowników tego przedsięwzięcia był Lewis Hamilton . Siedmiokrotny mistrz świata F1 wielokrotnie odwiedzał Afrykę i przekonywał władze serii wyścigowej do rozszerzenia kalendarza o zawody w tej części świata.",
-        "Teraz Brytyjczyk znalazł się w wyjątkowo trudnym położeniu. Jak informuje \"Daily Mail\", do kierowcy Ferrari zwróciła się o pomoc rodzina jednego z założycieli szpitala dziecięcego Santa Maria w Rwandzie. Placówka znajduje się na obszarze przeznaczonym pod inwestycje związane z organizacją wyścigu F1."
+        "16 lat trwało małżeństwo Emmanuela Olisadebe z Beatą Smolińską. Para rozwiodła się w 2017 roku, a były reprezentant Polski po latach wypowiedział się na temat byłej żony. We wtorek Olisadebe obchodzi 48. urodziny.",
+        "1 Komentarz 16 lat trwało małżeństwo Emmanuela Olisadebe z Beatą Smolińską. Para rozwiodła się w 2017 roku, a były reprezentant Polski po latach wypowiedział się na temat byłej żony. We wtorek Olisadebe obchodzi 48. urodziny.",
+        "Kiedyś zachwycał kibiców reprezentacji Polski. Tak potoczyły się losy Emmanuela Olisadebe",
+        "Emmanuel Olisadebe na początku XXI wieku był jednym z najpopularniejszych piłkarzy w Polsce. Pochodzący z Nigerii napastnik odegrał kluczową rolę w awansie biało-czerwonych na mistrzostwa świata w 2002 roku. W naszym kraju znalazł nie tylko szansę na rozwój kariery, ale również miłość. Po zakończeniu przygody z zawodowym futbolem zdecydowanie rzadziej pojawiał się w mediach.",
+        "Emmanuel Olisadebe urodził się 22 grudnia 1978 roku w nigeryjskim Warri. Do Polski przyjechał w 1997 roku, podpisując kontrakt z Polonią Warszawa. W sezonie 1999/2000 zdobył z tym klubem mistrzostwo kraju."
       ]
     },
     {
-      "id": "sport-2-66dadf",
+      "id": "sport-4-dae0f0",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Napastnik, środkowy obrońca, lewy obrońca – styczniowy plan transferowy Man Utd na najniższym poziomie",
-      "original_title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:14",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Manchester United musi wykupić się z kłopotów na dnie Premier League.",
-        "To może nie być łatwe Reporter Manchesteru United Opublikowano 21 grudnia 2026, 14:11 GMT Zaktualizowano 3 godziny temu Rzeczywistość jest rzeczywistością.",
-        "Mauricio Pochettino nie użył tego precyzyjnego wyrażenia, ale w ciągu ostatnich pięciu tygodni użył słowa „rzeczywistość” wystarczająco dużo razy, że równie dobrze mógł to zrobić."
-      ],
-      "extended_paragraphs": [
-        "Manchester United musi wykupić się z kłopotów na dnie Premier League. To może nie być łatwe",
-        "Reporter Manchesteru United Opublikowano 21 grudnia 2026, 14:11 GMT Zaktualizowano 3 godziny temu Rzeczywistość jest rzeczywistością.",
-        "Mauricio Pochettino nie użył tego precyzyjnego wyrażenia, ale w ciągu ostatnich pięciu tygodni użył słowa „rzeczywistość” wystarczająco dużo razy, że równie dobrze mógł to zrobić.",
-        "Rzeczywistość Manchesteru United jest taka, że ​​w Boże Narodzenie po raz pierwszy od 1936 roku znajdzie się na dole tabeli. W erze Premier League tylko cztery z 34 klubów przetrwały z pozycji, jaką zajmuje obecnie United.",
-        "United wygrało dwa mecze w Premier League przez cały sezon, u siebie z nowo awansowanymi Ipswich i Coventry. Pochettino zdobył trzy punkty w sześciu meczach, odkąd w zeszłym miesiącu zastąpił Michaela Carricka."
-      ]
-    },
-    {
-      "id": "sport-3-f20db6",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Brat gwiazdy PSG na liście życzeń Barcelony. Bayern też zainteresowany",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:00",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290536/brat-gwiazdy-psg-na-liscie-zyczen-barcelony-bayern-tez-zainteresowany",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b295c59e7ee30_67470756.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "FC Barcelona znalazła się w gronie klubów śledzących rozwój Tornike Kwaracchelii.",
-        "Szesnastoletni Gruzin zadebiutował już w pierwszym zespole Dinama Tbilisi i może być tematem rozmów w styczniu.",
-        "Skomentuj FC Barcelona znalazła się w gronie klubów śledzących rozwój Tornike Kwaracchelii."
-      ],
-      "extended_paragraphs": [
-        "FC Barcelona znalazła się w gronie klubów śledzących rozwój Tornike Kwaracchelii. Szesnastoletni Gruzin zadebiutował już w pierwszym zespole Dinama Tbilisi i może być tematem rozmów w styczniu.",
-        "Skomentuj FC Barcelona znalazła się w gronie klubów śledzących rozwój Tornike Kwaracchelii. Szesnastoletni Gruzin zadebiutował już w pierwszym zespole Dinama Tbilisi i może być tematem rozmów w styczniu.",
-        "FC Barcelona monitoruje Tornike Kwaracchelię , młodszego brata Chwiczy, który występuje w Paris Saint-Germain. Jak podał Matteo Maretto na łamach \"Marki\", kataloński klub wpisał nastolatka na listę obserwowanych zawodników.",
-        "Skrzydłowy urodził się w 2010 r. Mimo młodego wieku zdążył już zagrać w pierwszej drużynie Dinama Tbilisi. W Gruzji uchodzi za jednego z najciekawszych przedstawicieli młodego pokolenia.",
-        "Sytuację piłkarza obserwują także inne europejskie kluby. Wśród zainteresowanych wymienia się Bayern Monachium. Według tych samych informacji pierwsze kontakty w sprawie gracza mogą nastąpić już w styczniu."
-      ]
-    },
-    {
-      "id": "sport-5-a8fdd3",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Uderzył w kapitana Manchesteru. O to ma do niego pretensje",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:59",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290545/uderzyl-w-kapitana-manchesteru-o-to-ma-do-niego-pretensje",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2968e193b3f0_84653895.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Patrice Evra skrytykował Bruno Fernandesa po porażce Manchesteru United z Arsenalem 2:3.",
-        "Były obrońca uznał, że gole portugalskiego pomocnika nie rozwiązują problemu z jego przywództwem.",
-        "Skomentuj Patrice Evra skrytykował Bruno Fernandesa po porażce Manchesteru United z Arsenalem 2:3."
-      ],
-      "extended_paragraphs": [
-        "Patrice Evra skrytykował Bruno Fernandesa po porażce Manchesteru United z Arsenalem 2:3. Były obrońca uznał, że gole portugalskiego pomocnika nie rozwiązują problemu z jego przywództwem.",
-        "Skomentuj Patrice Evra skrytykował Bruno Fernandesa po porażce Manchesteru United z Arsenalem 2:3. Były obrońca uznał, że gole portugalskiego pomocnika nie rozwiązują problemu z jego przywództwem.",
-        "Francuz podważył przywódcze kwalifikacje Bruno Fernandesa po spotkaniu, które pozostawiło Manchester United na ostatnim miejscu tabeli Premier League w okresie świątecznym. Portugalczyk zdobył dwie bramki, ale jego zespół poniósł kolejną porażkę.",
-        "Patrice Evra opowiedział o swoich spotkaniach z kapitanem podczas rozmowy z Rio Ferdinandem. - Spotkałem Bruno raz czy dwa w życiu i wyczuwam energię ludzi. Powiedziałbym mu prosto w twarz, że nie podoba mi się jego energia - stwierdził.",
-        "Ferdinand zareagował śmiechem, lecz Evra kontynuował krytykę. - Możecie powiedzieć, że Bruno strzelił dwa gole, ale przegraliśmy mecz i jesteśmy na dnie ligi - powiedział były piłkarz Manchesteru United."
-      ]
-    },
-    {
-      "id": "sport-7-7c6fe3",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 90 proc.) o wpływie sklasyfikowanym jako LOW.",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna (kluczowe liczby: 920 milionów funtów) o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [
-        "90 proc."
+        "920 milionów funtów"
       ],
-      "title": "\"Wyprowadzono mnie\". Stanowski ujawnił, co spotkało go na Narodowym",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:44",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/sportowybar/1290544/wyprowadzono-mnie-stanowski-ujawnil-co-spotkalo-go-na-narodowym",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b295d521940e7_93216240.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Rozprawa apelacyjna Man City kończy się, a jej wynik spodziewany jest w styczniu",
+      "original_title": "Man City appeal hearing concludes with outcome expected in January",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:09",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Krzysztof Stanowski w podcaście \"Ofensywni\" wyznał, że podczas koncertu na Narodowym musiał opuścić kulisy z powodu nadmiernego zainteresowania tłumu.",
-        "Twórca Kanału Zero przyciągał większą uwagę zgromadzonych niż występujące na scenie gwiazdy.",
-        "5 Komentarzy Krzysztof Stanowski w podcaście \"Ofensywni\" wyznał, że podczas koncertu na Narodowym musiał opuścić kulisy z powodu nadmiernego zainteresowania tłumu."
+        "Rozprawa apelacyjna Manchesteru City przeciwko werdyktowi niezależnej komisji stwierdzającej naruszenie zasad finansowych Premier League dobiega końca, a jej rozstrzygnięcie spodziewane jest do końca stycznia.",
+        "Korespondent Wiadomości sportowych Opublikowano 3 godziny temu Rozprawa apelacyjna Manchesteru City przeciwko werdyktowi niezależnej komisji stwierdzającej naruszenie zasad finansowych Premier League zakończyła się, a jej wynik ma zostać potwierdzony do końca stycznia.",
+        "Zgodnie z przepisami Premier League panel odwoławczy ma teraz 30 dni na wydanie wyroku."
       ],
       "extended_paragraphs": [
-        "Krzysztof Stanowski w podcaście \"Ofensywni\" wyznał, że podczas koncertu na Narodowym musiał opuścić kulisy z powodu nadmiernego zainteresowania tłumu. Twórca Kanału Zero przyciągał większą uwagę zgromadzonych niż występujące na scenie gwiazdy.",
-        "5 Komentarzy Krzysztof Stanowski w podcaście \"Ofensywni\" wyznał, że podczas koncertu na Narodowym musiał opuścić kulisy z powodu nadmiernego zainteresowania tłumu. Twórca Kanału Zero przyciągał większą uwagę zgromadzonych niż występujące na scenie gwiazdy.",
-        "Sytuację przypomniał dziennikarz Piotr Wołosik, wspominając wyjście na warszawski stadion na koncert: \"W pewnym momencie ktoś powiedział, że Stanowskiego oglądają z dołu, bo wzbudza większe zainteresowanie niż 90 proc. zgromadzonych tam gwiazd, zarówno wokalistów, jak i influencerów\".",
-        "Założyciel Kanału Zero przyznał, że rozpoznawalność po kampanii prezydenckiej - kandydował na urząd prezydenta RP w wyborach w 2025 r. - bywa przytłaczająca.",
-        "Wyjście poza tradycyjne bańki informacyjne sprawiło, że próba anonimowego spędzenia wolnego czasu w strefie backstage'u podczas koncertu na Narodowym zakończyła się dla niego niepowodzeniem."
+        "Rozprawa apelacyjna Manchesteru City przeciwko werdyktowi niezależnej komisji stwierdzającej naruszenie zasad finansowych Premier League dobiega końca, a jej rozstrzygnięcie spodziewane jest do końca stycznia.",
+        "Korespondent Wiadomości sportowych Opublikowano 3 godziny temu Rozprawa apelacyjna Manchesteru City przeciwko werdyktowi niezależnej komisji stwierdzającej naruszenie zasad finansowych Premier League zakończyła się, a jej wynik ma zostać potwierdzony do końca stycznia.",
+        "Zgodnie z przepisami Premier League panel odwoławczy ma teraz 30 dni na wydanie wyroku.",
+        "Komisja uznała klub za winnego wszystkich z wyjątkiem jednego ze 115 postawionych mu zarzutów związanych z naruszeniami finansowymi i współpracą w dochodzeniu Premier League.",
+        "Uznano, że niektóre z najpotężniejszych osobistości w City miały „wiedzę i akceptację” o „fikcyjnych” kontraktach, które zawyżały finanse klubu o 920 milionów funtów."
       ]
     },
     {
-      "id": "sport-8-2265e4",
+      "id": "sport-6-5021f8",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Self, 17 lat, wygrywa thriller, ale Aspinall wypada z Mistrzostw",
+      "original_title": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:15",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Archie Self pokonał Joe Hunta, gdy 17-latek wmaszerował do trzeciej rundy Mistrzostw Świata PDC, ale Nathan Aspinall był rozczarowany.",
+        "Nastolatek Archie Self wykazał się zadziwiającą jakością i opanowaniem, aby pokonać Joe Hunta w pięciosetowym thrillerze i dotrzeć do trzeciej rundy Mistrzostw Świata PDC.",
+        "Self, który w pierwszej rundzie w wieku 17 lat i 28 dni został drugim najmłodszym zwycięzcą turnieju głównego, musiał pokazać się z dobrej strony w zwycięstwie 3:2 nad innym debiutantem turniejowym Huntem."
+      ],
+      "extended_paragraphs": [
+        "Archie Self pokonał Joe Hunta, gdy 17-latek wmaszerował do trzeciej rundy Mistrzostw Świata PDC, ale Nathan Aspinall był rozczarowany.",
+        "Nastolatek Archie Self wykazał się zadziwiającą jakością i opanowaniem, aby pokonać Joe Hunta w pięciosetowym thrillerze i dotrzeć do trzeciej rundy Mistrzostw Świata PDC.",
+        "Self, który w pierwszej rundzie w wieku 17 lat i 28 dni został drugim najmłodszym zwycięzcą turnieju głównego, musiał pokazać się z dobrej strony w zwycięstwie 3:2 nad innym debiutantem turniejowym Huntem.",
+        "W październiku Self został najmłodszą osobą, która trafiła transmitowaną w telewizji dziewiątkę – „idealną nogę”, w której gracz uzyskuje 501 rzutów przy najmniejszej możliwej liczbie rzutek – bijąc tym samym rekord Luke’a Littlera.",
+        "Tutaj przegrał, gdy pierwszy set trafił do Hunta po rzucie, ale Self zakończył drugiego seta pierwszą przerwą w meczu w czwartym meczu."
+      ]
+    },
+    {
+      "id": "sport-2-edd330",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Jeden rzucił się, drugi przewrócił – chaos związany z czerwoną kartką Aston Villi",
+      "original_title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "00:06",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Jedna czerwona kartka została unieważniona, ale czy Aston Villa nadal miała pecha, kończąc poniedziałkowe zwycięstwo 2:0 z Chelsea w 10-osobowej drużynie?",
+        "Podpis pod rysunkiem: Podwójny wynik Alyssona pomógł dziesięcioosobowej Villi pokonać Chelsea i przedłużyć passę meczów bez porażki Unai Emery określił zwycięstwo Aston Villi nad Chelsea jako „moje Święta Bożego Narodzenia” – choć prawdopodobnie nie do końca tak będzie to postrzegał jego pomocnik Joao Gomes.",
+        "Dwa gole Alysson w pierwszej połowie ostatecznie okazały się wystarczające, aby Villa przedłużyła swoją passę bez porażki w Premier League do 12 meczów, ale druga połowa stała się historią jednej czerwonej kartki, która była, ale prawdopodobnie nie powinna była się pojawić, oraz tej, która początkowo była, ale ostatecznie jej nie było."
+      ],
+      "extended_paragraphs": [
+        "Jedna czerwona kartka została unieważniona, ale czy Aston Villa nadal miała pecha, kończąc poniedziałkowe zwycięstwo 2:0 z Chelsea w 10-osobowej drużynie?",
+        "Podpis pod rysunkiem: Podwójny wynik Alyssona pomógł dziesięcioosobowej Villi pokonać Chelsea i przedłużyć passę meczów bez porażki",
+        "Unai Emery określił zwycięstwo Aston Villi nad Chelsea jako „moje Święta Bożego Narodzenia” – choć prawdopodobnie nie do końca tak będzie to postrzegał jego pomocnik Joao Gomes.",
+        "Dwa gole Alysson w pierwszej połowie ostatecznie okazały się wystarczające, aby Villa przedłużyła swoją passę bez porażki w Premier League do 12 meczów, ale druga połowa stała się historią jednej czerwonej kartki, która była, ale prawdopodobnie nie powinna była się pojawić, oraz tej, która początkowo była, ale ostatecznie jej nie było.",
+        "Wszystko wydarzyło się podczas burzliwych 10 minut, a Gomes jako pierwszy został wysłany na wczesną kąpiel po otrzymaniu drugiej kartki za starcie z Moisesem Caicedo."
+      ]
+    },
+    {
+      "id": "sport-3-48c8a1",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2105,33 +2002,164 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "„Ludzie spodziewali się, że zostaniemy rozwaleni” – Atkinson o „ogromnym” zwycięstwie",
-      "original_title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+      "title": "30 lat temu był celebrytą znanym w całej Polsce. Tak dziś wygląda",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "00:01",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/sportowybar/1290574/30-lat-temu-byl-celebryta-znanym-w-calej-polsce-tak-dzis-wyglada",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/65b92a21ef3b77_01699098.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Kibice pamiętają go przede wszystkim z występów w Legii Warszawa, efektownych bramek oraz charakterystycznych długich włosów.",
+        "Z powodzeniem występował również w klubach niemieckich i greckich.",
+        "Skomentuj Kibice pamiętają go przede wszystkim z występów w Legii Warszawa, efektownych bramek oraz charakterystycznych długich włosów."
+      ],
+      "extended_paragraphs": [
+        "Kibice pamiętają go przede wszystkim z występów w Legii Warszawa, efektownych bramek oraz charakterystycznych długich włosów. Z powodzeniem występował również w klubach niemieckich i greckich.",
+        "Skomentuj Kibice pamiętają go przede wszystkim z występów w Legii Warszawa, efektownych bramek oraz charakterystycznych długich włosów. Z powodzeniem występował również w klubach niemieckich i greckich.",
+        "Marcin Mięciel po zakończeniu kariery nie rozstał się z futbolem, lecz postanowił wykorzystać swoje doświadczenie w szkoleniu młodego pokolenia.",
+        "Urodził się 22 grudnia 1975 roku w Gdyni. Pierwsze piłkarskie kroki stawiał w Wiśle Tczew, a następnie trafił do Lechii Gdańsk. Największe sukcesy w karierze święcił jednak w barwach Legii Warszawa.",
+        "Ze stołecznym klubem zdobył mistrzostwo Polski, dwa Puchary Polski oraz dwa Superpuchary Polski. W sezonie 1995/1996 dotarł do ćwierćfinału Ligi Mistrzów. Łącznie strzelił dla warszawskiego zespołu 69 goli we wszystkich rozgrywkach."
+      ]
+    },
+    {
+      "id": "sport-5-8138a1",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Porto najadło się strachu. Koszmar polskich obrońców",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:47",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290573/porto-najadlo-sie-strachu-koszmar-polskich-obroncow",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b29a7b9bd5e95_00122965.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Aż siedem goli w meczu FC Famalicao z FC Porto!",
+        "Drużyna Jana Bednarka, Jakuba Kiwiora i Oskara Pietuszewskiego była bliska sensacyjnej utraty punktów.",
+        "Ogromne problemy polskim defensorom sprawił Oscar Aranda, który skompletował hat-tricka."
+      ],
+      "extended_paragraphs": [
+        "Aż siedem goli w meczu FC Famalicao z FC Porto! Drużyna Jana Bednarka, Jakuba Kiwiora i Oskara Pietuszewskiego była bliska sensacyjnej utraty punktów. Ogromne problemy polskim defensorom sprawił Oscar Aranda, który skompletował hat-tricka.",
+        "Skomentuj Aż siedem goli w meczu FC Famalicao z FC Porto! Drużyna Jana Bednarka, Jakuba Kiwiora i Oskara Pietuszewskiego była bliska sensacyjnej utraty punktów. Ogromne problemy polskim defensorom sprawił Oscar Aranda, który skompletował hat-tricka.",
+        "FC Porto przystępowało do poniedziałkowego spotkania 15. kolejki ligi portugalskiej w roli zdecydowanego faworyta. \"Smoki\" w czternastu wcześniejszych meczach odniosły aż trzynaście zwycięstw i zanotowały jeden remis. Tymczasem FC Famalicao zajmowało dopiero dziesiąte miejsce w tabeli.",
+        "Trener Francesco Farioli po raz kolejny postawił na polski duet środkowych obrońców. Od pierwszej minuty na murawie zameldowali się Jan Bednarek i Jakub Kiwior . Z kolei Oskar Pietuszewski rozpoczął spotkanie na ławce rezerwowych.",
+        "Początkowo niewiele wskazywało na to, że faworyci będą mieć tak duże problemy z ligowym średniakiem. Już w 15. minucie po podaniu Gabriego Veigi wynik otworzył Samu Aghehowa ."
+      ]
+    },
+    {
+      "id": "sport-7-634844",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna (kluczowe liczby: 7 pkt) o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [
+        "7 pkt"
+      ],
+      "title": "Wielki mecz drużyny Matty'ego Casha. Chelsea znów zawiodła",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:07",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290408/wielki-mecz-druzyny-mattyego-casha-chelsea-znow-zawiodla",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b299e64045261_89747528.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Chelsea grzęźnie w środku tabeli.",
+        "kolejki Premier League drużyna Xabiego Alonso biła głową w mur w starciu z Aston Villą i przegrała 0:2.",
+        "Skomentuj Chelsea grzęźnie w środku tabeli."
+      ],
+      "extended_paragraphs": [
+        "Chelsea grzęźnie w środku tabeli. Na zamknięcie 16. kolejki Premier League drużyna Xabiego Alonso biła głową w mur w starciu z Aston Villą i przegrała 0:2.",
+        "Skomentuj Chelsea grzęźnie w środku tabeli. Na zamknięcie 16. kolejki Premier League drużyna Xabiego Alonso biła głową w mur w starciu z Aston Villą i przegrała 0:2.",
+        "\"The Blues\" przystępowali do tej rywalizacji po wywalczeniu 7 pkt. w trzech poprzednich meczach. Ograli w tym czasie Liverpool (3:0), zremisowali też po bardzo efektownej rywalizacji na Etihad Stadium z Manchesterem City (3:3). Nadzieje na upragnione ustabilizowanie formy i marsz w górę stawki były więc w Londynie bardzo duże.",
+        "Pierwsza połowa jednak okazała się dla Chelsea brutalna. Jej przewaga w środku pola nie przynosiła nic konkretnego, za to goście byli do bólu skuteczni. Już w 9. minucie Alysson wygrał pojedynek główkowy z Pepem Chavarrią i pokonał Emiliano Martineza po raz pierwszy.",
+        "Ekipa Xabiego Alonso próbowała atakować, tyle że w ostatnim kwadransie pierwszej części nadziała się na zabójczą kontrę. Johan Manzambi dośrodkował na środek pola karnego do Alyssona, a ten perfekcyjnie wykonał egzekucję i skompletował dublet."
+      ]
+    },
+    {
+      "id": "sport-8-f508a3",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Double Alysson pomógł 10-osobowej Villi pokonać Chelsea i przedłużyć passę meczów bez porażki",
+      "original_title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
       "is_foreign": true,
       "lang": "EN",
-      "time": "12:00",
+      "time": "22:52",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0418/live/f1c66c50-fd2b-11f1-92be-130b135e015a.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Gus Atkinson mówi, że zwycięstwo Anglii w pierwszym teście z Republiką Południowej Afryki jest „ogromne”, po tym jak niektórzy spodziewali się, że turyści zostaną „zmiażdżeni” w Johannesburgu.",
-        "krykieta w Johannesburgu Opublikowano 6 godzin temu Gus Atkinson powiedział, że zwycięstwo Anglii w pierwszym teście z Republiką Południowej Afryki jest „ogromne”, po tym jak niektórzy spodziewali się, że turyści zostaną „zmiażdżeni” w Johannesburgu.",
-        "Kapitan Joe Root ocenił swoją reprezentację Anglii jako słabszą przed rozpoczęciem serii przeciwko mistrzom świata w The Wanderers."
+        "Alysson zdobywa dwa gole, a 10-osobowa Aston Villa przedłuża swoją passę bez porażki do 12 meczów w Premier League, pokonując Chelsea w dramatycznym meczu na Stamford Bridge.",
+        "Po ocenie VAR gole Danny’ego Welbecka i Joao Pedro z Chelsea w drugiej połowie zostały wykluczone z powodu spalonego, a Joao Gomes z Villi został wyrzucony z boiska za drugie przewinienie podlegające karze.",
+        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną."
       ],
       "extended_paragraphs": [
-        "Gus Atkinson mówi, że zwycięstwo Anglii w pierwszym teście z Republiką Południowej Afryki jest „ogromne”, po tym jak niektórzy spodziewali się, że turyści zostaną „zmiażdżeni” w Johannesburgu.",
-        "Korespondent ds. krykieta w Johannesburgu Opublikowano 6 godzin temu Gus Atkinson powiedział, że zwycięstwo Anglii w pierwszym teście z Republiką Południowej Afryki jest „ogromne”, po tym jak niektórzy spodziewali się, że turyści zostaną „zmiażdżeni” w Johannesburgu.",
-        "Kapitan Joe Root ocenił swoją reprezentację Anglii jako słabszą przed rozpoczęciem serii przeciwko mistrzom świata w The Wanderers.",
-        "Anglia grająca po raz pierwszy pod wodzą nowego trenera Stephena Fleminga nie miała stałych bywalców Jacoba Bethella, Josha Tongue'a i Jamiego Smitha i zmuszona była oddać awaryjny debiut Asa Tribe.",
-        "„Przyjazd tutaj i zwycięstwo w pierwszym meczu jest dla tej serii czymś ogromnym” – powiedział melonik Atkinson."
+        "Alysson zdobywa dwa gole, a 10-osobowa Aston Villa przedłuża swoją passę bez porażki do 12 meczów w Premier League, pokonując Chelsea w dramatycznym meczu na Stamford Bridge.",
+        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną"
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-ee39b8",
+      "id": "rynki-2-b1d1fd",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 6,4 miliarda dolarów, 3,8%, 73%) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "6,4 miliarda dolarów",
+        "3,8%",
+        "73%"
+      ],
+      "title": "Wskaźnik choinki wskazuje na ostrożne wydatki konsumenckie",
+      "original_title": "Christmas tree indicator points to cautious consumer spending",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:47",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108573327-1797522991978-gettyimages-2309038628-christmastreegetty_03.jpeg?v=1797523016&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
+        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
+        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji."
+      ],
+      "extended_paragraphs": [
+        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
+        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
+        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji. Analitycy z Wall Street od dawna śledzą sprzedaż drzew, która jest wczesnym barometrem zdrowia gospodarstw domowych.",
+        "Biorąc pod uwagę październikowy wskaźnik cen osobistych wydatków konsumpcyjnych, który wzrósł o 3,8% w porównaniu z rokiem poprzednim, szacuje się, że około 6,4 miliarda dolarów, które Amerykanie wydadzą w tym roku na drzewa, daje wgląd w finanse gospodarstw domowych.",
+        "Spencer Hanus, dyrektor i starszy analityk ds. badań w Wolfe Research, uważa sprzedaż choinek za jeden z kluczowych czynników wpływających na to, jak konsumenci radzą sobie w okresie świątecznym. „Uważamy, że wskazuje to na presję, z jaką borykają się konsumenci, którzy wciąż żyją od wypłaty do wypłaty”."
+      ]
+    },
+    {
+      "id": "rynki-4-ee39b8",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -2147,12 +2175,12 @@
       "original_title": "Capital One to buy Cars.com for about $993 million",
       "is_foreign": true,
       "lang": "EN",
-      "time": "16:36",
+      "time": "21:05",
       "source": "CNBC Markets",
       "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Przejęcie rozszerzy portfolio Capital One Auto poza Auto Navigator i Dealer Navigator.",
         "Capital One ogłosił w poniedziałek, że zgodził się kupić Cars.com w ramach transakcji całkowicie gotówkowej po 17 dolarów za akcję, czyli około 993 milionów dolarów.",
@@ -2167,7 +2195,7 @@
       ]
     },
     {
-      "id": "rynki-4-042936",
+      "id": "rynki-6-042936",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -2235,107 +2263,36 @@
       ]
     },
     {
-      "id": "rynki-3-212a69",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 200 mln zł, 415 mln zł, 165 mln zł) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "200 mln zł",
-        "415 mln zł",
-        "165 mln zł"
-      ],
-      "title": "Comp podwyższa cel EBITDA na '27 do 200 mln zł",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:12",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Comp-podwyzsza-cel-EBITDA-na-27-do-200-mln-zl-9248547.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Comp otrzymał od Centrum Zasobów Cyberprzestrzeni Sił Zbrojnych informację o skorzystaniu z prawa opcji w zawartych w maju umowach.",
-        "Łączna wartość zamówień to ok. 415 mln zł.",
-        "Spółka podwyższyła cel strategii na 2027 rok w zakresie zysku EBITDA z 165 mln zł do 200 mln zł - podała spółka w komunikacie."
-      ],
-      "extended_paragraphs": [
-        "Comp otrzymał od Centrum Zasobów Cyberprzestrzeni Sił Zbrojnych informację o skorzystaniu z prawa opcji w zawartych w maju umowach. Łączna wartość zamówień to ok. 415 mln zł. Spółka podwyższyła cel strategii na 2027 rok w zakresie zysku EBITDA z 165 mln zł do 200 mln zł - podała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 200 mln zł, 415 mln zł, 165 mln zł."
-      ]
-    },
-    {
-      "id": "rynki-6-ed9e02",
+      "id": "rynki-3-c41bae",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 41%, 60%, 62%) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "41%",
-        "60%",
-        "62%"
-      ],
-      "title": "Rynkowe szanse na opuszczenie przez Lutnicka Commerce spadają po przesłuchaniu w Senacie",
-      "original_title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:43",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Ustawodawcy przesłuchali sekretarza handlu Howarda Lutnicka w sprawie kontroli eksportu chipów w USA.",
-        "Prezydent Donald Trump powiedział, że Lutnick dobrze się bronił.",
-        "Wydaje się, że zeznania sekretarza handlu Howarda Lutnicka przed senacką komisją bankowości sprawiły, że inwestorzy na rynkach prognostycznych pomyśleli, że jego pozycja w administracji Trumpa jest silniejsza niż wcześniej."
-      ],
-      "extended_paragraphs": [
-        "Ustawodawcy przesłuchali sekretarza handlu Howarda Lutnicka w sprawie kontroli eksportu chipów w USA. Prezydent Donald Trump powiedział, że Lutnick dobrze się bronił.",
-        "Wydaje się, że zeznania sekretarza handlu Howarda Lutnicka przed senacką komisją bankowości sprawiły, że inwestorzy na rynkach prognostycznych pomyśleli, że jego pozycja w administracji Trumpa jest silniejsza niż wcześniej.",
-        "Spekulanci na temat Kalshi oceniają obecnie 41% szans, że Lutnick nie będzie już sekretarzem handlu do 1 marca 2027 r., co oznacza spadek w porównaniu z sytuacją sprzed przesłuchania, kiedy wynosiły ponad 60%. Szanse na to, że odejdzie przed kwietniem, wynoszą 50-50, podczas gdy szansa, że ​​odejdzie do lipca, spadła jedynie nieznacznie do 62%.",
-        "Na Kalshi umowy są rozstrzygane na podstawie oficjalnych oświadczeń Białego Domu, Departamentu Handlu i różnych serwisów informacyjnych.",
-        "Zeznania Lutnicka spotkały się z poparciem prezydenta Donalda Trumpa, który stwierdził, że były dyrektor generalny Cantor Fitzgerald „bronił się bardzo dobrze”, gdy stawiał czoła trudnym pytaniom. Senatorowie na Kapitolu przepytywali Lutnicka w związku z administracyjną kontrolą eksportu po ujawnieniu powiązań dyrektora generalnego Nvidii, Jensena Huanga, z rzekomym chińskim szpiegiem."
-      ]
-    },
-    {
-      "id": "rynki-1-9d5ff1",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 39,9 mln zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "39,9 mln zł"
-      ],
-      "title": "Best przydzielił inwestorowi do 399.362 obligacji serii AF5",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Ghelamco negocjuje sprzedaż na rzecz Echo spółki realizującej projekt przy Warszawie Gdańskiej",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:18",
+      "time": "21:02",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Best-przydzielil-inwestorowi-do-399-362-obligacji-serii-AF5-9248549.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Ghelamco-negocjuje-sprzedaz-na-rzecz-Echo-spolki-realizujacej-projekt-przy-Warszawie-Gdanskiej-9248616.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Best przydzielił inwestorowi do 399.362 obligacji serii AF5 o łącznej wartości nominalnej do 39,9 mln zł - poinformowała spółka w komunikacie.",
+        "Ghelamco Poland Holding rozpoczęło negocjacje ze spółką Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska - podało Ghelamco w komunikacie.",
         "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Kluczowe wartości wskazane w publikacji: 39,9 mln zł."
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "Best przydzielił inwestorowi do 399.362 obligacji serii AF5 o łącznej wartości nominalnej do 39,9 mln zł - poinformowała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 39,9 mln zł."
+        "Ghelamco Poland Holding rozpoczęło negocjacje ze spółką Echo Investment mające na celu zbycie na rzecz Echo większości udziałów w spółce Ghelamco HQ, która jest stroną umowy inwestycyjnej dotyczącej realizacji inwestycji w zakresie komercyjnego zagospodarowania nieruchomości położonych przy dworcu Warszawa Gdańska - podało Ghelamco w komunikacie.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-5-80ee47",
+      "id": "rynki-1-589447",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2343,55 +2300,82 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Urteste ubiega się o włączenie akcji do obrotu na rynku we Frankfurcie",
+      "title": "NWZ Polic odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:20",
+      "time": "21:38",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Urteste-ubiega-sie-o-wlaczenie-akcji-do-obrotu-na-rynku-we-Frankfurcie-9248435.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/NWZ-Polic-odstapilo-od-glosowania-nad-uchwala-w-sprawie-podwyzszenia-kapitalu-zakladowego-9248638.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Urteste ubiega się o włączenie akcji spółki do obrotu w segmencie Quotation Board rynku Open Market we Frankfurcie - podała spółka w komunikacie.",
+        "NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D - wynika z podjętych przez walne zgromadzenie uchwał.",
         "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
         "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Urteste ubiega się o włączenie akcji spółki do obrotu w segmencie Quotation Board rynku Open Market we Frankfurcie - podała spółka w komunikacie.",
+        "NWZ Grupy Azoty Zakłady Chemiczne \"Police\" odstąpiło od głosowania nad uchwałą w sprawie podwyższenia kapitału zakładowego spółki poprzez emisję nowych akcji serii D - wynika z podjętych przez walne zgromadzenie uchwał.",
         "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-7-16c598",
+      "id": "rynki-5-5672e7",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 683,5 mln zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "683,5 mln zł"
-      ],
-      "title": "Mirbud ma umowę na zaprojektowanie i rozbudowę obwodnicy Kalisza o wartości ok. 683,5 mln zł",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Balczun uważa, że Poczta Polska musi wrócić na rynek paczek; liczy na sfinalizowanie transakcji, która to umożliwi",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:56",
+      "time": "20:56",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/Mirbud-ma-umowe-na-zaprojektowanie-i-rozbudowe-obwodnicy-Kalisza-o-wartosci-ok-683-5-mln-zl-9248416.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Balczun-uwaza-ze-Poczta-Polska-musi-wrocic-na-rynek-paczek-liczy-na-sfinalizowanie-transakcji-ktora-to-umozliwi-9248611.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
       "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Mirbud podpisał z GDDKiA umowę na zaprojektowanie i rozbudowę obwodnicy Kalisza o wartości ok. 683,5 mln zł brutto - podała spółka w komunikacie.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Kluczowe wartości wskazane w publikacji: 683,5 mln zł."
+        "Minister aktywów państwowych Wojciech Balczun uważa, że Poczta Polska musi wrócić na rynek paczek.",
+        "Liczy on to, że Poczta Polska sfinalizuje transakcję, która pozwoli jej zbudować biznesową nogę, która zagwarantuje jej rozwój.",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Mirbud podpisał z GDDKiA umowę na zaprojektowanie i rozbudowę obwodnicy Kalisza o wartości ok. 683,5 mln zł brutto - podała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 683,5 mln zł."
+        "Minister aktywów państwowych Wojciech Balczun uważa, że Poczta Polska musi wrócić na rynek paczek. Liczy on to, że Poczta Polska sfinalizuje transakcję, która pozwoli jej zbudować biznesową nogę, która zagwarantuje jej rozwój.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-7-0fdee4",
+      "entity_tag": "Orlen (GPW: PKN)",
+      "sector": "Energetyka & Paliwa",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Problemy wywołane cyberatakiem usunięte; skutki mogą wciąż odczuwać klienci na Słowacji - Orlen",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:44",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/Problemy-wywolane-cyberatakiem-usuniete-skutki-moga-wciaz-odczuwac-klienci-na-Slowacji-Orlen-9248588.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Problemy wywołane w ubiegłym tygodniu cyberatakiem na infrastrukturę informatyczną Orlenu zostały usunięte, przy czym klienci na Słowacji mogą jeszcze odczuwać skutki zdarzenia - poinformowało w poniedziałek PAP biuro prasowe koncernu.",
+        "Obszar tematyczny: Energetyka & Paliwa (Orlen (GPW: PKN)).",
+        "Wydarzenie sklasyfikowano w sektorze: Energetyka & Paliwa (wpływ: LOW)."
+      ],
+      "extended_paragraphs": [
+        "Problemy wywołane w ubiegłym tygodniu cyberatakiem na infrastrukturę informatyczną Orlenu zostały usunięte, przy czym klienci na Słowacji mogą jeszcze odczuwać skutki zdarzenia - poinformowało w poniedziałek PAP biuro prasowe koncernu.",
+        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     }
   ]

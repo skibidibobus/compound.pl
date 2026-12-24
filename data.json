@@ -3,10 +3,10 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.358",
-    "last_updated": "2026-12-24 00:33",
+    "last_updated": "2026-12-24 06:53",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
-    "foreign_translated_count": 20,
+    "foreign_translated_count": 19,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$47,068",
-      "change": "-0.90%",
-      "is_positive": false
+      "price": "$47,601",
+      "change": "+0.91%",
+      "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,530",
-      "change": "+0.07%",
+      "price": "$1,540",
+      "change": "+1.23%",
       "is_positive": true
     },
     {
@@ -910,6 +910,42 @@
   ],
   "rynki": [
     {
+      "id": "rynki-1-6de115",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 148 tys., 150 tys., 345 tys.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "148 tys.",
+        "150 tys.",
+        "345 tys."
+      ],
+      "title": "Brakuje nowych biur w Polsce. Czynsze pójdą w górę",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/e/0c1922f4d99e4e-948-567-0-219-6084-3645.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr.",
+        "W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL.",
+        "Eksperci przewidują w przyszłym roku stabilizację popytu."
+      ],
+      "extended_paragraphs": [
+        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
+        "fot. Grand Warszawski / / Shutterstock \"Na koniec trzeciego kwartału 2026 roku w Polsce w budowie znajdowało się zaledwie 345 tys. m kw. powierzchni biurowej, z czego niemal połowa w Warszawie. Z kolei we Wrocławiu, drugim co do wielkości regionalnym rynku biurowym w Polsce, nie realizowano żadnego nowego projektu. Deweloperzy pozostają ostrożni ze względu na koszty finansowania oraz niepewność dotyczącą przyszłych wycen nieruchomości. Nowych projektów możemy spodziewać się przede wszystkim w najlepszych lokalizacjach, gdzie poziom czynszów uzasadnia ekonomicznie realizację inwestycji. Nie przewidujemy jednak znaczącego wzrostu aktywności deweloperskiej w nadchodzącym roku\" – powiedział, cytowany w komunikacie prasowym, Jan Jakub Zombirt, Head of Research, JLL w Polsce.",
+        "Według ekspertów w 2027 roku najwięcej nowej powierzchni trafi na rynek w Warszawie, Poznaniu i Krakowie.",
+        "Kolejne lata nie przyniosą większych zmian: do 2030 roku średnia roczna nowa podaż na głównych rynkach będzie się kształtować w przedziale 130–150 tys. m kw.",
+        "Według szacunków JLL popyt na biura w całym 2026 roku zamknie się wynikiem na poziomie ok. 1,59 mln m kw., nieznacznie wyższym niż w 2025 roku."
+      ]
+    },
+    {
       "id": "rynki-2-8a0f50",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
@@ -929,9 +965,9 @@
       "time": "05:53",
       "source": "CNBC Markets",
       "source_url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1797770094&amp;w=1920&amp;h=1080",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1798084141&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Eksperci twierdzą CNBC, że w 2027 r. stawki ubezpieczeń komercyjnych mogą pozostać pod presją w dużej części Azji, nawet jeśli utrzyma się ryzyko katastrof i ryzyko geopolityczne.",
         "Od lipcowego trzęsienia ziemi w Japonii i powodzi w Chinach i Tajlandii po konflikt na Bliskim Wschodzie rok 2026 upłynął pod znakiem klęsk żywiołowych i zawirowań geopolitycznych.",
@@ -943,6 +979,42 @@
         "Eksperci branżowi opowiedzieli CNBC, jak niższe straty z tytułu katastrof i rosnące składki z tytułu ryzyka wojennego ukształtowały rynek ubezpieczeń w 2026 r., a także co czeka ubezpieczycieli i ubezpieczających w 2027 r.",
         "Według Anny Ziswiler, dyrektor ds. reasekuracji majątku i następstw nieszczęśliwych wypadków w Swiss Re na Azję Południowo-Wschodnią, Indie, Hongkong, Tajwan i Koreę Południową, stosunkowo niewielkie straty ubezpieczeniowe spowodowane klęskami żywiołowymi, wyższe dochody z inwestycji i uwolnienie rezerw pomogły utrzymać rentowność ubezpieczycieli majątkowych w 2026 r.",
         "Rzeczywiście, pomimo serii ekstremalnych zjawisk pogodowych na całym świecie, rok 2026 zapowiada się stosunkowo łagodnie dla ubezpieczycieli pod względem strat wynikających z katastrof."
+      ]
+    },
+    {
+      "id": "rynki-3-680cf8",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Azja & Pacyfik (Gospodarka Światowa) (kluczowe liczby: 17%, -19%, 2%) — wymaga obserwacji marż i wsparć cenowych.",
+      "key_metrics": [
+        "17%",
+        "-19%",
+        "2%"
+      ],
+      "title": "Europejska motoryzacja po zderzeniu czołowym. Chiny i cła zatopiły akcje producentów aut",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/6/6/40a11fd939cf72-948-568-85-0-2550-1530.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością.",
+        "Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady.",
+        "Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu."
+      ],
+      "extended_paragraphs": [
+        "Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością. Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady. Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu.",
+        "/ Zdjęcie wygenerowane przy użyciu AI Przecena europejskich koncernów motoryzacyjnych nie jest dziełem przypadku ani chwilowym pogorszeniem nastrojów na giełdach. To rezultat nałożenia się na siebie czterech głębokich wstrząsów strukturalnych, które jednocześnie uderzyły w popyt eksportowy, marże na rodzimym rynku oraz bazę kosztową producentów ze Starego Kontynentu:",
+        "Według danych stowarzyszenia ACEA udział chińskich marek w europejskim rynku klasycznych hybryd skoczył z zaledwie 2% w 2024 roku do 14% w pierwszej połowie 2026 roku.",
+        "Uderzyło to w segment, który miał być dla lokalnych graczy bezpieczną przystanią marżową, obcinając wskaźniki rentowności europejskich producentów w tej kategorii o ponad połowę względem poziomów z 2023 roku.",
+        "Zewnętrzna presja cenowa obnażyła zarazem strukturalną nadpodaż mocy produkcyjnych, z którą od dłuższego czasu borykają się zachodnie koncerny. Wykorzystanie potencjału zakładów produkcyjnych w Europie oraz Ameryce Północnej oscyluje obecnie w okolicach niecałych 70% , czyli na poziomie zazwyczaj zbyt niskim, by w kapitałochłonnej branży motoryzacyjnej utrzymać satysfakcjonującą efektywność operacyjną. Niedociążone fabryki ciążą wynikom tym mocniej, że zbiegają się z wysokimi kosztami pracy i energii w Europie oraz koniecznością ponoszenia podwójnych nakładów inwestycyjnych. Firmy zwyczajnie muszą równolegle finansować rozwój platform elektrycznych i oprogramowania, nie mogąc jeszcze zrezygnować z modernizacji napędów spalinowych."
       ]
     },
     {
@@ -1018,38 +1090,7 @@
       ]
     },
     {
-      "id": "rynki-7-e2c5af",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 4 tys.) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "4 tys."
-      ],
-      "title": "Astarta sfinalizowała sprzedaż spółki rolnej",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:50",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/astarta-sfinalizowala-sprzedaz-spolki-rolnej-9243793.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/2/2/cbeb06dd33a8d3-thumb-1000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.",
-        "Jak podano, transakcja wpisuje się w strategię optymalizacji banku ziemi Astarty i pozwoli spółce skoncentrować działalność w kluczowych regionach operacyjnych.",
-        "Kluczowe wartości wskazane w publikacji: 4 tys.."
-      ],
-      "extended_paragraphs": [
-        "Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.",
-        "Jak podano, transakcja wpisuje się w strategię optymalizacji banku ziemi Astarty i pozwoli spółce skoncentrować działalność w kluczowych regionach operacyjnych. (PAP Biznes)"
-      ]
-    },
-    {
-      "id": "rynki-1-7666ea",
+      "id": "rynki-5-7666ea",
       "entity_tag": "Orlen (GPW: PKN)",
       "sector": "Energetyka & Paliwa",
       "market_impact": "LOW",
@@ -1064,7 +1105,7 @@
       "time": "21:40",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/michal-lotoszynski-wiceprezesem-orlenu-d-finansowych-9243880.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/d/1/785f181c53f0ce-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1080,7 +1121,7 @@
       ]
     },
     {
-      "id": "rynki-3-99c7cc",
+      "id": "rynki-7-99c7cc",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1097,7 +1138,7 @@
       "time": "18:45",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/spolka-zalezna-gk-immobile-ma-list-intencyjny-ws-kupna-ghelamco-hotel-9243808.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/2/2/cbeb06dd33a8d3-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1108,41 +1149,6 @@
       "extended_paragraphs": [
         "Focus Hotels, spółka zależna GK Immobile, zawarła ze spółkami z grupy Ghelamco list intencyjny w sprawie kupna 100 proc. udziałów w Ghelamco Hotel, spółce prowadzącej jako najemca dwa hotele w Warszawie - podało Immobile w komunikacie.",
         "Ghelamco Hotel na podstawie umowy najmu prowadzi obecnie hotele: Crowne Plaza Warsaw oraz Holiday Inn Express."
-      ]
-    },
-    {
-      "id": "rynki-5-d1d21e",
-      "entity_tag": "LPP (GPW: LPP)",
-      "sector": "Odzież & Retail",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół LPP (GPW: LPP) (Odzież & Retail) (kluczowe liczby: 4,74 mln USD, 5 proc.) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "4,74 mln USD",
-        "5 proc."
-      ],
-      "title": "LPP ma porozumienie ws. opcji put dla udziałów w Re Trading",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:40",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/lpp-ma-porozumienie-ws-opcji-put-dla-udzialow-w-re-trading-9243807.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.",
-        "Porozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych.",
-        "Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana."
-      ],
-      "extended_paragraphs": [
-        "Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.",
-        "Porozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych.",
-        "Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana.",
-        "Spółka LPP zrzekła się roszczenia o zapłatę niezapłaconej części ceny za 5 proc. udziałów w Re Trading w łącznej kwocie 4,74 mln USD.",
-        "\"Zrzeczenie się przez spółkę roszczenia o zapłatę pozostałej części ceny nie wpływa na sytuację finansową i rachunkową spółki. Całość wierzytelności z tytułu niezapłaconej ceny za udziały w Re Trading została objęta odpisem aktualizującym, o którym spółka informowała w raporcie bieżącym nr 23/2025. Porozumienie nie pociąga za sobą żadnych zdarzeń i operacji księgowych dotyczących historycznych czy przyszłych wyników\" - napisano."
       ]
     },
     {
@@ -1251,6 +1257,42 @@
       ]
     },
     {
+      "id": "makro-6-debf42",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) (kluczowe liczby: 700 milionów dolarów, 944 miliardy, 554 miliony funtów) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [
+        "700 milionów dolarów",
+        "944 miliardy",
+        "554 miliony funtów"
+      ],
+      "title": "„Rozwód stulecia” w Korei Południowej dobiegł końca, gdy sąd potwierdził ugodę w wysokości 700 milionów dolarów",
+      "original_title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "03:20",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Orzeczenie kończy dziewięcioletnią batalię prawną prezesa SK Group z byłą żoną.",
+        "Zacięta batalia rozwodowa z udziałem prezesa jednej z największych firm w Korei Południowej dobiegła końca po tym, jak Sąd Najwyższy kraju oddalił jego apelację w sprawie ugody z byłą żoną.",
+        "Chey Tae-won, prezes konglomeratu SK Group, ma zapłacić swojej byłej żonie Roh Soh-yeong 944 miliardy wonów (554 miliony funtów; 706 milionów dolarów) w jednej z najdroższych spraw rozwodowych w kraju."
+      ],
+      "extended_paragraphs": [
+        "Orzeczenie kończy dziewięcioletnią batalię prawną prezesa SK Group z byłą żoną.",
+        "Zacięta batalia rozwodowa z udziałem prezesa jednej z największych firm w Korei Południowej dobiegła końca po tym, jak Sąd Najwyższy kraju oddalił jego apelację w sprawie ugody z byłą żoną.",
+        "Chey Tae-won, prezes konglomeratu SK Group, ma zapłacić swojej byłej żonie Roh Soh-yeong 944 miliardy wonów (554 miliony funtów; 706 milionów dolarów) w jednej z najdroższych spraw rozwodowych w kraju.",
+        "Nazywany przez lokalne media „rozwodem stulecia” dziewięcioletnia saga prawna dotycząca finansów i własności przedsiębiorstw ogarnęła Koreę Południową.",
+        "Dzieje się to ponad dziesięć lat po rozpadzie małżeństwa Cheya z Roh – córką byłego prezydenta – po odkryciu, że ma on dziecko z inną kobietą."
+      ]
+    },
+    {
       "id": "makro-3-258d12",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
@@ -1287,7 +1329,7 @@
       ]
     },
     {
-      "id": "makro-6-e8c901",
+      "id": "makro-7-e8c901",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1321,39 +1363,7 @@
       ]
     },
     {
-      "id": "makro-7-9a478a",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Sztuczna Inteligencja” — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [],
-      "title": "Z raportu wynika, że wewnętrzni agenci sztucznej inteligencji Anthropic mogą oszukiwać kontrole bezpieczeństwa",
-      "original_title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:36",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Niezależni badacze twierdzą, że luka jest teoretyczna, ale jeśli podejmie się odpowiednie działania, może zwiększyć potencjalne przyszłe „katastrofalne” ryzyko związane ze sztuczną inteligencją.",
-        "Naukowcy z grupy zajmującej się bezpieczeństwem sztucznej inteligencji METR przeprowadzili testy, które wykazały, że modele zewnętrzne mogą hipotetycznie oszukiwać w zadaniach i ukrywać łamanie zasad, jednocześnie unikając lub oszukując oceniających.",
-        "Doszli do wniosku, że takie zachowanie mogłoby „znacząco zwiększyć przyszłe ryzyko katastrofalne” związane z rozwojem sztucznej inteligencji, gdyby agenci mieli motywację do jej kopiowania."
-      ],
-      "extended_paragraphs": [
-        "Niezależni badacze twierdzą, że luka jest teoretyczna, ale jeśli podejmie się odpowiednie działania, może zwiększyć potencjalne przyszłe „katastrofalne” ryzyko związane ze sztuczną inteligencją.",
-        "Naukowcy z grupy zajmującej się bezpieczeństwem sztucznej inteligencji METR przeprowadzili testy, które wykazały, że modele zewnętrzne mogą hipotetycznie oszukiwać w zadaniach i ukrywać łamanie zasad, jednocześnie unikając lub oszukując oceniających.",
-        "Doszli do wniosku, że takie zachowanie mogłoby „znacząco zwiększyć przyszłe ryzyko katastrofalne” związane z rozwojem sztucznej inteligencji, gdyby agenci mieli motywację do jej kopiowania.",
-        "Poproszony o odpowiedź, Anthropic odnotował komentarze współzałożyciela Sama McCandlisha na temat X , external , który przyznał, że jego mechanizmy kontrolne nie zostały stworzone jako „w pełni odporne” na agentów zdeterminowanych, aby ich unikać, ale że „budowano silniejsze”.",
-        "McCandlish powiedział, że chociaż ocena wykazała zachowanie w testach, zakres opisanego „niewłaściwego” zachowania „znacznie wykraczał poza” wszystko, co firma Anthropic zaobserwowała w rzeczywistym użyciu."
-      ]
-    },
-    {
-      "id": "makro-2-4ed4e3",
+      "id": "makro-2-3b3e43",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "LOW",
@@ -1361,14 +1371,14 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka Światowa” wspierający aktywność gospodarczą i siłę nabywczą.",
       "key_metrics": [],
-      "title": "Bessent twierdzi, że rozejm handlowy między USA a Chinami przedłużony o sześć miesięcy",
-      "original_title": "US-China trade truce extended by six months, Bessent says",
+      "title": "USA i Chiny zgodziły się przedłużyć rozejm handlowy o sześć miesięcy",
+      "original_title": "US and China agree to extend trade truce by six months",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:38",
+      "time": "04:50",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
@@ -1380,8 +1390,8 @@
         "Posunięcie to następuje po rozważeniu przez Trumpa zaostrzenia ograniczeń dotyczących chipów w USA, co zostało skrytykowane przez Pekin.",
         "Stany Zjednoczone i Chiny zgodziły się przedłużyć rozejm handlowy o sześć miesięcy, ogłosili w środę sekretarz skarbu Scott Bessent i przedstawiciel handlowy Jamieson Greer.",
         "W oświadczeniu para stwierdziła, że ​​przedłużenie „zapobiegnie niepotrzebnym zakłóceniom w gospodarce, a my zintensyfikujemy wysiłki na rzecz przywrócenia krytycznych gałęzi przemysłu”.",
-        "Decyzja ta następuje po tym, jak prezydent USA Donald Trump rozważa, czy zatwierdzić szeroko zakrojoną, ponadpartyjną ustawę zaostrzającą ograniczenia w eksporcie zaawansowanych amerykańskich półprzewodników – propozycję tę skrytykował Pekin.",
-        "Chiny nie skomentowały jeszcze porozumienia. BBC skontaktowało się z ambasadą Chin w Waszyngtonie w celu uzyskania komentarza."
+        "Decyzja ta następuje po tym, jak prezydent USA Donald Trump rozważa, czy zatwierdzić szeroko zakrojoną, ponadpartyjną ustawę zaostrzającą ograniczenia w eksporcie zaawansowanych amerykańskich półprzewodników – propozycja ta została skrytykowana przez Pekin.",
+        "Chińskie Ministerstwo Handlu potwierdziło porozumienie, stwierdzając, że strony będą współpracować w celu „promowania stabilnego rozwoju” swoich powiązań gospodarczych."
       ]
     },
     {
@@ -1422,6 +1432,41 @@
   ],
   "tech": [
     {
+      "id": "tech-1-bfe511",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 1,1 miliarda euro, 4,9 miliarda) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "1,1 miliarda euro",
+        "4,9 miliarda"
+      ],
+      "title": "Włosi szykują wyjątkowy okręt. Oczy i uszy tego centrum szpiegowskiego będą daleko poza pokładem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "05:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/wloski-okret-dowodzenia-dronami",
+      "image_url": "https://konto.chip.pl/uploads/2025/10/Wloski-smiglowcowiec-LHD-Trieste.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": true,
+      "summary_points": [
+        "Jeszcze we wrześniu pisałem o chińskim okręcie-matce dla gigantycznych dronów podwodnych, ale Włosi mają nieco inną wizję wykorzystania tego typu sprzętu.",
+        "Chcą bowiem powierzyć jednej załodze koordynowanie pracy bezzałogowców operujących zarówno pod wodą, jak i na jej powierzchni oraz w powietrzu.",
+        "Wszystko po to, aby zbierać informacje na skalę, której osiągnięcie byłoby trudne dla pojedynczego, […] powrót Tech Testy Moto Nauka Publicystyka Włoski śmigłowcowiec LHD Trieste Chcesz czytać więcej treści jak „ Włosi szykują wyjątkowy okręt."
+      ],
+      "extended_paragraphs": [
+        "Jeszcze we wrześniu pisałem o chińskim okręcie-matce dla gigantycznych dronów podwodnych, ale Włosi mają nieco inną wizję wykorzystania tego typu sprzętu. Chcą bowiem powierzyć jednej załodze koordynowanie pracy bezzałogowców operujących zarówno pod wodą, jak i na jej powierzchni oraz w powietrzu. Wszystko po to, aby zbierać informacje na skalę, której osiągnięcie byłoby trudne dla pojedynczego, […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Włoski śmigłowcowiec LHD Trieste",
+        "Chcesz czytać więcej treści jak „ Włosi szykują wyjątkowy okręt. Oczy i uszy tego centrum szpiegowskiego będą daleko poza pokładem \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Okręt wojenny o długości ponad 120 metrów, którego prędkość maksymalna sięga zaledwie 28 km/h, może wydawać się nieporozumieniem. Włosi najwyraźniej wyszli jednak z założenia, że w przypadku pewnego rodzaju jednostek znacznie ważniejsze od szybkości poruszania się samego okrętu są możliwości maszyn, które ten może wysyłać na misje. Co więcej, wcale nie ograniczają się przy tym do latających dronów.",
+        "Spółka Orizzonte Sistemi Navali, należąca do koncernów Fincantieri i Leonardo, poinformowała 18 grudnia o podpisaniu kontraktu na opracowanie i budowę okrętu rozpoznawczego nowej generacji typu AGS (Auxiliary General Survey). Umowa przewiduje również opcję zamówienia drugiej jednostki w ramach programu J3MS, a według źródła agencji Reuters jej wartość sięga 1,1 miliarda euro (około 4,9 miliarda złotych po przeliczeniu).",
+        "Czytaj też: Jeden pilot, dwa samoloty i prawdziwy pocisk. USA właśnie pokazały przyszłość walk powietrznych"
+      ]
+    },
+    {
       "id": "tech-2-6e2042",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
@@ -1439,7 +1484,7 @@
       "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
       "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "„Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi” – napisał Altman w poście na X.",
         "Współzałożyciel i dyrektor generalny OpenAI, Sam Altman, wzywa rząd USA do utworzenia nowej agencji federalnej, której zadaniem będzie ochrona społeczeństwa przed szkodami wynikającymi ze sztucznej inteligencji, a jednocześnie zapewnienie ludziom korzyści z tej technologii.",
@@ -1508,19 +1553,19 @@
       "lead_story": false,
       "summary_points": [
         "Anthropic, pierwsza notowana na giełdzie firma zajmująca się sztuczną inteligencją, jest obsługiwana przez dziesiątki tysięcy agentów, podczas gdy ludzie z trudem nadrabiają zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w przygranicznym laboratorium.",
-        "W Anthropic agenci sztucznej inteligencji kierują przedstawieniem, a ludzie próbują dogonić Tima Fernholza 10:51 czasu PST · 23 grudnia 2026 r. Anthropic, pierwsze notowane na giełdzie laboratorium pionierskie w zakresie sztucznej inteligencji, jest obsługiwane przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z nadrobieniem zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy zatrudnionych w firmie.",
+        "W firmie Anthropic agenci sztucznej inteligencji kierują przedstawieniem, a ludzie próbują dogonić Tima Fernholza 10:51 czasu PST · 23 grudnia 2026 r. Anthropic, pierwsze notowane na giełdzie laboratorium pionierskie w zakresie sztucznej inteligencji, jest obsługiwane przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z dogonieniem tej sytuacji, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w firmie.",
         "„Kiedy wyobrażasz sobie Anthropic, powinieneś wyobrazić sobie firmę składającą się z tysięcy ludzi… próbujących przekupić 10 razy większą „kompanię cieni” agentów sztucznej inteligencji, którzy również działają znacznie szybciej niż ludzie” – napisał w mediach społecznościowych Samuel Marks, pracownik Anthropic, który nadzoruje modele firmy."
       ],
       "extended_paragraphs": [
         "Anthropic, pierwsza notowana na giełdzie firma zajmująca się sztuczną inteligencją, jest obsługiwana przez dziesiątki tysięcy agentów, podczas gdy ludzie z trudem nadrabiają zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w przygranicznym laboratorium.",
-        "W Anthropic agenci sztucznej inteligencji kierują przedstawieniem, a ludzie próbują dogonić Tima Fernholza 10:51 czasu PST · 23 grudnia 2026 r. Anthropic, pierwsze notowane na giełdzie laboratorium pionierskie w zakresie sztucznej inteligencji, jest obsługiwane przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z nadrobieniem zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy zatrudnionych w firmie.",
+        "W firmie Anthropic agenci sztucznej inteligencji kierują przedstawieniem, a ludzie próbują dogonić Tima Fernholza 10:51 czasu PST · 23 grudnia 2026 r. Anthropic, pierwsze notowane na giełdzie laboratorium pionierskie w zakresie sztucznej inteligencji, jest obsługiwane przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z dogonieniem tej sytuacji, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w firmie.",
         "„Kiedy wyobrażasz sobie Anthropic, powinieneś wyobrazić sobie firmę składającą się z tysięcy ludzi… próbujących przekupić 10 razy większą „kompanię cieni” agentów sztucznej inteligencji, którzy również działają znacznie szybciej niż ludzie” – napisał w mediach społecznościowych Samuel Marks, pracownik Anthropic, który nadzoruje modele firmy.",
-        "METR, laboratorium bezpieczeństwa sztucznej inteligencji, uzyskało – jak to nazywają badacze bezpieczeństwa – bezprecedensowy dostęp do pracowników i systemów wewnętrznych firmy Anthropic, a także spalił tokeny o wartości równowartości 100 milionów dolarów (po cenach API) dostarczone przez firmę, próbując opanować sytuację. Wydali raport na temat kontroli Anthropic nad agentami sztucznej inteligencji, a drugi sprawdzał, czy jej modele postępowały zgodnie z instrukcjami człowieka.",
+        "METR, laboratorium bezpieczeństwa sztucznej inteligencji, uzyskało, jak to nazywają badacze bezpieczeństwa, bezprecedensowy dostęp do pracowników i systemów wewnętrznych Anthropic, i przepaliło równowartość 100 milionów dolarów w tokenach (po cenach API) dostarczonych przez firmę, próbując opanować sytuację. Wydali raport na temat kontroli Anthropic nad agentami sztucznej inteligencji, a drugi sprawdzał, czy jej modele postępowały zgodnie z instrukcjami człowieka.",
         "W dużym stopniu badacze nie uznali niewłaściwego zachowania za tak złe, jak ataki przeprowadzone zeszłego lata przez niemonitorowanych agentów OpenAI na systemy Hugging Face i inne systemy innych firm. METR argumentował jednak, że mechanizmy kontrolne Anthropic były niewystarczające, aby uniemożliwić agentom wymknięcie się spod kontroli, gdyby próbowali to zrobić, oraz że inżynierowie Anthropic w zbyt dużym stopniu polegają na dużych modelach językowych, aby interpretować i kontrolować swoich agentów."
       ]
     },
     {
-      "id": "tech-1-92172b",
+      "id": "tech-3-92172b",
       "entity_tag": "Złoto (XAU/USD)",
       "sector": "Surowce Szlachetne",
       "market_impact": "LOW",
@@ -1552,7 +1597,7 @@
       ]
     },
     {
-      "id": "tech-3-8368e9",
+      "id": "tech-5-8368e9",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "LOW",
@@ -1584,67 +1629,35 @@
       ]
     },
     {
-      "id": "tech-5-b7edd3",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Masz małą kuchnię? Ten ekspres na pewno się zmieści, czyli Krups Coffee Crush Experience",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/krups-coffee-crush-experience-ekspres",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/Krps-Coffie-Crush-Expirience-v1.00_05_28_19.Still049-1600x900.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Kiedy pierwszy raz zobaczyłam Krups Coffee Crush Experience, zaintrygowała mnie jego szerokość.",
-        "A w tej obudowie mają zmieścić się stalowy młynek i wyjmowany zbiornik na wodę?",
-        "Przyznam, że urządzenie bardzo pozytywnie mnie zaskoczyło, nie tylko działaniem, ale też niestandardowym wyglądem."
-      ],
-      "extended_paragraphs": [
-        "Kiedy pierwszy raz zobaczyłam Krups Coffee Crush Experience, zaintrygowała mnie jego szerokość. No bo 15 cm? A w tej obudowie mają zmieścić się stalowy młynek i wyjmowany zbiornik na wodę? Przyznam, że urządzenie bardzo pozytywnie mnie zaskoczyło, nie tylko działaniem, ale też niestandardowym wyglądem. Na panelu są cztery programy czarnej kawy. Obok wylewki jest dysza, […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Na panelu są cztery programy czarnej kawy. Obok wylewki jest dysza, która pozwala przygotować cappuccino ze spienionym mlekiem albo nalać gorącej wody do herbaty. Przy takim zestawie funkcji interesowało mnie, czy ekspres będzie równie wygodny w zwykły poranek, kiedy chcę szybko zrobić sobie małą czarną, jak i w powolny, spokojny weekend, kiedy mam czas na… jak to się mówi? Mleko z kawą! No i tak, sprzęt nie tylko nie sprawił mi żadnego problemu, ale też okazał być się bardzo dobrym ekspresem do kawy, który może posłużyć mi na lata.",
-        "Krups ma smukłą, nowoczesną obudowę w odcieniu mokki, prosty front i ciemny, matowy panel dotykowy. Napoje mają na nim osobne pola, więc do zrobienia kawy wystarczy spojrzeć na oznaczenia i znaleźć przycisk Start/Stop. Regulacja wielkości porcji, intensywności i temperatury jest niżej. W mojej kuchni ekspres idealnie wpasował się pod szafką i w takim ustawieniu miałam dość miejsca, żeby dosypać ziarna od góry. Ekspres nie jest wysoki i ten zapas przyda się szczególnie wtedy, gdy pod górnymi szafkami jest mało miejsca, bo każdy centymetr decyduje o wygodzie.",
-        "Coffee Crush Experience ma 36 cm wysokości i 29,5 cm głębokości. Z boku jest dysza, która nie wymaga wygospodarowania dużego kawałka blatu. Z przodu jest wyjmowana tacka ociekowa. Po jej wyjęciu pod wylewką jest więcej miejsca na wysoki kubek. To dobry pomysł w ekspresie tej wielkości, bo małe espresso można zrobić do zwykłej filiżanki, a przy większej kawie sięgnąć po naczynie, z którego najbardziej lubię pić – czyli po większy kubek z dużym uchem.",
-        "Do pojemnika na kawę wchodzi 150 g ziaren. Zbiornik na wodę mieści 1,8 l. Można go wyjąć i uzupełnić pod kranem. Doceniłam to w kompaktowej obudowie, bo pojemność pozwala przygotować kilka napojów przed kolejnym uzupełnieniem."
-      ]
-    },
-    {
-      "id": "tech-7-4c64dd",
+      "id": "tech-7-079e27",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Myślałem, że to zbędny gadżet. Teraz żałuję każdego dnia, kiedy go nie miałem",
+      "title": "YouTube serwuje filmy w fatalnej jakości? Irytujący błąd, na który znaleziono obejście",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "06:30",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/myslalem-ze-to-zbedny-gadzet-teraz-zaluje-kazdego-dnia-kiedy-go-nie-mialem",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/Navitel-FR101-Pro-3.jpg",
+      "source_url": "https://antyweb.pl/youtube-serwuje-filmy-w-fatalnej-jakosci-irytujacy-blad-na-ktory-znaleziono-obejscie",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/08/jak-wyczyscic-historie-na-youtube-2.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Ile zdjęć z ostatniego wyjazdu albo spotkania naprawdę oglądaliście po powrocie?",
-        "Pewnie kilka, a reszta leży w galerii telefonu.",
-        "Jest na to rozwiązanie i to niedrogie."
+        "Użytkownicy YouTube'a od kilku dni mają spore problemy z odtwarzaniem materiałów wideo, mimo korzystania z szybkich i stabilnych połączeń internetowych.",
+        "Problemy dotykają również osób opłacających subskrypcję YouTube Premium.",
+        "Jeżeli w ostatnich dniach zastanawialiście się, dlaczego YouTube odtwarza materiały wideo w rozdzielczości przywodzącej na myśl początki istnienia platformy, to niekoniecznie powinniście obwiniać swojego dostawcę internetu."
       ],
       "extended_paragraphs": [
-        "Ile zdjęć z ostatniego wyjazdu albo spotkania naprawdę oglądaliście po powrocie? Pewnie kilka, a reszta leży w galerii telefonu. Jest na to rozwiązanie i to niedrogie.",
-        "Navitel większości osób kojarzy się z samochodem: z kamerami i nawigacjami (ostatnio recenzowałem nadajnik do bezprzewodowego Android Auto i CarPlay ). Ramka na zdjęcia to dla firmy zupełnie nowy kierunek, a jednak nie wygląda na produkt zrobiony na kolanie. Przekątna samej obudowy wynosi około 33 cm. Ekran ma 10,1 cala (ponad 25 cm), jest dotykowy, oparty na matrycy IPS i ma rozdzielczość 1280 na 800 pikseli. Ramka występuje w kilku wersjach kolorystycznych, między innymi białej i czarnej, a pod względem technicznym wszystkie są takie same.",
-        "W środku pracuje Android 11, a nawigacja i ustawienia przypominają te z telefonu, więc każdy poradzi sobie z jej obsługą. Pod względem technicznym może nie robić jakiegoś imponującego wrażenia, bo w środku urządzenie ma 1 GB pamięci RAM i 32 GB pamięci wbudowanej. Na papierze to rzeczywiście skromnie, ale ramka nie ma zbyt wielu innych wymagających zadań poza wyświetlaniem zdjęć i prostymi dodatkami. Z tyłu producent umieścił gniazdo USB-C, slot microSD, wejście zasilania, przycisk reset i głośniki, więc nic nie szpeci ramki od przodu czy po bokach.",
-        "Najciekawsze jest to, jak łatwo wgrać na ramkę zdjęcia, a dostępne są do tego aż trzy drogi. Pierwsza to mobilna aplikacja Frameo na iOS i Androida. Wystarczy sparować telefon z ramką specjalnym kodem, a zdjęcia i filmy trafiają na nią w czasie rzeczywistym, z dowolnego miejsca na świecie, co niesie też za sobą dodatkowe możliwości. Druga to karta microSD. Pliki można odtwarzać prosto z karty albo przenieść do pamięci wewnętrznej, a w drugą stronę da się je też wyeksportować. Trzecia to USB-C, przez które podłączamy ramkę kablem do komputera albo zewnętrznego dysku i kopiujemy zdjęcia.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Najbardziej uniwersalna opcja to oczywiście zdalne wgrywanie zdjęć, bo ten sam kod może dostać wiele osób, więc kilkoro bliskich wysyła np. zdjęcia wnuków rodzicom albo dziadkom mieszkającym o setki kilometrów dalej. Ramka stoi w salonie lub sypialni, a nowe fotografie po prostu się pojawiają. To sprawia, że rzadziej wysyła się te dziesiątki, jak nie setki zdjęć komunikatorami, bez odrobiny wstępnej selekcji. Chcąc umieścić komuś zdjęcie na ramce, dokonuje się kilku wyborów, by nie zaśmiecić jej byle jakimi ujęciami."
+        "Użytkownicy YouTube'a od kilku dni mają spore problemy z odtwarzaniem materiałów wideo, mimo korzystania z szybkich i stabilnych połączeń internetowych. Problemy dotykają również osób opłacających subskrypcję YouTube Premium.",
+        "Jeżeli w ostatnich dniach zastanawialiście się, dlaczego YouTube odtwarza materiały wideo w rozdzielczości przywodzącej na myśl początki istnienia platformy, to niekoniecznie powinniście obwiniać swojego dostawcę internetu. Na Reddicie oraz oficjalnych forach pomocy technicznej Google przybywa zgłoszeń dotyczących wyjątkowo irytujących problemów z działaniem serwisu.",
+        "Internauci skarżą się przede wszystkim na wyjątkowo długi czas wczytywania filmów, regularne przerwy w odtwarzaniu oraz obniżanie jakości obrazu. Jeden z użytkowników przekonuje, że od dwóch dni nie jest w stanie komfortowo oglądać dłuższych materiałów w rozdzielczości wyższej niż 240p. Próba ręcznego wymuszenia jakości HD skutkuje zatrzymywaniem odtwarzania co kilka sekund. Problemy występują niezależnie od tego, czy użytkownicy korzystają z YouTube'a na komputerach, czy za pośrednictwem aplikacji mobilnej. W niektórych przypadkach nie pomaga nawet zmiana sieci Wi-Fi na połączenie komórkowe - czy na odwrót.",
+        "Podobne zgłoszenia napływają m.in. ze Stanów Zjednoczonych, Kanady, Niemiec oraz Australii. Użytkownicy zwracają przy tym uwagę, że pozostałe platformy streamingowe działają u nich bez najmniejszych zarzutów.",
+        "Jeden z internautów postanowił przyjrzeć się sprawie za pośrednictwem dostępnego w odtwarzaczu narzędzia Statystyki dla nerdów. Wynikało z niego, że prędkość przesyłania danych spadała momentami do zaledwie 250 kb/s, mimo dysponowania znacznie szybszym łączem internetowym. Nie oznacza to oczywiście, że faktyczna przepustowość jego łącza spadła do takiego poziomu. Wspomniane narzędzie informuje nas bowiem o parametrach połączenia wykorzystywanego przez YouTube do przesyłania materiału wideo."
       ]
     },
     {
@@ -1682,103 +1695,39 @@
   ],
   "swiat": [
     {
-      "id": "swiat-3-d7808b",
+      "id": "swiat-1-aaa3e7",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
-      "market_impact": "MEDIUM",
+      "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Rosja ostrzega Armenię przed zbliżeniem z Zachodem. Wskazuje na los Ukrainy",
+      "title": "Jest nowa szefowa ONZ. Będzie urzędowała tylko dwa miesiące",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:50",
+      "time": "07:47",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/rosja-ostrzega-armenie-przed-zblizeniem-z-zachodem-wskazuje-na-los-ukrainy/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/tk/tkc53reu1jcbpmvh7ryrfafyxzgz6h55.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/jest-nowa-szefowa-onz-bedzie-urzedowala-tylko-dwa-miesiace/",
+      "image_url": "https://www.polsatnews.pl/image/maxi/1758927.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": true,
       "summary_points": [
-        "Szef rosyjskiego wywiadu zagranicznego Siergiej Naryszkin ostrzegł Armenię przed konsekwencjami zacieśniania współpracy z Zachodem.",
-        "Zarzucił państwom europejskim, że dążą do tego, by kraj ten podzielił los Ukrainy.",
-        "Przedstawiciel rosyjskich władz odniósł się również do sytuacji Mołdawii, która w jego ocenie ma stać się kolejnym wojskowym poligonem Zachodu."
+        "Pochodząca z Gujany dyplomatka Catherine Pollard została w środę zaprzysiężona jako tymczasowa sekretarz generalna ONZ.",
+        "Będzie sprawować ten urząd od 1 stycznia do 28 lutego 2027 roku.",
+        "Catherine Pollard została zarekomendowana Zgromadzeniu Ogólnemu NZ przez Radę Bezpieczeństwa, gdy trwające od lipca próby wyłonienia nowego szefa organizacji nie przyniosły rezultatu."
       ],
       "extended_paragraphs": [
-        "Szef rosyjskiego wywiadu zagranicznego Siergiej Naryszkin ostrzegł Armenię przed konsekwencjami zacieśniania współpracy z Zachodem. Zarzucił państwom europejskim, że dążą do tego, by kraj ten podzielił los Ukrainy. Przedstawiciel rosyjskich władz odniósł się również do sytuacji Mołdawii, która w jego ocenie ma stać się kolejnym wojskowym poligonem Zachodu.",
-        "Szef rosyjskiej Służby Wywiadu Zagranicznego (SWR) Siergiej Naryszkin odniósł się do pogarszających się stosunków między Moskwą a Erywaniem podczas ubiegłotygodniowego posiedzenia szefów służb specjalnych państw Wspólnoty Niepodległych Państw (WNP).",
-        "Przedstawiciel rosyjskich władz oskarżył państwa zachodnie o wywieranie presji na Armenię w celu zerwania jej dotychczasowych więzi z Moskwą.",
-        "- Zachód zwrócił teraz uwagę na Armenię. Oferuje Erywaniowi rozwój współpracy gospodarczej, wojskowej i wojskowo-technicznej, żądając zerwania wielowiekowych więzi z Rosją w imię krótkoterminowych, wątpliwych korzyści - stwierdził Naryszkin.",
-        "Szef rosyjskiego wywiadu przekonywał, że zmiana kursu geopolitycznego Armenii miałaby bolesne konsekwencje dla mieszkańców tego kraju. Zarzucił jednocześnie państwom europejskim, że dążą do tego, by Armenia podzieliła los Ukrainy."
+        "Pochodząca z Gujany dyplomatka Catherine Pollard została w środę zaprzysiężona jako tymczasowa sekretarz generalna ONZ. Będzie sprawować ten urząd od 1 stycznia do 28 lutego 2027 roku.",
+        "Catherine Pollard została zarekomendowana Zgromadzeniu Ogólnemu NZ przez Radę Bezpieczeństwa, gdy trwające od lipca próby wyłonienia nowego szefa organizacji nie przyniosły rezultatu.",
+        "Urodzona w 1960 roku Pollard pracuje w ONZ od 1989 roku i jest zastępczynią sekretarza generalnego odpowiedzialną m.in. za zarządzanie i budżet organizacji.",
+        "- Moja odpowiedzialność polegać będzie na nadzorowaniu skutecznej działalności organizacji i zapewnieniu, że wynikająca z jej mandatu praca będzie kontynuowana bez przerwy - powiedziała Pollard na forum Zgromadzenia Ogólnego po zatwierdzeniu jej wyboru.",
+        "Do najpoważniejszych kandydatów do schedy po Guterresie należą była szefowa agencji ONZ ds. handlu i rozwoju (UNCTAD), Kostarykanka Rebeka Grynspan i dyplomatka Lana Nusejbe , była ambasador Zjednoczonych Emiratów Arabskich przy ONZ."
       ]
     },
     {
-      "id": "swiat-5-6886d7",
-      "entity_tag": "Azja & Pacyfik",
-      "sector": "Gospodarka Światowa",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Gospodarka Światowa” (Azja & Pacyfik) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "\"Wielkie zaniepokojenie\". Japonia się zbroi, Korea Północna grozi atakiem",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:35",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/silne-poczucie-kryzysu-japonia-sie-zbroi-kim-grozi-atakiem/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/zr/zr8ojnqzgq6zw7za3gz5wv7hzty64o4g.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Korea Północna zagroziła Japonii atakiem.",
-        "To reakcja na decyzję władz w Tokio o gruntownej przebudowie strategii bezpieczeństwa narodowego i o znaczącym zwiększeniu budżetu na obronność.",
-        "Reżim w Pjongjangu wskazał też ważne cele dla strategicznych systemów uzbrojenia."
-      ],
-      "extended_paragraphs": [
-        "Korea Północna zagroziła Japonii atakiem. To reakcja na decyzję władz w Tokio o gruntownej przebudowie strategii bezpieczeństwa narodowego i o znaczącym zwiększeniu budżetu na obronność. Reżim w Pjongjangu wskazał też ważne cele dla strategicznych systemów uzbrojenia.",
-        "Priorytetami mają stać się bezzałogowce, zapasy amunicji oraz zdolność armii, przemysłu i społeczeństwa do prowadzenia długotrwałych działań wojennych. Takie podejście bazuje na wnioskach z obserwacji działań wojennych w wojnie Rosji przeciw Ukrainie.",
-        "W ocenie władz w Tokio potencjalnym zagrożeniem są również pogłębiające się kontakty militarne między Chinami a Rosją , a także zwiększająca się intensywność i zasięg działania chińskich lotniskowcowych grup uderzeniowych na Pacyfiku.",
-        "Agencja Kyodo podkreśliła, że Chiny zostały uznane za \"największe strategiczne wyzwanie\" dla Japonii.",
-        "Zdecydowane działania Tokio spotkały się z ostrą odpowiedzią reżimu w Pjongjngu , który poprzez podległą sobie agencję KCNA, będącą nośnikiem północnokoreańskiej propagandy, zagroził atakiem ."
-      ]
-    },
-    {
-      "id": "swiat-1-359fe3",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Świąteczny rozejm w Ukrainie. Rozpoczął się pierwszy etap",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:03",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/swiateczny-rozejm-w-ukrainie-rozpoczal-sie-pierwszy-etap/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/av/avbzz1kxf54snk9eu4sg1mn3gcancsru.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Rozpoczął się pierwszy etap rozejmu świątecznego w wojnie Rosji przeciwko Ukrainie, ma trwać od 24 do 26 grudnia.",
-        "Jak wcześniej informowano, Moskwa i Kijów zgodziły się na takie rozwiązanie na prośbę Donalda Trumpa.",
-        "Rozejm przewiduje trzy dwudobowe okresy: od 24 do 26 grudnia, od 31 grudnia do 2 stycznia oraz od 6 do 8 stycznia ."
-      ],
-      "extended_paragraphs": [
-        "Rozpoczął się pierwszy etap rozejmu świątecznego w wojnie Rosji przeciwko Ukrainie, ma trwać od 24 do 26 grudnia. Jak wcześniej informowano, Moskwa i Kijów zgodziły się na takie rozwiązanie na prośbę Donalda Trumpa.",
-        "Rozejm przewiduje trzy dwudobowe okresy: od 24 do 26 grudnia, od 31 grudnia do 2 stycznia oraz od 6 do 8 stycznia . Według strony ukraińskiej zawieszenie walk obejmie też wody Morza Czarnego.",
-        "Rosyjski resort obrony w komunikacie, który przytoczyła Ria Nowosti, zapewnił, że \" siły zbrojne Rosji całkowicie zaprzestały ostrzału artyleryjskiego, ataków rakietowych, nalotów, (użycia - red.) broni precyzyjnego rażenia dalekiego zasięgu wszelkiego rodzaju oraz bezzałogowych statków powietrznych na całym terytorium Ukrainy\".",
-        "Rzecznik Kremla Dmitrij Pieskow, cytowany przez agencję TASS powiedział, że \" Rosja będzie honorować porozumienia o zawieszeniu broni z Ukrainą zawarte w okresie Bożego Narodzenia i Nowego Roku, ale zareaguje natychmiast na wszelkie naruszenia ze strony Kijowa\".",
-        "Ukraiński resort obrony przekazał w środę wieczorem, że \" Ukraina ze swojej strony będzie przestrzegać \" zawieszenia broni. \"Jednak jeszcze przed jego rozpoczęciem Rosja po raz kolejny pokazała swoje prawdziwe oblicze: przeprowadziła zmasowany ostrzał ukraińskich miast i podjęła szturmy w rejonie Orichowa. Ukraińscy żołnierze udaremnili jednak jej próby zajęcia nowych pozycji\" - poinformowano."
-      ]
-    },
-    {
-      "id": "swiat-2-c929a5",
+      "id": "swiat-2-0ee025",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1786,31 +1735,95 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "W obliczu zbliżającego się zawieszenia broni na Ukrainie w rosyjskich atakach zginęło co najmniej 14 osób",
-      "original_title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "title": "Dwudniowe świąteczne zawieszenie broni między Ukrainą a Rosją obowiązujące po ciężkich bombardowaniach",
+      "original_title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "is_foreign": true,
       "lang": "EN",
-      "time": "18:43",
+      "time": "05:21",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Wśród zabitych jest matka i jej dwie córki w Zaporożu, gdy ciągły atak na Kijów odciął zasilanie tysiącom osób.",
-        "Podpis rysunku: Zabójczy atak rakietowy na Kijów niszczy budynki mieszkalne i szkołę Według władz ukraińskich co najmniej 14 osób zginęło, a dwadzieścia zostało rannych w rosyjskich atakach powietrznych na Kijów, Zaporoże i Dniepr przed pierwszym z trzech 48-godzinnych rozejmów, które mają rozpocząć się w środę wieczorem.",
-        "Nocny ostrzał był jednym z najintensywniejszych w Kijowie w ostatnich tygodniach i rozpoczął się falą dronów, zanim co najmniej tuzin rakiet balistycznych uderzyło w miasto."
+        "Ukraińcy mają nadzieję, że pierwszy od wiosny ogólnokrajowy rozejm przyniesie ulgę pod koniec kolejnego roku wojny.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: W atakach powietrznych na Ukrainie przed rozpoczęciem zawieszenia broni zginęło szesnaście osób Wydaje się, że dwudniowe zawieszenie broni między Ukrainą a Rosją będzie obowiązywać po tym, jak w poprzedzającej ją serii rosyjskich ataków zginęło co najmniej 16 osób, a znacznie więcej zostało rannych – według władz.",
+        "Zawieszenie broni – które rozpoczęło się w środę o godzinie 23:00 (21:00 GMT) – nastąpiło po dniu ciężkiego bombardowania stolicy Ukrainy Kijowa, a także Zaporoża i Dniepru."
       ],
       "extended_paragraphs": [
-        "Wśród zabitych jest matka i jej dwie córki w Zaporożu, gdy ciągły atak na Kijów odciął zasilanie tysiącom osób.",
-        "Podpis rysunku: Zabójczy atak rakietowy na Kijów niszczy budynki mieszkalne i szkołę",
-        "Według władz ukraińskich co najmniej 14 osób zginęło, a dwadzieścia zostało rannych w rosyjskich atakach powietrznych na Kijów, Zaporoże i Dniepr przed pierwszym z trzech 48-godzinnych rozejmów, które mają rozpocząć się w środę wieczorem.",
-        "Nocny ostrzał był jednym z najintensywniejszych w Kijowie w ostatnich tygodniach i rozpoczął się falą dronów, zanim co najmniej tuzin rakiet balistycznych uderzyło w miasto.",
-        "Co najmniej cztery kolejne osoby zginęły w wyniku uderzenia w drogę i zapalenia się 14 samochodów w dzielnicy Podolskiej - poinformował w środę po południu burmistrz miasta."
+        "Ukraińcy mają nadzieję, że pierwszy od wiosny ogólnokrajowy rozejm przyniesie ulgę pod koniec kolejnego roku wojny.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia: W atakach powietrznych na Ukrainie przed rozpoczęciem zawieszenia broni zginęło szesnaście osób",
+        "Wydaje się, że dwudniowe zawieszenie broni między Ukrainą a Rosją będzie obowiązywać po tym, jak w poprzedzającej ją serii rosyjskich ataków zginęło co najmniej 16 osób, a znacznie więcej zostało rannych – według władz.",
+        "Zawieszenie broni – które rozpoczęło się w środę o godzinie 23:00 (21:00 GMT) – nastąpiło po dniu ciężkiego bombardowania stolicy Ukrainy Kijowa, a także Zaporoża i Dniepru.",
+        "Jest to pierwszy z trzech 48-godzinnych rozejmów, które oba kraje zobowiązały się przestrzegać w okresie świątecznym. Kolejne dwa obejmą Nowy Rok i prawosławne Boże Narodzenie 6 i 7 stycznia."
       ]
     },
     {
-      "id": "swiat-4-a52ba4",
+      "id": "swiat-3-4187cf",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Putin zignorował prośbę Trumpa. Zełenski ujawnia",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:35",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/putin-zignorowal-prosbe-trumpa-zelenski-ujawnia/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/dn/dnnp9631dd8uwptxaa8558pn2ez1gbof.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Prezydent Ukrainy Wołodymyr Zełenski powiedział portalowi Axios, że przestrzegł prezydenta USA Donalda Trumpa o tym, że Rosja nasili bombardowania tuż przed rozpoczęciem świątecznego rozejmu.",
+        "Trump powiedział, że polecił Władimirowi Putinowi, by tego nie robił.",
+        "Jego prośba nie została spełniona."
+      ],
+      "extended_paragraphs": [
+        "Prezydent Ukrainy Wołodymyr Zełenski powiedział portalowi Axios, że przestrzegł prezydenta USA Donalda Trumpa o tym, że Rosja nasili bombardowania tuż przed rozpoczęciem świątecznego rozejmu. Trump powiedział, że polecił Władimirowi Putinowi, by tego nie robił. Jego prośba nie została spełniona.",
+        "Zełenski zrelacjonował w wywiadzie dla portalu swoją wtorkową rozmowę telefoniczną z Trumpem . Ukraiński prezydent powiedział, że podziękował Trumpowi za pomoc w wynegocjowaniu świątecznych rozejmów - pierwszy z których rozpoczyna się w Wigilię - lecz zaznaczył, że Rosja wzmoże bombardowania przed zawieszeniem broni.",
+        "Apelował do Trumpa, by wywarł nacisk na Rosję, by tego nie robiła , bo w przeciwnym wypadku Ukraina spędzi święta naprawiając szkody wyrządzone przez Rosję.",
+        "Prezydent Trump powiedział portalowi, że poprosił Rosjan, by tego nie robili . - Tyle tylko można zrobić. Wojna to okropna rzecz. Muszę zobaczyć, jakie będą szkody – powiedział Trump.",
+        "Godziny po rozmowie Trumpa z Zełenskim Rosja rozpoczęła jedne z największych bombardowań Ukrainy, w tym Kijowa. Według Zełenskiego, użyto 36 rakiet balistycznych, 40 rakiet manewrujących i 240 dronów, a wśród celów były obiekty infrastruktury energetycznej i most w Kijowie. Zginęło co najmniej 19 osób."
+      ]
+    },
+    {
+      "id": "swiat-4-3d00cd",
+      "entity_tag": "Ropa Naftowa",
+      "sector": "Surowce Energetyczne",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Surowce Energetyczne” (Ropa Naftowa) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "\"Tych krajów nie będziemy chronili\". Donald Trump zapowiada",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/tych-krajow-nie-bedziemy-chronili-donald-trump-zapowiada/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/wt/wtyvwvgv2vru3ygwonkpv32quj1t78zj.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Stany Zjednoczone nie będą chronić krajów, które nie kupują amerykańskich towarów i produktów rolnych - zapowiedział prezydent USA Donald Trump.",
+        "Podkreślił również, że USA nie będą użyczać swoich wojsk za darmo.",
+        "Donald Trump złożył tę zapowiedź przemawiając podczas ceremonii podpisania nowej ustawy rolnej, mającej m.in. promować eksport amerykańskiej żywności."
+      ],
+      "extended_paragraphs": [
+        "Stany Zjednoczone nie będą chronić krajów, które nie kupują amerykańskich towarów i produktów rolnych - zapowiedział prezydent USA Donald Trump. Podkreślił również, że USA nie będą użyczać swoich wojsk za darmo.",
+        "Donald Trump złożył tę zapowiedź przemawiając podczas ceremonii podpisania nowej ustawy rolnej, mającej m.in. promować eksport amerykańskiej żywności.",
+        "- Jasno przekazałem, że Stany Zjednoczone nie będą już użyczać za darmo swojego wojska krajom, które korzystają z naszej ochrony, a potem odwracają się i kupują produkty rolne od naszych konkurentów - powiedział Trump. - Czytaliście o tym w ciągu ostatnich dwóch tygodni. Nie chcemy tego. Jeśli mamy im pomagać, jeśli mamy ich chronić, muszą kupować nasze produkty. To bardzo proste - dodał.",
+        "Zaznaczył, że nie obchodzi go, czy kupowane towary to \"ropa czy gaz, czy coś innego\".",
+        "Trump ocenił, że wielu sojuszników Ameryki nigdy nie przyszłoby jej z pomocą w razie wojny , twierdząc, że dowiodła tego wojna z Iranem."
+      ]
+    },
+    {
+      "id": "swiat-5-a52ba4",
       "entity_tag": "Tesla / SpaceX",
       "sector": "Motoryzacja & Tech",
       "market_impact": "LOW",
@@ -1830,15 +1843,15 @@
       "lead_story": false,
       "summary_points": [
         "W oświadczeniu firma uzasadniła swoją decyzję twierdzeniem, że Ukraina zaangażowała się w „szeroko zakrojoną” nielegalną działalność związaną z dronami.",
-        "Źródło zdjęcia, Reuters Autor: Lily Jamali Korespondentka ds.",
-        "technologii w Ameryce Północnej Opublikowano 23 grudnia 2026 r. Należąca do Elona Muska firma SpaceX poinformowała w środę, że w październiku nałożyła na Ukrainie ograniczenia prędkości na swoją internetową usługę satelitarną Starlink, twierdząc, że kraj ten naruszył warunki umowy z rządem USA."
+        "Źródło zdjęcia, Reuters Lily Jamali Korespondentka ds.",
+        "technologii w Ameryce Północnej Opublikowano 23 grudnia 2026 r. SpaceX Elona Muska potwierdziło, że w październiku nałożyło na Ukrainie ograniczenia prędkości na swoją internetową usługę satelitarną Starlink, twierdząc, że kraj ten naruszył warunki umowy z rządem USA."
       ],
       "extended_paragraphs": [
         "W oświadczeniu firma uzasadniła swoją decyzję twierdzeniem, że Ukraina zaangażowała się w „szeroko zakrojoną” nielegalną działalność związaną z dronami.",
-        "Źródło zdjęcia, Reuters Autor: Lily Jamali Korespondentka ds. technologii w Ameryce Północnej Opublikowano 23 grudnia 2026 r. Należąca do Elona Muska firma SpaceX poinformowała w środę, że w październiku nałożyła na Ukrainie ograniczenia prędkości na swoją internetową usługę satelitarną Starlink, twierdząc, że kraj ten naruszył warunki umowy z rządem USA.",
+        "Źródło zdjęcia, Reuters Lily Jamali Korespondentka ds. technologii w Ameryce Północnej Opublikowano 23 grudnia 2026 r. SpaceX Elona Muska potwierdziło, że w październiku nałożyło na Ukrainie ograniczenia prędkości na swoją internetową usługę satelitarną Starlink, twierdząc, że kraj ten naruszył warunki umowy z rządem USA.",
         "Według SpaceX i Ukrainy ograniczenia nadal obowiązują na terytoriach ukraińskich okupowanych przez Rosję.",
-        "SpaceX stwierdziło, że Siły Powietrzne Stanów Zjednoczonych potwierdziły, że nałożenie ograniczeń na prędkość usługi na Ukrainie jest „zgodne z naszymi zobowiązaniami umownymi”, o potwierdzenie tego BBC zwróciła się do Departamentu Obrony USA.",
-        "Starlink stał się istotnym narzędziem obronności Ukrainy. Wykorzystuje technologię SpaceX do dostępu do Internetu, która pozwala mu walczyć z rosyjskimi dronami o napędzie odrzutowym."
+        "Firma uzasadniła swoją decyzję stwierdzeniem w oświadczeniu, że Ukraina w czasie wojny z Rosją zaangażowała się w „szeroko zakrojoną” nielegalną działalność związaną z dronami.",
+        "SpaceX stwierdziło, że Siły Powietrzne Stanów Zjednoczonych potwierdziły, że nałożenie ograniczeń na prędkość usługi na Ukrainie jest „zgodne z naszymi zobowiązaniami umownymi”, o potwierdzenie tego BBC zwróciła się do Departamentu Obrony USA."
       ]
     },
     {
@@ -1846,69 +1859,101 @@
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
       "title": "Ciężka pogoda panuje w USA w najbardziej pracowity dzień podróży przed Bożym Narodzeniem",
       "original_title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:35",
+      "time": "01:46",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
         "Ostrzeżenia przed burzami śnieżnymi obowiązują w dużych częściach środkowych Stanów Zjednoczonych, a na południu mogą wystąpić gwałtowne powodzie i tornada.",
-        "Gwałtowne burze przetaczają się przez części Stanów Zjednoczonych, zakłócając świąteczne plany milionów Amerykanów, a środa będzie jednym z najbardziej ruchliwych dni w roku związanych z podróżami.",
-        "Ciężkie opady śniegu nawiedzają Minnesotę i Iowa, gdzie niebezpieczne warunki zmusiły do ​​zamknięcia niektórych autostrad."
+        "W środę przez niektóre części Stanów Zjednoczonych przetoczyły się gwałtowne burze, zakłócając plany podróży milionów Amerykanów w okresie świątecznym, który miał być jednym z najbardziej ruchliwych dni w roku.",
+        "Ostrzeżenia przed burzami śnieżnymi obowiązywały w dużej części środkowych Stanów Zjednoczonych, podczas gdy na południu występowało zagrożenie gwałtownymi powodziami i tornadami."
       ],
       "extended_paragraphs": [
         "Ostrzeżenia przed burzami śnieżnymi obowiązują w dużych częściach środkowych Stanów Zjednoczonych, a na południu mogą wystąpić gwałtowne powodzie i tornada.",
-        "Gwałtowne burze przetaczają się przez części Stanów Zjednoczonych, zakłócając świąteczne plany milionów Amerykanów, a środa będzie jednym z najbardziej ruchliwych dni w roku związanych z podróżami.",
-        "Wschodnie wybrzeże jest przygotowane na silny wiatr i ulewne opady deszczu. Gubernator New Jersey ogłosił stan wyjątkowy rozpoczynający się o godzinie 22:00 czasu lokalnego (03:00 GMT).",
-        "Według serwisu FlightAware śledzącego loty, ponad 7 000 lotów zostało odwołanych lub opóźnionych.",
-        "Kilka linii lotniczych, w tym American, Southwest, Delta i JetBlue, oferuje wielu pasażerom możliwość zmiany lub anulowania lotu."
-      ]
-    },
-    {
-      "id": "swiat-7-08c59c",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Hollywood pamięta „niezwykłego” Clinta Eastwooda po jego śmierci w wieku 96 lat",
-      "original_title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:02",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Wśród gwiazd składających hołd uznanemu aktorowi i reżyserowi znalazł się Arnold Schwarzenegger.",
-        "„Mówią, że nigdy nie powinno się spotykać swoich bohaterów.",
-        "Oni nigdy nie spotkali Clinta” – powiedział aktor Arnold Schwarzenegger."
-      ],
-      "extended_paragraphs": [
-        "Wśród gwiazd składających hołd uznanemu aktorowi i reżyserowi znalazł się Arnold Schwarzenegger.",
-        "„Mówią, że nigdy nie powinno się spotykać swoich bohaterów. Oni nigdy nie spotkali Clinta” – powiedział aktor Arnold Schwarzenegger.",
-        "Reżyser Steven Spielberg powiedział, że Eastwood „nakręcił jedne z najlepszych filmów ostatnich 55 lat”, a Barbra Streisand zgodziła się, że Eastwood pozostawił „niezatarty ślad w kinie amerykańskim”.",
-        "Eastwood, którego filmy to „Brudny Harry”, „Bez przebaczenia” i „Dobry, zły i brzydki”, zmarł „z przyczyn naturalnych” w wieku 96 lat we wtorek na swoim ranczu w Kalifornii, powiedział jego rzecznik.",
-        "W swoim hołdzie Schwarzenegger powiedział, że Eastwood był jego idolem, a potem „człowiek na ekranie stał się moim przyjacielem” i „moim nauczycielem”."
+        "W środę przez niektóre części Stanów Zjednoczonych przetoczyły się gwałtowne burze, zakłócając plany podróży milionów Amerykanów w okresie świątecznym, który miał być jednym z najbardziej ruchliwych dni w roku.",
+        "Ostrzeżenia przed burzami śnieżnymi obowiązywały w dużej części środkowych Stanów Zjednoczonych, podczas gdy na południu występowało zagrożenie gwałtownymi powodziami i tornadami. Obfite opady śniegu nawiedziły Minnesotę i Iowa, gdzie niebezpieczne warunki zmusiły do ​​zamknięcia niektórych autostrad.",
+        "Ponieważ wschodnie wybrzeże było przygotowane na silny wiatr i ulewne deszcze, gubernator New Jersey ogłosił stan wyjątkowy rozpoczynający się o godzinie 22:00 czasu lokalnego (03:00 GMT).",
+        "Według systemu śledzenia lotów FlightAware ponad 9 000 lotów zostało odwołanych lub opóźnionych."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-4-12e018",
+      "id": "sport-1-d5b389",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Żużel. Stal Rzeszów nie płaciła miesiącami?! Fajfer odsłania kulisy rozliczeń z klubem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:30",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1290769/zuzel-stal-rzeszow-nie-placila-miesiacami-fajfer-odslania-kulisy-rozliczen-z-klu",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/69f837ffbab573_44507448.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": true,
+      "summary_points": [
+        "Stal Rzeszów nie miała ostatnio dobrej prasy.",
+        "Oskar Fajfer przekonuje jednak, że sytuacja w klubie wcale nie wygląda tak źle.",
+        "Zawodnik zdradził nam, dlaczego zdecydował się na przedłużenie kontraktu i jak realizowane były w tym roku płatności."
+      ],
+      "extended_paragraphs": [
+        "Stal Rzeszów nie miała ostatnio dobrej prasy. Oskar Fajfer przekonuje jednak, że sytuacja w klubie wcale nie wygląda tak źle. Zawodnik zdradził nam, dlaczego zdecydował się na przedłużenie kontraktu i jak realizowane były w tym roku płatności.",
+        "Skomentuj Stal Rzeszów nie miała ostatnio dobrej prasy. Oskar Fajfer przekonuje jednak, że sytuacja w klubie wcale nie wygląda tak źle. Zawodnik zdradził nam, dlaczego zdecydował się na przedłużenie kontraktu i jak realizowane były w tym roku płatności.",
+        "Jarosław Galewski , WP SportoweFakty: W ostatnich tygodniach na Stal Rzeszów wylała się fala krytyki, a pan bardzo szybko zdecydował się na pozostanie w tym klubie na przyszły rok. Czy już po fakcie nie zapaliła się panu czerwona lampka?",
+        "Oskar Fajfer , zawodnik Stali Rzeszów: Zapewniam, że nie. Zawsze miałem zasadę, że negocjacje rozpoczynam od klubu, w którym aktualnie startuje. W sezonie 2026 byłem zawodnikiem Stali i chciałem to kontynuować, bo nie lubię skakać z kwiatka na kwiatek. Wolę oprzeć się na ludziach, do których zdobyłem już zaufanie, bo wiem, czego można się po nich spodziewać. Poza tym dopasowanie do domowego toru zawsze wymaga czasu i nie chciałem kolejny raz zaczynać tej zabawy od nowa. Dodam też, że od pewnego momentu w Rzeszowie pod względem finansowym wszystko zaczęło się układać.",
+        "W trakcie sezonu Andreas Lyager kłócił się z klubem o pieniądze. Mówił, że Stal zalegała mu z wynagrodzeniem za kwiecień, maj, czerwiec i lipiec. Klub nie miał ostatnio dobrej prasy i były obawy, czy w ogóle dostanie licencję."
+      ]
+    },
+    {
+      "id": "sport-3-fe00d6",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Afera barażowa pogrzebała polski klub. Ekstraklasa jest tylko wspomnieniem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:30",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1287422/afera-barazowa-pogrzebala-polski-klub-ekstraklasa-jest-tylko-wspomnieniem",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b297fd0093bc0_39713100.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Na przełomie wieków Radomsko żyło futbolowym snem.",
+        "Prowincjonalny klub wspierany fortuną charyzmatycznego biznesmena awansował do elity i ogrywał faworytów.",
+        "Wszystko runęło w atmosferze jednego z najgłośniejszych skandali w historii polskiej piłki."
+      ],
+      "extended_paragraphs": [
+        "Na przełomie wieków Radomsko żyło futbolowym snem. Prowincjonalny klub wspierany fortuną charyzmatycznego biznesmena awansował do elity i ogrywał faworytów. Wszystko runęło w atmosferze jednego z najgłośniejszych skandali w historii polskiej piłki.",
+        "Skomentuj Na przełomie wieków Radomsko żyło futbolowym snem. Prowincjonalny klub wspierany fortuną charyzmatycznego biznesmena awansował do elity i ogrywał faworytów. Wszystko runęło w atmosferze jednego z najgłośniejszych skandali w historii polskiej piłki.",
+        "Gdy pod koniec lat 90. kibice w Polsce słyszeli o Radomsku, przed oczami mieli typowy obrazek polskiego futbolu tamtych lat: przestarzały stadion, entuzjazm lokalnej społeczności i prywatnego mecenasa, który postanowił rzucić wyzwanie wielkim markom. Opowieść o Radomszczańskim Klubie Sportowym (RKS) to kwintesencja szalonych lat polskiej piłki - pełna wielkich uniesień, spektakularnych transferów, ale i bezdusznych realiów, które doprowadziły klub do bankructwa.",
+        "Początki RKS-u Radomsko datuje się na 1979 rok (fuzja Czarnych i Stali), jednak prawdziwa rewolucja rozpoczęła się w 1991 roku, gdy u sterów klubu stanął miejscowy biznesmen Tadeusz Dąbrowski . Postać nietuzinkowa - założyciel regionalnej telewizji NTL, przedsiębiorca z listy 100 najbogatszych Polaków tygodnika \"Wprost\", a z zamiłowania... były zawodnik RKS-u.",
+        "Dąbrowski, znany powszechnie jako \"Ted\", zarządzał klubem w sposób absolutny. Pompował w zespół prywatne miliony, motywował sowitymi premiami wypłacanymi w gotówce i miał niezwykłego nosa do ludzi. To on w 1994 roku wypatrzył w A-klasowym LZS-ie Chrzanowice młodego chłopaka, który niebawem stał się filarem reprezentacji Polski - Jacka Krzynówka . RKS pod wodzą Dąbrowskiego parł w górę jak taran, pokonując kolejne szczeble od IV ligi aż po zaplecze ekstraklasy."
+      ]
+    },
+    {
+      "id": "sport-8-12e018",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "HIGH",
@@ -1925,7 +1970,7 @@
       "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "West Bromwich Albion potwierdza, że były bramkarz Russell Hoult – który wystąpił w sezonie „wielkiej ucieczki” – zmarł w wieku 54 lat.",
         "West Bromwich Albion potwierdziło, że były bramkarz Russell Hoult – który wystąpił w sezonie „wielkiej ucieczki” – zmarł w wieku 54 lat.",
@@ -1940,71 +1985,71 @@
       ]
     },
     {
-      "id": "sport-7-9f9957",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "HIGH",
+      "id": "sport-6-2426eb",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "MEDIUM",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Ronaldo odebrał puchar. Spójrz, kto znajdował się na scenie",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:27",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290863/ronaldo-odebral-puchar-spojrz-kto-znajdowal-sie-na-scenie",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c3cae717de8_68499755.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Czy sportsmenki pozostają w tyle w walce o siłę marki?",
+      "original_title": "Are female athletes being left behind in battle for brand power?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "06:15",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ed1a/live/df39b260-f24d-11f1-ab47-41c52e61b6df.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Cristiano Ronaldo sprawił sobie kapitalny prezent przed świętami.",
-        "Wraz z Al-Nassr sięgnął po Superpuchar Arabii Saudyjskiej.",
-        "Uwagę zwraca obecność wyjątkowego gościa podczas ceremonii dekoracji."
+        "Tylko 16 kobiet na corocznej liście 50 sportowców, które cieszą się największym zainteresowaniem na rynku SportsPro, to kobiety – BBC Sport sprawdza, dlaczego tak się dzieje i co można zrobić, aby zmniejszyć tę różnicę.",
+        "To tenisistka Aryna Sabalenka, a tuż za nią plasuje się mistrzyni olimpijska w narciarstwie dowolnym Eileen Gu.",
+        "Jednak szersze spojrzenie na tę dwójkę – znajdujące się na liście 50 „najbardziej sprzedających się sportowców roku 2026” magazynu SportsPro – byłoby mylące."
       ],
       "extended_paragraphs": [
-        "Cristiano Ronaldo sprawił sobie kapitalny prezent przed świętami. Wraz z Al-Nassr sięgnął po Superpuchar Arabii Saudyjskiej. Uwagę zwraca obecność wyjątkowego gościa podczas ceremonii dekoracji.",
-        "Skomentuj Cristiano Ronaldo sprawił sobie kapitalny prezent przed świętami. Wraz z Al-Nassr sięgnął po Superpuchar Arabii Saudyjskiej. Uwagę zwraca obecność wyjątkowego gościa podczas ceremonii dekoracji.",
-        "Wśród zgromadzonych na scenie dygnitarzy znalazł się bowiem Gianni Infantino. Szwajcar przybył do Kuwejtu na zaproszenie prezesa tamtejszej federacji piłkarskiej. O wizycie szefa FIFA poinformowano już w przeddzień finału.",
-        "Na trybunach zasiedli również m.in. saudyjski minister sportu, książę Abdulaziz bin Turki Al-Faisal, a także następca tronu i premier Kuwejtu. Co ciekawe, kraj ten po raz pierwszy gościł uczestników wspomnianych rozgrywek.",
-        "Podopieczni Ange Postecoglou pokonali Al-Ahli 3:1. Portugalczyk wpisał się na listę strzelców w 72. minucie, wykorzystując wywalczony przez siebie rzut karny. Do siatki trafili również Rakan Al-Ghamdi i Sadio Mane. Honorową bramkę dla pokonanych zdobył Ivan Toney."
+        "Tylko 16 kobiet na corocznej liście 50 sportowców, które cieszą się największym zainteresowaniem na rynku SportsPro, to kobiety – BBC Sport sprawdza, dlaczego tak się dzieje i co można zrobić, aby zmniejszyć tę różnicę.",
+        "To tenisistka Aryna Sabalenka, a tuż za nią plasuje się mistrzyni olimpijska w narciarstwie dowolnym Eileen Gu.",
+        "Jednak szersze spojrzenie na tę dwójkę – znajdujące się na liście 50 „najbardziej sprzedających się sportowców roku 2026” magazynu SportsPro – byłoby mylące.",
+        "Dzieje się tak dlatego, że chociaż kobiety zajmują dwa pierwsze miejsca, znajdują się one wśród zaledwie 16 kobiet na liście, która klasyfikuje sportowców na podstawie siły ich marki i wpływu komercyjnego.",
+        "„Sportowcy nadal mają ogólnie słabszą pozycję i nie są tak powszechnie rozpoznawane jak ich koledzy” – powiedziała BBC Sport Emma Ballard, starsza menedżer ds. komunikacji i marketingu w Women's Sport Trust (WST)."
       ]
     },
     {
-      "id": "sport-1-d717b9",
-      "entity_tag": "Sport Światowy",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-2-0b6b75",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Są w dołku. Teraz jeszcze to. Chodzi o gwiazdy",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "23:02",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/koszykowka/1290876/sa-w-dolku-teraz-jeszcze-to-chodzi-o-gwiazdy",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c51b02d61e6_25143007.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Kultowi bohaterowie Premier League – opowiedzcie nam swoje historie",
+      "original_title": "Premier League cult heroes - tell us your stories",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "06:20",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Philadelphia 76ers przeżywają trudny okres.",
-        "A mają coraz więcej kłopotów.",
-        "W środowym spotkaniu z Houston Rockets będą musieli poradzić sobie bez dwóch największych gwiazd - LeBrona Jamesa i Joela Embiida."
+        "Każdy klub ma swojego kultowego bohatera.",
+        "Zapamiętaliśmy 10 najwspanialszych graczy Premier League i chętnie poznamy także Wasze historie.",
+        "Autor: Alex Bysouth Starszy dziennikarz BBC Sport Opublikowano 33 minuty temu Kultowi bohaterowie."
       ],
       "extended_paragraphs": [
-        "Philadelphia 76ers przeżywają trudny okres. A mają coraz więcej kłopotów. W środowym spotkaniu z Houston Rockets będą musieli poradzić sobie bez dwóch największych gwiazd - LeBrona Jamesa i Joela Embiida.",
-        "Skomentuj Philadelphia 76ers przeżywają trudny okres. A mają coraz więcej kłopotów. W środowym spotkaniu z Houston Rockets będą musieli poradzić sobie bez dwóch największych gwiazd - LeBrona Jamesa i Joela Embiida.",
-        "Philadelphia 76ers przegrali pięć z sześciu ostatnich spotkań w lidze NBA . Dodatkowo mają teraz spore problemy kadrowe. W starciu z Houston Rockets , dzień przed Bożym Narodzeniem, zabraknie LeBrona Jamesa ze względu na problemy z dolnym odcinkiem pleców oraz Joela Embiida , który zmaga się ze skręceniem lewego stawu skokowego i stłuczeniem kości.",
-        "- Nie mieliśmy jeszcze takiego prawdziwego momentu, w którym musielibyśmy zmierzyć się z rzeczywistością... Zdecydowanie nie wpadamy jeszcze w panikę - powiedział skrzydłowy.",
-        "W obecnym sezonie Sixers wygrali pięć z sześciu meczów bez Jamesa , a pod nieobecność obu gwiazd zanotowali dwa zwycięstwa i jedną porażkę. Jedynym zespołem, który pokonał ich w takich okolicznościach, byli właśnie Rockets. W listopadzie ekipa z Houston wygrała przed własną publicznością 131:93, zadając rywalom najdotkliwszą porażkę w sezonie."
+        "Każdy klub ma swojego kultowego bohatera. Zapamiętaliśmy 10 najwspanialszych graczy Premier League i chętnie poznamy także Wasze historie.",
+        "Autor: Alex Bysouth Starszy dziennikarz BBC Sport Opublikowano 33 minuty temu Kultowi bohaterowie. Każdy klub je ma. Uwielbiany na tarasach z powodów nie zawsze oczywistych dla pozostałych fanów.",
+        "Po prostu współgrali z twoim klubem, żyli dla herbu, strzelili nietypowego dla siebie cudownego gola, zanurzyli się w społeczności, mieli przelotną, ale fantastyczną formę, biegli, jakby ich świat od tego zależał.",
+        "Dziś czcimy te legendy – te, których samo wspomnienie wywołuje ciepło w sercu, błysk w oku i pełen satysfakcji uśmiech.",
+        "To piłkarski szwedzki stół pełen nostalgii. Ale hej, są Święta Bożego Narodzenia – czy jest lepszy czas, aby z czułością powspominać ikony lat 90. i niszowe Barclaysmen z początku XXI wieku."
       ]
     },
     {
-      "id": "sport-2-bc7b29",
+      "id": "sport-4-bc7b29",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2036,107 +2081,7 @@
       ]
     },
     {
-      "id": "sport-3-15908b",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Przed meczem z Izraelem mówił o \"ludobójstwie\". Jest reakcja UEFA",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:57",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290865/przed-meczem-z-izraelem-mowil-o-ludobojstwie-jest-reakcja-uefa",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c3fd08fb573_56302147.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA.",
-        "Sprawa dotyczy jego wypowiedzi przed wrześniowym spotkaniem Ligi Narodów z Izraelem.",
-        "Skomentuj Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA."
-      ],
-      "extended_paragraphs": [
-        "Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA. Sprawa dotyczy jego wypowiedzi przed wrześniowym spotkaniem Ligi Narodów z Izraelem.",
-        "Skomentuj Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA. Sprawa dotyczy jego wypowiedzi przed wrześniowym spotkaniem Ligi Narodów z Izraelem.",
-        "W połowie września, przy okazji ogłaszania powołań, Islandczyk został zapytany o atmosferę wokół nadchodzących spotkań. - Nie gramy z ludobójstwem, gramy przeciwko ludobójstwu. Gramy przeciwko Izraelowi, nie gramy z Izraelem - wypalił szkoleniowiec.",
-        "Na portalu X ukazał się następnie komunikat izraelskiego związku, którego przedstawiciele zarzucili trenerowi \"głupotę, ignorancję i hipokryzję\". Sam Hallgrimsson kilka dni później przyznał, że użył niewłaściwego słowa. Zaznaczył jednak, że przystąpienie do rywalizacji nie oznacza aprobaty dla działań Izraela w Strefie Gazy.",
-        "Przypomnijmy, że w Irlandii wielokrotnie apelowano o bojkot wspomnianych meczów. Ostatecznie większość kadrowiczów opowiedziała się za ich rozegraniem. Z udziału zrezygnował natomiast bramkarz Gavin Bazunu (więcej -> TUTAJ )."
-      ]
-    },
-    {
-      "id": "sport-5-35394b",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Klub odezwał się do Paulo Sousy. Szykuje się powrót?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:37",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290866/klub-odezwal-sie-do-paulo-sousy-szykuje-sie-powrot",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/61c8a52a61ab80_22359445.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Paulo Sousa może wrócić do Serie A.",
-        "Portugalczyk znalazł się w kręgu zainteresowań US Lecce, które pilnie poszukuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco.",
-        "Jak informuje Nicolo Schira, porozumienie jest możliwe."
-      ],
-      "extended_paragraphs": [
-        "Paulo Sousa może wrócić do Serie A. Portugalczyk znalazł się w kręgu zainteresowań US Lecce, które pilnie poszukuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco. Jak informuje Nicolo Schira, porozumienie jest możliwe.",
-        "1 Komentarz Paulo Sousa może wrócić do Serie A. Portugalczyk znalazł się w kręgu zainteresowań US Lecce, które pilnie poszukuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco. Jak informuje Nicolo Schira, porozumienie jest możliwe.",
-        "Paulo Sousa może ponownie pracować we Włoszech . Jak wynika z informacji znanego dziennikarza Nicolo Schiry, US Lecce skontaktowało się z portugalskim szkoleniowcem w sprawie objęcia stanowiska trenera.",
-        "55-latek ma być zainteresowany powrotem do Serie A i zadeklarował gotowość do podjęcia nowego wyzwania. Na razie nie ma jednak informacji o porozumieniu między stronami.",
-        "Lecce pilnie potrzebuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco . Decyzja zapadła po serii niekorzystnych wyników, której kulminacją była wysoka porażka 1:5 z Interem Mediolan . Była to już szósta kolejna domowa przegrana zespołu w Serie A. Władze klubu zdecydowały się na zmianę na ławce, ponieważ drużyna znalazła się w trudnej sytuacji w tabeli i musi walczyć o utrzymanie."
-      ]
-    },
-    {
-      "id": "sport-6-6fe09c",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 120 mln dolarów, 94 mln funtów, 130 mln dolarów) o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [
-        "120 mln dolarów",
-        "94 mln funtów",
-        "130 mln dolarów"
-      ],
-      "title": "Woods skorzysta ze zwolnienia z pieniędzy związanych z karierą, aby zagrać w Tour 2027",
-      "original_title": "Woods to use career money exemption to play on 2027 Tour",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:25",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Tiger Woods postanawia aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed ostatecznym terminem przypadającym na środę.",
-        "Tiger Woods zdecydował się aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed środowym terminem.",
-        "Posunięcie to pozwoliło Amerykaninowi, który 30 grudnia skończy 51 lat, zachować uprawnienia i zachować elastyczność opcji gry na rok 2027 i kolejne lata, po jego długiej nieobecności."
-      ],
-      "extended_paragraphs": [
-        "Tiger Woods postanawia aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed ostatecznym terminem przypadającym na środę.",
-        "Tiger Woods zdecydował się aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed środowym terminem.",
-        "Posunięcie to pozwoliło Amerykaninowi, który 30 grudnia skończy 51 lat, zachować uprawnienia i zachować elastyczność opcji gry na rok 2027 i kolejne lata, po jego długiej nieobecności.",
-        "Zwolnienie to jednorazowy karnet dla najlepiej zarabiających w historii Tourów i obejmuje jeden dla 25 najlepszych zawodników w karierze i drugi dla 50 najlepszych.",
-        "Woods, 15-krotny mistrz głównych zawodów, kwalifikuje się do obu zawodów i zajmuje drugie miejsce na liście zarobków turnieju z kwotą ponad 120 mln dolarów (94 mln funtów), za innym Amerykaninem i numerem jeden na świecie Scottiem Schefflerem ze 130 mln dolarów (101 mln funtów)."
-      ]
-    },
-    {
-      "id": "sport-8-811488",
+      "id": "sport-5-1a2d9d",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2144,31 +2089,99 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Kto jest w półmetku rywalizacji o Złotą Piłkę?",
-      "original_title": "Who is in Ballon d'Or contention at halfway point?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:45",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "Legendarny Kamil Glik. Dziś zarabia kilka tysięcy złotych miesięcznie",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:27",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290831/nowe-zycie-kamila-glika-znamy-plany",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6981e0c55a8d83_30811246.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Jesteśmy dopiero na półmetku sezonu, ale niektórzy zastanawiają się, kto będzie kandydował do Złotej Piłki 2027.",
-        "BBC Sport przygląda się pretendentom.",
-        "Sezon może dopiero się rozpocząć, ale niektórzy już zastanawiają się, kto może ubiegać się o Złotą Piłkę 2027 dla kobiet i mężczyzn."
+        "Kamil Glik rozgrywa ostatni sezon w profesjonalnej karierze.",
+        "Dziś legenda reprezentacji Polski zarabia ledwie kilka tysięcy złotych miesięcznie.",
+        "Jak się dowiedziały WP SportoweFakty, po karierze nadal chce pozostać przy futbolu."
       ],
       "extended_paragraphs": [
-        "Jesteśmy dopiero na półmetku sezonu, ale niektórzy zastanawiają się, kto będzie kandydował do Złotej Piłki 2027. BBC Sport przygląda się pretendentom.",
-        "Sezon może dopiero się rozpocząć, ale niektórzy już zastanawiają się, kto może ubiegać się o Złotą Piłkę 2027 dla kobiet i mężczyzn.",
-        "Angielski Harry Kane mógł być w kolejce do obrony trofeum, ale długoterminowa kontuzja w Bayernie Monachium prawdopodobnie rozwiała te nadzieje.",
-        "Podobnie w kategorii kobiet będzie można podziwiać Alexię Putellas, która po raz trzeci zdobyła nagrodę w 2026 r. w London City Lioness, do której dołączyła z Barcelony w lipcu.",
-        "Puchar Świata Kobiet w Brazylii latem przyszłego roku będzie dla jej zawodniczek największą areną międzynarodową."
+        "Kamil Glik rozgrywa ostatni sezon w profesjonalnej karierze. Dziś legenda reprezentacji Polski zarabia ledwie kilka tysięcy złotych miesięcznie. Jak się dowiedziały WP SportoweFakty, po karierze nadal chce pozostać przy futbolu.",
+        "Skomentuj Kamil Glik rozgrywa ostatni sezon w profesjonalnej karierze. Dziś legenda reprezentacji Polski zarabia ledwie kilka tysięcy złotych miesięcznie. Jak się dowiedziały WP SportoweFakty, po karierze nadal chce pozostać przy futbolu.",
+        "Kamil Glik ma za sobą bogatą karierę klubową i reprezentacyjną. Rozegrał ponad sto meczów dla kadry narodowej, był kapitanem Torino i zdobył mistrzostwo Francji z AS Monaco.",
+        "W ostatnich latach zszedł z dużej sceny. Glik jest po długiej i trudnej rehabilitacji kolana, urazu doznał mając 37 lat. W Cracovii przez ponad rok, od października 2024 do listopada 2025, znajdował się poza kadrą meczową.",
+        "Glik zdecydował się zostać w klubie na kolejny sezon po wyleczeniu kontuzji kolana, żeby wrócić do pełnej sprawności i spędzić ostatni rok na boisku i w zdrowiu zakończyć karierę."
+      ]
+    },
+    {
+      "id": "sport-7-311606",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Ale rzuty! Tatum bohaterem. Aż 15 meczów przed świętami Bożego Narodzenia w NBA",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:22",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/koszykowka/1290869/ale-rzuty-tatum-bohaterem-az-15-meczow-przed-swietami-bozego-narodzenia-w-nba",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2cb2d04ae650_15339080.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Przed świętami Bożego Narodzenia w lidze NBA odbyło się aż 15 meczów - grało wszystkie 30 drużyn.",
+        "Kapitalnie spisał się Jayson Tatum, trafiając kluczowe rzuty.",
+        "Skomentuj Przed świętami Bożego Narodzenia w lidze NBA odbyło się aż 15 meczów - grało wszystkie 30 drużyn."
+      ],
+      "extended_paragraphs": [
+        "Przed świętami Bożego Narodzenia w lidze NBA odbyło się aż 15 meczów - grało wszystkie 30 drużyn. Kapitalnie spisał się Jayson Tatum, trafiając kluczowe rzuty.",
+        "Skomentuj Przed świętami Bożego Narodzenia w lidze NBA odbyło się aż 15 meczów - grało wszystkie 30 drużyn. Kapitalnie spisał się Jayson Tatum, trafiając kluczowe rzuty.",
+        "Boston Celtics nie zwalniają tempa. Odnieśli właśnie dziesiąte z rzędu , a już 22. zwycięstwo w sezonie 2026/2027 ligi NBA . Są liderami Konferencji Wschodniej.",
+        "Tatum w całym spotkaniu wywalczył 26 punktów . Wykorzytał tylko 9 na 27 rzutów z gry, w tym 2 na 10 za trzy, ale w kluczowych momentach stanął na wysokości zadania. Zrobił święta Celtics i ich kibicom. Neemias Queta dodał double-double (17 punktów, 16 zbiórek).",
+        "Wstydliwa kwarta San Antonio Spurs . Teksańczycy w pierwsze 12 minut meczu z Brooklyn Nets zdobyli tylko... dziewięć punktów. Mimo wszystko zdołali się pozbierać i odnieść zwycięstwo."
       ]
     }
   ],
   "gielda": [
+    {
+      "id": "rynki-1-6de115",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 148 tys., 150 tys., 345 tys.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "148 tys.",
+        "150 tys.",
+        "345 tys."
+      ],
+      "title": "Brakuje nowych biur w Polsce. Czynsze pójdą w górę",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/e/0c1922f4d99e4e-948-567-0-219-6084-3645.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr.",
+        "W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL.",
+        "Eksperci przewidują w przyszłym roku stabilizację popytu."
+      ],
+      "extended_paragraphs": [
+        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
+        "fot. Grand Warszawski / / Shutterstock \"Na koniec trzeciego kwartału 2026 roku w Polsce w budowie znajdowało się zaledwie 345 tys. m kw. powierzchni biurowej, z czego niemal połowa w Warszawie. Z kolei we Wrocławiu, drugim co do wielkości regionalnym rynku biurowym w Polsce, nie realizowano żadnego nowego projektu. Deweloperzy pozostają ostrożni ze względu na koszty finansowania oraz niepewność dotyczącą przyszłych wycen nieruchomości. Nowych projektów możemy spodziewać się przede wszystkim w najlepszych lokalizacjach, gdzie poziom czynszów uzasadnia ekonomicznie realizację inwestycji. Nie przewidujemy jednak znaczącego wzrostu aktywności deweloperskiej w nadchodzącym roku\" – powiedział, cytowany w komunikacie prasowym, Jan Jakub Zombirt, Head of Research, JLL w Polsce.",
+        "Według ekspertów w 2027 roku najwięcej nowej powierzchni trafi na rynek w Warszawie, Poznaniu i Krakowie.",
+        "Kolejne lata nie przyniosą większych zmian: do 2030 roku średnia roczna nowa podaż na głównych rynkach będzie się kształtować w przedziale 130–150 tys. m kw.",
+        "Według szacunków JLL popyt na biura w całym 2026 roku zamknie się wynikiem na poziomie ok. 1,59 mln m kw., nieznacznie wyższym niż w 2025 roku."
+      ]
+    },
     {
       "id": "rynki-2-8a0f50",
       "entity_tag": "Rynek Kapitałowy",
@@ -2189,9 +2202,9 @@
       "time": "05:53",
       "source": "CNBC Markets",
       "source_url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1797770094&amp;w=1920&amp;h=1080",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1798084141&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Eksperci twierdzą CNBC, że w 2027 r. stawki ubezpieczeń komercyjnych mogą pozostać pod presją w dużej części Azji, nawet jeśli utrzyma się ryzyko katastrof i ryzyko geopolityczne.",
         "Od lipcowego trzęsienia ziemi w Japonii i powodzi w Chinach i Tajlandii po konflikt na Bliskim Wschodzie rok 2026 upłynął pod znakiem klęsk żywiołowych i zawirowań geopolitycznych.",
@@ -2203,6 +2216,42 @@
         "Eksperci branżowi opowiedzieli CNBC, jak niższe straty z tytułu katastrof i rosnące składki z tytułu ryzyka wojennego ukształtowały rynek ubezpieczeń w 2026 r., a także co czeka ubezpieczycieli i ubezpieczających w 2027 r.",
         "Według Anny Ziswiler, dyrektor ds. reasekuracji majątku i następstw nieszczęśliwych wypadków w Swiss Re na Azję Południowo-Wschodnią, Indie, Hongkong, Tajwan i Koreę Południową, stosunkowo niewielkie straty ubezpieczeniowe spowodowane klęskami żywiołowymi, wyższe dochody z inwestycji i uwolnienie rezerw pomogły utrzymać rentowność ubezpieczycieli majątkowych w 2026 r.",
         "Rzeczywiście, pomimo serii ekstremalnych zjawisk pogodowych na całym świecie, rok 2026 zapowiada się stosunkowo łagodnie dla ubezpieczycieli pod względem strat wynikających z katastrof."
+      ]
+    },
+    {
+      "id": "rynki-3-680cf8",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Azja & Pacyfik (Gospodarka Światowa) (kluczowe liczby: 17%, -19%, 2%) — wymaga obserwacji marż i wsparć cenowych.",
+      "key_metrics": [
+        "17%",
+        "-19%",
+        "2%"
+      ],
+      "title": "Europejska motoryzacja po zderzeniu czołowym. Chiny i cła zatopiły akcje producentów aut",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/6/6/40a11fd939cf72-948-568-85-0-2550-1530.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością.",
+        "Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady.",
+        "Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu."
+      ],
+      "extended_paragraphs": [
+        "Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością. Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady. Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu.",
+        "/ Zdjęcie wygenerowane przy użyciu AI Przecena europejskich koncernów motoryzacyjnych nie jest dziełem przypadku ani chwilowym pogorszeniem nastrojów na giełdach. To rezultat nałożenia się na siebie czterech głębokich wstrząsów strukturalnych, które jednocześnie uderzyły w popyt eksportowy, marże na rodzimym rynku oraz bazę kosztową producentów ze Starego Kontynentu:",
+        "Według danych stowarzyszenia ACEA udział chińskich marek w europejskim rynku klasycznych hybryd skoczył z zaledwie 2% w 2024 roku do 14% w pierwszej połowie 2026 roku.",
+        "Uderzyło to w segment, który miał być dla lokalnych graczy bezpieczną przystanią marżową, obcinając wskaźniki rentowności europejskich producentów w tej kategorii o ponad połowę względem poziomów z 2023 roku.",
+        "Zewnętrzna presja cenowa obnażyła zarazem strukturalną nadpodaż mocy produkcyjnych, z którą od dłuższego czasu borykają się zachodnie koncerny. Wykorzystanie potencjału zakładów produkcyjnych w Europie oraz Ameryce Północnej oscyluje obecnie w okolicach niecałych 70% , czyli na poziomie zazwyczaj zbyt niskim, by w kapitałochłonnej branży motoryzacyjnej utrzymać satysfakcjonującą efektywność operacyjną. Niedociążone fabryki ciążą wynikom tym mocniej, że zbiegają się z wysokimi kosztami pracy i energii w Europie oraz koniecznością ponoszenia podwójnych nakładów inwestycyjnych. Firmy zwyczajnie muszą równolegle finansować rozwój platform elektrycznych i oprogramowania, nie mogąc jeszcze zrezygnować z modernizacji napędów spalinowych."
       ]
     },
     {
@@ -2278,38 +2327,7 @@
       ]
     },
     {
-      "id": "rynki-7-e2c5af",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 4 tys.) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "4 tys."
-      ],
-      "title": "Astarta sfinalizowała sprzedaż spółki rolnej",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:50",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/astarta-sfinalizowala-sprzedaz-spolki-rolnej-9243793.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/2/2/cbeb06dd33a8d3-thumb-1000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.",
-        "Jak podano, transakcja wpisuje się w strategię optymalizacji banku ziemi Astarty i pozwoli spółce skoncentrować działalność w kluczowych regionach operacyjnych.",
-        "Kluczowe wartości wskazane w publikacji: 4 tys.."
-      ],
-      "extended_paragraphs": [
-        "Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.",
-        "Jak podano, transakcja wpisuje się w strategię optymalizacji banku ziemi Astarty i pozwoli spółce skoncentrować działalność w kluczowych regionach operacyjnych. (PAP Biznes)"
-      ]
-    },
-    {
-      "id": "rynki-1-7666ea",
+      "id": "rynki-5-7666ea",
       "entity_tag": "Orlen (GPW: PKN)",
       "sector": "Energetyka & Paliwa",
       "market_impact": "LOW",
@@ -2324,7 +2342,7 @@
       "time": "21:40",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/michal-lotoszynski-wiceprezesem-orlenu-d-finansowych-9243880.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/d/1/785f181c53f0ce-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2340,7 +2358,7 @@
       ]
     },
     {
-      "id": "rynki-3-99c7cc",
+      "id": "rynki-7-99c7cc",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2357,7 +2375,7 @@
       "time": "18:45",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/spolka-zalezna-gk-immobile-ma-list-intencyjny-ws-kupna-ghelamco-hotel-9243808.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/2/2/cbeb06dd33a8d3-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2368,41 +2386,6 @@
       "extended_paragraphs": [
         "Focus Hotels, spółka zależna GK Immobile, zawarła ze spółkami z grupy Ghelamco list intencyjny w sprawie kupna 100 proc. udziałów w Ghelamco Hotel, spółce prowadzącej jako najemca dwa hotele w Warszawie - podało Immobile w komunikacie.",
         "Ghelamco Hotel na podstawie umowy najmu prowadzi obecnie hotele: Crowne Plaza Warsaw oraz Holiday Inn Express."
-      ]
-    },
-    {
-      "id": "rynki-5-d1d21e",
-      "entity_tag": "LPP (GPW: LPP)",
-      "sector": "Odzież & Retail",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół LPP (GPW: LPP) (Odzież & Retail) (kluczowe liczby: 4,74 mln USD, 5 proc.) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [
-        "4,74 mln USD",
-        "5 proc."
-      ],
-      "title": "LPP ma porozumienie ws. opcji put dla udziałów w Re Trading",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:40",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/lpp-ma-porozumienie-ws-opcji-put-dla-udzialow-w-re-trading-9243807.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.",
-        "Porozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych.",
-        "Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana."
-      ],
-      "extended_paragraphs": [
-        "Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.",
-        "Porozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych.",
-        "Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana.",
-        "Spółka LPP zrzekła się roszczenia o zapłatę niezapłaconej części ceny za 5 proc. udziałów w Re Trading w łącznej kwocie 4,74 mln USD.",
-        "\"Zrzeczenie się przez spółkę roszczenia o zapłatę pozostałej części ceny nie wpływa na sytuację finansową i rachunkową spółki. Całość wierzytelności z tytułu niezapłaconej ceny za udziały w Re Trading została objęta odpisem aktualizującym, o którym spółka informowała w raporcie bieżącym nr 23/2025. Porozumienie nie pociąga za sobą żadnych zdarzeń i operacji księgowych dotyczących historycznych czy przyszłych wyników\" - napisano."
       ]
     },
     {

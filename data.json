@@ -3,10 +3,10 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.358",
-    "last_updated": "2026-12-24 14:30",
+    "last_updated": "2026-12-24 20:22",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
-    "foreign_translated_count": 18,
+    "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$48,385",
-      "change": "+3.61%",
+      "price": "$48,269",
+      "change": "+2.47%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,565",
-      "change": "+4.25%",
+      "price": "$1,532",
+      "change": "+1.10%",
       "is_positive": true
     },
     {
@@ -910,7 +910,41 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-8a0f50",
+      "id": "rynki-2-b07022",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 100%) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "100%"
+      ],
+      "title": "Uzbrojona sztuczna inteligencja sprawi, że cyberbezpieczeństwo będzie moją najważniejszą kwestią w 2027 r., mówi pierwszy inwestor Airbnb, Rick Heitzmann",
+      "original_title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:34",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców."
+      ],
+      "extended_paragraphs": [
+        "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców. Zatem będzie to walka szpieg kontra szpieg, zwłaszcza jeśli masz stare systemy” – powiedział we wtorek w programie „Fast Money” CNBC. „Stare systemy rejestracji będą stale atakowane, a nawet nasze nowsze firmy odnotowują wzrost liczby ataków”.",
+        "Fundusz giełdowy Global X Cybersecurity osiągnął w czwartek najwyższy poziom w historii i jak dotąd w tym roku zwrócił ponad 100%, przy czym ponad jedna trzecia tych zysków miała miejsce w tym kwartale. Ta zaleta zbiega się z rosnącym zapotrzebowaniem na rozwiązania z zakresu cyberbezpieczeństwa w miarę przyspieszania rozwoju sztucznej inteligencji.",
+        "Ponieważ firmy pracują nad eliminowaniem luk w swoich sieciach, a firmy zajmujące się bezpieczeństwem cybernetycznym starają się wzmocnić swoje zabezpieczenia przed sztuczną inteligencją, Heitzmann spodziewa się dalszych fuzji i przejęć w całym sektorze."
+      ]
+    },
+    {
+      "id": "rynki-4-8a0f50",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -931,7 +965,7 @@
       "source_url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1798084141&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Eksperci twierdzą CNBC, że w 2027 r. stawki ubezpieczeń komercyjnych mogą pozostać pod presją w dużej części Azji, nawet jeśli utrzyma się ryzyko katastrof i ryzyko geopolityczne.",
         "Od lipcowego trzęsienia ziemi w Japonii i powodzi w Chinach i Tajlandii po konflikt na Bliskim Wschodzie rok 2026 upłynął pod znakiem klęsk żywiołowych i zawirowań geopolitycznych.",
@@ -946,7 +980,7 @@
       ]
     },
     {
-      "id": "rynki-4-b1d1fd",
+      "id": "rynki-6-b1d1fd",
       "entity_tag": "Wall Street (USA)",
       "sector": "Rynki Globalne",
       "market_impact": "HIGH",
@@ -979,42 +1013,6 @@
         "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji. Analitycy z Wall Street od dawna śledzą sprzedaż drzew, która jest wczesnym barometrem zdrowia gospodarstw domowych.",
         "Biorąc pod uwagę październikowy wskaźnik cen osobistych wydatków konsumpcyjnych, który wzrósł o 3,8% w porównaniu z rokiem poprzednim, szacuje się, że około 6,4 miliarda dolarów, które Amerykanie wydadzą w tym roku na drzewa, daje wgląd w finanse gospodarstw domowych.",
         "Spencer Hanus, dyrektor i starszy analityk ds. badań w Wolfe Research, uważa sprzedaż choinek za jeden z kluczowych czynników wpływających na to, jak konsumenci radzą sobie w okresie świątecznym. „Uważamy, że wskazuje to na presję, z jaką borykają się konsumenci, którzy wciąż żyją od wypłaty do wypłaty”."
-      ]
-    },
-    {
-      "id": "rynki-6-ee39b8",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 993 miliony dolarów, 993 milionów dolarów, 24 miliony) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "993 miliony dolarów",
-        "993 milionów dolarów",
-        "24 miliony"
-      ],
-      "title": "Capital One kupi Cars.com za około 993 miliony dolarów",
-      "original_title": "Capital One to buy Cars.com for about $993 million",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:05",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Przejęcie rozszerzy portfolio Capital One Auto poza Auto Navigator i Dealer Navigator.",
-        "Capital One ogłosił w poniedziałek, że zgodził się kupić Cars.com w ramach transakcji całkowicie gotówkowej po 17 dolarów za akcję, czyli około 993 milionów dolarów.",
-        "Przejęcie rozszerzy portfolio Capital One Auto, które obejmuje Auto Navigator, platformę służącą klientom chcącym kupić samochód i pomagającą w szacowaniu kredytu, oraz Dealer Navigator, narzędzie finansowe dla dealerów samochodowych."
-      ],
-      "extended_paragraphs": [
-        "Przejęcie rozszerzy portfolio Capital One Auto poza Auto Navigator i Dealer Navigator.",
-        "Capital One ogłosił w poniedziałek, że zgodził się kupić Cars.com w ramach transakcji całkowicie gotówkowej po 17 dolarów za akcję, czyli około 993 milionów dolarów.",
-        "Przejęcie rozszerzy portfolio Capital One Auto, które obejmuje Auto Navigator, platformę służącą klientom chcącym kupić samochód i pomagającą w szacowaniu kredytu, oraz Dealer Navigator, narzędzie finansowe dla dealerów samochodowych.",
-        "„Połączenie naszych dwóch przedsiębiorstw wygeneruje nowe możliwości wzrostu, poszerzy naszą franczyzę wśród klientów i dealerów, pogłębi nasze relacje z dealerami i stworzy znaczącą, długoterminową wartość dla akcjonariuszy” – powiedział w komunikacie prasowym dyrektor generalny Capital One, Richard Fairbank.",
-        "Cars.com obsługuje co miesiąc ponad 24 miliony osób chcących kupić lub sprzedać samochody za pośrednictwem prawie 20 000 dealerów."
       ]
     },
     {
@@ -1071,7 +1069,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/8/bec068af7bec25-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/0/f/c054fce945dcfc-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1232,7 +1230,7 @@
       "original_title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "is_foreign": true,
       "lang": "EN",
-      "time": "11:59",
+      "time": "15:28",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
@@ -1288,35 +1286,35 @@
       ]
     },
     {
-      "id": "makro-7-0106a5",
+      "id": "makro-7-4506d4",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
       "key_metrics": [],
-      "title": "Gigantyczna firma zajmująca się sterowcami przechodzi do administracji",
-      "original_title": "Giant airship company goes into administration",
+      "title": "Kanadyjskie banki starają się złagodzić obawy dotyczące niedoborów gotówki po ostrzeżeniu o cyberataku",
+      "original_title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:34",
+      "time": "19:16",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Firma twierdzi, że nie była w stanie zapewnić środków niezbędnych do uruchomienia produkcji.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia, Airlander 10 na lotnisku Cardington w Bedfordshire po swoim dziewiczym locie testowym w 2016 r. Prawie 20 lat po założeniu firma stojąca za największym na świecie samolotem hybrydowym przeszła do administracji.",
-        "Hybrid Air Vehicles (HAV), która ma swoją siedzibę w Bedford, ogłosiła to wcześniej w mediach społecznościowych."
+        "Niektórzy Kanadyjczycy zgłosili problemy z wypłatą gotówki po tym, jak Ottawa poradziła mieszkańcom, aby trzymali ją pod ręką na wypadek cyberataku lub awarii cyfrowej, która zakłóci bankowość internetową.",
+        "Kanadyjski bank centralny potwierdził wzrost zapotrzebowania na gotówkę, a kilka banków zapewnia klientów, że potrafią zarządzać wszelkimi wahaniami popytu.",
+        "Seria cyberataków i awarii w ostatnich tygodniach wzbudziła obawy co do bezpieczeństwa aktywów finansowych Kanadyjczyków."
       ],
       "extended_paragraphs": [
-        "Firma twierdzi, że nie była w stanie zapewnić środków niezbędnych do uruchomienia produkcji.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia, Airlander 10 na lotnisku Cardington w Bedfordshire po swoim dziewiczym locie testowym w 2016 r.",
-        "Prawie 20 lat po założeniu firma stojąca za największym na świecie samolotem hybrydowym przeszła do administracji.",
-        "Hybrid Air Vehicles (HAV), która ma swoją siedzibę w Bedford, ogłosiła to wcześniej w mediach społecznościowych.",
-        "Stwierdzono, że „pomimo znacznego postępu w rozwoju Airlandera” „nie było w stanie zapewnić niezbędnych inwestycji”, aby wprowadzić go do produkcji."
+        "Niektórzy Kanadyjczycy zgłosili problemy z wypłatą gotówki po tym, jak Ottawa poradziła mieszkańcom, aby trzymali ją pod ręką na wypadek cyberataku lub awarii cyfrowej, która zakłóci bankowość internetową.",
+        "Kanadyjski bank centralny potwierdził wzrost zapotrzebowania na gotówkę, a kilka banków zapewnia klientów, że potrafią zarządzać wszelkimi wahaniami popytu.",
+        "Seria cyberataków i awarii w ostatnich tygodniach wzbudziła obawy co do bezpieczeństwa aktywów finansowych Kanadyjczyków.",
+        "Kanadyjskie media donoszą, że niektórym osobom nie udało się wypłacić ze swoich banków dokładnie takich kwot, jakie chciały, lub powiedziano im, że nie mają wystarczającej ilości gotówki.",
+        "Niektórzy twierdzili, że ich odrzucono lub powiedziano im, że nie ma wystarczającej liczby małych banknotów."
       ]
     },
     {
@@ -1332,7 +1330,7 @@
       "original_title": "Sale of Meta smart glasses banned in Netherlands",
       "is_foreign": true,
       "lang": "EN",
-      "time": "12:32",
+      "time": "16:40",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
@@ -1421,71 +1419,39 @@
   ],
   "tech": [
     {
-      "id": "tech-4-6e2042",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "tech-1-0e4d93",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Azja & Pacyfik (Gospodarka Światowa) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Sam Altman proponuje utworzenie nowej agencji federalnej, twierdzi, że bezpieczeństwo sztucznej inteligencji „wymaga uwagi rządu federalnego”",
-      "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "22:19",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "image_source": "Fot. / Źródło: TechCrunch",
+      "title": "Chiny wystrzeliły wiązkę bilion razy jaśniejszą od Słońca. To część nowego instrumentu",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:58",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/chinski-instrument-supermikroskop-jasna-wiazka",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/heps-instrument-1600x1020.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": true,
       "summary_points": [
-        "„Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi” – napisał Altman w poście na X.",
-        "Współzałożyciel i dyrektor generalny OpenAI, Sam Altman, wzywa rząd USA do utworzenia nowej agencji federalnej, której zadaniem będzie ochrona społeczeństwa przed szkodami wynikającymi ze sztucznej inteligencji, a jednocześnie zapewnienie ludziom korzyści z tej technologii.",
-        "„To pilny moment dla sztucznej inteligencji” – napisał Altman w X ."
+        "Chińscy naukowcy uruchomili jedną z najbardziej zaawansowanych instalacji badawczych na świecie.",
+        "High Energy Photon Source (HEPS) to coś, co można określić mianem supermikroskopu.",
+        "Najlepiej o skali jego zaawansowania świadczy fakt, że generuje wiązki ponad bilion razy jaśniejsze od światła emitowanego przez Słońce."
       ],
       "extended_paragraphs": [
-        "„Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi” – napisał Altman w poście na X.",
-        "Współzałożyciel i dyrektor generalny OpenAI, Sam Altman, wzywa rząd USA do utworzenia nowej agencji federalnej, której zadaniem będzie ochrona społeczeństwa przed szkodami wynikającymi ze sztucznej inteligencji, a jednocześnie zapewnienie ludziom korzyści z tej technologii.",
-        "„To pilny moment dla sztucznej inteligencji” – napisał Altman w X . „Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi i jest to jakościowa zmiana wymagająca uwagi rządu federalnego”.",
-        "Altman i jego współpracownicy, w tym dyrektor generalny Anthropic Dario Amodei i dyrektor generalny SpaceXAI Elon Musk, zgodzili się, że konieczne jest spowolnienie tempa rozwoju sztucznej inteligencji. Jednak według eseju Amodei „pacing the frontier” będzie to wymagało koordynacji między laboratoriami pionierskimi a rządami na całym świecie.",
-        "Altman powiedział, że proponowana przez niego agencja powinna skupiać się wyłącznie na najsprawniejszych laboratoriach zajmujących się sztuczną inteligencją i „tylko na systemach, które w rozsądny sposób są w stanie wyrządzić katastrofalne szkody”. Aby móc je przekroczyć, systemy te musiałyby przestrzegać „wspólnych ograniczeń możliwości” i spełniać „wymagania dotyczące bezpieczeństwa”."
+        "Chińscy naukowcy uruchomili jedną z najbardziej zaawansowanych instalacji badawczych na świecie. High Energy Photon Source (HEPS) to coś, co można określić mianem supermikroskopu. Najlepiej o skali jego zaawansowania świadczy fakt, że generuje wiązki ponad bilion razy jaśniejsze od światła emitowanego przez Słońce. Nowa instalacja znajduje się w dzielnicy Huairou na przedmieściach Pekinu. To ogromny projekt […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Chiny wystrzeliły wiązkę bilion razy jaśniejszą od Słońca. To część nowego instrumentu \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Nowa instalacja znajduje się w dzielnicy Huairou na przedmieściach Pekinu. To ogromny projekt naukowo-technologiczny realizowany przez Instytut Fizyki Wysokich Energii Chińskiej Akademii Nauk. Jego budowa trwała ponad sześć lat, a uruchomienie oznacza ważny etap rozwoju chińskiej infrastruktury badawczej. HEPS jest zarazem pierwszym w Chinach wysokoenergetycznym źródłem promieniowania synchrotronowego i pierwszym tego rodzaju obiektem w Azji.",
+        "Czytaj też: Po 125 latach fizycy odkryli błąd w teorii odbijania światła od metali. Wcześniejsze wyniki można wyrzucić do kosza",
+        "Co ciekawe, HEPS nie jest tradycyjnym mikroskopem. To zaawansowany akcelerator cząstek, który pozwala generować niezwykle intensywne promieniowanie elektromagnetyczne. Jego działanie opiera się na przyspieszaniu elektronów do prędkości bliskich prędkości światła. Następnie, pod wpływem silnych pól magnetycznych, ich tor ruchu ulega zakrzywieniu. W tym procesie emitowane jest promieniowanie synchrotronowe, które można wykorzystać do badania materii.",
+        "Uzyskane promieniowanie rentgenowskie pozwala analizować strukturę materiałów na poziomie nanometrów, a nawet obserwować bardzo szybkie procesy zachodzące wewnątrz badanych próbek. W pierwszej fazie projektu powstało 14 stanowisk badawczych, a docelowo instalacja ma umożliwiać rozbudowę do co najmniej 90 linii badawczych. Dzięki temu z jednego urządzenia będą mogły korzystać zespoły zajmujące się zupełnie różnymi dziedzinami nauki."
       ]
     },
     {
-      "id": "tech-6-3438b5",
-      "entity_tag": "Tesla / SpaceX",
-      "sector": "Motoryzacja & Tech",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Tesla / SpaceX (Motoryzacja & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Tesla dostarcza swoją pierwszą Cybercab prywatnemu klientowi",
-      "original_title": "Tesla delivers its first Cybercab to a private customer",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "19:27",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Dostawa ta jest pierwszą sprzedażą przez firmę dwumiejscowego robotaxi pozbawionego kierownicy i pedałów prywatnemu klientowi, pomimo toczącego się federalnego dochodzenia w sprawie zgodności pojazdu z normami bezpieczeństwa.",
-        "Tesla dostarcza swoją pierwszą Cybercab prywatnemu klientowi Aishie Malik 11:27 PST · 23 grudnia 2026 r. Tesla dostarczyła swoją pierwszą Cybercab klientowi zewnętrznemu, powiedział dyrektor generalny Elon Musk w środę w X.",
-        "Cybercab został dostarczony Mattowi Holmowi, założycielowi klubu właścicieli Tesli w Austin w Teksasie."
-      ],
-      "extended_paragraphs": [
-        "Dostawa ta jest pierwszą sprzedażą przez firmę dwumiejscowego robotaxi pozbawionego kierownicy i pedałów prywatnemu klientowi, pomimo toczącego się federalnego dochodzenia w sprawie zgodności pojazdu z normami bezpieczeństwa.",
-        "Tesla dostarcza swoją pierwszą Cybercab prywatnemu klientowi Aishie Malik 11:27 PST · 23 grudnia 2026 r. Tesla dostarczyła swoją pierwszą Cybercab klientowi zewnętrznemu, powiedział dyrektor generalny Elon Musk w środę w X. Cybercab został dostarczony Mattowi Holmowi, założycielowi klubu właścicieli Tesli w Austin w Teksasie.",
-        "Cybercab, zaprezentowany po raz pierwszy w 2024 r., rozpoczął w tym roku działalność komercyjną w Austin w Teksasie. Pojazd korzysta z oprogramowania Tesli Full Self-Driving (FSD) oraz systemu wizyjnego opartego na kamerach.",
-        "Tesla sprzedaje Cybercab wybranym prywatnym nabywcom za 29 990 dolarów z dodatkowym miesięcznym abonamentem w wysokości 299 dolarów. Pojazdy mogą poruszać się wyłącznie po obszarach zatwierdzonych do świadczenia usługi robotaxi Tesli, z ograniczeniem miejsc, w których mogą z nich korzystać prywatni właściciele. Zatwierdzone obszary to Austin, Dallas i Miami.",
-        "Sprzedaż następuje w czasie, gdy federalne organy regulacyjne badają, czy Cybercab spełnia standardy bezpieczeństwa pojazdów. Kilka godzin po tym, jak pojazdy zaczęły kursować w Austin, Krajowa Administracja Bezpieczeństwa Ruchu Drogowego (NHTSA) ogłosiła wszczęcie dochodzenia w sprawie Cybercab."
-      ]
-    },
-    {
-      "id": "tech-7-98d7eb",
+      "id": "tech-4-5de41e",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
@@ -1493,31 +1459,127 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Nowa funkcja ChatGPT może cię słono kosztować. Uważaj gdzie z niej korzystasz",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:15",
-      "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/nowa-funkcja-chatgpt-moze-cie-slono-kosztowac-uwazaj-gdzie-z-niej-korzystasz",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/skydive.jpg",
-      "image_source": "Fot. / Źródło: Antyweb Innowacje",
+      "title": "Dlaczego w tym roku technologia sprawiła, że poczuliśmy się szaleni?",
+      "original_title": "Why tech made us feel insane this year",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+      "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Nowa funkcja ChatGPT może przysporzyć graczom Fortnite sporych problemów.",
-        "Epic Games ostrzega, że korzystanie z niej podczas rozgrywki może skończyć się blokadą konta.",
-        "Tim Sweeney, szef Epic Games, nie kryje swojego entuzjazmu wobec wykorzystywania sztucznej inteligencji przy tworzeniu gier."
+        "Dziwactwa branży technologicznej z roku na rok stają się coraz mniej zabawne, zwłaszcza że sztuczna inteligencja staje się coraz bardziej wszechobecna w trybie offline.",
+        "Dlaczego w tym roku technologia sprawiła, że ​​poczuliśmy się szaleni Amanda Silberling 8:01 PST · 24 grudnia 2026 Wszystko wydaje się nieco bardziej skomplikowane niż w zeszłym roku, kiedy postanowiłam opisać najgłupsze rzeczy, które wydarzyły się w technologii.",
+        "W ubiegłym roku obserwowaliśmy poprawę sztucznej inteligencji i coraz większe powiązania technologicznej oligarchii z Białym Domem – ale był to także rok, w którym Elon Musk stworzył własne waifu anime AI, Bryan Johnson transmitował na żywo swoją wycieczkę po grzybach, a Sam Altman źle użył oliwy z oliwek."
       ],
       "extended_paragraphs": [
-        "Nowa funkcja ChatGPT może przysporzyć graczom Fortnite sporych problemów. Epic Games ostrzega, że korzystanie z niej podczas rozgrywki może skończyć się blokadą konta.",
-        "Tim Sweeney, szef Epic Games, nie kryje swojego entuzjazmu wobec wykorzystywania sztucznej inteligencji przy tworzeniu gier. Nieco inaczej wygląda sytuacja, gdy po narzędzia bazujące na AI sięgają sami gracze. Lepiej go unikać, gdyż może się skończyć sporymi problemami.A wszystko przez zaprezentowane kilkanaście dni temu Skydive , czyli rozwiązanie od OpenAI pozwalające sztucznej inteligencji na obsługiwanie komputera w czasie rzeczywistym.",
-        "Narzędzie dostępne z poziomu desktopowej aplikacji ChatGPT na macOS i Windows potrafi analizować to, co dzieje się na ekranie, wykonywać polecenia głosowe oraz przejmować kontrolę nad myszką i klawiaturą. Nie trzeba było zatem długo czekać, aż ktoś wpadnie na pomysł wykorzystania możliwości Skydive w grach komputerowych. Dwóch popularnych streamerów, Lacy i StableRonaldo, postanowiło pójść o krok dalej. Zorganizowali pojedynek w Fortnite, w którym poczynaniami obu postaci kierowała sztuczna inteligencja. Z wynikiem 3:0 zwyciężył agent AI drugiego z nich.",
-        "Nagranie z potyczki szybko zaczęło krążyć po mediach społecznościowych i doczekało się reakcji twórców Fortnite. Na oficjalnym profilu Fortnite Status w serwisie X (dawniej Twitter) pojawił się komunikat, w którym deweloperzy jasno określili swoje stanowisko w tej sprawie.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Epic Games nie ma nic przeciwko wykorzystywaniu agentów AI do testowania własnych, nieopublikowanych jeszcze wysp w trybie kreatywnym. Jeżeli jednak gracze zdecydują się skorzystać ze Skydive lub podobnego narzędzia na publicznie dostępnych mapach, muszą liczyć się z zawieszeniem lub zablokowaniem konta ."
+        "Dziwactwa branży technologicznej z roku na rok stają się coraz mniej zabawne, zwłaszcza że sztuczna inteligencja staje się coraz bardziej wszechobecna w trybie offline.",
+        "Dlaczego w tym roku technologia sprawiła, że ​​poczuliśmy się szaleni Amanda Silberling 8:01 PST · 24 grudnia 2026 Wszystko wydaje się nieco bardziej skomplikowane niż w zeszłym roku, kiedy postanowiłam opisać najgłupsze rzeczy, które wydarzyły się w technologii.",
+        "W ubiegłym roku obserwowaliśmy poprawę sztucznej inteligencji i coraz większe powiązania technologicznej oligarchii z Białym Domem – ale był to także rok, w którym Elon Musk stworzył własne waifu anime AI, Bryan Johnson transmitował na żywo swoją wycieczkę po grzybach, a Sam Altman źle użył oliwy z oliwek. Teraz te same tendencje się utrzymują – sztuczna inteligencja rozwiązuje niezrozumiałe problemy matematyczne, SpaceX zmieniło nazwę na SpaceXAI po fuzji, a następnie ponownie na SpaceXSI z powodu zarządzenia Trumpa – ale wydaje się to bardziej ponure.",
+        "Rok rozpoczął się dużą dawką egzystencjalnego terroru, kiedy dyrektor generalny Anthropic Dario Amodei pokłócił się z sekretarzem obrony Petem Hegsethem na temat tego, w jaki sposób armia amerykańska może wykorzystywać modele sztucznej inteligencji Anthropic.",
+        "Anthropic chciał zagwarantować, że Pentagon nie użyje Claude'a do inwigilowania Amerykanów ani do obsługi w pełni autonomicznej broni. Pentagon sprzeciwił się tym warunkom, żądając w zamian możliwości wykorzystania technologii Anthropic w „jakimkolwiek zgodnym z prawem celu”, czego Amodei stwierdził, że nie może zaakceptować „z czystym sumieniem”. Dlatego Pentagon uznał Anthropic za ryzyko w łańcuchu dostaw – określenie zwykle zarezerwowane dla zagranicznych przeciwników – i wkrótce potem zawarł umowę z OpenAI."
       ]
     },
     {
-      "id": "tech-1-817a83",
+      "id": "tech-2-ba7f54",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Maven Pet śledzi parametry życiowe Twojego psa, dzięki czemu możesz je przeżuwać za pomocą sztucznej inteligencji",
+      "original_title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:38",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Maven Pet zamienia obrożę Twojego zwierzaka w Fitbit za pomocą chatbota.",
+        "Maven Pet śledzi parametry życiowe Twojego psa, dzięki czemu możesz je przeżuwać za pomocą AI Ram Iyer 8:38 PST · 24 grudnia 2026 Nigdy tak naprawdę nie wątpiłem w fakt, że trackery zdrowia i aktywności, takie jak Fitbits, Apple Watches i opaski Oura, są przydatne, chociaż dopiero niedawno zacząłem zauważać, jak duży wpływ na zrozumienie wszystkich rejestrowanych i prezentowanych danych ma kontekst Twojego życia.",
+        "Wydaje się to oczywiste, ale obserwacja ta nabrała szczególnego znaczenia podczas przeglądania modułu do monitorowania zdrowia Maven Pet — małego, prostokątnego czujnika, który umieszcza się pod obrożą psa lub kota i rejestruje tętno, oddychanie, picie, lizanie, aktywność fizyczną i inne dane dotyczące zdrowia."
+      ],
+      "extended_paragraphs": [
+        "Maven Pet zamienia obrożę Twojego zwierzaka w Fitbit za pomocą chatbota.",
+        "Maven Pet śledzi parametry życiowe Twojego psa, dzięki czemu możesz je przeżuwać za pomocą AI Ram Iyer 8:38 PST · 24 grudnia 2026 Nigdy tak naprawdę nie wątpiłem w fakt, że trackery zdrowia i aktywności, takie jak Fitbits, Apple Watches i opaski Oura, są przydatne, chociaż dopiero niedawno zacząłem zauważać, jak duży wpływ na zrozumienie wszystkich rejestrowanych i prezentowanych danych ma kontekst Twojego życia.",
+        "Wydaje się to oczywiste, ale obserwacja ta nabrała szczególnego znaczenia podczas przeglądania modułu do monitorowania zdrowia Maven Pet — małego, prostokątnego czujnika, który umieszcza się pod obrożą psa lub kota i rejestruje tętno, oddychanie, picie, lizanie, aktywność fizyczną i inne dane dotyczące zdrowia. Ludzie zazwyczaj potrafią rozpoznać, czy są chorzy, co mogło mieć wpływ na ich sen lub aktywność, ale zwierzęta nie są w stanie powiedzieć, jak się czują, co pozostawia ich opiekunom zgadywanie. A jeśli coś będzie nie tak, samo znalezienie odpowiedzi może kosztować Cię czas i pieniądze związane z wizytami u weterynarza, badaniami i tym podobnymi.",
+        "Narzędzie do śledzenia zdrowia Maven Pet ma na celu ułatwienie zgadywania. Najpierw tworzy siedmiodniową linię bazową tego, jak wygląda zwykły dzień Twojego psa lub kota, a następnie zaznacza odchylenia od tego. Do czujnika dołączona jest aplikacja, w której możesz sprawdzić parametry życiowe Twojego zwierzaka, oś czasu tego, co robi, dziennik wizyt weterynarza i innych dodanych przez Ciebie zdarzeń, wykresy aktywności, trendy oddechu i tętna i wiele więcej. Alerty zdrowotne pojawiają się jako generowane przez sztuczną inteligencję wyjaśnienie tego, co się dzieje, co, choć przydatne, wydawało mi się dość ogólne.",
+        "Wydaje się, że firma założona w 2021 r. pracuje nad aplikacją, która będzie służyć jako miejsce do monitorowania stanu zdrowia Twojego zwierzaka, umożliwiające rejestrowanie wizyt u weterynarza, przyjmowanych leków, objawów i wszelkich istotnych zdarzeń. Może nawet wygenerować raport zawierający dane zdrowotne z trzech miesięcy, co jest bardziej przydatne, niż się wydaje, jeśli Twój pies jest poddawany badaniom."
+      ]
+    },
+    {
+      "id": "tech-7-69a11f",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Pracujesz przed komputerem? Te 3 minuty mogą mieć większe znaczenie, niż myślisz",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:00",
+      "source": "Antyweb Innowacje",
+      "source_url": "https://antyweb.pl/siedzacy-tryb-pracy-twoje-cialo-potrzebuje-przerw",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/siedzacy-tryb-pracy-twoje-cialo-potrzebuje-przerw-1.jpg",
+      "image_source": "Fot. / Źródło: Antyweb Innowacje",
+      "lead_story": false,
+      "summary_points": [
+        "Jak często robić przerwy podczas pracy przy komputerze?",
+        "Sprawdziłem, co mówią na ten temat badania i co warto zrobić kiedy w końcu na chwilę oderwiemy się od ekranu.",
+        "Bardzo żałuję, że ergonomia pracy przy komputerze nigdy nie była tematem żadnej lekcji informatyki, na żadnym etapie mojej edukacji."
+      ],
+      "extended_paragraphs": [
+        "Jak często robić przerwy podczas pracy przy komputerze? Sprawdziłem, co mówią na ten temat badania i co warto zrobić kiedy w końcu na chwilę oderwiemy się od ekranu.",
+        "Bardzo żałuję, że ergonomia pracy przy komputerze nigdy nie była tematem żadnej lekcji informatyki, na żadnym etapie mojej edukacji. Mam nadzieję, że coś się w tym temacie zmieniło, odkąd chodziłem do szkoły, bo obecnie nie znam chyba ludzi przed czterdziestką, którzy nie mają w telefonie numeru do fizjoterapeuty.",
+        "Nie o tym będzie jednak ten tekst. Często łapię się na tym, że przez wiele godzin nie odchodzę od biurka i staram się to zmieniać. Pomyślałem więc, że podzielę się z Wami kilkoma patentami. Nawet kilkuminutowe przerwy na spacer mogą korzystnie wpływać na gospodarkę glukozową organizmu. Jak często wstawać od biurka i jak wykorzystać technologię do wyrobienia sobie nawyku regularnego ruchu? Zapraszam do lektury.",
+        "Podczas pracy nad jakimś wymagającym projektem łatwo stracić poczucie czasu. Niezależnie od tego, czy zajmujemy się programowaniem, montażem filmów, analizą danych czy pisaniem tekstów, naprawdę warto wyrobić sobie nawyk regularnego wstawania od biurka. Dobrym punktem wyjścia będzie krótki, trwający 2–3 minuty spacer po każdych 30 minutach spędzonych w pozycji siedzącej. Nie trzeba wychodzić z domu czy biura – wystarczy przejść się po pokoju lub biurowym korytarzu.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Czy to działa? Po posiłku poziom glukozy we krwi rośnie, a organizm wydziela insulinę, która pomaga transportować glukozę do komórek. Podczas ruchu mięśnie wykorzystują glukozę jako źródło energii. Badania pokazują, że nawet krótkie spacery w ciągu dnia mogą ograniczać wzrost poziomu cukru we krwi po posiłkach, a jednocześnie zmniejszać ilość insuliny potrzebnej do jego regulacji. Uczciwie trzeba jednak dodać, że efekty były niewielkie lub umiarkowane, a ich skala różniła się w zależności od badania"
+      ]
+    },
+    {
+      "id": "tech-3-63507e",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Stabilny One UI 9 Watch trafia na starsze zegarki Samsunga. Nowości jest dużo, ale u nas jeszcze na nie poczekamy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/stabilny-one-ui-9-watch-trafia-na-starsze-zegarki-samsunga-nowosci-jest-duzo-ale-u-nas-jeszcze-na-nie-poczekamy",
+      "image_url": "https://konto.chip.pl/uploads/2024/08/samsung-galaxy-watch-ultra-116.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Południowokoreański gigant wyraźnie nie zwalnia tempa i kontynuuje wdrażanie stabilnego wydania One UI 9 Watch, opartego na systemie Wear OS 7.",
+        "Tym razem przyszła kolej na trzy popularne serie – Galaxy Watch 6, Galaxy Watch7 oraz Galaxy Watch Ultra.",
+        "Każdy z nich dostanie solidny pakiet nowości."
+      ],
+      "extended_paragraphs": [
+        "Południowokoreański gigant wyraźnie nie zwalnia tempa i kontynuuje wdrażanie stabilnego wydania One UI 9 Watch, opartego na systemie Wear OS 7. Tym razem przyszła kolej na trzy popularne serie – Galaxy Watch 6, Galaxy Watch7 oraz Galaxy Watch Ultra. Każdy z nich dostanie solidny pakiet nowości. Problem albo raczej klasyczna samsungowa procedura polega na tym, że […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Stabilny One UI 9 Watch trafia na starsze zegarki Samsunga. Nowości jest dużo, ale u nas jeszcze na nie poczekamy \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Problem albo raczej klasyczna samsungowa procedura polega na tym, że aktualizacja rozlewa się falami i na razie omija Europę. Zanim jednak paczka dotrze do każdego, warto przyjrzeć się temu, co właściwie przynosi ze sobą nowa wersja oprogramowania, bo zmian w kwestii zdrowia, snu i codziennej wygody jest tu całkiem sporo.",
+        "Jak to zwykle u Samsunga bywa, priorytetowo potraktowano rodzimy rynek oraz testerów, którzy wcześniej zaryzykowali instalację wersji rozwojowych. W przypadku Galaxy Watch 6 stabilne oprogramowanie trafiło obecnie wyłącznie do wariantu Bluetooth w Korei Południowej – i to tylko dla osób zapisanych wcześniej do programu beta One UI 9 Watch. Paczka waży około 145 MB, zawiera poprawki bezpieczeństwa z października 2026 roku, a numer kompilacji kończy się oznaczeniem DZL1.",
+        "Nieco lepiej wygląda sytuacja u nowszych modeli. Posiadacze Galaxy Watch 7 w wersji LTE otrzymują stabilną aktualizację w Korei Południowej (kompilacja kończąca się na 3CZK) oraz w Indiach (oznaczenie CZK2), a flagowy Galaxy Watch Ultra pobiera ją w obu tych krajach jednocześnie, również z końcówką CZK2.",
+        "Chociaż nie ma jeszcze sygnałów, by udostępnienie One UI 9 Watch dotarło do Europy, to raczej już tylko kwestia tygodni. Oczywiście, o ile w międzyczasie nie pojawią się żadne problemy z aktualizacją. Na razie jednak nic na to nie wskazuje."
+      ]
+    },
+    {
+      "id": "tech-5-817a83",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1549,137 +1611,76 @@
       ]
     },
     {
-      "id": "tech-2-fcfec4",
-      "entity_tag": "Meta Platforms (NASDAQ: META)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Meta Platforms (NASDAQ: META) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Holenderski sąd zakazuje sprzedaży „zboczonych okularów” Meta, powołując się na ryzyko dla prywatności publicznej",
-      "original_title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "13:45",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Najważniejszym zarzutem jest to, że urządzenia do noszenia podłączone do Internetu naruszają prywatność ludzi, uniemożliwiając im rezygnację z nagrań.",
-        "Holenderski sąd zakazuje sprzedaży „zboczonych okularów” Meta, powołując się na zagrożenie prywatności publicznej.",
-        "Zack Whittaker 05:45 PST · 24 grudnia 2026 r. Holenderski sąd zakazał sprzedaży inteligentnych okularów Meta w całej Holandii, powołując się na obawy dotyczące prywatności publicznej."
-      ],
-      "extended_paragraphs": [
-        "Najważniejszym zarzutem jest to, że urządzenia do noszenia podłączone do Internetu naruszają prywatność ludzi, uniemożliwiając im rezygnację z nagrań.",
-        "Holenderski sąd zakazuje sprzedaży „zboczonych okularów” Meta, powołując się na zagrożenie prywatności publicznej. Zack Whittaker 05:45 PST · 24 grudnia 2026 r. Holenderski sąd zakazał sprzedaży inteligentnych okularów Meta w całej Holandii, powołując się na obawy dotyczące prywatności publicznej. W związku z orzeczeniem ani Meta, ani firmy w kraju nie mogą sprzedawać urządzeń.",
-        "Sąd w Amsterdamie stwierdził w swoim czwartkowym orzeczeniu, że uznaje za „wystarczająco prawdopodobne, że okulary są również używane do niezauważonego nagrywania innych osób i że mogą w ten sposób prowadzić do wielkoskalowego i strukturalnego bezprawnego naruszenia prywatności osobistej”.",
-        "Decyzja sądu zapadła po tym, jak organizacje zajmujące się prawami prywatności pozwały Meta za wprowadzenie na rynek okularów internetowych, które krytycy nazwali „okularami zboczonymi” ze względu na ich skłonność do nękania ludzi, zwłaszcza kobiet. W orzeczeniu przytoczono dowody pokazujące, jak potajemnie filmowano setki kobiet przy użyciu inteligentnych okularów Meta, a następnie udostępniono te zdjęcia tysiącom osób w grupie na Telegramie.",
-        "Zgodnie z orzeczeniem Meta nie może już „przetwarzać ani wykorzystywać nagrań osób przebywających w Holandii w celu szkolenia modeli sztucznej inteligencji”."
-      ]
-    },
-    {
-      "id": "tech-3-fcb9e4",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Myślałem, że w branży rowerowej widziałem już wszystko. Tego nigdy się nie spodziewałem",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "10:55",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/tailfin-sour-proca-rowerowa",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/tailfin-sour-proca-rowerowa-4.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Niedawno pisałem o niemieckiej firmie Sour Bicycles, która próbuje przekonać nas do graveli na gigantycznych, 32-calowych kołach.",
-        "Nie spodziewałem się jednak, że tak szybko wrócę do tego producenta i to w kontekście czegoś, co nie poprawi komfortu jazdy, nie zwiększy naszych osiągów, a nawet nie przyda się podczas samego pedałowania.",
-        "Sour Bicycles połączyła siły z […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Myślałem, że w branży rowerowej widziałem już wszystko."
-      ],
-      "extended_paragraphs": [
-        "Niedawno pisałem o niemieckiej firmie Sour Bicycles, która próbuje przekonać nas do graveli na gigantycznych, 32-calowych kołach. Nie spodziewałem się jednak, że tak szybko wrócę do tego producenta i to w kontekście czegoś, co nie poprawi komfortu jazdy, nie zwiększy naszych osiągów, a nawet nie przyda się podczas samego pedałowania. Sour Bicycles połączyła siły z […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Myślałem, że w branży rowerowej widziałem już wszystko. Tego nigdy się nie spodziewałem \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Sour Bicycles połączyła siły z brytyjską firmą Tailfin, która specjalizuje się w projektowaniu systemów transportowania bagażu na rowerach. Owocem tej współpracy jest FunSlinger, czyli dedykowana rowerzystom… proca.",
-        "Okazuje się, że dla Sour Bicycles nie jest to wcale nowy biznes. Pracownicy tej firmy już kilka lat temu zaczęli tworzyć proce z pozostałości materiałów wykorzystywanych podczas produkcji stalowych ram rowerowych. W 2024 roku Niemcy sprzedawali nawet limitowaną serię takich gadżetów za około 70 euro, a ich stalowa proca miała na dodatek zintegrowany otwieracz do butelek. Przedstawiciele Tailfin zainteresowali się tym pomysłem na targach, zabrali jedną z proc na wyprawę rowerową i doszli do wniosku, że brakuje jej właściwie tylko jednego – dedykowanego systemu transportowania na rowerze.",
-        "Tak oto powstał FunSlinger, którego korpus producenci wykonują ze stopu aluminium 6061-T6 w procesie obróbki CNC. Mowa więc o materiale powszechnie wykorzystywanym w produkcji komponentów rowerowych. Całość zyskuje charakterystyczne malowanie proszkowe w warsztacie Sour Bicycles w Dreźnie, silikonowy uchwyt niemieckiej produkcji oraz dwa rodzaje mocowań rowerowych. Jeden pozwala zachować koszyk na bidon, a drugi wykorzystuje wolne punkty montażowe na ramie lub widelcu.",
-        "Czytaj też: Belgowie mają własny pomysł na elektryczne rowery składane. Zaczęli od najważniejszego"
-      ]
-    },
-    {
-      "id": "tech-5-e6c210",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-6-3e77be",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Prąd stały przegrał ponad sto lat temu. Niemcy chcą to zmienić pierwszym takim sprzętem",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:55",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/prad-staly-stycznik-siemens-sirius-3qc1",
-      "image_url": "https://konto.chip.pl/uploads/2024/10/Prad-energia-elektryczna-elektrycznosc-gniazdko-outlet-zarowka-generyczne-1.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 75 milionów dolarów, 75 mln dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "75 milionów dolarów",
+        "75 mln dolarów"
+      ],
+      "title": "Roblox zapłaci 75 milionów dolarów w ramach rozstrzygnięcia pozwu dotyczącego bezpieczeństwa dzieci w Teksasie",
+      "original_title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "15:40",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+      "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Produkują go panele fotowoltaiczne, potrzebują go akumulatory samochodów elektrycznych, a bez niego nie działałaby większość współczesnej elektroniki.",
-        "W gniazdkach go jednak nie znajdziemy.",
-        "Mowa o prądzie stałym, który jest dziś w bardzo dziwnym miejscu i dlatego też zainteresowała mnie najnowsza technologia niemieckiego Siemensa, choć na pierwszy rzut oka trudno ekscytować się czymś tak przyziemnym jak […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Prąd stały przegrał ponad sto lat temu."
+        "Zgodnie z warunkami ugody Roblox musi wdrożyć zmiany, aby chronić dzieci przed drapieżnikami seksualnymi, nieodpowiednimi treściami i innymi szkodami w Internecie.",
+        "Roblox zapłaci 75 mln dolarów w ramach rozstrzygnięcia pozwu dotyczącego bezpieczeństwa dzieci w Teksasie Aisha Malik 7:40 PST · 24 grudnia 2026 r. Roblox zgodził się zapłacić 75 mln dolarów w ramach rozstrzygnięcia pozwu wniesionego przez stan Teksas, powiedział w środę prokurator stanowy, generał Ken Paxton.",
+        "W pozwie złożonym w listopadzie 2025 r. zarzucono Robloxowi fałszywe przedstawienie skuteczności stosowanych środków bezpieczeństwa, narażanie dzieci na treści o charakterze jednoznacznie seksualnym i brak odpowiedniego ostrzeżenia rodziców o ryzyku kontaktu z ich dziećmi przez drapieżników seksualnych."
       ],
       "extended_paragraphs": [
-        "Produkują go panele fotowoltaiczne, potrzebują go akumulatory samochodów elektrycznych, a bez niego nie działałaby większość współczesnej elektroniki. W gniazdkach go jednak nie znajdziemy. Mowa o prądzie stałym, który jest dziś w bardzo dziwnym miejscu i dlatego też zainteresowała mnie najnowsza technologia niemieckiego Siemensa, choć na pierwszy rzut oka trudno ekscytować się czymś tak przyziemnym jak […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Prąd stały przegrał ponad sto lat temu. Niemcy chcą to zmienić pierwszym takim sprzętem \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Wyłączanie prądu może być znacznie trudniejsze od jego włączania. W przypadku prądu przemiennego o częstotliwości 50 Hz fizyka pomaga nam aż sto razy na sekundę, bo właśnie tyle razy natężenie sinusoidalnego prądu spada do zera, ułatwiając tym samym wygaszenie łuku elektrycznego powstającego między rozłączanymi stykami. Prąd stały nie daje nam takiego luksusu, ale paradoksalnie budujemy dziś świat, w którym prąd stały odgrywa coraz większą rolę. Widać więc tutaj potencjał, którego Siemens postanowił wykorzystać.",
-        "Czytaj też: Ten czynnik niespodziewane decyduje o wydajności farm wiatrowych. Naukowcy odkryli istotną zależność",
-        "Same wartości napięcia oraz natężenia nie są jednak niczym szczególnie rewolucyjnym. Wystarczy spojrzeć na dostępne od lat styczniki C310 niemieckiej firmy Schaltbau, której oferta obejmuje warianty o napięciu roboczym do 1500 V i ciągłym prądzie cieplnym do 500 A. Producent korzysta jednak z magnesów i specjalnych komór do gaszenia łuku elektrycznego, podczas gdy Siemens postanowił zapobiegać jego powstawaniu.",
-        "Inżynierowie powierzyli bowiem cały proces przełączania półprzewodnikom, a za przewodzenie prądu podczas normalnej pracy odpowiadają metalowe styki, które generują znacznie mniejsze straty energii. Mechaniczna przerwa zapewnia z kolei izolację galwaniczną po otwarciu obwodu. Siemens deklaruje, że dzięki takiemu połączeniu jego stycznik wytrzyma przynajmniej 150000 cykli przełączania bez konieczności konserwacji. Gdyby tego było mało, współpracuje on z bezpiecznikiem odpowiedzialnym za ochronę zwarciową, a zintegrowane diody LED informują operatora o stanie urządzenia."
+        "Zgodnie z warunkami ugody Roblox musi wdrożyć zmiany, aby chronić dzieci przed drapieżnikami seksualnymi, nieodpowiednimi treściami i innymi szkodami w Internecie.",
+        "Roblox zapłaci 75 mln dolarów w ramach rozstrzygnięcia pozwu dotyczącego bezpieczeństwa dzieci w Teksasie Aisha Malik 7:40 PST · 24 grudnia 2026 r. Roblox zgodził się zapłacić 75 mln dolarów w ramach rozstrzygnięcia pozwu wniesionego przez stan Teksas, powiedział w środę prokurator stanowy, generał Ken Paxton.",
+        "W pozwie złożonym w listopadzie 2025 r. zarzucono Robloxowi fałszywe przedstawienie skuteczności stosowanych środków bezpieczeństwa, narażanie dzieci na treści o charakterze jednoznacznie seksualnym i brak odpowiedniego ostrzeżenia rodziców o ryzyku kontaktu z ich dziećmi przez drapieżników seksualnych.",
+        "Paxton zarzucił wówczas, że Roblox przedkładał „pikselowych pedofilów” i zyski nad bezpieczeństwo dzieci, i opisał platformę jako „wylęgarnię drapieżników”.",
+        "W ramach ugody Roblox musi wdrożyć silniejsze środki weryfikacji wieku, bardziej rygorystyczne ograniczenia w komunikacji dorosły-dziecko oraz dodatkowe zabezpieczenia przed uwodzeniem, wykorzystywaniem seksualnym i narażeniem na nieodpowiednie treści."
       ]
     },
     {
-      "id": "tech-8-b2a2be",
-      "entity_tag": "Microsoft (NASDAQ: MSFT)",
-      "sector": "Chmura & AI",
+      "id": "tech-8-e4304d",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Microsoft (NASDAQ: MSFT) (Chmura & AI) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Najlepsza technologia roku 2026 nie była tym, co firmy chciały, żebym kupił",
-      "original_title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "title": "Świętuj dzikie i zwariowane stworzenia natury dzięki Animal Oddballs",
+      "original_title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:00",
+      "time": "18:44",
       "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "source_url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
       "image_source": "Fot. / Źródło: Ars Technica",
       "lead_story": false,
       "summary_points": [
-        "Tani sprzęt, niestandardowe oprogramowanie i trwała radość z samodzielnego wykonania.",
-        "Nawet jeśli cena jest odpowiednia, ta nowa funkcjonalność często wydaje mi się bardziej nowością niż czymś, co poprawia moje życie.",
-        "Surface Laptop Ultra firmy Microsoft był niesamowitym zestawem, ale za 4300 dolarów za testowaną jednostkę, kogo na to stać?"
+        "Ryan Reynolds opowiada o zabawnych nowych dokumentach dla NatGeo – będącej swego rodzaju kontynuacją zeszłorocznego Underdogs Reynolds ponownie nawiązał współpracę z National Geographic przy tworzeniu nowego, zabawnego serialu dokumentalnego Animal Oddballs.",
+        "Nie jest to do końca kontynuacja Underdogs i jest krótsza, ma tylko trzy odcinki.",
+        "Ale oddaje tego samego swobodnego ducha, zachowując idealną równowagę między odkryciami naukowymi a dokładną historią naturalną, a wszystko to podane w charakterystycznym dla Reynoldsa ostrym, komicznym tonie."
       ],
       "extended_paragraphs": [
-        "Tani sprzęt, niestandardowe oprogramowanie i trwała radość z samodzielnego wykonania.",
-        "Nawet jeśli cena jest odpowiednia, ta nowa funkcjonalność często wydaje mi się bardziej nowością niż czymś, co poprawia moje życie. Surface Laptop Ultra firmy Microsoft był niesamowitym zestawem, ale za 4300 dolarów za testowaną jednostkę, kogo na to stać? Leży w moim domu od miesięcy i nigdy nie czułem się zmuszony do wyciągnięcia go w celach innych niż dodatkowe pożywienie. Nie chodzi o to, że jest to zły produkt – wręcz przeciwnie. Po prostu nie oferuje wystarczającej przewagi nad moim istniejącym sprzętem.",
-        "W dzisiejszych czasach stwierdzenie „wystarczająco dobre jest wystarczająco dobre” często wydaje się prawdziwe. W pewnym momencie osiągnęliśmy poziom wydajności i funkcjonalności wystarczający dla potrzeb większości ludzi. Mój komputer do gier obsługuje starą kartę MSI Radeon RX 5600 XT z 2020 r. Nigdy nie myślałem o jej modernizacji, ponieważ nadal gra w gry, których potrzebuję. Czy mogę podkręcić gry do rozdzielczości 4K i włączyć wszystkie dzwonki i gwizdki, instalując nowy procesor graficzny o wartości 3000 USD? Jasne, ale nie miałbym z tego 3000 dolarów więcej przyjemności.",
-        "Wierność w grach to miejsce, w którym łatwo wskazać malejące zyski. Przeskok z Super Nintendo na Nintendo 64 nie tylko poprawił grafikę; oferowało zasadniczo odmienne doświadczenia. Obecna generacja konsol to w dużej mierze mocniejsze wersje tego, co było wcześniej. W pewnym sensie jestem prawie zadowolony, że na rynku sprzętu doszło do tak poważnych wstrząsów.",
-        "Duża część kultury budowania komputerów PC skupiała się na dotrzymywaniu kroku Jonesom i upewnianiu się, że Twój sprzęt jest na odpowiednim poziomie, aby móc pochwalić się nim innym entuzjastom. Teraz, gdy pasa są zaciśnięte, ludzie musieli zadowolić się tym, co już mają, i myślę, że coraz bardziej zdają sobie sprawę, że być może ten coroczny cykl aktualizacji nigdy nie był potrzebny."
+        "Ryan Reynolds opowiada o zabawnych nowych dokumentach dla NatGeo – będącej swego rodzaju kontynuacją zeszłorocznego Underdogs",
+        "Reynolds ponownie nawiązał współpracę z National Geographic przy tworzeniu nowego, zabawnego serialu dokumentalnego Animal Oddballs. Nie jest to do końca kontynuacja Underdogs i jest krótsza, ma tylko trzy odcinki. Ale oddaje tego samego swobodnego ducha, zachowując idealną równowagę między odkryciami naukowymi a dokładną historią naturalną, a wszystko to podane w charakterystycznym dla Reynoldsa ostrym, komicznym tonie. To idealna propozycja na walkę z poświątecznym złym samopoczuciem. „Ze wszystkich cudów, których byliśmy świadkami podczas tworzenia „Animal Oddballs”, najbardziej imponujące może być obserwowanie, jak cała nasza rodzina zgadza się co do tego, co obejrzeć, może być najbardziej imponujące” – stwierdził Reynolds w oświadczeniu. „To dosłownie jedyny raz, kiedy ktoś mnie słucha”.",
+        "Tak jak poprzednio, w odcinkach różne dziwaczne stworzenia są uporządkowane według tematów: „Odważnie różne”, „Straszne dzieciaki” i „Zjadacze złomu”. Ekipa filmowa spędziła ponad 700 dni na pięciu kontynentach, rejestrując zachowanie tych bardzo niezwykłych stworzeń, wykorzystując do tego podwodne drony, robotykę sterowaną ruchem i specjalnie zbudowane systemy makrokamer.",
+        "Poznajemy samodekapitującego ślimaka morskiego; para świstaków ojciec i syn walcząca o terytorium; pingwiny skalne zjeżdżające po stromym klifie; mały pawian wpadający w złość; gatunek „wegetariańskiego” skaczącego pająka, który zamiast owadów zjada rośliny; oraz (pokazane na poniższym klipie) czarna matka-pająk tkaczka koronek, która pozwala swoim licznym pająkom pożerać ją, aby mogły przetrwać.",
+        "Entomolog Mark Eastburn był konsultantem naukowym ds. segmentów skaczących pająków, koncentrując się na niezwykłym gatunku wegetariańskim zwanym Bagheera kiplingi. Eastburn nazywa tę zmianę preferencji żywieniowych zmianą niszową, porównując Bagheerę do pokrewnego gatunku w Teksasie i Oklahomie oraz do innego skaczącego pająka, którego odkrył na akacji w Panamie, zwanego Frigga crocuta. „Bagheera wygląda bardzo podobnie do typowego skaczącego pająka” – powiedział. \"Trzymałem je w Meksyku w kubkach, karmiąc je muszkami owocowymi. Mogą przetrwać na diecie owadów, ale teraz mogą także przetwarzać materiał roślinny. A jeśli Bagheera przez jakiś czas nie jedzą roślin, w rzeczywistości przestają być wegetarianami.\""
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-4-23df43",
+      "id": "swiat-1-475c20",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "HIGH",
@@ -1687,31 +1688,67 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Rosyjski atak tuż przed zawieszeniem broni. Szturm czołgów zakończony katastrofą",
+      "title": "\"Podstępne sługi piekła\" i \"wściekłe czarownice pokoju\". Miedwiediew złożył \"życzenia\" Europie",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:49",
+      "time": "20:56",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/rosyjski-atak-tuz-przed-zawieszeniem-broni-szturm-czolgow-zakonczony-katastrofa/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/36/368s3mruw3jyniivzmqva44gf52yu5i8.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/miedwiediew-zlozyl-zyczenia-europejczykom/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/v7/v7649stie8bnu5xxibs5hvo785jvbk65.png",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": true,
       "summary_points": [
-        "Na kilka godzin przed zawieszeniem broni Federacja Rosyjska rzuciła do ataku na Zaporoże batalion czołgów.",
-        "Szturm zakończył się katastrofą sił Kremla, które zostały trafione ogniem ukraińskich wyrzutni rakiet.",
-        "23 grudnia, zaledwie kilka godzin przed rozpoczęciem zawieszenia broni, wojska rosyjskiego agresora przeprowadziły atak siłami około jednego batalionu czołgów i pojazdów opancerzonych na kierunku miejscowości Orychowa."
+        "Na święta Bożego Narodzenia w krajach zachodnich życzę narodom cierpiącej Europy, aby jak najszybciej pozbyły się podstępnych sług piekła - napisał w mediach społecznościowych były prezydent i były premier Rosji Dmitrij Miedwiediew.",
+        "Kremlowski polityk znany z wrogich wobec Zachodu wpisów stwierdził, że ogień Świętej Inkwizycji musi zostać rozpalony na nowo.",
+        "Wiceprzewodniczący Rady Bezpieczeństwa Federacji Rosyjskiej i przewodniczący partii Jedna Rosja Dmitrij Miedwiediew , znany z ostrej krytyki Zachodu, złożył w Wigilię Europie \"życzenia\"."
       ],
       "extended_paragraphs": [
-        "Na kilka godzin przed zawieszeniem broni Federacja Rosyjska rzuciła do ataku na Zaporoże batalion czołgów. Szturm zakończył się katastrofą sił Kremla, które zostały trafione ogniem ukraińskich wyrzutni rakiet.",
-        "23 grudnia, zaledwie kilka godzin przed rozpoczęciem zawieszenia broni, wojska rosyjskiego agresora przeprowadziły atak siłami około jednego batalionu czołgów i pojazdów opancerzonych na kierunku miejscowości Orychowa.",
-        "Prawdopodobnie okupanci próbowali wysadzić piechotę między pozycjami Sił Zbrojnych Ukrainy, aby później wykorzystać przerwę w działaniach wojennych do konsolidacji na zdobytych liniach i uzupełnienia zapasów - sugeruje Instytut Studiów nad Wojną (ISW).",
-        "W ofensywie, według źródeł w ukraińskiej armii, uczestniczyło około 30 czołgów, opancerzonych wozów bojowych z piechotą oraz mobilne grupy ogniowe i lekki sprzęt. Z kolei Ukraińcu użyli wieloprowadnicowych wyrzutni rakietowych BM-21 Grad.",
-        "Rosjanie wyposażyli pojazdy opancerzone w specjalne konstrukcje przeciwdronowe, aby chronić je przed ukraińskimi atakami. Z tego powodu żołnierze ukraińscy musieli przeznaczyć znaczną liczbę bezałogowców uderzeniowych do zniszczenie sprzętu wroga. Odnotowano również, że podczas odpierania ataku obrońcy przechwycili 34 statki powietrzne typu Molnia."
+        "Na święta Bożego Narodzenia w krajach zachodnich życzę narodom cierpiącej Europy, aby jak najszybciej pozbyły się podstępnych sług piekła - napisał w mediach społecznościowych były prezydent i były premier Rosji Dmitrij Miedwiediew. Kremlowski polityk znany z wrogich wobec Zachodu wpisów stwierdził, że ogień Świętej Inkwizycji musi zostać rozpalony na nowo.",
+        "Wiceprzewodniczący Rady Bezpieczeństwa Federacji Rosyjskiej i przewodniczący partii Jedna Rosja Dmitrij Miedwiediew , znany z ostrej krytyki Zachodu, złożył w Wigilię Europie \"życzenia\".",
+        "Nie zabrakło tam personalnych ataków na europejskich przywódców. Wymieniał m.in. prezydenta Francji, kanclerza Niemiec czy szefową Komisji Europejskiej .",
+        "\"Na święta Bożego Narodzenia w krajach zachodnich życzę narodom cierpiącej Europy, aby jak najszybciej pozbyły się podstępnych sług piekła , takich jak Macron, Merz... i wściekłych czarownic pokroju Ursuli (von der Leyen - red.) i Kai (Kallas, szefowej europejskiej dyplomacji - red.) \" - napisał Miedwiediew.",
+        "To jeden z wielu takich wpisów Miedwiediewa, który od momentu napaści Rosji na Ukrainę straszy zachodnie społeczeństwa i często obraża ich przywódców."
       ]
     },
     {
-      "id": "swiat-1-264dd5",
+      "id": "swiat-5-3970ff",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Big Tech” (Alphabet (NASDAQ: GOOGL)) (kluczowe liczby: 2,4 mld, 800 tys., 8 tys.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [
+        "2,4 mld",
+        "800 tys.",
+        "8 tys."
+      ],
+      "title": "Święty Mikołaj na radarach. Ile prezentów zostało już rozdanych?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:49",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/swiety-mikolaj-na-radarach/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/72/72u9bsqsiqqfvae4n6fx383n8i87ypvs.png",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Amerykańsko-kanadyjskie dowództwo obrony powietrznej NORAD po raz 71.",
+        "śledzi w Wigilię podróż Świętego Mikołaja dookoła świata.",
+        "Licznik dostarczonych prezentów przekroczył już 2,4 mld, a w ciągu pierwszych trzech godzin akcji stronę internetową programu odwiedzono ponad 800 tys. razy."
+      ],
+      "extended_paragraphs": [
+        "Amerykańsko-kanadyjskie dowództwo obrony powietrznej NORAD po raz 71. śledzi w Wigilię podróż Świętego Mikołaja dookoła świata. Licznik dostarczonych prezentów przekroczył już 2,4 mld, a w ciągu pierwszych trzech godzin akcji stronę internetową programu odwiedzono ponad 800 tys. razy.",
+        "Dowództwo Obrony Północnoamerykańskiej Przestrzeni Powietrznej i Kosmicznej (NORAD) prowadzi w czwartek doroczną akcję śledzenia podróży Świętego Mikołaja . W ramach tegorocznej edycji wolontariusze odbierają telefony od dzieci i rodzin, a postępy podróży można śledzić na bieżąco w internecie.",
+        "Według danych publikowanych w serwisie NORAD Tracks Santa około godz. 15 czasu polskiego sanie przeleciały nad Kioto w Japonii i kierowały się w stronę Hiroszimy . Dwie i pół godziny później były już nad Rosją. Liczba (stan na godz. 18:40 czasu polskiego - red.) dostarczonych prezentów przekroczyła 2,4 mld.",
+        "Jak poinformowało dowództwo na platformie X, w ciągu pierwszych trzech godzin tegorocznej akcji odnotowano już około 8 tys. połączeń telefonicznych, ok. 3 tys. połączeń internetowych oraz ponad 803 tys. odwiedzin na stronie akcji. Największą aktywność w statystykach połączeń utrzymywali użytkownicy z Wielkiej Brytanii .",
+        "Śledzenie lotu sań Świętego Mikołaja, ciągniętych przez renifery - w tym Rudolfa, to wieloletnia tradycja, która cieszy się zainteresowaniem dzieci i rodzin w wielu krajach świata . Podobne inicjatywy prowadzą także koncern Google oraz serwis monitorujący ruch samolotów Flightradar24."
+      ]
+    },
+    {
+      "id": "swiat-2-a6a741",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1719,63 +1756,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Jest rozejm, ale sytuacja pozostaje napięta. Zełenski o naruszeniach",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:22",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/jest-rozejm-ale-sytuacja-pozostaje-napieta-zelenski-o-naruszeniach/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/s2/s217w8zmriz1vbn4z13ndai6zwpmgj8w.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Na większości odcinków frontu sytuacja pozostaje spokojna.",
-        "Niestety, odnotowywane są również naruszenia ze strony rosyjskiej - mówił w sprawie świątecznego zawieszenia broni Wołodymyr Zełenski.",
-        "Prezydent Ukrainy dodał również, że niestety są zabici i ranni."
-      ],
-      "extended_paragraphs": [
-        "Na większości odcinków frontu sytuacja pozostaje spokojna. Niestety, odnotowywane są również naruszenia ze strony rosyjskiej - mówił w sprawie świątecznego zawieszenia broni Wołodymyr Zełenski. Prezydent Ukrainy dodał również, że niestety są zabici i ranni.",
-        "\"Na większości odcinków frontu sytuacja pozostaje spokojna. Niestety, odnotowywane są również naruszenia ze strony rosyjskiej\" - mówił w sprawie świątecznego zawieszenia broni Wołodymyr Zełenski. Prezydent Ukrainy dodał również, że \"niestety są zabici i ranni\".",
-        "Wołodymyr Zełenski przekazał w czwartek, że \"jak dotąd, od początku doby, nie odnotowano rosyjskich ataków rakietowych, użycia bomb lotniczych ani zmasowanych ataków dronowych\".",
-        "Prezydent Ukrainy zaznaczył, że praktycznie wszystkie naruszenia są odnotowywane na terenie gmin przyfrontowych oraz na linii styczności . \"Niestety, są zabici i ranni. Moje kondolencje dla rodzin i bliskich zabitych. Rannym udzielana jest niezbędna pomoc\" - oświadczył.",
-        "Zełenski przekazał ponadto, że USA uruchomiły kanał komunikacji w sprawie monitorowania zawieszenia broni . \"Ukraina jest wdzięczna za porozumienie umożliwiające ciszę na czas Bożego Narodzenia i świąt noworocznych. Przekażemy grupie monitorującej informacje o odnotowanych przypadkach naruszeń\" - napisał."
-      ]
-    },
-    {
-      "id": "swiat-2-7215b3",
-      "entity_tag": "Unia Europejska",
-      "sector": "Gospodarka & Regulacje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Gospodarka & Regulacje” (Unia Europejska) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Ukraina i europejscy sojusznicy wzywają do przedłużenia 48-godzinnego rozejmu do stycznia",
-      "original_title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zełenski i Putin twierdzą, że rozejm w dużej mierze zostanie utrzymany, ponieważ Ukraina i sojusznicy wzywają do jego przedłużenia",
+      "original_title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:27",
+      "time": "17:14",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Kijów wraz z kilkoma krajami, w tym Wielką Brytanią i Francją, proponują przedłużenie obecnego zawieszenia broni o dwa tygodnie – jeśli nie dłużej.",
-        "Podpis pod rysunkiem, Obejrzyj: „Chcielibyśmy, żeby to trwało dłużej” – Ukraińcy cieszą się spokojem podczas zawieszenia broni Ukraina i kilku kluczowych sojuszników europejskich wezwało do przedłużenia obecnego 48-godzinnego zawieszenia broni z Rosją na okres świąteczny.",
-        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że zaproponował nieprzerwany trzy dwudniowe rozejmy między obecnym dniem a prawosławnymi Świętami Bożego Narodzenia w styczniu."
+        "Ukraiński przywódca powiedział, że sytuacja w większości sektorów jest „spokojna”, podczas gdy jego rosyjski odpowiednik stwierdził, że „drobne naruszenia” nie mają „żadnych znaczących konsekwencji”.",
+        "Podpis pod rysunkiem: „Cisza nas przeraża”: Spokój związany z zawieszeniem broni niepokoi mieszkańców ukraińskiego miasta na pierwszej linii frontu Przywódcy Ukrainy i Rosji twierdzą, że obecne 48-godzinne zawieszenie broni w okresie świątecznym wydaje się obowiązywać pomimo doniesień o pewnych naruszeniach, ponieważ Kijów i kluczowi sojusznicy europejscy wezwali do jego przedłużenia na okres świąteczny.",
+        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że nie doszło do większych ataków powietrznych, a linia frontu jest w większości spokojna, ale są „zabici i ranni” w wyniku mniejszych ataków dronów, ostrzału i strzelanin."
       ],
       "extended_paragraphs": [
-        "Kijów wraz z kilkoma krajami, w tym Wielką Brytanią i Francją, proponują przedłużenie obecnego zawieszenia broni o dwa tygodnie – jeśli nie dłużej.",
-        "Podpis pod rysunkiem, Obejrzyj: „Chcielibyśmy, żeby to trwało dłużej” – Ukraińcy cieszą się spokojem podczas zawieszenia broni",
-        "Ukraina i kilku kluczowych sojuszników europejskich wezwało do przedłużenia obecnego 48-godzinnego zawieszenia broni z Rosją na okres świąteczny.",
-        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że zaproponował nieprzerwany trzy dwudniowe rozejmy między obecnym dniem a prawosławnymi Świętami Bożego Narodzenia w styczniu.",
-        "Wielka Brytania, Francja, Niemcy, Włochy, Polska i Komisja Europejska również wezwały do ​​„pełnego i ciągłego zawieszenia broni na lądzie, w powietrzu i na morzu” pomiędzy Świętami Bożego Narodzenia."
+        "Ukraiński przywódca powiedział, że sytuacja w większości sektorów jest „spokojna”, podczas gdy jego rosyjski odpowiednik stwierdził, że „drobne naruszenia” nie mają „żadnych znaczących konsekwencji”.",
+        "Podpis pod rysunkiem: „Cisza nas przeraża”: Spokój związany z zawieszeniem broni niepokoi mieszkańców ukraińskiego miasta na pierwszej linii frontu",
+        "Przywódcy Ukrainy i Rosji twierdzą, że obecne 48-godzinne zawieszenie broni w okresie świątecznym wydaje się obowiązywać pomimo doniesień o pewnych naruszeniach, ponieważ Kijów i kluczowi sojusznicy europejscy wezwali do jego przedłużenia na okres świąteczny.",
+        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że nie doszło do większych ataków powietrznych, a linia frontu jest w większości spokojna, ale są „zabici i ranni” w wyniku mniejszych ataków dronów, ostrzału i strzelanin.",
+        "Prezydent Rosji Władimir Putin powiedział, że doszło do „kilku drobnych naruszeń, ale nie mają one znaczących konsekwencji”."
       ]
     },
     {
-      "id": "swiat-3-2ff9ea",
+      "id": "swiat-3-8b7d9a",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1783,31 +1788,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "\"Był potężny huk\". Odnaleziono niezidentyfikowany obiekt zestrzelony nad Finlandią",
+      "title": "Świąteczne zawieszenie broni. Władimir Putin: Rozejm jest przestrzegany przez obie strony",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "12:21",
+      "time": "19:33",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/byl-potezny-huk-odnaleziono-niezidentyfikowany-obiekt-zestrzelony-nad-finlandia/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/7v/7vjccsj456i9xgpoxaoj4zz7p3xv2oe2.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/rozejm-i-putin/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/7a/7a7j1x5bk5q7anfn14d6wm5x95kh9tyz.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Fińskie służby odnalazły tajemniczy obiekt, który w środę naruszył przestrzeń powietrzną tego kraju i został zestrzelony przez myśliwiec F/A-18.",
-        "Poszukiwania celu trwały całą noc.",
-        "Teraz trafi on do analizy."
+        "Rosyjski przywódca Władimir Putin oświadczył w czwartek, że rozejm z Ukrainą jest przestrzegany przez obie strony - podała agencja Reutera.",
+        "Ukraiński Sztab Generalny poinformował jednak o ponad 100 naruszeniach ze strony Rosji.",
+        "Są zabici i ranni - podkreślono."
       ],
       "extended_paragraphs": [
-        "Fińskie służby odnalazły tajemniczy obiekt, który w środę naruszył przestrzeń powietrzną tego kraju i został zestrzelony przez myśliwiec F/A-18. Poszukiwania celu trwały całą noc. Teraz trafi on do analizy.",
-        "Siły powietrzne Finlandii poinformowały w środę o zestrzeleniu niezidentyfikowanego obiektu - drona lub pocisku rakietowego , który wtargnął w przestrzeń powietrzną tego kraju.",
-        "Fińskie myśliwce F/A-18 Hornet przez kilkadziesiąt minut śledziły obiekt, który w godzinach przedpołudniowych nadleciał od strony Rosji, a następnie zestrzeliły go na słabo zaludnionym terenie w środkowo-północnej części kraju (około 150 km na północny-zachód od Kuopio i 200 km na południe od Oulu) - podano na konferencji prasowej dowództwa sił zbrojnych.",
-        "– To był tak potężny huk , że od razu wiadomo było, że nie chodzi tu o strzelanie do łosi ani o jakąś błahostkę - powiedział mediom jeden ze świadków.",
-        "Po zestrzeleniu obiektu natychmiast rozpoczęły się jego poszukiwania, jednak były one utrudnione ze względu na niekorzystne warunki atmosferyczne."
+        "Rosyjski przywódca Władimir Putin oświadczył w czwartek, że rozejm z Ukrainą jest przestrzegany przez obie strony - podała agencja Reutera. Ukraiński Sztab Generalny poinformował jednak o ponad 100 naruszeniach ze strony Rosji. Są zabici i ranni - podkreślono.",
+        "W cytowanej przez Reutersa wypowiedzi dla rosyjskich mediów Putin zapewnił, że obie strony powstrzymują się od wzajemnych uderzeń w głąb swoich terytoriów. - Nie są prowadzone uderzenia artyleryjskie ani ataki rakietowe i lotnicze w głąb terytorium Rosji ani Ukrainy . Jeśli dochodzi do jakichś drobnych naruszeń, nie mają one dużego znaczenia. Zobaczymy, co będzie dalej - powiedział.",
+        "Wcześniej w czwartek Sztab Generalny Sił Zbrojnych Ukrainy przekazał na Facebooku, że od początku doby Rosja nie stosowała rakiet, bomb lotniczych ani zmasowanych ataków dronów . Odnotowano jednak \"naruszenia ze strony rosyjskiej na linii styczności oraz w gminach przyfrontowych\".",
+        "Według komunikatu sztabu \"łącznie do tej pory zarejestrowano ponad 100 naruszeń \", najwięcej w obwodzie donieckim, a także w obwodach: zaporoskim, dniepropietrowskim, sumskim, charkowskim i ługańskim (we wschodniej części Ukrainy). \"Ponad połowę (naruszeń) stanowią ostrzały artyleryjskie. Są zabici i ranni \" - dodano.",
+        "O sytuacji na froncie mówił również prezydent Ukrainy Wołodymyr Zełenski. \" Na większości odcinków frontu sytuacja pozostaje spokojna . Niestety, odnotowywane są również naruszenia ze strony rosyjskiej. Dochodziło do ataków dronami FPV, ostrzałów artyleryjskich, zrzucania ładunków z dronów oraz użycia broni strzeleckiej\" - poinformował na platformach społecznościowych."
       ]
     },
     {
-      "id": "swiat-5-ab6446",
+      "id": "swiat-4-ab6446",
       "entity_tag": "Tesla / SpaceX",
       "sector": "Motoryzacja & Tech",
       "market_impact": "LOW",
@@ -1837,43 +1842,75 @@
         "Od października SpaceX i Biały Dom wydały kilka sprzecznych oświadczeń w sprawie tego, kto jest odpowiedzialny za ograniczenia prędkości.",
         "Od czasu rozpoczęcia przez Rosję inwazji na Ukrainę na pełną skalę w lutym 2022 r. Kijów zaczął polegać zarówno na Starshield, jak i na jej cywilnej siostrzanej usłudze Starlink. Rosja nie jest upoważniona do korzystania z tych usług."
       ]
+    },
+    {
+      "id": "swiat-6-3fb30c",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Co najmniej 19 osób zginęło w samobójczym zamachu bombowym na pogrzebie w Pakistanie",
+      "original_title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "15:31",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Doniesienia lokalnych mediów sugerują, że liczba ofiar śmiertelnych eksplozji w prowincji Khyber Pakhtunkhwa może jeszcze wzrosnąć.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Po ataku służby ratunkowe rozpoczęły poszukiwania na miejscu zdarzenia Władze podają, że w samobójczym zamachu bombowym na pogrzebie w północno-zachodnim Pakistanie zginęło co najmniej 19 osób, a ponad 50 zostało rannych.",
+        "W czwartek w rejonie Bara w prowincji Khyber Pakhtunkhwa odbył się pogrzeb dwóch osób, które zostały zastrzelone poprzedniego dnia."
+      ],
+      "extended_paragraphs": [
+        "Doniesienia lokalnych mediów sugerują, że liczba ofiar śmiertelnych eksplozji w prowincji Khyber Pakhtunkhwa może jeszcze wzrosnąć.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Po ataku służby ratunkowe rozpoczęły poszukiwania na miejscu zdarzenia",
+        "Władze podają, że w samobójczym zamachu bombowym na pogrzebie w północno-zachodnim Pakistanie zginęło co najmniej 19 osób, a ponad 50 zostało rannych.",
+        "W czwartek w rejonie Bara w prowincji Khyber Pakhtunkhwa odbył się pogrzeb dwóch osób, które zostały zastrzelone poprzedniego dnia.",
+        "„Gdy skończyliśmy modlitwę pogrzebową... nastąpiła nagła eksplozja, która spowodowała rozległe zniszczenia” – powiedział AFP świadek. Doniesienia sugerują, że liczba ofiar śmiertelnych zamachu może jeszcze wzrosnąć."
+      ]
+    },
+    {
+      "id": "swiat-7-abb316",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Król Belgii za pomocą bożonarodzeniowego przesłania wzywa do zakończenia kryzysu politycznego",
+      "original_title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:58",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Król Filip w swoim przemówieniu po rezygnacji premiera oskarża „partyzanckie interesy” o dominację nad „dobrem wspólnym”.",
+        "Król Belgii Filip w swoim przemówieniu wigilijnym wezwał do szybkiego zakończenia kryzysu politycznego w kraju.",
+        "Orzeczenie to nadeszło po tym, jak Bart De Wever 12 dni temu złożył rezygnację ze stanowiska premiera w związku z niepowodzeniem jego pięciopartyjnej koalicji w sprawie budżetu oszczędnościowego."
+      ],
+      "extended_paragraphs": [
+        "Król Filip w swoim przemówieniu po rezygnacji premiera oskarża „partyzanckie interesy” o dominację nad „dobrem wspólnym”.",
+        "Król Belgii Filip w swoim przemówieniu wigilijnym wezwał do szybkiego zakończenia kryzysu politycznego w kraju.",
+        "Orzeczenie to nadeszło po tym, jak Bart De Wever 12 dni temu złożył rezygnację ze stanowiska premiera w związku z niepowodzeniem jego pięciopartyjnej koalicji w sprawie budżetu oszczędnościowego. Pełni on obowiązki opiekuna.",
+        "„Głęboko żałuję, że doszliśmy do tego punktu” – powiedział w czwartek Philippe, dodając, że „stronnicze interesy, osobiste antagonizmy i oświadczenia złożone w nieodpowiednim momencie” zwyciężyły nad „dobrem wspólnym i gotowością do kompromisu”.",
+        "Powiedział, że jeśli potrzebne będą nowe wybory, ma nadzieję, że doprowadzą one do powstania w pełni funkcjonującego rządu z „ambitną, jednoczącą wizją”."
+      ]
     }
   ],
   "sport": [
     {
-      "id": "sport-7-b71d79",
-      "entity_tag": "Sport Światowy",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Imprezy, poker i pizza. Po latach rozliczył się z przeszłością",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "13:38",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/tenis/1290932/imprezy-poker-i-pizza-po-latach-rozliczyl-sie-z-przeszloscia",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d15fc581da9_14387744.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": true,
-      "summary_points": [
-        "Zsombor Piros przez lata nie potrafił nawiązać do sukcesów z czasów juniorskich.",
-        "Węgierski tenisista szczerze opowiedział o błędach, które popełniał poza kortem.",
-        "- Imprezowałem lub grałem w pokera z kolegami - przyznał."
-      ],
-      "extended_paragraphs": [
-        "Zsombor Piros przez lata nie potrafił nawiązać do sukcesów z czasów juniorskich. Węgierski tenisista szczerze opowiedział o błędach, które popełniał poza kortem. - Imprezowałem lub grałem w pokera z kolegami - przyznał.",
-        "Skomentuj Zsombor Piros przez lata nie potrafił nawiązać do sukcesów z czasów juniorskich. Węgierski tenisista szczerze opowiedział o błędach, które popełniał poza kortem. - Imprezowałem lub grałem w pokera z kolegami - przyznał.",
-        "Zsombor Piros w 2017 roku triumfował w juniorskim Australian Open. Wówczas wróżono mu wielką karierę, jednak dopiero w listopadzie 2026 roku po raz pierwszy awansował do Top 100 rankingu ATP . W rozmowie z węgierską agencją prasową MTI, którą opublikował \"Nemzeti Sport\", 27-latek rozliczył się z przeszłością.",
-        "Po sukcesie w Melbourne trener Rafaela Nadala oraz współpracujący wówczas z Rogerem Federerem Ivan Ljubicić przekonywali Węgra, że w ciągu kilku lat znajdzie się w światowej elicie . Kolejne niepowodzenia sprawiły jednak, że Piros zaczął wątpić we własne umiejętności.",
-        "Piros obserwował również rozwój kariery swoich rówieśników. - Początkowo nie przeszkadzało mi, że nie jestem jak Alex de Minaur, który już w wieku 19 lat był w Top 100. Później, gdy miałem 22 lata, zaczęło mnie to przytłaczać - przyznał Węgier. Zaczął nawet zastanawiać się, czy jego juniorski triumf w Melbourne nie był dziełem przypadku ."
-      ]
-    },
-    {
-      "id": "sport-1-82e088",
+      "id": "sport-1-fac0e9",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1881,31 +1918,161 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Legenda Realu Madryt zachwycona piłkarzem Barcelony. \"Jest wyjątkowy\"",
+      "title": "Kolejne wspólne święta w Polsce. Ich miłość zaczęła się w internecie",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:13",
+      "time": "19:52",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290942/legenda-realu-madryt-zachwycona-pilkarzem-barcelony-jest-wyjatkowy",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d27b34e7748_59531075.jpg",
+      "source_url": "https://sportowefakty.wp.pl/siatkowka/1290949/kolejne-wspolne-swieta-w-polsce-ich-milosc-zaczela-sie-w-internecie",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d720771d011_61197254.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Przez 14 sezonów bronił barw Realu Madryt, przez lata był również jego kapitanem.",
-        "Kiedy jednak Fernando Hierro przyszło wskazać przykład wyjątkowego talentu w hiszpańskim futbolu, wybór padł na wychowanka FC Barcelony.",
-        "Skomentuj Przez 14 sezonów bronił barw Realu Madryt, przez lata był również jego kapitanem."
+        "Wilfredo Leon zamieścił na Instagramie świąteczne zdjęcie z żoną Małgorzatą.",
+        "Pozują objęci przed choinką, a siatkarz składa życzenia w trzech językach.",
+        "Za tym kadrem kryje się historia znajomości, która zaczęła się od wiadomości w sieci."
       ],
       "extended_paragraphs": [
-        "Przez 14 sezonów bronił barw Realu Madryt, przez lata był również jego kapitanem. Kiedy jednak Fernando Hierro przyszło wskazać przykład wyjątkowego talentu w hiszpańskim futbolu, wybór padł na wychowanka FC Barcelony.",
-        "Skomentuj Przez 14 sezonów bronił barw Realu Madryt, przez lata był również jego kapitanem. Kiedy jednak Fernando Hierro przyszło wskazać przykład wyjątkowego talentu w hiszpańskim futbolu, wybór padł na wychowanka FC Barcelony.",
-        "Choć do 20. urodzin pozostał mu jeszcze miesiąc, Pau Cubarsi ma za sobą rok, o jakim zdecydowana większość piłkarzy może jedynie pomarzyć. Latem został mistrzem świata, sięgając przy okazji po nagrodę dla najlepszego młodego zawodnika turnieju, a niedawno do swojej kolekcji dołożył prestiżową statuetkę Golden Boya.",
-        "W gronie wielbicieli talentu wychowanka La Masii znalazł się również jeden z najwybitniejszych środkowych obrońców w historii największego rywala Dumy Katalonii.",
-        "Mowa o Fernando Hierro, który w latach 1989-2003 reprezentował barwy Realu Madryt . 58-latek w rozmowie z hiszpańskim dziennikiem \"Marca\" nie szczędził komplementów swojemu znacznie młodszemu rodakowi."
+        "Wilfredo Leon zamieścił na Instagramie świąteczne zdjęcie z żoną Małgorzatą. Pozują objęci przed choinką, a siatkarz składa życzenia w trzech językach. Za tym kadrem kryje się historia znajomości, która zaczęła się od wiadomości w sieci.",
+        "Skomentuj Wilfredo Leon zamieścił na Instagramie świąteczne zdjęcie z żoną Małgorzatą. Pozują objęci przed choinką, a siatkarz składa życzenia w trzech językach. Za tym kadrem kryje się historia znajomości, która zaczęła się od wiadomości w sieci.",
+        "Na opublikowanym przez Wilfredo Leona zdjęciu widać udekorowaną choinkę i prezenty, ale przede wszystkim jego i Małgorzatę. Sportowiec dołączył do fotografii życzenia po angielsku, polsku i hiszpańsku. To krótkie przypomnienie, jak wiele światów spotkało się w ich rodzinie: Leon urodził się na Kubie, a jego żona pochodzi z Polski.",
+        "Ich znajomość rozpoczęła się w 2011 r. Małgorzata chciała początkowo przeprowadzić wywiad z młodym siatkarzem. Zanim zobaczyli się na żywo, przez wiele miesięcy wymieniali wiadomości w internecie. Pierwsza okazja do spotkania nadarzyła się podczas turnieju Ligi Światowej w Gdańsku. Leon wspominał później, że zobaczenie Małgorzaty na żywo było dla niego miłym zaskoczeniem.",
+        "Początki związku wymagały cierpliwości. Widywali się głównie wtedy, gdy Małgorzata przyjeżdżała na zagraniczne mecze Leona albo odwiedzała go na Kubie. On nie mógł po prostu polecieć do niej na wakacje. Jak wyjaśniał w serii \"Drużyna Mistrzów\" WP SportoweFakty, jego paszport pozostawał w dyspozycji państwa i otrzymywał go na potrzeby wyjazdów z reprezentacją."
       ]
     },
     {
-      "id": "sport-2-5ac16c",
+      "id": "sport-2-f81f27",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Rozwiąż świąteczną krzyżówkę BBC Sport",
+      "original_title": "Take on BBC Sport's Christmas crossword",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "06:27",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Wszystko, czego chcę na Boże Narodzenie, to...",
+        "Witamy w świątecznej krzyżówce BBC Sport.",
+        "Do uzyskania jest 30 odpowiedzi."
+      ],
+      "extended_paragraphs": [
+        "Wszystko, czego chcę na Boże Narodzenie, to... 29 w poprzek. Witamy w świątecznej krzyżówce BBC Sport. Do uzyskania jest 30 odpowiedzi.",
+        "Witamy w świetnej krzyżówce świątecznej BBC Sport. Do uzyskania jest 30 odpowiedzi. Powodzenia!",
+        "Jakie informacje zbieramy w ramach tego quizu? Zagraj w więcej quizów Wszystkie nasze Kim jestem? quizy w jednym miejscu"
+      ]
+    },
+    {
+      "id": "sport-3-43f691",
+      "entity_tag": "Formuła 1",
+      "sector": "Motorsport",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Szef Ferrari na pół etatu. Oto co działo się w fabryce",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/formula-1/1290948/szef-ferrari-na-pol-etatu-oto-co-dzialo-sie-w-fabryce",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/67f4cb14546125_96115395.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Zaskakujące doniesienia z Włoch po odejściu Frederica Vasseura z Ferrari.",
+        "Jak ujawnił \"Motorsport\", Francuz miał spędzać w fabryce w Maranello zaledwie trzy dni w tygodniu.",
+        "W pozostałym czasie zajmował się własnymi sprawami."
+      ],
+      "extended_paragraphs": [
+        "Zaskakujące doniesienia z Włoch po odejściu Frederica Vasseura z Ferrari. Jak ujawnił \"Motorsport\", Francuz miał spędzać w fabryce w Maranello zaledwie trzy dni w tygodniu. W pozostałym czasie zajmował się własnymi sprawami.",
+        "1 Komentarz Zaskakujące doniesienia z Włoch po odejściu Frederica Vasseura z Ferrari. Jak ujawnił \"Motorsport\", Francuz miał spędzać w fabryce w Maranello zaledwie trzy dni w tygodniu. W pozostałym czasie zajmował się własnymi sprawami.",
+        "Frederic Vasseur miał przywrócić Ferrari dawny blask i zakończyć wieloletnie oczekiwanie włoskiego zespołu na mistrzostwo świata Formuły 1 . Po czterech sezonach spędzonych w Maranello Francuz pożegnał się jednak ze stanowiskiem, a na jaw wychodzą kolejne kulisy jego pracy.",
+        "Dość zaskakującymi informacjami podzielił się Franco Nugnes z włoskiej edycji \"Motorsportu\". Jeden z najlepiej poinformowanych dziennikarzy w padoku F1 ujawnił, jak wyglądał tydzień pracy byłego już szefa Ferrari.",
+        "Według Nugnesa, Vasseur poza weekendami wyścigowymi pojawiał się w siedzibie zespołu w Maranello tylko przez trzy dni w tygodniu. W pozostałym czasie miał zajmować się własnymi sprawami. Włoski dziennikarz porównał sposób funkcjonowania Francuza do pracy konsultanta."
+      ]
+    },
+    {
+      "id": "sport-4-ade4b4",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 10 milionów funtów, 10 milionów euro, 8,4 miliona funtów) o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [
+        "10 milionów funtów",
+        "10 milionów euro",
+        "8,4 miliona funtów"
+      ],
+      "title": "„Cztery lata wzlotów i upadków” – Richarlison opuszcza Spurs za 10 milionów funtów",
+      "original_title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:25",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Brazylijski napastnik Richarlison dołączy do Trabzonsporu z Tottenhamu 1 stycznia za kwotę do 10 milionów funtów.",
+        "Starszy korespondent piłkarski Opublikowano 24 grudnia 2026, 13:10 GMT Zaktualizowano 3 godziny temu Richarlison dołączy do Trabzonsporu z Tottenhamu za transakcję wartą do 10 milionów funtów 1 stycznia.",
+        "Turecka drużyna Super Lig zapłaci za brazylijskiego napastnika 10 milionów euro (8,4 miliona funtów) i kolejne 2 miliony euro (1,6 miliona funtów) z dodatków."
+      ],
+      "extended_paragraphs": [
+        "Brazylijski napastnik Richarlison dołączy do Trabzonsporu z Tottenhamu 1 stycznia za kwotę do 10 milionów funtów.",
+        "Starszy korespondent piłkarski Opublikowano 24 grudnia 2026, 13:10 GMT Zaktualizowano 3 godziny temu Richarlison dołączy do Trabzonsporu z Tottenhamu za transakcję wartą do 10 milionów funtów 1 stycznia.",
+        "Turecka drużyna Super Lig zapłaci za brazylijskiego napastnika 10 milionów euro (8,4 miliona funtów) i kolejne 2 miliony euro (1,6 miliona funtów) z dodatków.",
+        "29-latek napisał w serwisie X, że jego cztery lata w Spurs były „pełne wyzwań, osiągnięć, wzlotów i upadków. Zupełnie jak w prawdziwym życiu”.",
+        "Po podziękowaniu klubowi i wyrażeniu „nieskończonej miłości i przywiązania” do fanów Richarlison przypomniał sobie wieczór, w którym Spurs pokonali Manchester United w finale Ligi Europy w maju 2025 roku."
+      ]
+    },
+    {
+      "id": "sport-5-50aae2",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Żużel. Nie ma wątpliwości. Skończy się patologia",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1290843/zuzel-nie-ma-watpliwosci-skonczy-sie-patologia",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ac510727f7162_46411517.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Przez lata kluby potrafiły miesiącami zwlekać z wypłatami dla zawodników, a ligowe władze nie zawsze miały pełną wiedzę o skali problemu.",
+        "- Tej patologii już nie będzie - zapowiada Leszek Tillinger w rozmowie z WP.",
+        "Skomentuj Przez lata kluby potrafiły miesiącami zwlekać z wypłatami dla zawodników, a ligowe władze nie zawsze miały pełną wiedzę o skali problemu."
+      ],
+      "extended_paragraphs": [
+        "Przez lata kluby potrafiły miesiącami zwlekać z wypłatami dla zawodników, a ligowe władze nie zawsze miały pełną wiedzę o skali problemu. Teraz ma się to zmienić. - Tej patologii już nie będzie - zapowiada Leszek Tillinger w rozmowie z WP.",
+        "Skomentuj Przez lata kluby potrafiły miesiącami zwlekać z wypłatami dla zawodników, a ligowe władze nie zawsze miały pełną wiedzę o skali problemu. Teraz ma się to zmienić. - Tej patologii już nie będzie - zapowiada Leszek Tillinger w rozmowie z WP.",
+        "Leszek Tillinger , były działacz nie ma wątpliwości, że problem opóźnionych płatności ciągnie się w polskim żużlu od lat. Jego zdaniem nowe rozwiązania mogą wreszcie zdyscyplinować zarządy i ograniczyć sytuacje, w których zawodnicy muszą upominać się o należne im pieniądze.",
+        "ZOBACZ WIDEO: Ten klub ma największe szanse na transfer Zmarzlika?! \"Rozmowy będą trwać 30 sekund\"",
+        "- Ten temat przewija się od kilku lat. Zawodnicy mają problemy z klubami, a konkretnie z terminowym otrzymywaniem płatności. Pod koniec sezonu regularnie dochodzi do różnych absurdalnych sytuacji. Żużlowcy piszą do klubów, wysyłając kopie pism do Głównej Komisji Sportu Żużlowego i informują, że nie otrzymali należnych pieniędzy. Teraz ma być pełna kontrola. Pamiętamy, co działo się w Gorzowie, Częstochowie czy Zielonej Górze. Myślę, że nowe zasady pozwolą zdyscyplinować zarządy klubów. Być może uda się w ten sposób uniknąć przeciągania płatności - ocenia Tillinger w rozmowie z WP SportoweFakty."
+      ]
+    },
+    {
+      "id": "sport-6-5ac16c",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1937,7 +2104,7 @@
       ]
     },
     {
-      "id": "sport-3-06c0cd",
+      "id": "sport-7-078a2e",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1945,31 +2112,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "\"Gruby zaraz wykorkuje\". Szokujące kulisy śmierci Diego Maradony",
+      "title": "Był wielką gwiazdą UFC. Jego mózg doznał nieodwracalnych uszkodzeń",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "13:56",
+      "time": "18:49",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290783/gruby-zaraz-wykorkuje-szokujace-kulisy-smierci-diego-maradony",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/5fc74e765607c8_25516998.jpg",
+      "source_url": "https://sportowefakty.wp.pl/mma/1290947/byl-wielka-gwiazda-ufc-jego-mozg-doznal-nieodwracalnych-uszkodzen",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d5d6c7fc6d5_51509883.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "W pokoju zabaw, w smrodzie moczu, bez defibrylatora i profesjonalnej pomocy – w tak uwłaczających warunkach umierał Diego Maradona.",
-        "Właśnie zakończył się głośny proces w Argentynie, który ujawnił kulisy tej agonii i wskazał winnych jego śmierci.",
-        "Skomentuj W pokoju zabaw, w smrodzie moczu, bez defibrylatora i profesjonalnej pomocy – w tak uwłaczających warunkach umierał Diego Maradona."
+        "Dustin Poirier przez lata należał do największych gwiazd UFC.",
+        "Teraz były zawodnik opowiedział o problemach zdrowotnych, które zauważył jeszcze w trakcie kariery.",
+        "Jak relacjonuje, badania wykazały u niego nieodwracalne uszkodzenia mózgu."
       ],
       "extended_paragraphs": [
-        "W pokoju zabaw, w smrodzie moczu, bez defibrylatora i profesjonalnej pomocy – w tak uwłaczających warunkach umierał Diego Maradona. Właśnie zakończył się głośny proces w Argentynie, który ujawnił kulisy tej agonii i wskazał winnych jego śmierci.",
-        "Skomentuj W pokoju zabaw, w smrodzie moczu, bez defibrylatora i profesjonalnej pomocy – w tak uwłaczających warunkach umierał Diego Maradona. Właśnie zakończył się głośny proces w Argentynie, który ujawnił kulisy tej agonii i wskazał winnych jego śmierci.",
-        "Dziś, sześć lat po tamtym poranku, znamy już dokładne kulisy śmierci jednego z najwybitniejszych piłkarzy w historii. Wiemy też coś znacznie bardziej wstrząsającego: tej tragedii dało się uniknąć.",
-        "22 grudnia 2026 roku w wypełnionej po brzegi sali Sądu Karnego nr 7 w San Isidro pod Buenos Aires zapadł jednomyślny, 220-stronicowy wyrok . Sędziowie Alberto Gaig, Alberto Ortolani i Pablo Rolón uznali, że zespół medyczny pozostawił pacjenta bez pomocy w obliczu śmiertelnego zagrożenia i \"pozwolił mu umrzeć\". Choć trybunał zastrzegł, że w medycynie nie istnieje matematyczna pewność, orzekł jednoznacznie, że zgon był do uniknięcia — już wcześniej komisja lekarska wskazała, iż w warunkach szpitalnych Maradona miałby znacznie większe szanse przeżycia.",
-        "Według komisji lekarskiej już od 00:30 w nocy ze wtorku na środę 25 listopada pacjent nie był właściwie kontrolowany i wchodził w przedłużoną agonię. Almirón utrzymywał przed sądem, że około 2:30 zaprowadził go do łazienki, a przed końcem zmiany o 6:30 zaobserwował regularny oddech. Poranna zmienniczka Dahiana Madrid wpisała w raporcie z 9:20, że Maradona odmówił pomiaru parametrów życiowych — później przyznała jednak w śledztwie, że w ogóle nie weszła do sypialni, bo pacjent \"spał\", a fikcyjny wpis sporządziła na polecenie koordynatora. O 10:30 czwórka opiekunów piła już wspomnianą yerba mate przed domem."
+        "Dustin Poirier przez lata należał do największych gwiazd UFC. Teraz były zawodnik opowiedział o problemach zdrowotnych, które zauważył jeszcze w trakcie kariery. Jak relacjonuje, badania wykazały u niego nieodwracalne uszkodzenia mózgu.",
+        "1 Komentarz Dustin Poirier przez lata należał do największych gwiazd UFC. Teraz były zawodnik opowiedział o problemach zdrowotnych, które zauważył jeszcze w trakcie kariery. Jak relacjonuje, badania wykazały u niego nieodwracalne uszkodzenia mózgu.",
+        "Dustin Poirier mówił o swoim zdrowiu w opublikowanej 23 grudnia rozmowie z Kenem Rideoutem. Przyznał, że pierwsze niepokojące zmiany zauważyli wraz z żoną po walce z Eddiem Alvarezem w maju 2017 r. Podczas starcia na gali UFC 211 Alvarez trafił go niedozwolonymi kolanami w głowę. Poirier nie mógł kontynuować walki, którą ostatecznie uznano za nierozstrzygniętą.",
+        "W drodze powrotnej z Dallas zawodnik poczuł mdłości, choć - jak wspominał - wcześniej nie miewał choroby lokomocyjnej. W kolejnych tygodniach pojawiły się gwałtowne zmiany nastroju. Poirier opowiadał, że jednego dnia czuł się świetnie, a następnego płakał bez wyraźnego powodu. To żona zwróciła mu uwagę, że jego zachowanie się zmieniło. Szukając pomocy, trafił do specjalisty i przeszedł badania mózgu.",
+        "- Mam pewne nieodwracalne uszkodzenia mózgu - powiedział w podcaście. Dodał, że według otrzymanych przez niego wyjaśnień lewa i prawa strona jego mózgu nie komunikują się tak, jak powinny. Nie przedstawił jednak dokumentacji medycznej ani nie podał nazwy konkretnego rozpoznania."
       ]
     },
     {
-      "id": "sport-4-c7f9ab",
+      "id": "sport-8-c7f9ab",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1989,117 +2156,55 @@
       "lead_story": false,
       "summary_points": [
         "Plemię Asa opuszcza czwartkowy trening Anglii i wątpliwe jest, czy zagra w drugim teście przeciwko Republice Południowej Afryki, który rozpocznie się w drugi dzień świąt.",
-        "Korespondent krykieta w Centurion Park Opublikowano 24 grudnia 2026 r., 12:57 GMT Zaktualizowano 51 minut temu Asa Tribe opuściło czwartkowy trening Anglii i wątpliwe jest, aby zagrać w drugim teście przeciwko Republice Południowej Afryki, który rozpoczyna się w drugi dzień świąt.",
+        "Korespondent krykieta w Centurion Park Opublikowano 24 grudnia 2026 r., 12:57 GMT Zaktualizowano 6 godzin temu Asa Tribe opuściło czwartkowy trening Anglii z powodu choroby i wątpliwe jest, aby zagrać w drugim teście przeciwko Republice Południowej Afryki, który rozpoczyna się w drugi dzień świąt.",
         "Tribe zadebiutował w pierwszym teście, ponieważ bramkarz Jamie Smith źle się czuł."
       ],
       "extended_paragraphs": [
         "Plemię Asa opuszcza czwartkowy trening Anglii i wątpliwe jest, czy zagra w drugim teście przeciwko Republice Południowej Afryki, który rozpocznie się w drugi dzień świąt.",
-        "Korespondent krykieta w Centurion Park Opublikowano 24 grudnia 2026 r., 12:57 GMT Zaktualizowano 51 minut temu Asa Tribe opuściło czwartkowy trening Anglii i wątpliwe jest, aby zagrać w drugim teście przeciwko Republice Południowej Afryki, który rozpoczyna się w drugi dzień świąt.",
+        "Korespondent krykieta w Centurion Park Opublikowano 24 grudnia 2026 r., 12:57 GMT Zaktualizowano 6 godzin temu Asa Tribe opuściło czwartkowy trening Anglii z powodu choroby i wątpliwe jest, aby zagrać w drugim teście przeciwko Republice Południowej Afryki, który rozpoczyna się w drugi dzień świąt.",
         "Tribe zadebiutował w pierwszym teście, ponieważ bramkarz Jamie Smith źle się czuł. 22-latek zaliczył imponujące półwiecze w pierwszych rundach zwycięstwa Anglii w Johannesburgu.",
         "Wydawało się, że postawiło to Anglię przed dylematem dotyczącym wyboru do drugiego testu w Centurion Park. Wydawało się, że decyzja ta spadnie na korzyść Tribe na środowym treningu, kiedy ustawił się w pierwszym ślizgu, a Jordan Cox jako pierwszy przeszedł ćwiczenia w bramce.",
         "Ponieważ jednak czwartkowe treningi Anglii utrudniał deszcz, to Smith włączył się w pierwszą poślizg, a Cox po raz kolejny jako pierwszy ćwiczył w rękawiczkach."
-      ]
-    },
-    {
-      "id": "sport-5-a2e120",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Piorun uderzył w boisko. Nie żyje sześć osób",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "13:50",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290938/piorun-uderzyl-w-boisko-nie-zyje-szesc-osob",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d20660f7a53_77936586.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Tragiczne wieści napłynęły z Republiki Południowej Afryki.",
-        "W trakcie turnieju piłkarskiego doszło do uderzenia pioruna.",
-        "Zginęło sześć osób, a kilkanaście kolejnych trafiło do szpitali."
-      ],
-      "extended_paragraphs": [
-        "Tragiczne wieści napłynęły z Republiki Południowej Afryki. W trakcie turnieju piłkarskiego doszło do uderzenia pioruna. Zginęło sześć osób, a kilkanaście kolejnych trafiło do szpitali.",
-        "Skomentuj Tragiczne wieści napłynęły z Republiki Południowej Afryki. W trakcie turnieju piłkarskiego doszło do uderzenia pioruna. Zginęło sześć osób, a kilkanaście kolejnych trafiło do szpitali.",
-        "Do dramatycznych wydarzeń doszło w środę (23 grudnia) w miejscowości Raphahlelo, położonej w prowincji Limpopo, około 430 kilometrów na północny wschód od Johannesburga.",
-        "Tego dnia rozpoczęła się 42. edycja Sekgosese Football Cup. To amatorski turniej piłkarski z wieloletnią tradycją, organizowany w okresie świąt Bożego Narodzenia. Tegoroczna rywalizacja miała potrwać do 27 grudnia.",
-        "Już pierwszego dnia zawodów doszło jednak do tragedii. Piorun uderzył w boisko w przerwie jednego ze spotkań. Na miejscu pojawiły się służby ratunkowe oraz policja."
-      ]
-    },
-    {
-      "id": "sport-6-153e20",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "„W ciemnych wiekach” – czy w rugby wreszcie zabłysną gwiazdy?",
-      "original_title": "'In the dark ages' - or is rugby finally letting stars shine?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "11:18",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7ce3/live/e0c5f990-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Czy skupienie się na etyce zespołowej powstrzymało związek rugby jako sport?",
-        "I czy siła osobowości zaczyna prześwitywać?",
-        "Reporter wiadomości o związku rugby BBC Sport Opublikowano 3 godziny temu James Haskell stara się wyjaśnić, że przynajmniej na początku promocja nie była autopromocją."
-      ],
-      "extended_paragraphs": [
-        "Czy skupienie się na etyce zespołowej powstrzymało związek rugby jako sport? I czy siła osobowości zaczyna prześwitywać?",
-        "Reporter wiadomości o związku rugby BBC Sport Opublikowano 3 godziny temu James Haskell stara się wyjaśnić, że przynajmniej na początku promocja nie była autopromocją.",
-        "Jako nastolatek, który właśnie włamał się do pierwszego zespołu Wasps na początku XXI wieku, nie wiedział nic o stronie internetowej, która pojawiła się w Internecie, poświęconej jego obiecującej karierze.",
-        "„Mój ojciec zawsze szukał możliwości i sposobów zarobienia więcej pieniędzy oraz robienia drobiazgów poza rugby” – Haskell powiedział BBC Sport.",
-        "„Niewiele osób miało wtedy stronę internetową, ale on postrzegał ją jako okazję do zapewnienia sponsorom i innym osobom innego miejsca, do którego mogą się udać i zapewnić mi widoczność, ponieważ media społecznościowe wówczas nie istniały."
-      ]
-    },
-    {
-      "id": "sport-8-4fe289",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Norwich mianuje głównego trenera Tomassona pod nieobecność Clementa",
-      "original_title": "Norwich name Tomasson head coach in Clement's absence",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:00",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Norwich City mianuje Jona Dahla Tomassona na stanowisko głównego trenera, a Philippe Clement przechodzi leczenie raka.",
-        "Norwich City mianowało Jona Dahla Tomassona na stanowisko głównego trenera, a Philippe Clement przechodzi leczenie raka.",
-        "Szef Wysp Kanaryjskich Clement (52 l.) odszedł ze swojej roli i na początku tego miesiąca wrócił do ojczyzny, Belgii na leczenie, po zdiagnozowaniu u niego raka trzustki."
-      ],
-      "extended_paragraphs": [
-        "Norwich City mianuje Jona Dahla Tomassona na stanowisko głównego trenera, a Philippe Clement przechodzi leczenie raka.",
-        "Norwich City mianowało Jona Dahla Tomassona na stanowisko głównego trenera, a Philippe Clement przechodzi leczenie raka.",
-        "Szef Wysp Kanaryjskich Clement (52 l.) odszedł ze swojej roli i na początku tego miesiąca wrócił do ojczyzny, Belgii na leczenie, po zdiagnozowaniu u niego raka trzustki.",
-        "Trener pierwszego zespołu Ryan Garry nadzorował ostatnie cztery mecze klubu w Championship, ale teraz Tomasson będzie pełnił obowiązki przez resztę sezonu.",
-        "50-letni Duńczyk wcześniej zarządzał Blackburn Rovers w latach 2022–2024, a męską reprezentacją Szwecji w latach 2024–2025."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-8a0f50",
+      "id": "rynki-2-b07022",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 100%) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "100%"
+      ],
+      "title": "Uzbrojona sztuczna inteligencja sprawi, że cyberbezpieczeństwo będzie moją najważniejszą kwestią w 2027 r., mówi pierwszy inwestor Airbnb, Rick Heitzmann",
+      "original_title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:34",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców."
+      ],
+      "extended_paragraphs": [
+        "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców. Zatem będzie to walka szpieg kontra szpieg, zwłaszcza jeśli masz stare systemy” – powiedział we wtorek w programie „Fast Money” CNBC. „Stare systemy rejestracji będą stale atakowane, a nawet nasze nowsze firmy odnotowują wzrost liczby ataków”.",
+        "Fundusz giełdowy Global X Cybersecurity osiągnął w czwartek najwyższy poziom w historii i jak dotąd w tym roku zwrócił ponad 100%, przy czym ponad jedna trzecia tych zysków miała miejsce w tym kwartale. Ta zaleta zbiega się z rosnącym zapotrzebowaniem na rozwiązania z zakresu cyberbezpieczeństwa w miarę przyspieszania rozwoju sztucznej inteligencji.",
+        "Ponieważ firmy pracują nad eliminowaniem luk w swoich sieciach, a firmy zajmujące się bezpieczeństwem cybernetycznym starają się wzmocnić swoje zabezpieczenia przed sztuczną inteligencją, Heitzmann spodziewa się dalszych fuzji i przejęć w całym sektorze."
+      ]
+    },
+    {
+      "id": "rynki-4-8a0f50",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -2120,7 +2225,7 @@
       "source_url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1798084141&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Eksperci twierdzą CNBC, że w 2027 r. stawki ubezpieczeń komercyjnych mogą pozostać pod presją w dużej części Azji, nawet jeśli utrzyma się ryzyko katastrof i ryzyko geopolityczne.",
         "Od lipcowego trzęsienia ziemi w Japonii i powodzi w Chinach i Tajlandii po konflikt na Bliskim Wschodzie rok 2026 upłynął pod znakiem klęsk żywiołowych i zawirowań geopolitycznych.",
@@ -2135,7 +2240,7 @@
       ]
     },
     {
-      "id": "rynki-4-b1d1fd",
+      "id": "rynki-6-b1d1fd",
       "entity_tag": "Wall Street (USA)",
       "sector": "Rynki Globalne",
       "market_impact": "HIGH",
@@ -2168,42 +2273,6 @@
         "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji. Analitycy z Wall Street od dawna śledzą sprzedaż drzew, która jest wczesnym barometrem zdrowia gospodarstw domowych.",
         "Biorąc pod uwagę październikowy wskaźnik cen osobistych wydatków konsumpcyjnych, który wzrósł o 3,8% w porównaniu z rokiem poprzednim, szacuje się, że około 6,4 miliarda dolarów, które Amerykanie wydadzą w tym roku na drzewa, daje wgląd w finanse gospodarstw domowych.",
         "Spencer Hanus, dyrektor i starszy analityk ds. badań w Wolfe Research, uważa sprzedaż choinek za jeden z kluczowych czynników wpływających na to, jak konsumenci radzą sobie w okresie świątecznym. „Uważamy, że wskazuje to na presję, z jaką borykają się konsumenci, którzy wciąż żyją od wypłaty do wypłaty”."
-      ]
-    },
-    {
-      "id": "rynki-6-ee39b8",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 993 miliony dolarów, 993 milionów dolarów, 24 miliony) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "993 miliony dolarów",
-        "993 milionów dolarów",
-        "24 miliony"
-      ],
-      "title": "Capital One kupi Cars.com za około 993 miliony dolarów",
-      "original_title": "Capital One to buy Cars.com for about $993 million",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:05",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Przejęcie rozszerzy portfolio Capital One Auto poza Auto Navigator i Dealer Navigator.",
-        "Capital One ogłosił w poniedziałek, że zgodził się kupić Cars.com w ramach transakcji całkowicie gotówkowej po 17 dolarów za akcję, czyli około 993 milionów dolarów.",
-        "Przejęcie rozszerzy portfolio Capital One Auto, które obejmuje Auto Navigator, platformę służącą klientom chcącym kupić samochód i pomagającą w szacowaniu kredytu, oraz Dealer Navigator, narzędzie finansowe dla dealerów samochodowych."
-      ],
-      "extended_paragraphs": [
-        "Przejęcie rozszerzy portfolio Capital One Auto poza Auto Navigator i Dealer Navigator.",
-        "Capital One ogłosił w poniedziałek, że zgodził się kupić Cars.com w ramach transakcji całkowicie gotówkowej po 17 dolarów za akcję, czyli około 993 milionów dolarów.",
-        "Przejęcie rozszerzy portfolio Capital One Auto, które obejmuje Auto Navigator, platformę służącą klientom chcącym kupić samochód i pomagającą w szacowaniu kredytu, oraz Dealer Navigator, narzędzie finansowe dla dealerów samochodowych.",
-        "„Połączenie naszych dwóch przedsiębiorstw wygeneruje nowe możliwości wzrostu, poszerzy naszą franczyzę wśród klientów i dealerów, pogłębi nasze relacje z dealerami i stworzy znaczącą, długoterminową wartość dla akcjonariuszy” – powiedział w komunikacie prasowym dyrektor generalny Capital One, Richard Fairbank.",
-        "Cars.com obsługuje co miesiąc ponad 24 miliony osób chcących kupić lub sprzedać samochody za pośrednictwem prawie 20 000 dealerów."
       ]
     },
     {
@@ -2260,7 +2329,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/8/bec068af7bec25-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/0/f/c054fce945dcfc-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [

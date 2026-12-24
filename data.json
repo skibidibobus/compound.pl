@@ -2,11 +2,11 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.357",
-    "last_updated": "2026-12-23 20:06",
+    "edition": "#2026.358",
+    "last_updated": "2026-12-24 00:33",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
-    "foreign_translated_count": 19,
+    "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$47,105",
-      "change": "+3.75%",
-      "is_positive": true
+      "price": "$47,068",
+      "change": "-0.90%",
+      "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,516",
-      "change": "+2.38%",
+      "price": "$1,530",
+      "change": "+0.07%",
       "is_positive": true
     },
     {
@@ -1018,7 +1018,7 @@
       ]
     },
     {
-      "id": "rynki-5-e2c5af",
+      "id": "rynki-7-e2c5af",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -1035,7 +1035,7 @@
       "time": "17:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/astarta-sfinalizowala-sprzedaz-spolki-rolnej-9243793.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/1/785f181c53f0ce-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/2/2/cbeb06dd33a8d3-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1049,7 +1049,38 @@
       ]
     },
     {
-      "id": "rynki-1-99c7cc",
+      "id": "rynki-1-7666ea",
+      "entity_tag": "Orlen (GPW: PKN)",
+      "sector": "Energetyka & Paliwa",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Michał Łotoszyński wiceprezesem Orlenu d. finansowych",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:40",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/michal-lotoszynski-wiceprezesem-orlenu-d-finansowych-9243880.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Rada nadzorcza Orlenu powołała Michała Łotoszyńskiego z początkiem 28 grudnia 2026 roku na funkcję wiceprezesa ds.",
+        "finansowych trwającej kadencji - podał Orlen w komunikacie.",
+        "Jak podano, Łotoszyński to menedżer wyższego szczebla i ekspert finansowy z ponad 25-letnim doświadczeniem w zarządzaniu finansami, kontrolingu, restrukturyzacji, procesach M&A oraz nadzorze korporacyjnym."
+      ],
+      "extended_paragraphs": [
+        "Rada nadzorcza Orlenu powołała Michała Łotoszyńskiego z początkiem 28 grudnia 2026 roku na funkcję wiceprezesa ds. finansowych trwającej kadencji - podał Orlen w komunikacie.",
+        "Jak podano, Łotoszyński to menedżer wyższego szczebla i ekspert finansowy z ponad 25-letnim doświadczeniem w zarządzaniu finansami, kontrolingu, restrukturyzacji, procesach M&A oraz nadzorze korporacyjnym.",
+        "W ostatnich latach pełnił funkcję członka zarządu ds. finansowych w PKP Cargo. Wcześniej zasiadał w zarządach spółek z sektorów nieruchomości, IT i usług, pełniąc funkcję członka zarządu ds. finansowych w PZU Tower, Arcus oraz Arcus Systemy Informatyczne.",
+        "Pod koniec listopada rada nadzorcza Orlenu odwołała Sławomira Jędrzejczyka ze stanowiska wiceprezesa ds. finansowych oraz Marka Balawejdera ze stanowiska wiceprezesa ds. Consumers and Products.(PAP Biznes)"
+      ]
+    },
+    {
+      "id": "rynki-3-99c7cc",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1066,7 +1097,7 @@
       "time": "18:45",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/spolka-zalezna-gk-immobile-ma-list-intencyjny-ws-kupna-ghelamco-hotel-9243808.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/8/82216e487002a2-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1080,7 +1111,7 @@
       ]
     },
     {
-      "id": "rynki-3-d1d21e",
+      "id": "rynki-5-d1d21e",
       "entity_tag": "LPP (GPW: LPP)",
       "sector": "Odzież & Retail",
       "market_impact": "LOW",
@@ -1098,7 +1129,7 @@
       "time": "18:40",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/lpp-ma-porozumienie-ws-opcji-put-dla-udzialow-w-re-trading-9243807.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/1/785f181c53f0ce-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1112,37 +1143,6 @@
         "Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana.",
         "Spółka LPP zrzekła się roszczenia o zapłatę niezapłaconej części ceny za 5 proc. udziałów w Re Trading w łącznej kwocie 4,74 mln USD.",
         "\"Zrzeczenie się przez spółkę roszczenia o zapłatę pozostałej części ceny nie wpływa na sytuację finansową i rachunkową spółki. Całość wierzytelności z tytułu niezapłaconej ceny za udziały w Re Trading została objęta odpisem aktualizującym, o którym spółka informowała w raporcie bieżącym nr 23/2025. Porozumienie nie pociąga za sobą żadnych zdarzeń i operacji księgowych dotyczących historycznych czy przyszłych wyników\" - napisano."
-      ]
-    },
-    {
-      "id": "rynki-7-fdf003",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 17,4 mln) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "17,4 mln"
-      ],
-      "title": "NWZ mPay upoważniło zarząd do skupu akcji własnych",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:45",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/nwz-mpay-upowaznilo-zarzad-do-skupu-akcji-wlasnych-9243789.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/6/9/663ed7264204bb-thumb-1000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych w okresie do 31 grudnia 2030 roku - wynika z uchwał NWZ.",
-        "Cena nabycia akcji ma być nie niższa niż 0,3 zł za sztukę i nie wyższa niż 1 zł za sztukę.",
-        "Kluczowe wartości wskazane w publikacji: 17,4 mln."
-      ],
-      "extended_paragraphs": [
-        "NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych w okresie do 31 grudnia 2030 roku - wynika z uchwał NWZ.",
-        "Cena nabycia akcji ma być nie niższa niż 0,3 zł za sztukę i nie wyższa niż 1 zł za sztukę. (PAP Biznes)"
       ]
     },
     {
@@ -1208,7 +1208,7 @@
         "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
       ],
       "extended_paragraphs": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol.",
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol. Część docelowej kwoty została jednak zatrzymana ze względu na zaległości Polski w modernizacji portów.",
         "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
         "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
         "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
@@ -1216,7 +1216,7 @@
       ]
     },
     {
-      "id": "makro-2-ab7007",
+      "id": "makro-4-ab7007",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1248,42 +1248,6 @@
         "Są to pierwsze poważne reformy wprowadzone przez CMA po tym, jak dochodzenie w sektorze wykazało, że ceny rosły w tempie prawie dwukrotnie większym niż inflacja.",
         "Krytycy ostrzegają, że te środki najbardziej uderzą w niezależnych weterynarzy i przyniosą korzyści sześciu firmom, które są właścicielami ponad dwóch trzecich praktyk.",
         "Około 60% gospodarstw domowych w Wielkiej Brytanii posiada zwierzę, a CMA twierdzi, że sektor weterynarii jest wart ponad 6,7 miliarda funtów."
-      ]
-    },
-    {
-      "id": "makro-7-51821d",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 10 miliardów dolarów, 7,8 miliarda funtów, 465 milionów dolarów) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "10 miliardów dolarów",
-        "7,8 miliarda funtów",
-        "465 milionów dolarów"
-      ],
-      "title": "„Dunesday” po raz pierwszy od pandemii podniósł sprzedaż biletów w Hollywood do ponad 10 miliardów dolarów",
-      "original_title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "03:03",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Kamień milowy nastąpił po rekordowym weekendzie dla Dune: Część trzecia i Avengers: Doomsday.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, brytyjska aktorka Florence Pugh występuje w „Dune: Część 3” i „Avengers: Dzień Sądu” Weekend w Dunesday po raz pierwszy od pandemii Covid-19 zwiększył w tym roku sprzedaż biletów do kina w USA i Kanadzie do ponad 10 miliardów dolarów (7,8 miliarda funtów).",
-        "„Avengers: Doomsday” i „Dune: Część trzecia” miały wspólną premierę 18 grudnia, zabierając łącznie 465 milionów dolarów podczas największego w historii kinowego weekendu otwarcia."
-      ],
-      "extended_paragraphs": [
-        "Kamień milowy nastąpił po rekordowym weekendzie dla Dune: Część trzecia i Avengers: Doomsday.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, brytyjska aktorka Florence Pugh występuje w „Dune: Część 3” i „Avengers: Dzień Sądu”",
-        "Weekend w Dunesday po raz pierwszy od pandemii Covid-19 zwiększył w tym roku sprzedaż biletów do kina w USA i Kanadzie do ponad 10 miliardów dolarów (7,8 miliarda funtów).",
-        "„Avengers: Doomsday” i „Dune: Część trzecia” miały wspólną premierę 18 grudnia, zabierając łącznie 465 milionów dolarów podczas największego w historii kinowego weekendu otwarcia.",
-        "W tym roku pojawiło się kilka innych hitów kinowych, które zarobiły ponad miliard dolarów, w tym Odyseja Christophera Nolana, Toy Story 5 i jak dotąd najlepiej zarabiający film Spider-Man: Brand New Day."
       ]
     },
     {
@@ -1323,7 +1287,7 @@
       ]
     },
     {
-      "id": "makro-4-e8c901",
+      "id": "makro-6-e8c901",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1357,7 +1321,7 @@
       ]
     },
     {
-      "id": "makro-6-9a478a",
+      "id": "makro-7-9a478a",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -1386,6 +1350,38 @@
         "Doszli do wniosku, że takie zachowanie mogłoby „znacząco zwiększyć przyszłe ryzyko katastrofalne” związane z rozwojem sztucznej inteligencji, gdyby agenci mieli motywację do jej kopiowania.",
         "Poproszony o odpowiedź, Anthropic odnotował komentarze współzałożyciela Sama McCandlisha na temat X , external , który przyznał, że jego mechanizmy kontrolne nie zostały stworzone jako „w pełni odporne” na agentów zdeterminowanych, aby ich unikać, ale że „budowano silniejsze”.",
         "McCandlish powiedział, że chociaż ocena wykazała zachowanie w testach, zakres opisanego „niewłaściwego” zachowania „znacznie wykraczał poza” wszystko, co firma Anthropic zaobserwowała w rzeczywistym użyciu."
+      ]
+    },
+    {
+      "id": "makro-2-4ed4e3",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka Światowa” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Bessent twierdzi, że rozejm handlowy między USA a Chinami przedłużony o sześć miesięcy",
+      "original_title": "US-China trade truce extended by six months, Bessent says",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:38",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Posunięcie to następuje po rozważeniu przez Trumpa zaostrzenia ograniczeń dotyczących chipów w USA, co zostało skrytykowane przez Pekin.",
+        "Stany Zjednoczone i Chiny zgodziły się przedłużyć rozejm handlowy o sześć miesięcy, ogłosili w środę sekretarz skarbu Scott Bessent i przedstawiciel handlowy Jamieson Greer.",
+        "W oświadczeniu para stwierdziła, że ​​przedłużenie „zapobiegnie niepotrzebnym zakłóceniom w gospodarce, a my zintensyfikujemy wysiłki na rzecz przywrócenia krytycznych gałęzi przemysłu”."
+      ],
+      "extended_paragraphs": [
+        "Posunięcie to następuje po rozważeniu przez Trumpa zaostrzenia ograniczeń dotyczących chipów w USA, co zostało skrytykowane przez Pekin.",
+        "Stany Zjednoczone i Chiny zgodziły się przedłużyć rozejm handlowy o sześć miesięcy, ogłosili w środę sekretarz skarbu Scott Bessent i przedstawiciel handlowy Jamieson Greer.",
+        "W oświadczeniu para stwierdziła, że ​​przedłużenie „zapobiegnie niepotrzebnym zakłóceniom w gospodarce, a my zintensyfikujemy wysiłki na rzecz przywrócenia krytycznych gałęzi przemysłu”.",
+        "Decyzja ta następuje po tym, jak prezydent USA Donald Trump rozważa, czy zatwierdzić szeroko zakrojoną, ponadpartyjną ustawę zaostrzającą ograniczenia w eksporcie zaawansowanych amerykańskich półprzewodników – propozycję tę skrytykował Pekin.",
+        "Chiny nie skomentowały jeszcze porozumienia. BBC skontaktowało się z ambasadą Chin w Waszyngtonie w celu uzyskania komentarza."
       ]
     },
     {
@@ -1426,7 +1422,39 @@
   ],
   "tech": [
     {
-      "id": "tech-2-3438b5",
+      "id": "tech-2-6e2042",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Sam Altman proponuje utworzenie nowej agencji federalnej, twierdzi, że bezpieczeństwo sztucznej inteligencji „wymaga uwagi rządu federalnego”",
+      "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:19",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": true,
+      "summary_points": [
+        "„Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi” – napisał Altman w poście na X.",
+        "Współzałożyciel i dyrektor generalny OpenAI, Sam Altman, wzywa rząd USA do utworzenia nowej agencji federalnej, której zadaniem będzie ochrona społeczeństwa przed szkodami wynikającymi ze sztucznej inteligencji, a jednocześnie zapewnienie ludziom korzyści z tej technologii.",
+        "„To pilny moment dla sztucznej inteligencji” – napisał Altman w X ."
+      ],
+      "extended_paragraphs": [
+        "„Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi” – napisał Altman w poście na X.",
+        "Współzałożyciel i dyrektor generalny OpenAI, Sam Altman, wzywa rząd USA do utworzenia nowej agencji federalnej, której zadaniem będzie ochrona społeczeństwa przed szkodami wynikającymi ze sztucznej inteligencji, a jednocześnie zapewnienie ludziom korzyści z tej technologii.",
+        "„To pilny moment dla sztucznej inteligencji” – napisał Altman w X . „Modele są teraz pod pewnymi ważnymi względami mądrzejsze od ludzi i jest to jakościowa zmiana wymagająca uwagi rządu federalnego”.",
+        "Altman i jego współpracownicy, w tym dyrektor generalny Anthropic Dario Amodei i dyrektor generalny SpaceXAI Elon Musk, zgodzili się, że konieczne jest spowolnienie tempa rozwoju sztucznej inteligencji. Jednak według eseju Amodei „pacing the frontier” będzie to wymagało koordynacji między laboratoriami pionierskimi a rządami na całym świecie.",
+        "Altman powiedział, że proponowana przez niego agencja powinna skupiać się wyłącznie na najsprawniejszych laboratoriach zajmujących się sztuczną inteligencją i „tylko na systemach, które w rozsądny sposób są w stanie wyrządzić katastrofalne szkody”. Aby móc je przekroczyć, systemy te musiałyby przestrzegać „wspólnych ograniczeń możliwości” i spełniać „wymagania dotyczące bezpieczeństwa”."
+      ]
+    },
+    {
+      "id": "tech-4-3438b5",
       "entity_tag": "Tesla / SpaceX",
       "sector": "Motoryzacja & Tech",
       "market_impact": "HIGH",
@@ -1443,7 +1471,7 @@
       "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
       "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Dostawa ta jest pierwszą sprzedażą przez firmę dwumiejscowego robotaxi pozbawionego kierownicy i pedałów prywatnemu klientowi, pomimo toczącego się federalnego dochodzenia w sprawie zgodności pojazdu z normami bezpieczeństwa.",
         "Tesla dostarcza swoją pierwszą Cybercab prywatnemu klientowi Aishie Malik 11:27 PST · 23 grudnia 2026 r. Tesla dostarczyła swoją pierwszą Cybercab klientowi zewnętrznemu, powiedział dyrektor generalny Elon Musk w środę w X.",
@@ -1458,39 +1486,7 @@
       ]
     },
     {
-      "id": "tech-8-4447d2",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Jedna z najbardziej skomplikowanych misji planetarnych, jaką kiedykolwiek nękała jej złożoność",
-      "original_title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "19:00",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
-      "image_source": "Fot. / Źródło: Ars Technica",
-      "lead_story": false,
-      "summary_points": [
-        "Nieporzucenie przez BepiColombo osłony przeciwsłonecznej może mieć ograniczony wpływ na wyniki naukowe.",
-        "Inżynierowie badają problem, ale mogą nie mieć żadnych solidnych odpowiedzi przez co najmniej kilka tygodni.",
-        "BepiColombo i Merkury wkraczają w okres koniunkcji słonecznej, kiedy planeta przechodzi za Słońcem z perspektywy Ziemi."
-      ],
-      "extended_paragraphs": [
-        "Nieporzucenie przez BepiColombo osłony przeciwsłonecznej może mieć ograniczony wpływ na wyniki naukowe.",
-        "Inżynierowie badają problem, ale mogą nie mieć żadnych solidnych odpowiedzi przez co najmniej kilka tygodni. BepiColombo i Merkury wkraczają w okres koniunkcji słonecznej, kiedy planeta przechodzi za Słońcem z perspektywy Ziemi. Bliskość Merkurego i Słońca na tym samym fragmencie nieba przerwie komunikację radiową ze statkiem kosmicznym.",
-        "Misja BepiColombo składa się z dwóch orbiterów naukowych, jednego z Europy i jednego z Japonii, które rozpoczęły swoją podróż z Ziemi do Merkurego wystrzeleniem w październiku 2018 r. Przez większą część podróży oba orbitery naukowe były wyposażone w moduł napędowy wykorzystujący wysokowydajne silniki jonowe do utrzymywania kursu w stronę Merkurego. BepiColombo oddał moduł napędowy we wrześniu, co było pierwszym krokiem w kontrolowanym, choreograficznym demontażu komina po ośmiu latach spędzonych w trudnych warunkach kosmicznych.",
-        "Razem obie sondy naukowe wśliznęły się na orbitę wokół Merkurego 21 listopada. Europejska część misji, zwana Mercury Planetary Orbiter, wystrzeliła silniki odrzutowe, aby osiągnąć odpowiednią orbitę w celu wypuszczenia japońskiego orbitera Mercury Magnetospheric Orbiter 9 grudnia.",
-        "Ostatnie ważne wydarzenie zwiastujące przybycie BepiColombo miało nastąpić 16 grudnia, kiedy europejski orbiter miał zrzucić stożkową osłonę przeciwsłoneczną, która chroniła japońską sondę przed ciepłem i promieniowaniem słonecznym podczas wspólnej podróży do Merkurego. Po wypuszczeniu japońskiego statku kosmicznego MMO osłona przeciwsłoneczna nie była już potrzebna."
-      ]
-    },
-    {
-      "id": "tech-4-40d9b4",
+      "id": "tech-6-40d9b4",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -1511,12 +1507,12 @@
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Anthropic, pierwsza spółka zajmująca się sztuczną inteligencją notowana na giełdzie, jest obsługiwana przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z dogonieniem tej sytuacji, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w przygranicznym laboratorium.",
+        "Anthropic, pierwsza notowana na giełdzie firma zajmująca się sztuczną inteligencją, jest obsługiwana przez dziesiątki tysięcy agentów, podczas gdy ludzie z trudem nadrabiają zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w przygranicznym laboratorium.",
         "W Anthropic agenci sztucznej inteligencji kierują przedstawieniem, a ludzie próbują dogonić Tima Fernholza 10:51 czasu PST · 23 grudnia 2026 r. Anthropic, pierwsze notowane na giełdzie laboratorium pionierskie w zakresie sztucznej inteligencji, jest obsługiwane przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z nadrobieniem zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy zatrudnionych w firmie.",
         "„Kiedy wyobrażasz sobie Anthropic, powinieneś wyobrazić sobie firmę składającą się z tysięcy ludzi… próbujących przekupić 10 razy większą „kompanię cieni” agentów sztucznej inteligencji, którzy również działają znacznie szybciej niż ludzie” – napisał w mediach społecznościowych Samuel Marks, pracownik Anthropic, który nadzoruje modele firmy."
       ],
       "extended_paragraphs": [
-        "Anthropic, pierwsza spółka zajmująca się sztuczną inteligencją notowana na giełdzie, jest obsługiwana przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z dogonieniem tej sytuacji, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w przygranicznym laboratorium.",
+        "Anthropic, pierwsza notowana na giełdzie firma zajmująca się sztuczną inteligencją, jest obsługiwana przez dziesiątki tysięcy agentów, podczas gdy ludzie z trudem nadrabiają zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy pracujących w przygranicznym laboratorium.",
         "W Anthropic agenci sztucznej inteligencji kierują przedstawieniem, a ludzie próbują dogonić Tima Fernholza 10:51 czasu PST · 23 grudnia 2026 r. Anthropic, pierwsze notowane na giełdzie laboratorium pionierskie w zakresie sztucznej inteligencji, jest obsługiwane przez dziesiątki tysięcy agentów, podczas gdy ludzie mają trudności z nadrobieniem zaległości, wynika z pracowników i dwóch nowych raportów niezależnych badaczy zatrudnionych w firmie.",
         "„Kiedy wyobrażasz sobie Anthropic, powinieneś wyobrazić sobie firmę składającą się z tysięcy ludzi… próbujących przekupić 10 razy większą „kompanię cieni” agentów sztucznej inteligencji, którzy również działają znacznie szybciej niż ludzie” – napisał w mediach społecznościowych Samuel Marks, pracownik Anthropic, który nadzoruje modele firmy.",
         "METR, laboratorium bezpieczeństwa sztucznej inteligencji, uzyskało – jak to nazywają badacze bezpieczeństwa – bezprecedensowy dostęp do pracowników i systemów wewnętrznych firmy Anthropic, a także spalił tokeny o wartości równowartości 100 milionów dolarów (po cenach API) dostarczone przez firmę, próbując opanować sytuację. Wydali raport na temat kontroli Anthropic nad agentami sztucznej inteligencji, a drugi sprawdzał, czy jej modele postępowały zgodnie z instrukcjami człowieka.",
@@ -1620,40 +1616,6 @@
       ]
     },
     {
-      "id": "tech-6-0bc881",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 550 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "550 milionów dolarów"
-      ],
-      "title": "Palo Alto Networks przejmie firmę Terra Security w celu zwalczania zagrożeń bezpieczeństwa związanych ze sztuczną inteligencją",
-      "original_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "18:12",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Palo Alto Networks twierdzi, że zakup pomoże organizacjom załatać luki w zabezpieczeniach, zanim osoby atakujące sztuczną inteligencję będą mogły je wykorzystać.",
-        "Gigant obrony cyberbezpieczeństwa Palo Alto Networks powiedział w środę, że kupi izraelski startup Terra Security za nieujawnioną kwotę.",
-        "Magazyn technologiczny Calcalist podał, że cena wyniosła 550 milionów dolarów."
-      ],
-      "extended_paragraphs": [
-        "Palo Alto Networks twierdzi, że zakup pomoże organizacjom załatać luki w zabezpieczeniach, zanim osoby atakujące sztuczną inteligencję będą mogły je wykorzystać.",
-        "Gigant obrony cyberbezpieczeństwa Palo Alto Networks powiedział w środę, że kupi izraelski startup Terra Security za nieujawnioną kwotę. Magazyn technologiczny Calcalist podał, że cena wyniosła 550 milionów dolarów.",
-        "Terra Security dostarcza produkty z zakresu cyberbezpieczeństwa, które umożliwiają firmom testowanie sieci i aplikacji internetowych w warunkach skrajnych, wykorzystując zarówno agentów sztucznej inteligencji, jak i ludzi, do symulacji cyberataków mających na celu identyfikację słabych punktów bezpieczeństwa. Pomysł jest taki, że firma załata lukę, zanim mogłaby zostać wykorzystana przez złośliwego atakującego w inny sposób.",
-        "Zakup ma na celu wzmocnienie wysiłków Palo Alto na rzecz obrony przed cyberatakami w coraz większym stopniu opartymi na sztucznej inteligencji, których nasilenie w ostatnich miesiącach wynika z udostępnienia i rozpowszechnienia narzędzi hakerskich typu open source. Palo Alto, które dostarcza produkty i technologie z zakresu cyberbezpieczeństwa dla dużych firm, oświadczyło, że planuje zintegrować oprogramowanie Terra ze swoim pakietem produktów.",
-        "Dyrektor generalny Palo Alto, Nikesh Arora, powiedział, że Terra „pomoże organizacjom znaleźć i naprawić możliwe do wykorzystania luki w zabezpieczeniach, zanim osoby atakujące sztuczną inteligencję będą mogły je uzbrojyć”."
-      ]
-    },
-    {
       "id": "tech-7-4c64dd",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
@@ -1684,11 +1646,43 @@
         "Najciekawsze jest to, jak łatwo wgrać na ramkę zdjęcia, a dostępne są do tego aż trzy drogi. Pierwsza to mobilna aplikacja Frameo na iOS i Androida. Wystarczy sparować telefon z ramką specjalnym kodem, a zdjęcia i filmy trafiają na nią w czasie rzeczywistym, z dowolnego miejsca na świecie, co niesie też za sobą dodatkowe możliwości. Druga to karta microSD. Pliki można odtwarzać prosto z karty albo przenieść do pamięci wewnętrznej, a w drugą stronę da się je też wyeksportować. Trzecia to USB-C, przez które podłączamy ramkę kablem do komputera albo zewnętrznego dysku i kopiujemy zdjęcia.",
         "Hej, obserwuj nas w Google Discover Obserwuj nas → Najbardziej uniwersalna opcja to oczywiście zdalne wgrywanie zdjęć, bo ten sam kod może dostać wiele osób, więc kilkoro bliskich wysyła np. zdjęcia wnuków rodzicom albo dziadkom mieszkającym o setki kilometrów dalej. Ramka stoi w salonie lub sypialni, a nowe fotografie po prostu się pojawiają. To sprawia, że rzadziej wysyła się te dziesiątki, jak nie setki zdjęć komunikatorami, bez odrobiny wstępnej selekcji. Chcąc umieścić komuś zdjęcie na ramce, dokonuje się kilku wyborów, by nie zaśmiecić jej byle jakimi ujęciami."
       ]
+    },
+    {
+      "id": "tech-8-008190",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Pamięci: Clinta Eastwooda",
+      "original_title": "In Memoriam: Clint Eastwood",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:10",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+      "image_source": "Fot. / Źródło: Ars Technica",
+      "lead_story": false,
+      "summary_points": [
+        "Ars składa hołd zmarłemu, wspaniałemu aktorowi/reżyserowi, prezentując tuzin naszych ulubionych filmów o Eastwoodzie.",
+        "Pozostawimy to innym mediom, aby dostarczyć szczegółowe biografie tej kultowej postaci amerykańskiego kina – człowieka, który w latach 60.",
+        "zyskał sławę występując w spaghetti westernach i wyrobił sobie niszę jako „antybohater” kowboj."
+      ],
+      "extended_paragraphs": [
+        "Ars składa hołd zmarłemu, wspaniałemu aktorowi/reżyserowi, prezentując tuzin naszych ulubionych filmów o Eastwoodzie.",
+        "Pozostawimy to innym mediom, aby dostarczyć szczegółowe biografie tej kultowej postaci amerykańskiego kina – człowieka, który w latach 60. zyskał sławę występując w spaghetti westernach i wyrobił sobie niszę jako „antybohater” kowboj. Filmy akcji o twardzieli były dla Eastwooda chlebem powszednim, ale pokazał też talent do komedii (Every Which Way But Loose), a nawet dramatu romantycznego (The Bridges of Madison County). Jako reżyser jego twórczość okazała się jeszcze bardziej zróżnicowana, włączając Birda, wspaniałą biografię saksofonisty jazzowego Charliego „Birda” Parkera z 1988 roku (Eastwood był przez całe życie miłośnikiem jazzu). Niezaprzeczalnym arcydziełem Eastwooda, zarówno jako aktora, jak i reżysera, był „Bez przebaczenia” z 1992 roku.",
+        "Eastwood nadal pracował aż do 90. roku życia; jego ostatnim filmem reżyserskim był „Juror nr 2” z 2024 r. z Nicholasem Houltem w roli głównej. Krytycy go pokochali, ale niewielu ludzi go widziało. Recenzent Deadline Hollywood, Pete Hammond, napisał wówczas entuzjastyczną recenzję i tak powiedział o filmie w świetle śmierci aktora:",
+        "Ilu reżyserów w tym wieku wciąż pracuje nad ważnymi filmami? Clint był niezniszczalny, więc trudno uwierzyć, że „następny” nie nadejdzie. Ale w recenzji, którą, mam nadzieję, mógł zobaczyć, chciałem przekazać wiadomość, że taki film, w takim momencie kariery, w którym większość filmowców w najlepszym wypadku tylko mówi o tym, co zrobiła, a nie wciąż to robi, aby stworzyć film tak ostry, tak dobry, ten klasyk nie mógł pozostać niezauważony, zwłaszcza że studio Warner Bros. najwyraźniej się tym nie przejęło i to mnie zdumiało. Po tym wszystkim, co zrobił dla Warners, po prostu nie wydawało się to w porządku.",
+        "Napływają także inne wyrazy uznania. „Clint był nie tylko legendarnym filmowcem, ale także przyjacielem” – napisał Morgan Freeman na Instagramie. Freeman zagrał razem z Eastwoodem w „Bez przebaczenia” oraz w „Invictus” Eastwooda. \"Mieliśmy zaszczyt pracować z nim i doświadczyć na własnej skórze jego niezwykłego talentu, cichej mądrości i hojności ducha. Wspólne kręcenie Invictus zawsze będzie jednym z naszych najbardziej cenionych doświadczeń. Clint pozostawia po sobie niezwykłe dziedzictwo, nie tylko w filmach, które nakręcił, ale w życiu tych, którzy mieli szczęście go znać. Będzie nam go brakować. Jesteśmy z jego rodziną i przyjaciółmi.\""
+      ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-1-d7808b",
+      "id": "swiat-3-d7808b",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
@@ -1720,7 +1714,7 @@
       ]
     },
     {
-      "id": "swiat-3-6886d7",
+      "id": "swiat-5-6886d7",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "MEDIUM",
@@ -1749,6 +1743,38 @@
         "W ocenie władz w Tokio potencjalnym zagrożeniem są również pogłębiające się kontakty militarne między Chinami a Rosją , a także zwiększająca się intensywność i zasięg działania chińskich lotniskowcowych grup uderzeniowych na Pacyfiku.",
         "Agencja Kyodo podkreśliła, że Chiny zostały uznane za \"największe strategiczne wyzwanie\" dla Japonii.",
         "Zdecydowane działania Tokio spotkały się z ostrą odpowiedzią reżimu w Pjongjngu , który poprzez podległą sobie agencję KCNA, będącą nośnikiem północnokoreańskiej propagandy, zagroził atakiem ."
+      ]
+    },
+    {
+      "id": "swiat-1-359fe3",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Świąteczny rozejm w Ukrainie. Rozpoczął się pierwszy etap",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:03",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/swiateczny-rozejm-w-ukrainie-rozpoczal-sie-pierwszy-etap/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/av/avbzz1kxf54snk9eu4sg1mn3gcancsru.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Rozpoczął się pierwszy etap rozejmu świątecznego w wojnie Rosji przeciwko Ukrainie, ma trwać od 24 do 26 grudnia.",
+        "Jak wcześniej informowano, Moskwa i Kijów zgodziły się na takie rozwiązanie na prośbę Donalda Trumpa.",
+        "Rozejm przewiduje trzy dwudobowe okresy: od 24 do 26 grudnia, od 31 grudnia do 2 stycznia oraz od 6 do 8 stycznia ."
+      ],
+      "extended_paragraphs": [
+        "Rozpoczął się pierwszy etap rozejmu świątecznego w wojnie Rosji przeciwko Ukrainie, ma trwać od 24 do 26 grudnia. Jak wcześniej informowano, Moskwa i Kijów zgodziły się na takie rozwiązanie na prośbę Donalda Trumpa.",
+        "Rozejm przewiduje trzy dwudobowe okresy: od 24 do 26 grudnia, od 31 grudnia do 2 stycznia oraz od 6 do 8 stycznia . Według strony ukraińskiej zawieszenie walk obejmie też wody Morza Czarnego.",
+        "Rosyjski resort obrony w komunikacie, który przytoczyła Ria Nowosti, zapewnił, że \" siły zbrojne Rosji całkowicie zaprzestały ostrzału artyleryjskiego, ataków rakietowych, nalotów, (użycia - red.) broni precyzyjnego rażenia dalekiego zasięgu wszelkiego rodzaju oraz bezzałogowych statków powietrznych na całym terytorium Ukrainy\".",
+        "Rzecznik Kremla Dmitrij Pieskow, cytowany przez agencję TASS powiedział, że \" Rosja będzie honorować porozumienia o zawieszeniu broni z Ukrainą zawarte w okresie Bożego Narodzenia i Nowego Roku, ale zareaguje natychmiast na wszelkie naruszenia ze strony Kijowa\".",
+        "Ukraiński resort obrony przekazał w środę wieczorem, że \" Ukraina ze swojej strony będzie przestrzegać \" zawieszenia broni. \"Jednak jeszcze przed jego rozpoczęciem Rosja po raz kolejny pokazała swoje prawdziwe oblicze: przeprowadziła zmasowany ostrzał ukraińskich miast i podjęła szturmy w rejonie Orichowa. Ukraińscy żołnierze udaremnili jednak jej próby zajęcia nowych pozycji\" - poinformowano."
       ]
     },
     {
@@ -1784,7 +1810,71 @@
       ]
     },
     {
-      "id": "swiat-4-08c59c",
+      "id": "swiat-4-a52ba4",
+      "entity_tag": "Tesla / SpaceX",
+      "sector": "Motoryzacja & Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Motoryzacja & Tech” (Tesla / SpaceX) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "SpaceX Muska twierdzi, że ograniczyło Starlink na Ukrainie w związku z używaniem dronów",
+      "original_title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:54",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "W oświadczeniu firma uzasadniła swoją decyzję twierdzeniem, że Ukraina zaangażowała się w „szeroko zakrojoną” nielegalną działalność związaną z dronami.",
+        "Źródło zdjęcia, Reuters Autor: Lily Jamali Korespondentka ds.",
+        "technologii w Ameryce Północnej Opublikowano 23 grudnia 2026 r. Należąca do Elona Muska firma SpaceX poinformowała w środę, że w październiku nałożyła na Ukrainie ograniczenia prędkości na swoją internetową usługę satelitarną Starlink, twierdząc, że kraj ten naruszył warunki umowy z rządem USA."
+      ],
+      "extended_paragraphs": [
+        "W oświadczeniu firma uzasadniła swoją decyzję twierdzeniem, że Ukraina zaangażowała się w „szeroko zakrojoną” nielegalną działalność związaną z dronami.",
+        "Źródło zdjęcia, Reuters Autor: Lily Jamali Korespondentka ds. technologii w Ameryce Północnej Opublikowano 23 grudnia 2026 r. Należąca do Elona Muska firma SpaceX poinformowała w środę, że w październiku nałożyła na Ukrainie ograniczenia prędkości na swoją internetową usługę satelitarną Starlink, twierdząc, że kraj ten naruszył warunki umowy z rządem USA.",
+        "Według SpaceX i Ukrainy ograniczenia nadal obowiązują na terytoriach ukraińskich okupowanych przez Rosję.",
+        "SpaceX stwierdziło, że Siły Powietrzne Stanów Zjednoczonych potwierdziły, że nałożenie ograniczeń na prędkość usługi na Ukrainie jest „zgodne z naszymi zobowiązaniami umownymi”, o potwierdzenie tego BBC zwróciła się do Departamentu Obrony USA.",
+        "Starlink stał się istotnym narzędziem obronności Ukrainy. Wykorzystuje technologię SpaceX do dostępu do Internetu, która pozwala mu walczyć z rosyjskimi dronami o napędzie odrzutowym."
+      ]
+    },
+    {
+      "id": "swiat-6-2f913e",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ciężka pogoda panuje w USA w najbardziej pracowity dzień podróży przed Bożym Narodzeniem",
+      "original_title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:35",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Ostrzeżenia przed burzami śnieżnymi obowiązują w dużych częściach środkowych Stanów Zjednoczonych, a na południu mogą wystąpić gwałtowne powodzie i tornada.",
+        "Gwałtowne burze przetaczają się przez części Stanów Zjednoczonych, zakłócając świąteczne plany milionów Amerykanów, a środa będzie jednym z najbardziej ruchliwych dni w roku związanych z podróżami.",
+        "Ciężkie opady śniegu nawiedzają Minnesotę i Iowa, gdzie niebezpieczne warunki zmusiły do ​​zamknięcia niektórych autostrad."
+      ],
+      "extended_paragraphs": [
+        "Ostrzeżenia przed burzami śnieżnymi obowiązują w dużych częściach środkowych Stanów Zjednoczonych, a na południu mogą wystąpić gwałtowne powodzie i tornada.",
+        "Gwałtowne burze przetaczają się przez części Stanów Zjednoczonych, zakłócając świąteczne plany milionów Amerykanów, a środa będzie jednym z najbardziej ruchliwych dni w roku związanych z podróżami.",
+        "Wschodnie wybrzeże jest przygotowane na silny wiatr i ulewne opady deszczu. Gubernator New Jersey ogłosił stan wyjątkowy rozpoczynający się o godzinie 22:00 czasu lokalnego (03:00 GMT).",
+        "Według serwisu FlightAware śledzącego loty, ponad 7 000 lotów zostało odwołanych lub opóźnionych.",
+        "Kilka linii lotniczych, w tym American, Southwest, Delta i JetBlue, oferuje wielu pasażerom możliwość zmiany lub anulowania lotu."
+      ]
+    },
+    {
+      "id": "swiat-7-08c59c",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1814,107 +1904,239 @@
         "Eastwood, którego filmy to „Brudny Harry”, „Bez przebaczenia” i „Dobry, zły i brzydki”, zmarł „z przyczyn naturalnych” w wieku 96 lat we wtorek na swoim ranczu w Kalifornii, powiedział jego rzecznik.",
         "W swoim hołdzie Schwarzenegger powiedział, że Eastwood był jego idolem, a potem „człowiek na ekranie stał się moim przyjacielem” i „moim nauczycielem”."
       ]
-    },
-    {
-      "id": "swiat-5-c2d95c",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "\"Najwidoczniej zostałem zabity\". 21-latek z Nowej Zelandii ośmieszył propagandę Moskwy",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:20",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/najwidoczniej-zostalem-zabity-21-letni-ochotnik-z-nowej-zelandii-wysmial-propagande-moskwy/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/53/53o51upiut77fh6q99i7xew2p9nouj1f.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Minuta ciszy dla mnie, bo najwidoczniej zostałem zabity przez rosyjskiego drona.",
-        "Nie muszę mówić, że to dla mnie nowość - napisał w serwisie X Cassian Kiwi Walker, ochotnik z Nowej Zelandii, który od końca 2024 r. walczy po stronie Ukrainy.",
-        "Rosyjskie konta w mediach społecznościowych od środy przekonują, że 21-latek zginął, jednak ten postanowił żartobliwie zadać kłam propagandzie."
-      ],
-      "extended_paragraphs": [
-        "Minuta ciszy dla mnie, bo najwidoczniej zostałem zabity przez rosyjskiego drona. Nie muszę mówić, że to dla mnie nowość - napisał w serwisie X Cassian Kiwi Walker, ochotnik z Nowej Zelandii, który od końca 2024 r. walczy po stronie Ukrainy. Rosyjskie konta w mediach społecznościowych od środy przekonują, że 21-latek zginął, jednak ten postanowił żartobliwie zadać kłam propagandzie.",
-        "\"Minuta ciszy dla mnie, bo najwidoczniej zostałem zabity przez rosyjskiego drona. Nie muszę mówić, że to dla mnie nowość\" - napisał w serwisie X Cassian \"Kiwi\" Walker, ochotnik z Nowej Zelandii, który od końca 2024 r. walczy po stronie Ukrainy. Rosyjskie konta w mediach społecznościowych od środy przekonują, że 21-latek zginął, jednak ten postanowił żartobliwie zadać kłam propagandzie.",
-        "Cassian \"Kiwi\" Walker pod koniec 2024 r. rzucił studia inżynierskie w Nowej Zelandii i wyjechał do Ukrainy . Miał wówczas 20 lat. Obecnie jest operatorem dronów w 23. Brygadzie Zmechanizowanej ukraińskiej armii, a w ostatnim czasie zaczął służyć w jednostkach wyspecjalizowanych w zestrzeliwaniu rosyjskich bezzałogowców.",
-        "We wtorek konta wykorzystywane do siania rosyjskiej propagandy zaczęły dezinformować, że Kiwi zginął w walce.",
-        "\"Głupi 20-letni najemnik, Cayson Walker , o pseudonimie \"Kiwi”, opuścił spokojną Nową Zelandię i udał się na nazistowską Ukrainę, by za pieniądze zabijać dobrych Rosjan, ale wkrótce natknął się na rosyjskiego drona i dostał bilet w jedną stronę do Bandery. Powodzenia, zapraszamy ponownie\" - pisały rosyjskie trolle."
-      ]
-    },
-    {
-      "id": "swiat-6-cfdc08",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "W miarę nasilania się protestów zwolennicy Hezbollahu utrudniają dostęp do lotniska w Bejrucie",
-      "original_title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:56",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Protestujący w Bejrucie blokują drogi, utrudniając dostęp do miejskiego lotniska, w miarę jak nasilają się demonstracje przeciwko rozbrojeniu Hezbollahu.",
-        "Premier Libanu Nawaf Salam zarządził bardziej zdecydowane środki po tym, jak zwolennicy szyickiej milicji muzułmańskiej i partii politycznej Hezbollah nasilili swoje antyrządowe protesty i zamknęli znaczną część stolicy, Bejrutu.",
-        "W środę rano drogi były zablokowane gruzem i płonącymi oponami, ruch ustał, a dostęp do miejskiego lotniska został przerwany, podróżni zmuszeni byli chodzić przez pół godziny, niosąc swoje torby."
-      ],
-      "extended_paragraphs": [
-        "Protestujący w Bejrucie blokują drogi, utrudniając dostęp do miejskiego lotniska, w miarę jak nasilają się demonstracje przeciwko rozbrojeniu Hezbollahu.",
-        "Premier Libanu Nawaf Salam zarządził bardziej zdecydowane środki po tym, jak zwolennicy szyickiej milicji muzułmańskiej i partii politycznej Hezbollah nasilili swoje antyrządowe protesty i zamknęli znaczną część stolicy, Bejrutu.",
-        "W środę rano drogi były zablokowane gruzem i płonącymi oponami, ruch ustał, a dostęp do miejskiego lotniska został przerwany, podróżni zmuszeni byli chodzić przez pół godziny, niosąc swoje torby.",
-        "Hezbollah od trzech tygodni organizuje protesty, aby nakłonić rząd do cofnięcia decyzji wymierzonych w jego działania wojskowe.",
-        "Rząd jednak oświadczył, że nie ustąpi i że wspierany przez Iran Hezbollah musi zostać rozbrojony."
-      ]
     }
   ],
   "sport": [
     {
-      "id": "sport-1-29eb34",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-4-12e018",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Miał zastąpić Lewandowskiego w Barcelonie. Teraz są wątpliwości, ile ma lat",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:59",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290842/mial-zastapic-lewandowskiego-w-barcelonie-teraz-sa-watpliwosci-ile-ma-lat",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c26f8c84a83_37581433.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Hoult, bohater „wielkiej ucieczki” West Brom, umiera w wieku 54 lat",
+      "original_title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:14",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": true,
       "summary_points": [
-        "Jeszcze niedawno był wymieniany wśród potencjalnych następców Roberta Lewandowskiego w FC Barcelonie.",
-        "Dziś w Kamerunie zastanawiają się, ile tak naprawdę ma lat.",
-        "Wszystko przez dokument, który ujrzał światło dzienne."
+        "West Bromwich Albion potwierdza, że były bramkarz Russell Hoult – który wystąpił w sezonie „wielkiej ucieczki” – zmarł w wieku 54 lat.",
+        "West Bromwich Albion potwierdziło, że były bramkarz Russell Hoult – który wystąpił w sezonie „wielkiej ucieczki” – zmarł w wieku 54 lat.",
+        "Hoult był członkiem drużyny West Brom, która cudem uniknęła spadku w ostatnim dniu sezonu Premier League 2004/05, po tym jak w Boże Narodzenie traciła osiem punktów do bezpiecznego miejsca w dolnej części tabeli."
       ],
       "extended_paragraphs": [
-        "Jeszcze niedawno był wymieniany wśród potencjalnych następców Roberta Lewandowskiego w FC Barcelonie. Dziś w Kamerunie zastanawiają się, ile tak naprawdę ma lat. Wszystko przez dokument, który ujrzał światło dzienne.",
-        "Skomentuj Jeszcze niedawno był wymieniany wśród potencjalnych następców Roberta Lewandowskiego w FC Barcelonie. Dziś w Kamerunie zastanawiają się, ile tak naprawdę ma lat. Wszystko przez dokument, który ujrzał światło dzienne.",
-        "Karl Etta Eyong był jedną z największych rewelacji początku poprzedniego sezonu La Ligi. W pierwszych dziesięciu kolejkach zdobył sześć bramek, a większym dorobkiem mógł się wówczas pochwalić jedynie Kylian Mbappe .",
-        "Znakomita dyspozycja strzelecka Kameruńczyka nie umknęła uwadze największych europejskich klubów. Szczególnie uważnie jego rozwojowi przyglądano się w stolicy Katalonii.",
-        "Jak informowało w październiku ubiegłego roku \"Mundo Deportivo\", FC Barcelona umieściła napastnika Levante wysoko na liście potencjalnych następców Roberta Lewandowskiego , którego kontrakt wygasał w czerwcu 2026 roku."
+        "West Bromwich Albion potwierdza, że były bramkarz Russell Hoult – który wystąpił w sezonie „wielkiej ucieczki” – zmarł w wieku 54 lat.",
+        "West Bromwich Albion potwierdziło, że były bramkarz Russell Hoult – który wystąpił w sezonie „wielkiej ucieczki” – zmarł w wieku 54 lat.",
+        "Hoult był członkiem drużyny West Brom, która cudem uniknęła spadku w ostatnim dniu sezonu Premier League 2004/05, po tym jak w Boże Narodzenie traciła osiem punktów do bezpiecznego miejsca w dolnej części tabeli.",
+        "W 2023 r. zdiagnozowano u niego pierwotne stwardniające zapalenie dróg żółciowych, a w 2024 r. raka dróg żółciowych w stadium czwartym, zanim w zeszłym roku rozpoczął opiekę paliatywną.",
+        "W jednym sezonie utrzymał klubowy rekord 24 czystych kont w pierwszej lidze, gdy w 2002 roku drużyna Baggies zapewniła sobie awans do Premier League."
       ]
     },
     {
-      "id": "sport-2-811488",
+      "id": "sport-7-9f9957",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Ronaldo odebrał puchar. Spójrz, kto znajdował się na scenie",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:27",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290863/ronaldo-odebral-puchar-spojrz-kto-znajdowal-sie-na-scenie",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c3cae717de8_68499755.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Cristiano Ronaldo sprawił sobie kapitalny prezent przed świętami.",
+        "Wraz z Al-Nassr sięgnął po Superpuchar Arabii Saudyjskiej.",
+        "Uwagę zwraca obecność wyjątkowego gościa podczas ceremonii dekoracji."
+      ],
+      "extended_paragraphs": [
+        "Cristiano Ronaldo sprawił sobie kapitalny prezent przed świętami. Wraz z Al-Nassr sięgnął po Superpuchar Arabii Saudyjskiej. Uwagę zwraca obecność wyjątkowego gościa podczas ceremonii dekoracji.",
+        "Skomentuj Cristiano Ronaldo sprawił sobie kapitalny prezent przed świętami. Wraz z Al-Nassr sięgnął po Superpuchar Arabii Saudyjskiej. Uwagę zwraca obecność wyjątkowego gościa podczas ceremonii dekoracji.",
+        "Wśród zgromadzonych na scenie dygnitarzy znalazł się bowiem Gianni Infantino. Szwajcar przybył do Kuwejtu na zaproszenie prezesa tamtejszej federacji piłkarskiej. O wizycie szefa FIFA poinformowano już w przeddzień finału.",
+        "Na trybunach zasiedli również m.in. saudyjski minister sportu, książę Abdulaziz bin Turki Al-Faisal, a także następca tronu i premier Kuwejtu. Co ciekawe, kraj ten po raz pierwszy gościł uczestników wspomnianych rozgrywek.",
+        "Podopieczni Ange Postecoglou pokonali Al-Ahli 3:1. Portugalczyk wpisał się na listę strzelców w 72. minucie, wykorzystując wywalczony przez siebie rzut karny. Do siatki trafili również Rakan Al-Ghamdi i Sadio Mane. Honorową bramkę dla pokonanych zdobył Ivan Toney."
+      ]
+    },
+    {
+      "id": "sport-1-d717b9",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Są w dołku. Teraz jeszcze to. Chodzi o gwiazdy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "23:02",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/koszykowka/1290876/sa-w-dolku-teraz-jeszcze-to-chodzi-o-gwiazdy",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c51b02d61e6_25143007.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Philadelphia 76ers przeżywają trudny okres.",
+        "A mają coraz więcej kłopotów.",
+        "W środowym spotkaniu z Houston Rockets będą musieli poradzić sobie bez dwóch największych gwiazd - LeBrona Jamesa i Joela Embiida."
+      ],
+      "extended_paragraphs": [
+        "Philadelphia 76ers przeżywają trudny okres. A mają coraz więcej kłopotów. W środowym spotkaniu z Houston Rockets będą musieli poradzić sobie bez dwóch największych gwiazd - LeBrona Jamesa i Joela Embiida.",
+        "Skomentuj Philadelphia 76ers przeżywają trudny okres. A mają coraz więcej kłopotów. W środowym spotkaniu z Houston Rockets będą musieli poradzić sobie bez dwóch największych gwiazd - LeBrona Jamesa i Joela Embiida.",
+        "Philadelphia 76ers przegrali pięć z sześciu ostatnich spotkań w lidze NBA . Dodatkowo mają teraz spore problemy kadrowe. W starciu z Houston Rockets , dzień przed Bożym Narodzeniem, zabraknie LeBrona Jamesa ze względu na problemy z dolnym odcinkiem pleców oraz Joela Embiida , który zmaga się ze skręceniem lewego stawu skokowego i stłuczeniem kości.",
+        "- Nie mieliśmy jeszcze takiego prawdziwego momentu, w którym musielibyśmy zmierzyć się z rzeczywistością... Zdecydowanie nie wpadamy jeszcze w panikę - powiedział skrzydłowy.",
+        "W obecnym sezonie Sixers wygrali pięć z sześciu meczów bez Jamesa , a pod nieobecność obu gwiazd zanotowali dwa zwycięstwa i jedną porażkę. Jedynym zespołem, który pokonał ich w takich okolicznościach, byli właśnie Rockets. W listopadzie ekipa z Houston wygrała przed własną publicznością 131:93, zadając rywalom najdotkliwszą porażkę w sezonie."
+      ]
+    },
+    {
+      "id": "sport-2-bc7b29",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Van Gerwen przechodzi, ale nasiona spadają na Ally Pally",
+      "original_title": "Van Gerwen through but seeds tumble at Ally Pally",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:57",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/529f/live/1fc9cc20-ff19-11f1-857b-116d6e26972c.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Trzykrotny zwycięzca Michael van Gerwen daje pokaz kliniczny, aby awansować do Mistrzostw Świata PDC w ostatnich 32.",
+        "spotkaniach, ale są też poważne niepokoje.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Michael van Gerwen zdobył ostatni ze swoich trzech tytułów mistrza świata w 2019 roku Trzykrotny zwycięzca Michael van Gerwen dał pokaz kliniczny, pokonując Keane'a Barry'ego i awansując do trzeciej rundy Mistrzostw Świata PDC."
+      ],
+      "extended_paragraphs": [
+        "Trzykrotny zwycięzca Michael van Gerwen daje pokaz kliniczny, aby awansować do Mistrzostw Świata PDC w ostatnich 32. spotkaniach, ale są też poważne niepokoje.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia: Michael van Gerwen zdobył ostatni ze swoich trzech tytułów mistrza świata w 2019 roku",
+        "Trzykrotny zwycięzca Michael van Gerwen dał pokaz kliniczny, pokonując Keane'a Barry'ego i awansując do trzeciej rundy Mistrzostw Świata PDC.",
+        "Holender przez ostatnie cztery lata po niemal dekadzie dominacji borykał się z problemami, ale w ciągu ostatnich kilku miesięcy widać było oznaki powrotu do formy.",
+        "Podobnie było w tym przypadku, gdy van Gerwen zakończył pierwszego seta na prostych nogach dzięki dwóm przełamaniom w rzucie."
+      ]
+    },
+    {
+      "id": "sport-3-15908b",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Przed meczem z Izraelem mówił o \"ludobójstwie\". Jest reakcja UEFA",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:57",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290865/przed-meczem-z-izraelem-mowil-o-ludobojstwie-jest-reakcja-uefa",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c3fd08fb573_56302147.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA.",
+        "Sprawa dotyczy jego wypowiedzi przed wrześniowym spotkaniem Ligi Narodów z Izraelem.",
+        "Skomentuj Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA."
+      ],
+      "extended_paragraphs": [
+        "Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA. Sprawa dotyczy jego wypowiedzi przed wrześniowym spotkaniem Ligi Narodów z Izraelem.",
+        "Skomentuj Heimir Hallgrimsson, selekcjoner reprezentacji Irlandii, otrzymał oficjalne ostrzeżenie od UEFA. Sprawa dotyczy jego wypowiedzi przed wrześniowym spotkaniem Ligi Narodów z Izraelem.",
+        "W połowie września, przy okazji ogłaszania powołań, Islandczyk został zapytany o atmosferę wokół nadchodzących spotkań. - Nie gramy z ludobójstwem, gramy przeciwko ludobójstwu. Gramy przeciwko Izraelowi, nie gramy z Izraelem - wypalił szkoleniowiec.",
+        "Na portalu X ukazał się następnie komunikat izraelskiego związku, którego przedstawiciele zarzucili trenerowi \"głupotę, ignorancję i hipokryzję\". Sam Hallgrimsson kilka dni później przyznał, że użył niewłaściwego słowa. Zaznaczył jednak, że przystąpienie do rywalizacji nie oznacza aprobaty dla działań Izraela w Strefie Gazy.",
+        "Przypomnijmy, że w Irlandii wielokrotnie apelowano o bojkot wspomnianych meczów. Ostatecznie większość kadrowiczów opowiedziała się za ich rozegraniem. Z udziału zrezygnował natomiast bramkarz Gavin Bazunu (więcej -> TUTAJ )."
+      ]
+    },
+    {
+      "id": "sport-5-35394b",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Klub odezwał się do Paulo Sousy. Szykuje się powrót?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:37",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290866/klub-odezwal-sie-do-paulo-sousy-szykuje-sie-powrot",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/61c8a52a61ab80_22359445.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Paulo Sousa może wrócić do Serie A.",
+        "Portugalczyk znalazł się w kręgu zainteresowań US Lecce, które pilnie poszukuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco.",
+        "Jak informuje Nicolo Schira, porozumienie jest możliwe."
+      ],
+      "extended_paragraphs": [
+        "Paulo Sousa może wrócić do Serie A. Portugalczyk znalazł się w kręgu zainteresowań US Lecce, które pilnie poszukuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco. Jak informuje Nicolo Schira, porozumienie jest możliwe.",
+        "1 Komentarz Paulo Sousa może wrócić do Serie A. Portugalczyk znalazł się w kręgu zainteresowań US Lecce, które pilnie poszukuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco. Jak informuje Nicolo Schira, porozumienie jest możliwe.",
+        "Paulo Sousa może ponownie pracować we Włoszech . Jak wynika z informacji znanego dziennikarza Nicolo Schiry, US Lecce skontaktowało się z portugalskim szkoleniowcem w sprawie objęcia stanowiska trenera.",
+        "55-latek ma być zainteresowany powrotem do Serie A i zadeklarował gotowość do podjęcia nowego wyzwania. Na razie nie ma jednak informacji o porozumieniu między stronami.",
+        "Lecce pilnie potrzebuje nowego szkoleniowca po rozstaniu z Eusebio Di Francesco . Decyzja zapadła po serii niekorzystnych wyników, której kulminacją była wysoka porażka 1:5 z Interem Mediolan . Była to już szósta kolejna domowa przegrana zespołu w Serie A. Władze klubu zdecydowały się na zmianę na ławce, ponieważ drużyna znalazła się w trudnej sytuacji w tabeli i musi walczyć o utrzymanie."
+      ]
+    },
+    {
+      "id": "sport-6-6fe09c",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 120 mln dolarów, 94 mln funtów, 130 mln dolarów) o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [
+        "120 mln dolarów",
+        "94 mln funtów",
+        "130 mln dolarów"
+      ],
+      "title": "Woods skorzysta ze zwolnienia z pieniędzy związanych z karierą, aby zagrać w Tour 2027",
+      "original_title": "Woods to use career money exemption to play on 2027 Tour",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:25",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Tiger Woods postanawia aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed ostatecznym terminem przypadającym na środę.",
+        "Tiger Woods zdecydował się aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed środowym terminem.",
+        "Posunięcie to pozwoliło Amerykaninowi, który 30 grudnia skończy 51 lat, zachować uprawnienia i zachować elastyczność opcji gry na rok 2027 i kolejne lata, po jego długiej nieobecności."
+      ],
+      "extended_paragraphs": [
+        "Tiger Woods postanawia aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed ostatecznym terminem przypadającym na środę.",
+        "Tiger Woods zdecydował się aktywować zwolnienie z listy 25 najlepszych zawodników w swojej karierze, aby móc wziąć udział w PGA Tour 2027 przed środowym terminem.",
+        "Posunięcie to pozwoliło Amerykaninowi, który 30 grudnia skończy 51 lat, zachować uprawnienia i zachować elastyczność opcji gry na rok 2027 i kolejne lata, po jego długiej nieobecności.",
+        "Zwolnienie to jednorazowy karnet dla najlepiej zarabiających w historii Tourów i obejmuje jeden dla 25 najlepszych zawodników w karierze i drugi dla 50 najlepszych.",
+        "Woods, 15-krotny mistrz głównych zawodów, kwalifikuje się do obu zawodów i zajmuje drugie miejsce na liście zarobków turnieju z kwotą ponad 120 mln dolarów (94 mln funtów), za innym Amerykaninem i numerem jeden na świecie Scottiem Schefflerem ze 130 mln dolarów (101 mln funtów)."
+      ]
+    },
+    {
+      "id": "sport-8-811488",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1943,198 +2165,6 @@
         "Angielski Harry Kane mógł być w kolejce do obrony trofeum, ale długoterminowa kontuzja w Bayernie Monachium prawdopodobnie rozwiała te nadzieje.",
         "Podobnie w kategorii kobiet będzie można podziwiać Alexię Putellas, która po raz trzeci zdobyła nagrodę w 2026 r. w London City Lioness, do której dołączyła z Barcelony w lipcu.",
         "Puchar Świata Kobiet w Brazylii latem przyszłego roku będzie dla jej zawodniczek największą areną międzynarodową."
-      ]
-    },
-    {
-      "id": "sport-3-481efe",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Burza w Niemczech. Gwiazdor Bayernu uderza w legendy klubu",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:54",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290839/burza-w-niemczech-gwiazdor-bayernu-uderza-w-legendy-klubu",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/5d752e1391a327_11174003.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Jonathan Tah stanął w obronie Jamala Musiali.",
-        "Zdaniem \"Bilda\" obrońca Bayernu Monachium oczekuje, że Uli Hoeness i Karl-Heinz Rummenigge przeproszą jego kolegę z drużyny.",
-        "Skomentuj Jonathan Tah stanął w obronie Jamala Musiali."
-      ],
-      "extended_paragraphs": [
-        "Jonathan Tah stanął w obronie Jamala Musiali. Zdaniem \"Bilda\" obrońca Bayernu Monachium oczekuje, że Uli Hoeness i Karl-Heinz Rummenigge przeproszą jego kolegę z drużyny.",
-        "Skomentuj Jonathan Tah stanął w obronie Jamala Musiali. Zdaniem \"Bilda\" obrońca Bayernu Monachium oczekuje, że Uli Hoeness i Karl-Heinz Rummenigge przeproszą jego kolegę z drużyny.",
-        "Rozmowa z 30-latkiem została nagrana 16 grudnia, a światło dzienne ujrzała sześć dni później. Reprezentant Niemiec gościł w podcaście \"Alles gesagt?\" tygodnika \"Die Zeit\".",
-        "W pytaniu dotyczącym kontrowersyjnych wypowiedzi nie padły nazwiska obu działaczy. Zdaniem \"Bilda\" kontekst nie pozostawiał jednak wątpliwości.",
-        "Stoper zaznaczył, że nie wie, jakie rozmowy odbyły się za kulisami. W jego ocenie nie potrzeba publicznych deklaracji. Wystarczyłoby przyznanie się do błędu w cztery oczy."
-      ]
-    },
-    {
-      "id": "sport-4-39cc77",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Doumbe oskarża Paula o chaotyczne ważenie",
-      "original_title": "Doumbe charges Paul at chaotic weigh-in",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:53",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Cedric Doumbe szarżuje Jake’a Paula podczas gorącego ważenia przed walką w wadze cruiser w Dubaju.",
-        "Cedric Doumbe zaatakował Jake’a Paula podczas gorącego, uroczystego ważenia przed walką w wadze cruiser w Dubaju.",
-        "Paul (29 l.) zmierzy się w Wigilię Bożego Narodzenia z 34-letnim francuskim mistrzem kickboxingu i mieszanym mistrzem sztuk walki Doumbe przez osiem rund."
-      ],
-      "extended_paragraphs": [
-        "Cedric Doumbe szarżuje Jake’a Paula podczas gorącego ważenia przed walką w wadze cruiser w Dubaju.",
-        "Cedric Doumbe zaatakował Jake’a Paula podczas gorącego, uroczystego ważenia przed walką w wadze cruiser w Dubaju.",
-        "Paul (29 l.) zmierzy się w Wigilię Bożego Narodzenia z 34-letnim francuskim mistrzem kickboxingu i mieszanym mistrzem sztuk walki Doumbe przez osiem rund.",
-        "Po tym, jak obaj mężczyźni bez problemu osiągnęli limit 14. 4 funtów, Paul odepchnął Doumbe podczas ich ostatniej konfrontacji, po czym Francuz próbował zaatakować YouTubera, który stał się bokserem.",
-        "Ochrona była na miejscu, aby powstrzymać Doumbe przed dotarciem do Paula, a zawodnik został eskortowany ze sceny w walce wręcz."
-      ]
-    },
-    {
-      "id": "sport-5-9f9852",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Flick ma plan na wielki talent Barcy. 16-latek dołącza do pierwszego zespołu",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:50",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1290840/flick-ma-plan-na-wielki-talent-barcy-16-latek-dolacza-do-pierwszego-zespolu",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c250bc13869_82805159.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Sześć goli, asysta i srebrny medal mistrzostw świata do lat 17.",
-        "Ebrima Tunkara wrócił z Kataru, a w FC Barcelonie już czekał na niego plan.",
-        "Hansi Flick chce mieć jedną z największych pereł La Masii na co dzień pod swoją opieką."
-      ],
-      "extended_paragraphs": [
-        "Sześć goli, asysta i srebrny medal mistrzostw świata do lat 17. Ebrima Tunkara wrócił z Kataru, a w FC Barcelonie już czekał na niego plan. Hansi Flick chce mieć jedną z największych pereł La Masii na co dzień pod swoją opieką.",
-        "1 Komentarz Sześć goli, asysta i srebrny medal mistrzostw świata do lat 17. Ebrima Tunkara wrócił z Kataru, a w FC Barcelonie już czekał na niego plan. Hansi Flick chce mieć jedną z największych pereł La Masii na co dzień pod swoją opieką.",
-        "Rok 2026 był dla młodego Hiszpana wyjątkowy. W lutym, jeszcze jako 15-latek, zadebiutował w rezerwach FC Barcelony , w czerwcu został wybrany najlepszym piłkarzem mistrzostw Europy do lat 17, a w grudniu zachwycił na mundialu w tej samej kategorii wiekowej.",
-        "Ebrima Tunkara był jedną z największych gwiazd reprezentacji Hiszpanii, która w Katarze dotarła do finału mistrzostw świata. To właśnie on zdobył jedyną bramkę dla swojego zespołu w przegranym 1:3 starciu z Włochami.",
-        "Zaledwie cztery dni po finale, 17 grudnia, nastolatek pojawił się na treningu pierwszego zespołu FC Barcelony. Towarzyszył mu inny ze świeżo upieczonych wicemistrzów świata, Jordi Pesquer."
-      ]
-    },
-    {
-      "id": "sport-6-1f2895",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Arsenal musi „zminimalizować ryzyko” dla Saki-Artety",
-      "original_title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:59",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Mikel Arteta mówi, że Arsenal musi „minimalizować wszelkie ryzyko”, w miarę jak Bukayo Saka jest coraz bliżej powrotu do gry w pierwszym składzie.",
-        "Reporter Arsenalu Opublikowano 4 godziny temu Mikel Arteta mówi, że Arsenal musi „minimalizować wszelkie ryzyko”, ponieważ Bukayo Saka jest coraz bliżej powrotu do gry w pierwszym składzie.",
-        "Arteta mówił już wcześniej o tym, jak Saka powinien dążyć do tego, aby być dostępnym na poziomie „60–70” meczów w sezonie, co według menedżera „teraz już osiągnął”, rzucając wyzwanie skrzydłowemu, aby dorównał elitarnym zawodnikom piłki nożnej."
-      ],
-      "extended_paragraphs": [
-        "Mikel Arteta mówi, że Arsenal musi „minimalizować wszelkie ryzyko”, w miarę jak Bukayo Saka jest coraz bliżej powrotu do gry w pierwszym składzie.",
-        "Reporter Arsenalu Opublikowano 4 godziny temu Mikel Arteta mówi, że Arsenal musi „minimalizować wszelkie ryzyko”, ponieważ Bukayo Saka jest coraz bliżej powrotu do gry w pierwszym składzie.",
-        "Arteta mówił już wcześniej o tym, jak Saka powinien dążyć do tego, aby być dostępnym na poziomie „60–70” meczów w sezonie, co według menedżera „teraz już osiągnął”, rzucając wyzwanie skrzydłowemu, aby dorównał elitarnym zawodnikom piłki nożnej.",
-        "Oczekuje się, że 25-latek dołączy do treningów pierwszego składu w nadchodzących dniach, a w niedzielę Kanonierzy zmierzą się z Crystal Palace.",
-        "„Nie będziemy go spieszyć z powrotem. Chcemy mieć naprawdę, naprawdę pewność, kiedy wróci, że jest w dobrej formie i zminimalizować wszelkie ryzyko”. – powiedział Arteta zapytany o osiągnięcia sportowe Saki."
-      ]
-    },
-    {
-      "id": "sport-7-a4fd9d",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Starks flirtował z triple-double! PGE Start zdobył Gryfię",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:48",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/koszykowka/1290834/starks-flirtowal-z-triple-double-pge-start-zdobyl-gryfie",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2c253e5f2c63_30110157.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Tyler Cheese był dobrze dysponowany, ale to PGE Start Lublin po świetnej trzeciej kwarcie wygrał w Słupsku 89:78 i to drużyna Wojciecha Kamińskiego może mówić o spokojnych świętach Bożego Narodzenia.",
-        "Skomentuj Tyler Cheese był dobrze dysponowany, ale to PGE Start Lublin po świetnej trzeciej kwarcie wygrał w Słupsku 89:78 i to drużyna Wojciecha Kamińskiego może mówić o spokojnych świętach Bożego Narodzenia.",
-        "Energa Trefl Sopot wygrał, Tasomix Rosiek Stal Ostrów Wielkopolski wygrywa, Energa Czarni Słupsk zaczynają odstawać."
-      ],
-      "extended_paragraphs": [
-        "Tyler Cheese był dobrze dysponowany, ale to PGE Start Lublin po świetnej trzeciej kwarcie wygrał w Słupsku 89:78 i to drużyna Wojciecha Kamińskiego może mówić o spokojnych świętach Bożego Narodzenia.",
-        "Skomentuj Tyler Cheese był dobrze dysponowany, ale to PGE Start Lublin po świetnej trzeciej kwarcie wygrał w Słupsku 89:78 i to drużyna Wojciecha Kamińskiego może mówić o spokojnych świętach Bożego Narodzenia.",
-        "Energa Trefl Sopot wygrał, Tasomix Rosiek Stal Ostrów Wielkopolski wygrywa, Energa Czarni Słupsk zaczynają odstawać. Ich jedenasta porażka w dwunastym meczu w tym sezonie stała się faktem.",
-        "Tym razem Czarnych pokonał PGE Start Lublin, wygrywając trzecią kwartę 26:17 i wtedy przejmując kontrolę nad meczem. Goście triumfowali ostatecznie 89:78 i odnieśli trzecie zwycięstwo w swoich czwartym ostatnim meczu. Święta Bożego Narodzenia będą w Lublinie wesołe i spokojne.",
-        "Tyler Cheese rzucił 23 punkty, wykorzystując 10 na 18 rzutów z gry, Djordje Dimitrijević dodał 18 oczek, ale to było za mało. Czarni w całym spotkaniu trafili tylko... 6 na 25 rzutów za trzy. Trudno o korzystny wynik, rzucając tak słabo i to u siebie."
-      ]
-    },
-    {
-      "id": "sport-8-6b2947",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Strażak i hodowca psów przewodników Soutar walczy",
-      "original_title": "Firefighter & guide-dog raiser Soutar battles through",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:24",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Szkot Alan Soutar wygrywa wyczerpujący, pięciosetowy mecz z Australijczykiem Raymondem Smithem i awansuje do trzeciej rundy Mistrzostw Świata PDC.",
-        "Źródło zdjęcia, Press Association Autor: Callum Matthews Dziennikarz sportowy BBC Opublikowano 2 godziny temu Szkot Alan Soutar stoczył wyczerpujący, pięciosetowy mecz z Australijczykiem Raymondem Smithem i awansował do trzeciej rundy Mistrzostw Świata PDC.",
-        "Oprócz gry w rzutki Soutar od ponad 20 lat jest strażakiem, a w domu w Arbroath wraz z żoną trenuje psy przewodniki."
-      ],
-      "extended_paragraphs": [
-        "Szkot Alan Soutar wygrywa wyczerpujący, pięciosetowy mecz z Australijczykiem Raymondem Smithem i awansuje do trzeciej rundy Mistrzostw Świata PDC.",
-        "Źródło zdjęcia, Press Association Autor: Callum Matthews Dziennikarz sportowy BBC Opublikowano 2 godziny temu Szkot Alan Soutar stoczył wyczerpujący, pięciosetowy mecz z Australijczykiem Raymondem Smithem i awansował do trzeciej rundy Mistrzostw Świata PDC.",
-        "Oprócz gry w rzutki Soutar od ponad 20 lat jest strażakiem, a w domu w Arbroath wraz z żoną trenuje psy przewodniki.",
-        "48-latek służył w 29. Królewskiej Artylerii Komandosów armii brytyjskiej, zanim został strażakiem.",
-        "Jego zwycięstwo 3:2 nad Smithem, który w pierwszej rundzie oszołomił trzeciego rozstawionego Gerwyna Price’a, po raz pierwszy od 2023 roku zapewnia mu awans do trzeciej rundy."
       ]
     }
   ],
@@ -2248,7 +2278,7 @@
       ]
     },
     {
-      "id": "rynki-5-e2c5af",
+      "id": "rynki-7-e2c5af",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -2265,7 +2295,7 @@
       "time": "17:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/astarta-sfinalizowala-sprzedaz-spolki-rolnej-9243793.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/1/785f181c53f0ce-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/2/2/cbeb06dd33a8d3-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2279,7 +2309,38 @@
       ]
     },
     {
-      "id": "rynki-1-99c7cc",
+      "id": "rynki-1-7666ea",
+      "entity_tag": "Orlen (GPW: PKN)",
+      "sector": "Energetyka & Paliwa",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Michał Łotoszyński wiceprezesem Orlenu d. finansowych",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:40",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/michal-lotoszynski-wiceprezesem-orlenu-d-finansowych-9243880.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Rada nadzorcza Orlenu powołała Michała Łotoszyńskiego z początkiem 28 grudnia 2026 roku na funkcję wiceprezesa ds.",
+        "finansowych trwającej kadencji - podał Orlen w komunikacie.",
+        "Jak podano, Łotoszyński to menedżer wyższego szczebla i ekspert finansowy z ponad 25-letnim doświadczeniem w zarządzaniu finansami, kontrolingu, restrukturyzacji, procesach M&A oraz nadzorze korporacyjnym."
+      ],
+      "extended_paragraphs": [
+        "Rada nadzorcza Orlenu powołała Michała Łotoszyńskiego z początkiem 28 grudnia 2026 roku na funkcję wiceprezesa ds. finansowych trwającej kadencji - podał Orlen w komunikacie.",
+        "Jak podano, Łotoszyński to menedżer wyższego szczebla i ekspert finansowy z ponad 25-letnim doświadczeniem w zarządzaniu finansami, kontrolingu, restrukturyzacji, procesach M&A oraz nadzorze korporacyjnym.",
+        "W ostatnich latach pełnił funkcję członka zarządu ds. finansowych w PKP Cargo. Wcześniej zasiadał w zarządach spółek z sektorów nieruchomości, IT i usług, pełniąc funkcję członka zarządu ds. finansowych w PZU Tower, Arcus oraz Arcus Systemy Informatyczne.",
+        "Pod koniec listopada rada nadzorcza Orlenu odwołała Sławomira Jędrzejczyka ze stanowiska wiceprezesa ds. finansowych oraz Marka Balawejdera ze stanowiska wiceprezesa ds. Consumers and Products.(PAP Biznes)"
+      ]
+    },
+    {
+      "id": "rynki-3-99c7cc",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2296,7 +2357,7 @@
       "time": "18:45",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/spolka-zalezna-gk-immobile-ma-list-intencyjny-ws-kupna-ghelamco-hotel-9243808.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/8/82216e487002a2-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2310,7 +2371,7 @@
       ]
     },
     {
-      "id": "rynki-3-d1d21e",
+      "id": "rynki-5-d1d21e",
       "entity_tag": "LPP (GPW: LPP)",
       "sector": "Odzież & Retail",
       "market_impact": "LOW",
@@ -2328,7 +2389,7 @@
       "time": "18:40",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/lpp-ma-porozumienie-ws-opcji-put-dla-udzialow-w-re-trading-9243807.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/1/785f181c53f0ce-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2342,37 +2403,6 @@
         "Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana.",
         "Spółka LPP zrzekła się roszczenia o zapłatę niezapłaconej części ceny za 5 proc. udziałów w Re Trading w łącznej kwocie 4,74 mln USD.",
         "\"Zrzeczenie się przez spółkę roszczenia o zapłatę pozostałej części ceny nie wpływa na sytuację finansową i rachunkową spółki. Całość wierzytelności z tytułu niezapłaconej ceny za udziały w Re Trading została objęta odpisem aktualizującym, o którym spółka informowała w raporcie bieżącym nr 23/2025. Porozumienie nie pociąga za sobą żadnych zdarzeń i operacji księgowych dotyczących historycznych czy przyszłych wyników\" - napisano."
-      ]
-    },
-    {
-      "id": "rynki-7-fdf003",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 17,4 mln) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "17,4 mln"
-      ],
-      "title": "NWZ mPay upoważniło zarząd do skupu akcji własnych",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:45",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/nwz-mpay-upowaznilo-zarzad-do-skupu-akcji-wlasnych-9243789.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/6/9/663ed7264204bb-thumb-1000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych w okresie do 31 grudnia 2030 roku - wynika z uchwał NWZ.",
-        "Cena nabycia akcji ma być nie niższa niż 0,3 zł za sztukę i nie wyższa niż 1 zł za sztukę.",
-        "Kluczowe wartości wskazane w publikacji: 17,4 mln."
-      ],
-      "extended_paragraphs": [
-        "NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych w okresie do 31 grudnia 2030 roku - wynika z uchwał NWZ.",
-        "Cena nabycia akcji ma być nie niższa niż 0,3 zł za sztukę i nie wyższa niż 1 zł za sztukę. (PAP Biznes)"
       ]
     },
     {

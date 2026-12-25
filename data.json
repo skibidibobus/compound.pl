@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.359",
-    "last_updated": "2026-12-25 00:26",
+    "last_updated": "2026-12-25 06:40",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,195",
-      "change": "+4.51%",
+      "price": "$49,732",
+      "change": "+4.08%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,558",
-      "change": "+1.83%",
+      "price": "$1,573",
+      "change": "+1.82%",
       "is_positive": true
     },
     {
@@ -910,6 +910,42 @@
   ],
   "rynki": [
     {
+      "id": "rynki-1-e123bb",
+      "entity_tag": "GUS / Makro Polska",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "1,5 proc.",
+        "2,2 proc.",
+        "3 proc."
+      ],
+      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
+      ],
+      "extended_paragraphs": [
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
+        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
+        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
+      ]
+    },
+    {
       "id": "rynki-2-b07022",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
@@ -929,7 +965,7 @@
       "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
         "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
@@ -1016,43 +1052,7 @@
       ]
     },
     {
-      "id": "rynki-7-6de115",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 148 tys., 150 tys., 345 tys.) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "148 tys.",
-        "150 tys.",
-        "345 tys."
-      ],
-      "title": "Brakuje nowych biur w Polsce. Czynsze pójdą w górę",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/e/0c1922f4d99e4e-948-567-0-219-6084-3645.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr.",
-        "W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL.",
-        "Eksperci przewidują w przyszłym roku stabilizację popytu."
-      ],
-      "extended_paragraphs": [
-        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
-        "fot. Grand Warszawski / / Shutterstock \"Na koniec trzeciego kwartału 2026 roku w Polsce w budowie znajdowało się zaledwie 345 tys. m kw. powierzchni biurowej, z czego niemal połowa w Warszawie. Z kolei we Wrocławiu, drugim co do wielkości regionalnym rynku biurowym w Polsce, nie realizowano żadnego nowego projektu. Deweloperzy pozostają ostrożni ze względu na koszty finansowania oraz niepewność dotyczącą przyszłych wycen nieruchomości. Nowych projektów możemy spodziewać się przede wszystkim w najlepszych lokalizacjach, gdzie poziom czynszów uzasadnia ekonomicznie realizację inwestycji. Nie przewidujemy jednak znaczącego wzrostu aktywności deweloperskiej w nadchodzącym roku\" – powiedział, cytowany w komunikacie prasowym, Jan Jakub Zombirt, Head of Research, JLL w Polsce.",
-        "Według ekspertów w 2027 roku najwięcej nowej powierzchni trafi na rynek w Warszawie, Poznaniu i Krakowie.",
-        "Kolejne lata nie przyniosą większych zmian: do 2030 roku średnia roczna nowa podaż na głównych rynkach będzie się kształtować w przedziale 130–150 tys. m kw.",
-        "Według szacunków JLL popyt na biura w całym 2026 roku zamknie się wynikiem na poziomie ok. 1,59 mln m kw., nieznacznie wyższym niż w 2025 roku."
-      ]
-    },
-    {
-      "id": "rynki-1-faa210",
+      "id": "rynki-3-faa210",
       "entity_tag": "Bank Pekao (GPW: PEO)",
       "sector": "Bankowość",
       "market_impact": "LOW",
@@ -1069,7 +1069,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1083,7 +1083,7 @@
       ]
     },
     {
-      "id": "rynki-3-4845fb",
+      "id": "rynki-5-4845fb",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1112,7 +1112,7 @@
       ]
     },
     {
-      "id": "rynki-5-a7ca3e",
+      "id": "rynki-7-a7ca3e",
       "entity_tag": "Ropa Naftowa",
       "sector": "Surowce Energetyczne",
       "market_impact": "LOW",
@@ -1345,7 +1345,7 @@
         "Meta zapowiedziała, że złoży apelację, twierdząc, że decyzja została podjęta na podstawie „nieprawidłowej oceny” jej produktów i zabezpieczeń prywatności.",
         "Gigant technologiczny był „odpowiedzialny za oferowanie okularów bez wystarczająco skutecznych zabezpieczeń chroniących prywatność innych osób” – stwierdził Sąd Okręgowy w Amsterdamie.",
         "Okulary napędzane sztuczną inteligencją i wyposażone w aparat budzą obawy grup konsumenckich na całym świecie dotyczące prywatności, jest to jednak jedno z najsurowszych ograniczeń nałożonych dotychczas na ten produkt.",
-        "Meta oświadczyła, że ​​złoży odwołanie od decyzji tymczasowej, która jej zdaniem została „oparta na nieprawidłowej ocenie działania naszych produktów i mechanizmów ochrony prywatności”.",
+        "Meta oświadczyła, że ​​złoży odwołanie od decyzji tymczasowej, która jej zdaniem została „oparta na błędnej ocenie działania naszych produktów i mechanizmów ochrony prywatności”.",
         "Orzeczenie zabrania także Meta wykorzystywania filmów osób mieszkających w Holandii do szkolenia sztucznej inteligencji."
       ]
     },
@@ -1419,7 +1419,7 @@
   ],
   "tech": [
     {
-      "id": "tech-1-0e4d93",
+      "id": "tech-3-0e4d93",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "HIGH",
@@ -1579,7 +1579,39 @@
       ]
     },
     {
-      "id": "tech-3-63507e",
+      "id": "tech-1-dc658f",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Rowerem na wojnę? Brytyjczycy dorzucili do pedałów wojskową wyrzutnię rakiet",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "03:04",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/wojskowe-rowery-elektryczne-black-bata",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/wojskowe-rowery-elektryczne-black-bata.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Gdybym zobaczył taki pojazd w grze komputerowej, najpewniej uznałbym, że deweloperzy nieco przesadzili z fantazją.",
+        "Brytyjska firma MotiveXQ postanowiła jednak połączyć elektrycznego czterokołowca z pedałami i wyrzutnię rakiet, tworząc tym samym jeden z najdziwniejszych pojazdów wojskowych ostatnich miesięcy.",
+        "Za tym kuriozalnym połączeniem kryje się Black Bat, którego uzbrojoną wersję pokazał 19 grudnia Del DelaRonde, założyciel […] powrót Tech Testy Moto Nauka Publicystyka Grafika wygenerowana Chcesz czytać więcej treści jak „ Rowerem na wojnę?"
+      ],
+      "extended_paragraphs": [
+        "Gdybym zobaczył taki pojazd w grze komputerowej, najpewniej uznałbym, że deweloperzy nieco przesadzili z fantazją. Brytyjska firma MotiveXQ postanowiła jednak połączyć elektrycznego czterokołowca z pedałami i wyrzutnię rakiet, tworząc tym samym jeden z najdziwniejszych pojazdów wojskowych ostatnich miesięcy. Za tym kuriozalnym połączeniem kryje się Black Bat, którego uzbrojoną wersję pokazał 19 grudnia Del DelaRonde, założyciel […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Grafika wygenerowana",
+        "Chcesz czytać więcej treści jak „ Rowerem na wojnę? Brytyjczycy dorzucili do pedałów wojskową wyrzutnię rakiet \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Za tym kuriozalnym połączeniem kryje się Black Bat, którego uzbrojoną wersję pokazał 19 grudnia Del DelaRonde, założyciel i dyrektor generalny MotiveXQ. Chociaż na pierwszy rzut oka można potraktować tę konstrukcję jako wojskową ciekawostkę, to sam kierunek, jaki obrali Brytyjczycy, ma znacznie więcej sensu, niż sugeruje wygląd pojazdu.",
+        "Cztery szprychowe koła, kierownica niczym w rowerze, nisko osadzony fotel i napęd elektryczno-pedałowy. Tak prezentuje się podstawowy wariant Black Bata, który według producenta waży około 100 kg, rozwija prędkość ponad 80 km/h i może pokonać ponad 160 km. Co równie istotne, człowiek może prowadzić ten pojazd osobiście lub sterować nim zdalnie.",
+        "Czytaj też: Bombowiec startuje z 28 silnikami, wraca z czterema. Tak wygląda wojna XXI wieku"
+      ]
+    },
+    {
+      "id": "tech-5-63507e",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1611,38 +1643,6 @@
       ]
     },
     {
-      "id": "tech-5-817a83",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Ma dwa koła i silnik ze śmigłowca. Ktoś uznał, że właśnie takiego motocykla brakuje mu w garażu",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "13:52",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/motocykl-mtt-420gt-silnik-smiglowca",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/motocykl-mtt-420gt-silnik-smiglowca-3.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Stojak pod tylne koło, ładowarka do akumulatorów, wycieczka po fabryce i… szkolenie z obsługi motocykla.",
-        "Takie dodatki otrzyma nabywca wyjątkowego jednośladu, który właśnie zmienił właściciela w Stanach Zjednoczonych i akurat potrzeba przejścia dodatkowego szkolenia wcale mnie nie dziwi.",
-        "Doświadczenie z jazdy nawet najmocniejszymi motocyklami świata może tutaj nie wystarczyć."
-      ],
-      "extended_paragraphs": [
-        "Stojak pod tylne koło, ładowarka do akumulatorów, wycieczka po fabryce i… szkolenie z obsługi motocykla. Takie dodatki otrzyma nabywca wyjątkowego jednośladu, który właśnie zmienił właściciela w Stanach Zjednoczonych i akurat potrzeba przejścia dodatkowego szkolenia wcale mnie nie dziwi. Doświadczenie z jazdy nawet najmocniejszymi motocyklami świata może tutaj nie wystarczyć. Mowa o MTT 420GT 25th Anniversary […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Ma dwa koła i silnik ze śmigłowca. Ktoś uznał, że właśnie takiego motocykla brakuje mu w garażu \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Mowa o MTT 420GT 25th Anniversary Edition, czyli motocyklu, w którym za napęd odpowiada silnik turbinowy Rolls-Royce’a, znany m.in. ze śmigłowców Bell 206 JetRanger. O podobnej konstrukcji wspominałem już przy okazji motocykla PGM V8 z dwulitrowym silnikiem ośmiocylindrowym , ale tym razem mamy do czynienia z maszyną, która wymagała od inżynierów przemyślenia nawet tak podstawowych kwestii, jak hamowanie silnikiem czy uruchamianie napędu.",
-        "Amerykańska firma Marine Turbine Technologies zajmuje się budowaniem motocykli z silnikami turbinowymi już od 2000 roku. Jednak na 25-lecie tej działalności przygotowała wyjątkową odmianę modelu 420RR w postaci jedynego w swoim rodzaju 420GT. Karbonowe owiewki, pomarańczowy lakier, pasy z odsłoniętego włókna węglowego, a nawet wzór skórzanego siedziska nawiązują do konkretnego egzemplarza Forda GT z 2022 roku. Znacznie ciekawsze rzeczy dzieją się jednak pod owiewkami.",
-        "Czytaj też: Wielkie śruby zamiast spawanej ramy. Chińczycy mają wyjątkowy pomysł na motocykl V4",
-        "Sercem motocykla jest Rolls-Royce Allison M250-C20B o mocy znamionowej 313 kW (426 KM) i momencie obrotowym sięgającym według dokumentacji aukcyjnej 745 Nm. Nie jest to oczywiście silnik odrzutowy, który napędza motocykl za sprawą generowanego ciągu. Energia gorących gazów napędza oddzielną turbinę mocy, która za pośrednictwem wału, dwubiegowej automatycznej skrzyni biegów i łańcucha wprawia w ruch tylne koło."
-      ]
-    },
-    {
       "id": "tech-8-e4304d",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
@@ -1670,14 +1670,14 @@
         "Ryan Reynolds opowiada o zabawnych nowych dokumentach dla NatGeo – będącej swego rodzaju kontynuacją zeszłorocznego Underdogs",
         "Reynolds ponownie nawiązał współpracę z National Geographic przy tworzeniu nowego, zabawnego serialu dokumentalnego Animal Oddballs. Nie jest to do końca kontynuacja Underdogs i jest krótsza, ma tylko trzy odcinki. Ale oddaje tego samego swobodnego ducha, zachowując idealną równowagę między odkryciami naukowymi a dokładną historią naturalną, a wszystko to podane w charakterystycznym dla Reynoldsa ostrym, komicznym tonie. To idealna propozycja na walkę z poświątecznym złym samopoczuciem. „Ze wszystkich cudów, których byliśmy świadkami podczas tworzenia „Animal Oddballs”, najbardziej imponujące może być obserwowanie, jak cała nasza rodzina zgadza się co do tego, co obejrzeć, może być najbardziej imponujące” – stwierdził Reynolds w oświadczeniu. „To dosłownie jedyny raz, kiedy ktoś mnie słucha”.",
         "Tak jak poprzednio, w odcinkach różne dziwaczne stworzenia są uporządkowane według tematów: „Odważnie różne”, „Straszne dzieciaki” i „Zjadacze złomu”. Ekipa filmowa spędziła ponad 700 dni na pięciu kontynentach, rejestrując zachowanie tych bardzo niezwykłych stworzeń, wykorzystując do tego podwodne drony, robotykę sterowaną ruchem i specjalnie zbudowane systemy makrokamer.",
-        "Poznajemy samodekapitującego ślimaka morskiego; para świstaków ojciec i syn walcząca o terytorium; pingwiny skalne zjeżdżające po stromym klifie; mały pawian wpadający w złość; gatunek „wegetariańskiego” skaczącego pająka, który zamiast owadów zjada rośliny; oraz (pokazane na poniższym klipie) czarna matka-pająk tkaczka koronek, która pozwala swoim licznym pająkom pożreć ją, aby mogły przetrwać.",
+        "Poznajemy samodekapitującego ślimaka morskiego; para świstaków ojciec i syn walcząca o terytorium; pingwiny skalne zjeżdżające po stromym klifie; mały pawian wpadający w złość; gatunek „wegetariańskiego” skaczącego pająka, który zamiast owadów zjada rośliny; oraz (pokazane na poniższym klipie) czarna matka-pająk tkaczka koronek, która pozwala swoim licznym pająkom pożerać ją, aby mogły przetrwać.",
         "Entomolog Mark Eastburn był konsultantem naukowym ds. segmentów skaczących pająków, koncentrując się na niezwykłym gatunku wegetariańskim zwanym Bagheera kiplingi. Eastburn nazywa tę zmianę preferencji żywieniowych zmianą niszową, porównując Bagheerę do pokrewnego gatunku w Teksasie i Oklahomie oraz do innego skaczącego pająka, którego odkrył na akacji w Panamie, zwanego Frigga crocuta. „Bagheera wygląda bardzo podobnie do typowego skaczącego pająka” – powiedział. \"Trzymałem je w Meksyku w kubkach, karmiąc je muszkami owocowymi. Mogą przetrwać na diecie owadów, ale teraz mogą także przetwarzać materiał roślinny. A jeśli Bagheera przez jakiś czas nie jedzą roślin, w rzeczywistości przestają być wegetarianami.\""
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-1-475c20",
+      "id": "swiat-1-94f1b0",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "HIGH",
@@ -1685,67 +1685,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "\"Podstępne sługi piekła\" i \"wściekłe czarownice pokoju\". Miedwiediew złożył \"życzenia\" Europie",
+      "title": "Atak Rosji na Ukrainę mimo zawieszenia broni. Ponad 500 uderzeń, są ranni",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:56",
+      "time": "06:47",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/miedwiediew-zlozyl-zyczenia-europejczykom/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/v7/v7649stie8bnu5xxibs5hvo785jvbk65.png",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/atak-rosji-na-ukraine-mimo-zawieszenia-broni-ponad-500-uderzen-sa-ranni/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/sb/sbucix1fzhwdxcu6a61xfpdmykvioq55.png",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": true,
       "summary_points": [
-        "Na święta Bożego Narodzenia w krajach zachodnich życzę narodom cierpiącej Europy, aby jak najszybciej pozbyły się podstępnych sług piekła - napisał w mediach społecznościowych były prezydent i były premier Rosji Dmitrij Miedwiediew.",
-        "Kremlowski polityk znany z wrogich wobec Zachodu wpisów stwierdził, że ogień Świętej Inkwizycji musi zostać rozpalony na nowo.",
-        "Wiceprzewodniczący Rady Bezpieczeństwa Federacji Rosyjskiej i przewodniczący partii Jedna Rosja Dmitrij Miedwiediew , znany z ostrej krytyki Zachodu, złożył w Wigilię Europie \"życzenia\"."
+        "Cztery osoby zostały ranne wskutek ataków Rosjan na Zaporoże i rejon zaporoski - poinformował Iwan Fedorow, przewodniczący lokalnej rady obrony.",
+        "Łącznie w ciągu ostatniej doby odnotowano 516 uderzeń na 47 miejscowości, i to mimo trwającego świątecznego zawieszenia broni.",
+        "Ogółem odnotowano 516 ataków na 47 miejscowości w mieście Zaporoże i okolicznych regionach , w wyniku których uszkodzono domy, mieszkania i pojazdy – przekazał Fedorow."
       ],
       "extended_paragraphs": [
-        "Na święta Bożego Narodzenia w krajach zachodnich życzę narodom cierpiącej Europy, aby jak najszybciej pozbyły się podstępnych sług piekła - napisał w mediach społecznościowych były prezydent i były premier Rosji Dmitrij Miedwiediew. Kremlowski polityk znany z wrogich wobec Zachodu wpisów stwierdził, że ogień Świętej Inkwizycji musi zostać rozpalony na nowo.",
-        "Wiceprzewodniczący Rady Bezpieczeństwa Federacji Rosyjskiej i przewodniczący partii Jedna Rosja Dmitrij Miedwiediew , znany z ostrej krytyki Zachodu, złożył w Wigilię Europie \"życzenia\".",
-        "Nie zabrakło tam personalnych ataków na europejskich przywódców. Wymieniał m.in. prezydenta Francji, kanclerza Niemiec czy szefową Komisji Europejskiej .",
-        "\"Na święta Bożego Narodzenia w krajach zachodnich życzę narodom cierpiącej Europy, aby jak najszybciej pozbyły się podstępnych sług piekła , takich jak Macron, Merz... i wściekłych czarownic pokroju Ursuli (von der Leyen - red.) i Kai (Kallas, szefowej europejskiej dyplomacji - red.) \" - napisał Miedwiediew.",
-        "To jeden z wielu takich wpisów Miedwiediewa, który od momentu napaści Rosji na Ukrainę straszy zachodnie społeczeństwa i często obraża ich przywódców."
+        "Cztery osoby zostały ranne wskutek ataków Rosjan na Zaporoże i rejon zaporoski - poinformował Iwan Fedorow, przewodniczący lokalnej rady obrony. Łącznie w ciągu ostatniej doby odnotowano 516 uderzeń na 47 miejscowości, i to mimo trwającego świątecznego zawieszenia broni.",
+        "Ogółem odnotowano 516 ataków na 47 miejscowości w mieście Zaporoże i okolicznych regionach , w wyniku których uszkodzono domy, mieszkania i pojazdy – przekazał Fedorow.",
+        "Ukraina i Rosja rozpoczęły pierwsze z trzech świątecznych zawieszeń broni . W czwartek nie odnotowano żadnych poważnych ataków ani uderzeń, choć każda ze stron oskarżała drugą o naruszenia. Moskwa odrzuciła apel Kijowa o przedłużenie rozejmu.",
+        "W czwartkowej rozmowie z mediami prezydent USA Donald Trump wyraził nadzieję, że rozejm w Ukrainie, który obowiązuje w dniach 24-26 grudnia, będzie przestrzegany.",
+        "ZOBACZ: Rosyjski atak tuż przed zawieszeniem broni. Szturm czołgów zakończony katastrofą"
       ]
     },
     {
-      "id": "swiat-5-3970ff",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Big Tech” (Alphabet (NASDAQ: GOOGL)) (kluczowe liczby: 2,4 mld, 800 tys., 8 tys.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "2,4 mld",
-        "800 tys.",
-        "8 tys."
-      ],
-      "title": "Święty Mikołaj na radarach. Ile prezentów zostało już rozdanych?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:49",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/swiety-mikolaj-na-radarach/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/72/72u9bsqsiqqfvae4n6fx383n8i87ypvs.png",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Amerykańsko-kanadyjskie dowództwo obrony powietrznej NORAD po raz 71.",
-        "śledzi w Wigilię podróż Świętego Mikołaja dookoła świata.",
-        "Licznik dostarczonych prezentów przekroczył już 2,4 mld, a w ciągu pierwszych trzech godzin akcji stronę internetową programu odwiedzono ponad 800 tys. razy."
-      ],
-      "extended_paragraphs": [
-        "Amerykańsko-kanadyjskie dowództwo obrony powietrznej NORAD po raz 71. śledzi w Wigilię podróż Świętego Mikołaja dookoła świata. Licznik dostarczonych prezentów przekroczył już 2,4 mld, a w ciągu pierwszych trzech godzin akcji stronę internetową programu odwiedzono ponad 800 tys. razy.",
-        "Dowództwo Obrony Północnoamerykańskiej Przestrzeni Powietrznej i Kosmicznej (NORAD) prowadzi w czwartek doroczną akcję śledzenia podróży Świętego Mikołaja . W ramach tegorocznej edycji wolontariusze odbierają telefony od dzieci i rodzin, a postępy podróży można śledzić na bieżąco w internecie.",
-        "Według danych publikowanych w serwisie NORAD Tracks Santa około godz. 15 czasu polskiego sanie przeleciały nad Kioto w Japonii i kierowały się w stronę Hiroszimy . Dwie i pół godziny później były już nad Rosją. Liczba (stan na godz. 18:40 czasu polskiego - red.) dostarczonych prezentów przekroczyła 2,4 mld.",
-        "Jak poinformowało dowództwo na platformie X, w ciągu pierwszych trzech godzin tegorocznej akcji odnotowano już około 8 tys. połączeń telefonicznych, ok. 3 tys. połączeń internetowych oraz ponad 803 tys. odwiedzin na stronie akcji. Największą aktywność w statystykach połączeń utrzymywali użytkownicy z Wielkiej Brytanii .",
-        "Śledzenie lotu sań Świętego Mikołaja, ciągniętych przez renifery - w tym Rudolfa, to wieloletnia tradycja, która cieszy się zainteresowaniem dzieci i rodzin w wielu krajach świata . Podobne inicjatywy prowadzą także koncern Google oraz serwis monitorujący ruch samolotów Flightradar24."
-      ]
-    },
-    {
-      "id": "swiat-2-a6a741",
+      "id": "swiat-2-012ff2",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1753,59 +1717,59 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Zełenski i Putin twierdzą, że rozejm w dużej mierze zostanie utrzymany, ponieważ Ukraina i sojusznicy wzywają do jego przedłużenia",
-      "original_title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "title": "Papież modli się o „pokój bożonarodzeniowy” w związku z utrzymaniem rozejmu na Ukrainie i w Rosji",
+      "original_title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
       "is_foreign": true,
       "lang": "EN",
-      "time": "17:14",
+      "time": "05:56",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Ukraiński przywódca powiedział, że sytuacja w większości sektorów jest „spokojna”, podczas gdy jego rosyjski odpowiednik stwierdził, że „drobne naruszenia” nie mają „żadnych znaczących konsekwencji”.",
-        "Podpis pod rysunkiem: „Cisza nas przeraża”: Spokój związany z zawieszeniem broni niepokoi mieszkańców ukraińskiego miasta na pierwszej linii frontu Przywódcy Ukrainy i Rosji twierdzą, że obecne 48-godzinne zawieszenie broni w okresie świątecznym wydaje się obowiązywać pomimo doniesień o pewnych naruszeniach, ponieważ Kijów i kluczowi sojusznicy europejscy wezwali do jego przedłużenia na okres świąteczny.",
-        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że nie doszło do większych ataków powietrznych, a linia frontu jest w większości spokojna, ale są „zabici i ranni” w wyniku mniejszych ataków dronów, ostrzału i strzelanin."
+        "Komentarze papieża pojawiają się w związku z tym, że 48-godzinne świąteczne zawieszenie broni między Rosją a Ukrainą wydaje się w dużej mierze obowiązywać.",
+        "Źródło obrazu, Reuters Autor: Jaroslav Lukiv, opublikowano 25 grudnia 2026 r., 03:16 GMT Zaktualizowano 43 minuty temu Papież Leon XIV modlił się o „pokój bożonarodzeniowy” na całym świecie, prowadząc mszę wigilijną w Watykanie.",
+        "„Niech ten pokój Bożego Narodzenia rośnie i rozprzestrzenia się dzisiaj na cały świat” – powiedział papież w czwartek, nie wspominając o żadnych bieżących wojnach i konfliktach."
       ],
       "extended_paragraphs": [
-        "Ukraiński przywódca powiedział, że sytuacja w większości sektorów jest „spokojna”, podczas gdy jego rosyjski odpowiednik stwierdził, że „drobne naruszenia” nie mają „żadnych znaczących konsekwencji”.",
-        "Podpis pod rysunkiem: „Cisza nas przeraża”: Spokój związany z zawieszeniem broni niepokoi mieszkańców ukraińskiego miasta na pierwszej linii frontu",
-        "Przywódcy Ukrainy i Rosji twierdzą, że obecne 48-godzinne zawieszenie broni w okresie świątecznym wydaje się obowiązywać pomimo doniesień o pewnych naruszeniach, ponieważ Kijów i kluczowi sojusznicy europejscy wezwali do jego przedłużenia na okres świąteczny.",
-        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że nie doszło do większych ataków powietrznych, a linia frontu jest w większości spokojna, ale są „zabici i ranni” w wyniku mniejszych ataków dronów, ostrzału i strzelanin.",
-        "Prezydent Rosji Władimir Putin powiedział, że doszło do „kilku drobnych naruszeń, ale nie mają one znaczących konsekwencji”."
+        "Komentarze papieża pojawiają się w związku z tym, że 48-godzinne świąteczne zawieszenie broni między Rosją a Ukrainą wydaje się w dużej mierze obowiązywać.",
+        "Źródło obrazu, Reuters Autor: Jaroslav Lukiv, opublikowano 25 grudnia 2026 r., 03:16 GMT Zaktualizowano 43 minuty temu Papież Leon XIV modlił się o „pokój bożonarodzeniowy” na całym świecie, prowadząc mszę wigilijną w Watykanie.",
+        "„Niech ten pokój Bożego Narodzenia rośnie i rozprzestrzenia się dzisiaj na cały świat” – powiedział papież w czwartek, nie wspominając o żadnych bieżących wojnach i konfliktach.",
+        "Dzieje się tak, gdy 48-godzinne świąteczne zawieszenie broni między Rosją a Ukrainą – obecnie w ostatnim dniu – wydaje się w dużej mierze obowiązywać.",
+        "Prezydent Ukrainy Wołodymyr Zełenski powiedział, że nie doszło do większych rosyjskich ataków powietrznych, ale są „zabici i ranni” w wyniku mniejszych ataków dronów, ostrzału i strzelanin. Jego rosyjski odpowiednik Władimir Putin powiedział, że doszło do „pewnych drobnych naruszeń, ale nie mają one znaczących konsekwencji”."
       ]
     },
     {
-      "id": "swiat-3-8b7d9a",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
+      "id": "swiat-3-1abf95",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Świąteczne zawieszenie broni. Władimir Putin: Rozejm jest przestrzegany przez obie strony",
+      "title": "Donald Trump zadeklarował w sprawie pocisków do Ukrainy. \"Pilnie ich potrzebują\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "19:33",
+      "time": "06:26",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/rozejm-i-putin/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/7a/7a7j1x5bk5q7anfn14d6wm5x95kh9tyz.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/donald-trump-zadeklarowal-ws-dostaw-do-ukrainy-pilnie-ich-potrzebuja/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/io/io24ohgx6yw6iquaz21j7ortwai8fdrq.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Rosyjski przywódca Władimir Putin oświadczył w czwartek, że rozejm z Ukrainą jest przestrzegany przez obie strony - podała agencja Reutera.",
-        "Ukraiński Sztab Generalny poinformował jednak o ponad 100 naruszeniach ze strony Rosji.",
-        "Są zabici i ranni - podkreślono."
+        "USA pomogą Ukrainie zdobyć pociski do systemów obrony powietrznej Patriot - wynika z deklaracji Donalda Trumpa.",
+        "Słowa te padły w czasie trwającego trzydniowego zawieszenia broni między Moskwą a Kijowem.",
+        "Rozejm poprzedziły zmasowane ataki Rosjan, zginęło w nich co najmniej 13 ukraińskich cywili."
       ],
       "extended_paragraphs": [
-        "Rosyjski przywódca Władimir Putin oświadczył w czwartek, że rozejm z Ukrainą jest przestrzegany przez obie strony - podała agencja Reutera. Ukraiński Sztab Generalny poinformował jednak o ponad 100 naruszeniach ze strony Rosji. Są zabici i ranni - podkreślono.",
-        "W cytowanej przez Reutersa wypowiedzi dla rosyjskich mediów Putin zapewnił, że obie strony powstrzymują się od wzajemnych uderzeń w głąb swoich terytoriów. - Nie są prowadzone uderzenia artyleryjskie ani ataki rakietowe i lotnicze w głąb terytorium Rosji ani Ukrainy . Jeśli dochodzi do jakichś drobnych naruszeń, nie mają one dużego znaczenia. Zobaczymy, co będzie dalej - powiedział.",
-        "Wcześniej w czwartek Sztab Generalny Sił Zbrojnych Ukrainy przekazał na Facebooku, że od początku doby Rosja nie stosowała rakiet, bomb lotniczych ani zmasowanych ataków dronów . Odnotowano jednak \"naruszenia ze strony rosyjskiej na linii styczności oraz w gminach przyfrontowych\".",
-        "Według komunikatu sztabu \"łącznie do tej pory zarejestrowano ponad 100 naruszeń \", najwięcej w obwodzie donieckim, a także w obwodach: zaporoskim, dniepropietrowskim, sumskim, charkowskim i ługańskim (we wschodniej części Ukrainy). \"Ponad połowę (naruszeń) stanowią ostrzały artyleryjskie. Są zabici i ranni \" - dodano.",
-        "O sytuacji na froncie mówił również prezydent Ukrainy Wołodymyr Zełenski. \" Na większości odcinków frontu sytuacja pozostaje spokojna . Niestety, odnotowywane są również naruszenia ze strony rosyjskiej. Dochodziło do ataków dronami FPV, ostrzałów artyleryjskich, zrzucania ładunków z dronów oraz użycia broni strzeleckiej\" - poinformował na platformach społecznościowych."
+        "USA pomogą Ukrainie zdobyć pociski do systemów obrony powietrznej Patriot - wynika z deklaracji Donalda Trumpa. Słowa te padły w czasie trwającego trzydniowego zawieszenia broni między Moskwą a Kijowem. Rozejm poprzedziły zmasowane ataki Rosjan, zginęło w nich co najmniej 13 ukraińskich cywili.",
+        "Prezydent USA Donald Trump zapowiedział, że Stany Zjednoczone dostarczą Ukrainie pociski do systemów obrony powietrznej Patriot za pośrednictwem krajów europejskich. Nie ujawnił, kiedy pociski zostaną przekazane Ukrainie, ani jaka będzie ich liczba.",
+        "- Pomożemy im zdobyć pociski do systemów Patriot - powiedział w czwartek Trump w Mar-a-Lago na Florydzie. - Dostarczymy im pewną ich liczbę. Wysyłamy je do Europy, wysyłamy je do NATO. NATO za nie płaci, ale dostarczymy im trochę Patriotów. Pilnie ich potrzebują - dodał.",
+        "We wcześniejszej czwartkowej rozmowie z mediami Trump wyraził nadzieję, że rozejm w Ukrainie, który obowiązuje w dniach 24-26 grudnia, będzie przestrzegany .",
+        "Według strony ukraińskiej w czwartek nie odnotowano rosyjskich ataków rakietowych ani bombowych oraz zmasowanych uderzeń dronów. Doszło jednak do naruszeń zawieszenia broni. Rozejm poprzedziły zmasowane rosyjskie ataki, skierowane głównie na Kijów i Zaporoże . Zginęło co najmniej 13 osób, w tym dzieci, a ponad 50 zostało rannych."
       ]
     },
     {
@@ -1828,12 +1792,12 @@
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Żołnierze w pobliżu Sum mówią BBC, że nie zawahają się działać, jeśli będzie się wydawać, że siły rosyjskie przygotowują się do ataku.",
+        "Żołnierze w pobliżu Sum mówią BBC, że nie zawahają się działać, jeśli wydaje się, że siły rosyjskie przygotowują się do ataku.",
         "Podpis pod rysunkiem: „Cisza nas przeraża”: Spokój związany z zawieszeniem broni niepokoi mieszkańców ukraińskiego miasta na pierwszej linii frontu Jest poranek wigilijny, kilka godzin po rozpoczęciu dwudniowego zawieszenia broni między Rosją a Ukrainą.",
         "W ciasnym, ale schludnym podziemnym bunkrze w lesie niedaleko północno-wschodniego ukraińskiego miasta Sumy żołnierze 68."
       ],
       "extended_paragraphs": [
-        "Żołnierze w pobliżu Sum mówią BBC, że nie zawahają się działać, jeśli będzie się wydawać, że siły rosyjskie przygotowują się do ataku.",
+        "Żołnierze w pobliżu Sum mówią BBC, że nie zawahają się działać, jeśli wydaje się, że siły rosyjskie przygotowują się do ataku.",
         "Podpis pod rysunkiem: „Cisza nas przeraża”: Spokój związany z zawieszeniem broni niepokoi mieszkańców ukraińskiego miasta na pierwszej linii frontu",
         "Jest poranek wigilijny, kilka godzin po rozpoczęciu dwudniowego zawieszenia broni między Rosją a Ukrainą.",
         "W ciasnym, ale schludnym podziemnym bunkrze w lesie niedaleko północno-wschodniego ukraińskiego miasta Sumy żołnierze 68. Brygady Powietrznomobilnej pochylają się nad komputerami i skanują zamontowane na ścianach ekrany pod kątem naruszeń zawieszenia broni.",
@@ -1841,7 +1805,39 @@
       ]
     },
     {
-      "id": "swiat-6-753ddb",
+      "id": "swiat-5-8ff468",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "\"Niech rozprzestrzenia się na cały świat\". Apel papieża Leona XIV o pokój",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:05",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/niech-pokoj-bozego-narodzenia-rozprzestrzenia-sie-na-caly-swiat/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4z/4zkj3pwgn9cphzr1mnx3bafkxj9grtzp.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Papież Leon XIV podczas wigilijnej mszy świętej w Bazylice św.",
+        "Piotra wyraził nadzieję, że pokój Bożego Narodzenia rozprzestrzeni się na cały świat.",
+        "Papież podkreślił, że nawet w trudnych czasach istnieje nadzieja na pokój i lepszą przyszłość."
+      ],
+      "extended_paragraphs": [
+        "Papież Leon XIV podczas wigilijnej mszy świętej w Bazylice św. Piotra wyraził nadzieję, że pokój Bożego Narodzenia rozprzestrzeni się na cały świat. Papież podkreślił, że nawet w trudnych czasach istnieje nadzieja na pokój i lepszą przyszłość.",
+        "- Niech ten pokój Bożego Narodzenia wzrasta i rozprzestrzenia się dziś na cały świat - powiedział w homilii podczas wigilijnej mszy świętej w Bazylice św. Piotra Leon XIV.",
+        "- W Świętą Noc rozgrywa się skromna historia narodzin Dzieciątka, nieznana większości, z pozoru nic nieznacząca wobec tylu doniosłych wydarzeń, a jednak będąca jedynym w swoim rodzaju wydarzeniem zbawczym dla całego rodzaju ludzkości - dodał.",
+        "- Gdybyśmy w tamtych dniach zapytali kogoś o aktualną datę, nikomu nie przyszłoby do głowy odwoływać się do tego, co działo się w Betlejem, a przecież właśnie tam, choć nikt o tym nie wiedział, Bóg dawał swoją odpowiedź na poszukiwanie radości, światła, wolności, pokoju i życia, które ożywia pragnienia i wysiłki ludzi wszystkich czasów i zakątków świata - zauważył Leon XIV.",
+        "Papież zaznaczył, że przeznaczeniem Dzieciątka Jezus było to, by \"stać się dla swego ludu dobrym ojcem, potężnym królem, mądrym przewodnikiem oraz krzewicielem pokoju i sprawiedliwości\"."
+      ]
+    },
+    {
+      "id": "swiat-6-b3ddeb",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1849,11 +1845,11 @@
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Burza wigilijna przynosi chaos w lotach i ostrzeżenia o powodzi w USA",
-      "original_title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Burze wigilijne przynoszą chaos w lotach i ostrzeżenia powodziowe w USA",
+      "original_title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:14",
+      "time": "01:21",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
@@ -1862,13 +1858,13 @@
       "summary_points": [
         "Oprócz zakłóceń w podróży obowiązywały ostrzeżenia powodziowe dla obszarów przybrzeżnych Stanów Zjednoczonych i Kanady, w tym części Connecticut.",
         "Zimowe burze w całych Stanach Zjednoczonych sieją spustoszenie w podróżach wakacyjnych, ponieważ tysiące podróżnych boryka się z opóźnieniami, odwołaniami lotów i przesiadkami z powodu złej pogody.",
-        "Według usługi śledzenia lotów FlightAware w czwartek odwołano ponad 570 lotów do, do i z USA, a ponad 4800 było opóźnionych."
+        "Według usługi śledzenia lotów FlightAware w czwartek odwołano ponad 1200 lotów do, do i z USA, a ponad 6800 było opóźnionych."
       ],
       "extended_paragraphs": [
         "Oprócz zakłóceń w podróży obowiązywały ostrzeżenia powodziowe dla obszarów przybrzeżnych Stanów Zjednoczonych i Kanady, w tym części Connecticut.",
         "Zimowe burze w całych Stanach Zjednoczonych sieją spustoszenie w podróżach wakacyjnych, ponieważ tysiące podróżnych boryka się z opóźnieniami, odwołaniami lotów i przesiadkami z powodu złej pogody.",
-        "Według usługi śledzenia lotów FlightAware w czwartek odwołano ponad 570 lotów do, do i z USA, a ponad 4800 było opóźnionych.",
-        "Niektóre z najbardziej ruchliwych lotnisk na wschodnim wybrzeżu, w tym międzynarodowe lotnisko im. Johna F. Kennedy'ego (JFK) w Nowym Jorku i Newark Liberty International (EWR) w New Jersey, miały międzylądowania z powodu silnych wiatrów.",
+        "Według usługi śledzenia lotów FlightAware w czwartek odwołano ponad 1200 lotów do, do i z USA, a ponad 6800 było opóźnionych.",
+        "Niektóre z najbardziej ruchliwych lotnisk na wschodnim wybrzeżu, w tym międzynarodowe lotnisko im. Johna F. Kennedy'ego w Nowym Jorku i Newark Liberty International w New Jersey, miały międzylądowania z powodu silnych wiatrów.",
         "Narodowa Służba Meteorologiczna (NWS) również wydała zalecenia powodziowe dla części wschodnich Stanów Zjednoczonych, a w czwartkowe popołudnie kierowcy musieli stawić czoła zalanym ulicom w niektórych częściach Connecticut."
       ]
     },
@@ -1939,6 +1935,38 @@
       ]
     },
     {
+      "id": "sport-5-0301fc",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "To był jej rok. Polska królowa zachwyciła świat [OPINIA]",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:02",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/la/1290741/to-byl-jej-rok-polska-krolowa-zachwycila-swiat-opinia",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2be1c7f07992_71839484.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "To, czego w drugiej połowie tegorocznego sezonu dokonała Klaudia Kazimierska, najlepiej oprawić w złotą ramkę.",
+        "Narodziła się nowa wielka gwiazda nie tylko polskiej, ale i światowej lekkoatletyki.",
+        "1 Komentarz To, czego w drugiej połowie tegorocznego sezonu dokonała Klaudia Kazimierska, najlepiej oprawić w złotą ramkę."
+      ],
+      "extended_paragraphs": [
+        "To, czego w drugiej połowie tegorocznego sezonu dokonała Klaudia Kazimierska, najlepiej oprawić w złotą ramkę. Narodziła się nowa wielka gwiazda nie tylko polskiej, ale i światowej lekkoatletyki.",
+        "1 Komentarz To, czego w drugiej połowie tegorocznego sezonu dokonała Klaudia Kazimierska, najlepiej oprawić w złotą ramkę. Narodziła się nowa wielka gwiazda nie tylko polskiej, ale i światowej lekkoatletyki.",
+        "Czy Klaudii Kazimierskiej, która w niezwykły sposób wbiegła na szczyt świata w biegu na 1500 metrów, czy może bardziej klasyfikacji medalowej z mistrzostw Europy w Birmingham, gdzie kłuł w oczy brak złotego krążka dla Biało-Czerwonych, pierwszy raz od 20 lat?",
+        "Na pewno ostatnie 12 miesięcy w wykonaniu naszych lekkoatletów wlały nadzieję, że coś drgnęło. I że rozpoczęliśmy powolny powrót do europejskiej czołówki. To na razie musi nam wystarczyć.",
+        "Gdy po zwycięstwie na zawodach Athlos, Amerykanka Chloe Abbot założyła jej na głowę koronę, Klaudia Kazimierska rzeczywiście mogła się poczuć jak królowa biegu na 1500 metrów. To było ze wszech miar symboliczne. W ciągu dosłownie kilku tygodni Polka przeobraziła się z czołowej biegaczki w Europie na absolutną gwiazdę światowej lekkoatletyki."
+      ]
+    },
+    {
       "id": "sport-4-103180",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
@@ -1971,39 +1999,43 @@
       ]
     },
     {
-      "id": "sport-1-420f94",
-      "entity_tag": "Formuła 1",
-      "sector": "Motorsport",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Nie chce być szefem Ferrari. \"Mam dość problemów\"",
+      "id": "sport-7-dd0a6d",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "MEDIUM",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 930 tys. zł, 28,48 mln zł, 33,42 mln zł) o wpływie sklasyfikowanym jako MEDIUM.",
+      "key_metrics": [
+        "930 tys. zł",
+        "28,48 mln zł",
+        "33,42 mln zł"
+      ],
+      "title": "Miliony w biznesie Kubiaka. Są najnowsze dane",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:53",
+      "time": "06:00",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/formula-1/1290952/nie-chce-byc-szefem-ferrari-mam-dosc-problemow",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6479f823ad6cc5_73226664.jpg",
+      "source_url": "https://sportowefakty.wp.pl/siatkowka/1290953/miliony-w-biznesie-kubiaka-sa-najnowsze-dane",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2dd3c45bad35_33227699.png",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "David Coulthard znalazł idealnego kandydata na nowego szefa Ferrari w F1.",
-        "Zdaniem Szkota zespół z Maranello powinien przejąć Guenther Steiner.",
-        "Problem w tym, że sam zainteresowany nie chce słyszeć o takiej możliwości."
+        "Michał Kubiak przed laty zainwestował w produkcję ozdób świątecznych.",
+        "Spółka, w której były kapitan reprezentacji Polski ma 25 proc. udziałów, mimo spadku przychodów ze sprzedaży wypracowała blisko 930 tys. zł zysku netto.",
+        "Skomentuj Michał Kubiak przed laty zainwestował w produkcję ozdób świątecznych."
       ],
       "extended_paragraphs": [
-        "David Coulthard znalazł idealnego kandydata na nowego szefa Ferrari w F1. Zdaniem Szkota zespół z Maranello powinien przejąć Guenther Steiner. Problem w tym, że sam zainteresowany nie chce słyszeć o takiej możliwości.",
-        "Skomentuj David Coulthard znalazł idealnego kandydata na nowego szefa Ferrari w F1. Zdaniem Szkota zespół z Maranello powinien przejąć Guenther Steiner. Problem w tym, że sam zainteresowany nie chce słyszeć o takiej możliwości.",
-        "Odejście Frederica Vasseura z Ferrari sprawiło, że na rynku transferowym Formuły 1 zrobiło się niezwykle ciekawie. W ostatnich dniach z posadą szefa legendarnej ekipy łączono m.in. Massimo Rivolę i Christiana Hornera . Tymczasem z dość nieoczekiwaną propozycją wyszedł David Coulthard .",
-        "Zdaniem byłego kierowcy F1, w Maranello potrzebują kogoś, kto będzie odporny na wewnętrzne rozgrywki polityczne i nie będzie bał się sprzeciwić przełożonym. Wszystkie te warunki ma spełniać Gunther Steiner . - Nie ma sensu stawiać kogoś na czele zespołu, a później mówić mu, co ma robić - stwierdził Coulthard w podcaście \"Up To Speed\".",
-        "Szkot zwrócił uwagę na to, że Steiner mówi po włosku, ma doświadczenie w budowaniu zespołu F1 od podstaw, a przede wszystkim potrafi samodzielnie podejmować decyzje. Zażartował też, że na takim wyborze szefa Ferrari skorzystaliby twórcy serialu \"Drive to Survive\" na Netfliksie."
+        "Michał Kubiak przed laty zainwestował w produkcję ozdób świątecznych. Spółka, w której były kapitan reprezentacji Polski ma 25 proc. udziałów, mimo spadku przychodów ze sprzedaży wypracowała blisko 930 tys. zł zysku netto.",
+        "Skomentuj Michał Kubiak przed laty zainwestował w produkcję ozdób świątecznych. Spółka, w której były kapitan reprezentacji Polski ma 25 proc. udziałów, mimo spadku przychodów ze sprzedaży wypracowała blisko 930 tys. zł zysku netto.",
+        "Michał Kubiak kontynuuje karierę w Azerbejdżanie, gdzie reprezentuje barwy Ordu VK. Jeszcze przed rozstaniem z drużyną narodową dwukrotny mistrz świata zaangażował się w biznes niezwiązany ze sportem. Został jednym ze wspólników pilskiej spółki MAG, zajmującej się produkcją dekoracji świątecznych.",
+        "O kulisach przedsięwzięcia przyjmujący opowiedział w kwietniu 2026 roku w podcaście Łukasza Kadziewicza \"W cieniu sportu\". Jak przypomniał \"Przegląd Sportowy Onet\", na przełomie 2016 i 2017 r, siatkarz otrzymał propozycję odkupienia udziałów od jednego ze wspólników. Według danych rejestrowych w grudniu 2017 r. dołączył do grona właścicieli firmy i wszedł w skład jej zarządu.",
+        "Historia przedsiębiorstwa sięga 1994 roku. Jak poinformował w listopadzie Urząd Miasta Piły, inspiracją do rozpoczęcia produkcji ozdób bożonarodzeniowych była bombka, którą Jerzy Jasiński otrzymał od swojej matki. Z niewielkiego rodzinnego biznesu wyrosła firma zatrudniająca obecnie około 120 osób."
       ]
     },
     {
-      "id": "sport-3-c9bbae",
+      "id": "sport-1-f3a4c9",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2011,59 +2043,59 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "\"Nie bierz tego za pewnik\". Poruszające życzenia od Kliczki",
+      "title": "Żużlowy buntownik, który dotrzymał słowa. Ostatnie lata to pasmo koszmarnych kontuzji",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:31",
+      "time": "06:30",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/boks/1290951/nie-bierz-tego-za-pewnik-poruszajace-zyczenia-od-kliczki",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d809388c986_49007048.jpg",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1290375/zuzlowy-buntownik-ktory-dotrzymal-slowa-ostatnie-lata-to-pasmo-koszmarnych-kontu",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6a388706e484e6_19271046.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Władimir Kliczko złożył świąteczne życzenia, ale nie poprzestał na życzeniu spokoju.",
-        "Były mistrz świata w boksie przypomniał, że dla wielu Ukraińców bezpieczeństwo i możliwość spotkania z bliskimi pozostają marzeniem.",
-        "Skomentuj Władimir Kliczko złożył świąteczne życzenia, ale nie poprzestał na życzeniu spokoju."
+        "W świecie czarnego sportu, często zamkniętym w sztywnych ramach i utartych schematach, Tai Woffinden pojawił się jak powiew rock’n’rolla.",
+        "Wytatuowany od stóp do głów, bezkompromisowy na torze i poza nim, a przede wszystkim genialny na motocyklu Skomentuj W świecie czarnego sportu, często zamkniętym w sztywnych ramach i utartych schematach, Tai Woffinden pojawił się jak powiew rock’n’rolla.",
+        "Żużel miał we krwi - jego ojciec, Rob Woffinden , sam ścigał się na torze i to on był pierwszym mentorem, mechanikiem i największym kibicem młodego talentu."
       ],
       "extended_paragraphs": [
-        "Władimir Kliczko złożył świąteczne życzenia, ale nie poprzestał na życzeniu spokoju. Były mistrz świata w boksie przypomniał, że dla wielu Ukraińców bezpieczeństwo i możliwość spotkania z bliskimi pozostają marzeniem.",
-        "Skomentuj Władimir Kliczko złożył świąteczne życzenia, ale nie poprzestał na życzeniu spokoju. Były mistrz świata w boksie przypomniał, że dla wielu Ukraińców bezpieczeństwo i możliwość spotkania z bliskimi pozostają marzeniem.",
-        "\"A gdyby to, co uznajesz za oczywiste, było tym, o czym ktoś inny marzy w te święta?\" - tym pytaniem Władimir Kliczko rozpoczął swoje bożonarodzeniowe przesłanie. Jak napisał, życie w Ukrainie codziennie przypomina mu o wartości pokoju, bezpieczeństwa i czasu spędzanego z najbliższymi. Zwrócił się przy tym nie tylko do rodaków, lecz także do mieszkańców Europy, prosząc, by spojrzeli na to, co dzieje się w Zaporożu i Chersoniu.",
-        "Kliczko pisał o rosyjskich atakach niszczących domy i miejsca, w których przez pokolenia toczyło się życie mieszkańców. Podkreślił, że dzieje się to w Europie, w XXI wieku. W jego przesłaniu świąteczny obraz rodziny zgromadzonej razem zderza się z doświadczeniem ludzi, którzy nie mogą być pewni, czy ich dom pozostanie bezpieczny.",
-        "ZOBACZ WIDEO: \"Jedna z najlepszych gal\". Dyrektor KSW podsumował to, co stało się w Gliwicach"
+        "W świecie czarnego sportu, często zamkniętym w sztywnych ramach i utartych schematach, Tai Woffinden pojawił się jak powiew rock’n’rolla. Wytatuowany od stóp do głów, bezkompromisowy na torze i poza nim, a przede wszystkim genialny na motocyklu",
+        "Skomentuj W świecie czarnego sportu, często zamkniętym w sztywnych ramach i utartych schematach, Tai Woffinden pojawił się jak powiew rock’n’rolla. Wytatuowany od stóp do głów, bezkompromisowy na torze i poza nim, a przede wszystkim genialny na motocyklu",
+        "Choć urodził się w angielskim Scunthorpe, jego serce i mentalność ukształtowało australijskie słońce w Perth, dokąd rodzina przeniosła się, gdy Tai Woffinden miał zaledwie cztery lata. Żużel miał we krwi - jego ojciec, Rob Woffinden , sam ścigał się na torze i to on był pierwszym mentorem, mechanikiem i największym kibicem młodego talentu.",
+        "Gdy rodzina wróciła do Wielkiej Brytanii, by pchnąć karierę nastolatka na szerokie wody, Tai szybko zaczął rzucać wyzwanie starszym. Sielanka skończyła się jednak brutalnie w 2010 roku. Rob Woffinden przegrał walkę z nowotworem. Dla 20-letniego wówczas chłopaka, który dopiero co zadebiutował w elitarnym cyklu Grand Prix, był to potężny cios.",
+        "ZOBACZ WIDEO: Koszmarny wypadek mistrza Polski. Walka o powrót do zdrowia kosztuje fortunę"
       ]
     },
     {
-      "id": "sport-5-fac0e9",
-      "entity_tag": "Sport & Biznes",
+      "id": "sport-3-e743d7",
+      "entity_tag": "Sport Światowy",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Kolejne wspólne święta w Polsce. Ich miłość zaczęła się w internecie",
+      "title": "Świątek - Paolini: 350 zł bonusu w Superbet za wygraną Polki | kod BETWP",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "19:52",
+      "time": "06:15",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/siatkowka/1290949/kolejne-wspolne-swieta-w-polsce-ich-milosc-zaczela-sie-w-internecie",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2d720771d011_61197254.jpg",
+      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1290881/swiatek-paolini-350-zl-bonusu-w-superbet-za-wygrana-polki-kod-betwp",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/69d7a544cb2b65_25152610.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Wilfredo Leon zamieścił na Instagramie świąteczne zdjęcie z żoną Małgorzatą.",
-        "Pozują objęci przed choinką, a siatkarz składa życzenia w trzech językach.",
-        "Za tym kadrem kryje się historia znajomości, która zaczęła się od wiadomości w sieci."
+        "W pierwszy dzień świąt Iga Świątek wróci do rywalizacji, mierząc się z Jasmine Paolini w turnieju The Six.",
+        "Z tej okazji Superbet przygotował promocję, w której można zdobyć 350 zł bonusu za zwycięstwo polskiej tenisistki.",
+        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów W pierwszy dzień świąt Iga Świątek wróci do rywalizacji, mierząc się z Jasmine Paolini w turnieju The Six."
       ],
       "extended_paragraphs": [
-        "Wilfredo Leon zamieścił na Instagramie świąteczne zdjęcie z żoną Małgorzatą. Pozują objęci przed choinką, a siatkarz składa życzenia w trzech językach. Za tym kadrem kryje się historia znajomości, która zaczęła się od wiadomości w sieci.",
-        "2 Komentarze Wilfredo Leon zamieścił na Instagramie świąteczne zdjęcie z żoną Małgorzatą. Pozują objęci przed choinką, a siatkarz składa życzenia w trzech językach. Za tym kadrem kryje się historia znajomości, która zaczęła się od wiadomości w sieci.",
-        "Na opublikowanym przez Wilfredo Leona zdjęciu widać udekorowaną choinkę i prezenty, ale przede wszystkim jego i Małgorzatę. Sportowiec dołączył do fotografii życzenia po angielsku, polsku i hiszpańsku. To krótkie przypomnienie, jak wiele światów spotkało się w ich rodzinie: Leon urodził się na Kubie, a jego żona pochodzi z Polski.",
-        "Ich znajomość rozpoczęła się w 2011 r. Małgorzata chciała początkowo przeprowadzić wywiad z młodym siatkarzem. Zanim zobaczyli się na żywo, przez wiele miesięcy wymieniali wiadomości w internecie. Pierwsza okazja do spotkania nadarzyła się podczas turnieju Ligi Światowej w Gdańsku. Leon wspominał później, że zobaczenie Małgorzaty na żywo było dla niego miłym zaskoczeniem.",
-        "Początki związku wymagały cierpliwości. Widywali się głównie wtedy, gdy Małgorzata przyjeżdżała na zagraniczne mecze Leona albo odwiedzała go na Kubie. On nie mógł po prostu polecieć do niej na wakacje. Jak wyjaśniał w serii \"Drużyna Mistrzów\" WP SportoweFakty, jego paszport pozostawał w dyspozycji państwa i otrzymywał go na potrzeby wyjazdów z reprezentacją."
+        "W pierwszy dzień świąt Iga Świątek wróci do rywalizacji, mierząc się z Jasmine Paolini w turnieju The Six. Z tej okazji Superbet przygotował promocję, w której można zdobyć 350 zł bonusu za zwycięstwo polskiej tenisistki.",
+        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
+        "Za Igą Świątek wymagający sezon. Polka zakończyła rok na dziewiątej pozycji w rankingu WTA, a jej największym sukcesem był triumf w turnieju w Toronto. Jesienią musiała przedwcześnie zakończyć występy z powodu urazu lewego uda. Teraz wraca na kort, aby sprawdzić formę przed nowym sezonem.",
+        "W piątek 25 grudnia o godzinie 10:30 Świątek zmierzy się z Jasmine Paolini w ćwierćfinale pokazowego turnieju The Six w koreańskim Inchon. W imprezie wystąpią również Jelena Rybakina, Mirra Andriejewa, Aryna Sabalenka i Naomi Osaka.",
+        "Na świąteczny pojedynek Superbet przygotował ofertę dla nowych graczy. Prawidłowe wytypowanie zwycięstwa Igi Świątek pozwoli zdobyć 350 zł bonusu."
       ]
     },
     {
@@ -2096,38 +2128,6 @@
         "Paulowi wielokrotnie przeszkadzała siła ciosu Doumbe podczas trudnych zawodów, zanim niszczycielski lewy sierpowy rzucił go na płótno w Coca-Cola Arena, nie mogąc pokonać hrabiego.",
         "29-latek obiecał, że zakończy karierę w boksie, jeśli przegra z Doumbe, który stoczył dopiero swoją drugą walkę w zawodowym boksie. Kiedy jednak wydawało się, że budzący podziały Amerykanin już miał odwiesić rękawiczki, na ring wszedł londyńczyk KSI, którego prawdziwe nazwisko brzmi Olajide Olayinka Williams Olatunji.",
         "W scenach bardziej pasujących do scenariusza świata wrestlingu, para wymieniała się obelgami i omawiała przyszłą walkę, zanim musieli zostać rozdzieleni."
-      ]
-    },
-    {
-      "id": "sport-7-43f691",
-      "entity_tag": "Formuła 1",
-      "sector": "Motorsport",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Szef Ferrari na pół etatu. Oto co działo się w fabryce",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:00",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/formula-1/1290948/szef-ferrari-na-pol-etatu-oto-co-dzialo-sie-w-fabryce",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/67f4cb14546125_96115395.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Zaskakujące doniesienia z Włoch po odejściu Frederica Vasseura z Ferrari.",
-        "Jak ujawnił \"Motorsport\", Francuz miał spędzać w fabryce w Maranello zaledwie trzy dni w tygodniu.",
-        "W pozostałym czasie zajmował się własnymi sprawami."
-      ],
-      "extended_paragraphs": [
-        "Zaskakujące doniesienia z Włoch po odejściu Frederica Vasseura z Ferrari. Jak ujawnił \"Motorsport\", Francuz miał spędzać w fabryce w Maranello zaledwie trzy dni w tygodniu. W pozostałym czasie zajmował się własnymi sprawami.",
-        "1 Komentarz Zaskakujące doniesienia z Włoch po odejściu Frederica Vasseura z Ferrari. Jak ujawnił \"Motorsport\", Francuz miał spędzać w fabryce w Maranello zaledwie trzy dni w tygodniu. W pozostałym czasie zajmował się własnymi sprawami.",
-        "Frederic Vasseur miał przywrócić Ferrari dawny blask i zakończyć wieloletnie oczekiwanie włoskiego zespołu na mistrzostwo świata Formuły 1 . Po czterech sezonach spędzonych w Maranello Francuz pożegnał się jednak ze stanowiskiem, a na jaw wychodzą kolejne kulisy jego pracy.",
-        "Dość zaskakującymi informacjami podzielił się Franco Nugnes z włoskiej edycji \"Motorsportu\". Jeden z najlepiej poinformowanych dziennikarzy w padoku F1 ujawnił, jak wyglądał tydzień pracy byłego już szefa Ferrari.",
-        "Według Nugnesa, Vasseur poza weekendami wyścigowymi pojawiał się w siedzibie zespołu w Maranello tylko przez trzy dni w tygodniu. W pozostałym czasie miał zajmować się własnymi sprawami. Włoski dziennikarz porównał sposób funkcjonowania Francuza do pracy konsultanta."
       ]
     },
     {
@@ -2165,6 +2165,42 @@
   ],
   "gielda": [
     {
+      "id": "rynki-1-e123bb",
+      "entity_tag": "GUS / Makro Polska",
+      "sector": "Makroekonomia",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "1,5 proc.",
+        "2,2 proc.",
+        "3 proc."
+      ],
+      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
+      ],
+      "extended_paragraphs": [
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
+        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
+        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
+      ]
+    },
+    {
       "id": "rynki-2-b07022",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
@@ -2184,7 +2220,7 @@
       "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
         "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
@@ -2271,43 +2307,7 @@
       ]
     },
     {
-      "id": "rynki-7-6de115",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 148 tys., 150 tys., 345 tys.) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "148 tys.",
-        "150 tys.",
-        "345 tys."
-      ],
-      "title": "Brakuje nowych biur w Polsce. Czynsze pójdą w górę",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/e/0c1922f4d99e4e-948-567-0-219-6084-3645.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr.",
-        "W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL.",
-        "Eksperci przewidują w przyszłym roku stabilizację popytu."
-      ],
-      "extended_paragraphs": [
-        "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
-        "fot. Grand Warszawski / / Shutterstock \"Na koniec trzeciego kwartału 2026 roku w Polsce w budowie znajdowało się zaledwie 345 tys. m kw. powierzchni biurowej, z czego niemal połowa w Warszawie. Z kolei we Wrocławiu, drugim co do wielkości regionalnym rynku biurowym w Polsce, nie realizowano żadnego nowego projektu. Deweloperzy pozostają ostrożni ze względu na koszty finansowania oraz niepewność dotyczącą przyszłych wycen nieruchomości. Nowych projektów możemy spodziewać się przede wszystkim w najlepszych lokalizacjach, gdzie poziom czynszów uzasadnia ekonomicznie realizację inwestycji. Nie przewidujemy jednak znaczącego wzrostu aktywności deweloperskiej w nadchodzącym roku\" – powiedział, cytowany w komunikacie prasowym, Jan Jakub Zombirt, Head of Research, JLL w Polsce.",
-        "Według ekspertów w 2027 roku najwięcej nowej powierzchni trafi na rynek w Warszawie, Poznaniu i Krakowie.",
-        "Kolejne lata nie przyniosą większych zmian: do 2030 roku średnia roczna nowa podaż na głównych rynkach będzie się kształtować w przedziale 130–150 tys. m kw.",
-        "Według szacunków JLL popyt na biura w całym 2026 roku zamknie się wynikiem na poziomie ok. 1,59 mln m kw., nieznacznie wyższym niż w 2025 roku."
-      ]
-    },
-    {
-      "id": "rynki-1-faa210",
+      "id": "rynki-3-faa210",
       "entity_tag": "Bank Pekao (GPW: PEO)",
       "sector": "Bankowość",
       "market_impact": "LOW",
@@ -2324,7 +2324,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/4/2ce22f1888d615-thumb-1000.jpg",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2338,7 +2338,7 @@
       ]
     },
     {
-      "id": "rynki-3-4845fb",
+      "id": "rynki-5-4845fb",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2367,7 +2367,7 @@
       ]
     },
     {
-      "id": "rynki-5-a7ca3e",
+      "id": "rynki-7-a7ca3e",
       "entity_tag": "Ropa Naftowa",
       "sector": "Surowce Energetyczne",
       "market_impact": "LOW",

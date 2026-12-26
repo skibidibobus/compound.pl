@@ -3,10 +3,10 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.360",
-    "last_updated": "2026-12-26 03:44",
+    "last_updated": "2026-12-26 10:43",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
-    "foreign_translated_count": 19,
+    "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -81,17 +81,17 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,462",
-      "change": "+0.09%",
-      "is_positive": true
+      "price": "$49,015",
+      "change": "-2.99%",
+      "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,574",
-      "change": "+0.55%",
-      "is_positive": true
+      "price": "$1,566",
+      "change": "-3.22%",
+      "is_positive": false
     },
     {
       "symbol": "WIG20",
@@ -910,39 +910,39 @@
   ],
   "rynki": [
     {
-      "id": "rynki-1-e123bb",
-      "entity_tag": "GUS / Makro Polska",
-      "sector": "Makroekonomia",
+      "id": "rynki-1-726128",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN (kluczowe liczby: 21 tys. zł, 9%, 1%); stabilizuje oczekiwania dotyczące kosztu pieniądza.",
       "key_metrics": [
-        "1,5 proc.",
-        "2,2 proc.",
-        "3 proc."
+        "21 tys. zł",
+        "9%",
+        "1%"
       ],
-      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
+      "title": "Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
       "time": "06:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/0/0/059cb902692078-948-568-97-0-2560-1536.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": true,
       "summary_points": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
+        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki.",
+        "Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków.",
+        "Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach."
       ],
       "extended_paragraphs": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
-        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
-        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
+        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
+        "fot. Grafika wygenerowana przy użyciu AI / / Gemini Płaca w górnictwie wyniosła ponad 21 tys. zł brutto. Urzędnicy wyliczyli średnią też dla innych branż Listopadowe nagrody z okazji Barbórki podbiły średnie wynagrodzenia w górnictwie do ponad 21 tys. zł brutto – wynika z najnowszych danych GUS. Jednak przeciętne wynagrodzenia w dużych przedsiębiorstwach niefinansowych rosną coraz wolniej, potwierdzając coraz mniejszą presję płacową w gospodarce. Realne płace rosły drugi miesiąc z rzędu w tempie 2,5 procent.",
+        "MKu / B.pl Nagłe odbicie w polskim przemyśle. Ekonomiści wskazali, co napędza wzrost Produkcja sprzedana przemysłu w Polsce wzrosła w listopadzie 2026 roku o 9% w ujęciu rocznym, przebijając oczekiwania ekonomistów, choć w porównaniu z październikiem zmniejszyła się o 1% - podał Główny Urząd Statystyczny. GUS zaznacza, że na wysoki odczyt roczny wpłynął m.in. efekt bazy, ale analitycy wskazują też na wyraźny impuls inwestycyjny",
+        "W III kw. 2026 r. ceny działek budowlanych w Polsce znów biły rekordy, choć tempo wzrostu w mniejszych miejscowościach lekko wyhamowało. W Warszawie po raz pierwszy w historii padła bariera 1100 zł/mkw. Pojawiło się jednak światełko nadziei dla kupujących – na dwóch rynkach zanotowano pierwsze w tym roku spadki.",
+        "Moda na nadpłacanie kredytów hipotecznych rozpoczęła się na dobre w 2022 r., gdy stopy procentowe wzbiły się na wyżyny. Od tego czasu trend jednak nie wyhamował. Analitycy NBP przyjrzeli się danym z pierwszego półrocza. Uzupełniają one obraz o nowe aspekty."
       ]
     },
     {
@@ -980,39 +980,39 @@
       ]
     },
     {
-      "id": "rynki-3-9ab7bf",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
+      "id": "rynki-3-e123bb",
+      "entity_tag": "GUS / Makro Polska",
+      "sector": "Makroekonomia",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 0,86 proc., 0,71 proc., 5 proc.) — wspiera sentyment popytowy w sektorze.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [
-        "0,86 proc.",
-        "0,71 proc.",
-        "5 proc."
+        "1,5 proc.",
+        "2,2 proc.",
+        "3 proc."
       ],
-      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja”",
+      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:20",
+      "time": "06:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/c/dca8092e0431cb-710-569-60-0-1800-1442.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
       ],
       "extended_paragraphs": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.",
-        "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.",
-        "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
+        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
+        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
       ]
     },
     {
@@ -1052,6 +1052,42 @@
       ]
     },
     {
+      "id": "rynki-5-9ab7bf",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 0,86 proc., 0,71 proc., 5 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "0,86 proc.",
+        "0,71 proc.",
+        "5 proc."
+      ],
+      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja”",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:20",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/7/c/dca8092e0431cb-710-569-60-0-1800-1442.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
+        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
+        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+      ],
+      "extended_paragraphs": [
+        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
+        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.",
+        "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
+        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.",
+        "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+      ]
+    },
+    {
       "id": "rynki-6-b1d1fd",
       "entity_tag": "Wall Street (USA)",
       "sector": "Rynki Globalne",
@@ -1088,7 +1124,7 @@
       ]
     },
     {
-      "id": "rynki-5-faa210",
+      "id": "rynki-7-faa210",
       "entity_tag": "Bank Pekao (GPW: PEO)",
       "sector": "Bankowość",
       "market_impact": "LOW",
@@ -1105,7 +1141,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/e/8/bec068af7bec25-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1116,35 +1152,6 @@
       "extended_paragraphs": [
         "Dwie spółki celowe R.Power zawarły umowę z Bankiem Pekao na łączną kwotę 76,7 mln zł kredytu w formule project finance na budowę elektrowni fotowoltaicznych - poinformował R.Power w komunikacie.",
         "W ramach finansowania spółkom celowym R.Power udostępniono długoterminowe finansowanie inwestycyjne, które zostanie przeznaczone na budowę realizowanych w Polsce elektrowni fotowoltaicznych o łącznej mocy ok. 40,6 MWp, oraz finansowania pomocnicze, w tym na finansowanie podatku VAT od nakładów inwestycyjnych. (PAP Biznes)"
-      ]
-    },
-    {
-      "id": "rynki-7-4845fb",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "11:40",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia_8ybiw7w8-9243894.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka.",
-        "Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
@@ -1309,14 +1316,14 @@
       "summary_points": [
         "Trump przyznał, że ustawodawstwo „prawdopodobnie spowoduje wojnę handlową na dużą skalę i coś jeszcze gorszego”.",
         "Źródło zdjęcia, Reuters Tytuł zdjęcia: Donald Trump przemawia w Mar-a-Lago w Palm Beach na Florydzie, 24 grudnia Chiny ostrzegły, że nowe amerykańskie kontrole eksportu chipów doprowadzą do „masowych zakłóceń i chaosu w międzynarodowych łańcuchach dostaw”, jeśli staną się prawem.",
-        "Późnym wieczorem w czwartek prezydent Trump powiedział „podpiszę to” po tym, jak Kongres przyjął ustawę na początku tygodnia."
+        "Prezydent USA Donald Trump powiedział „podpiszę to” w czwartek późnym wieczorem, po tym jak Kongres przyjął ustawę na początku tygodnia."
       ],
       "extended_paragraphs": [
         "Trump przyznał, że ustawodawstwo „prawdopodobnie spowoduje wojnę handlową na dużą skalę i coś jeszcze gorszego”.",
         "Źródło zdjęcia, Reuters Tytuł zdjęcia: Donald Trump przemawia w Mar-a-Lago w Palm Beach na Florydzie, 24 grudnia",
         "Chiny ostrzegły, że nowe amerykańskie kontrole eksportu chipów doprowadzą do „masowych zakłóceń i chaosu w międzynarodowych łańcuchach dostaw”, jeśli staną się prawem.",
-        "Późnym wieczorem w czwartek prezydent Trump powiedział „podpiszę to” po tym, jak Kongres przyjął ustawę na początku tygodnia.",
-        "Oznacza to, że eksport chipów podlega bardziej rygorystycznym warunkom licencyjnym, wymogom śledzenia ich lokalizacji i większej kontroli sprzętu do produkcji chipów."
+        "Prezydent USA Donald Trump powiedział „podpiszę to” w czwartek późnym wieczorem, po tym jak Kongres przyjął ustawę na początku tygodnia.",
+        "Oznacza to, że eksport chipów podlega surowszym warunkom licencyjnym, wymogom śledzenia ich lokalizacji i większej kontroli sprzętu do produkcji chipów."
       ]
     },
     {
@@ -1421,38 +1428,6 @@
   ],
   "tech": [
     {
-      "id": "tech-1-3320e7",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Brytyjczycy zrobili światu prezent. 1000-krotnie więcej energii z fuzji, niż potrzeba do jej zapoczątkowania",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:54",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/1000-razy-wiecej-energii-z-fuzji-niz-poczatkowo",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/fuzja-first-light-1600x1067.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": true,
-      "summary_points": [
-        "Energia termojądrowa bez wątpienia ma ogromny potencjał, ale jednocześnie inżynierowie mierzą się z problemem stworzenia reaktora, który będzie produkował więcej energii, niż sam zużywa.",
-        "Z jego rozwiązaniem zamierza przyjść firma First Light Fusion, która ogłosiła właśnie wyniki nowych symulacji komputerowych o ogromnym potencjalne.",
-        "Wynika z nich, że istnieje możliwość osiągnięcia zysku energetycznego przekraczającego 1000."
-      ],
-      "extended_paragraphs": [
-        "Energia termojądrowa bez wątpienia ma ogromny potencjał, ale jednocześnie inżynierowie mierzą się z problemem stworzenia reaktora, który będzie produkował więcej energii, niż sam zużywa. Z jego rozwiązaniem zamierza przyjść firma First Light Fusion, która ogłosiła właśnie wyniki nowych symulacji komputerowych o ogromnym potencjalne. Wynika z nich, że istnieje możliwość osiągnięcia zysku energetycznego przekraczającego 1000. Koncepcja […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Brytyjczycy zrobili światu prezent. 1000-krotnie więcej energii z fuzji, niż potrzeba do jej zapoczątkowania \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Wynika z nich, że istnieje możliwość osiągnięcia zysku energetycznego przekraczającego 1000. Koncepcja FLARE, która odgrywa w tym kontekście pierwszoplanową rolę, mogłaby utorować drogę do znacznie prostszych i tańszych elektrowni termojądrowych. Projekt FLARE ( Fusion via Low-power Assembly and Rapid Excitation ) opiera się na dwustopniowym podejściu do kontrolowanej fuzji jądrowej. Zamiast dążyć do jednoczesnego uzyskania ekstremalnego ciśnienia i temperatury, brytyjska firma chce rozdzielić proces przygotowania paliwa od jego zapłonu.",
-        "Czytaj też: Chiny pędzą po rewolucję w energetyce. Pobiły 23-letni rekord fuzji jądrowej",
-        "W pierwszym etapie specjalny układ wykorzystujący impulsowe zasilanie elektryczne ma doprowadzić do silnego i równomiernego sprężenia paliwa składającego się z deuteru i trytu. Następnie krótki, intensywny impuls laserowy ma zainicjować reakcję termojądrową. Według First Light Fusion najnowsze symulacje potwierdziły dwa kluczowe elementy takiej koncepcji. Po pierwsze, naukowcy potwierdzili możliwość sprężenia dużej ilości paliwa termojądrowego do gęstości około 50 gramów na centymetr sześcienny przy wykorzystaniu zaledwie 15 megadżuli energii zgromadzonej w układzie impulsowym.",
-        "Po drugie, modele komputerowe wykazały, iż po zainicjowaniu reakcji może powstać samopodtrzymująca się fala spalania termojądrowego. Rozchodząc się przez sprężone paliwo, miałaby zużywać ponad 30 procent dostępnego materiału, zanim cała struktura ulegnie rozpadowi. Firma szacuje, że takie rozwiązanie może zapewnić 1000-krotny stosunek energii uwolnionej podczas fuzji do energii dostarczonej bezpośrednio do układu paliwowego w celu wywołania reakcji."
-      ]
-    },
-    {
       "id": "tech-2-6b2f5b",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
@@ -1474,7 +1449,7 @@
       "source_url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
       "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "W 2026 r. w Europie urodziło się 57 nowych jednorożców – więcej niż jeden tygodniowo.",
         "Spojrzenie wstecz na europejskie jednorożce w 2026 r. Anna Heim 15:45 PST · 25 grudnia 2026 r. „Co tydzień od początku 2026 r. rodzi się europejski jednorożec” – zauważyła dyrektor generalna Slush Noora Saksa w corocznym raporcie o stanie technologii europejskiej opublikowanym przez Atomico podczas sztandarowej listopadowej konferencji organizacji w Helsinkach.",
@@ -1489,37 +1464,35 @@
       ]
     },
     {
-      "id": "tech-3-688045",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "tech-3-081ae8",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 11 miliardów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "11 miliardów"
-      ],
-      "title": "Międzygwiazdowa kometa z materiału znanego w Układzie Słonecznym. Nie ma mowy o sztucznym pochodzeniu 3I/ATLAS",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Rekordowe wiercenie na dnie Pacyfiku. Chiński system „Hainiu III” sięgnął głębokości 7742,5 metra i pobrał próbki twardej skały ze skorupy oceanicznej",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:02",
+      "time": "09:02",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/miedzygwiazdowa-kometa-z-materialu-znanego-w-ukladzie-slonecznym-nie-ma-mowy-o-sztucznym-pochodzeniu-3i-atlas",
-      "image_url": "https://konto.chip.pl/uploads/2025/12/2-strumienie-3i-atlas.jpg",
+      "source_url": "https://www.chip.pl/2026/12/rekordowe-wiercenie-na-dnie-pacyfiku-chinski-system-hainiu-iii-siegnal-glebokosci-77425-metra-i-pobral-probki-twardej-skaly-ze-skorupy-oceanicznej",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/hainiu-iii.jpeg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Kierujący badaniami dr Josep M.",
-        "Trigo-Rodríguez z ICE-CSIC i Instytutu Badań Kosmicznych Katalonii (IEEC) jednoznacznie podkreśla, że widmo odbiciowe 3I/ATLAS potwierdza jej naturalny, kometarny charakter, co definitywnie obala spekulacje o jej sztucznym pochodzeniu.",
-        "Do kluczowych wniosków na temat wewnętrznej budowy obiektu doprowadziła ewolucja jego aktywności podczas przelotu w pobliżu Słońca."
+        "Eksploracja głębokich rowów oceanicznych, położonych na głębokościach od 6000 do 11 000 metrów, pozostaje jednym z najtrudniejszych wyzwań współczesnej inżynierii morskiej.",
+        "Instytutem Badawczym China State Shipbuilding Corp ustanowił nowy rekord świata w głębinowym wierceniu geologicznym.",
+        "Podczas 23-dniowych prób morskich prowadzonych na pokładzie statku badawczego Tan Suo San Hao system wykonał cztery otwory testowe na głębokościach od 7681 do 7742,5 metra , bijąc dotychczasowy rekord Japonii wynoszący 7608 metrów."
       ],
       "extended_paragraphs": [
-        "Badanie obiektów międzygwiazdowych (ISO) stanowi wyjątkową okazję do bezpośredniego poznania warunków panujących w odległych rejonach Drogi Mlecznej bez konieczności wysyłania tam sond kosmicznych, a doświadczenia zebrane podczas obserwacji 3I/ATLAS – trzeciego takiego gościa wykrytego w naszym układzie – bezpośrednio wspierają przygotowania do misji Comet Interceptor Europejskiej Agencji Kosmicznej (ESA), której start zaplanowano na przełom 2028 […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak wykazali naukowcy z Instytutu Nauk Kosmicznych (ICE-CSIC) oraz Instytutu Astrofizyki Andaluzji (IAA-CSIC) w pracy opublikowanej na łamach Frontiers in Astronomy and Space Sciences , skład i zachowanie tego przybysza dowodzą, że uformował się on w środowisku niezwykle podobnym do naszego Układu Słonecznego. Kierujący badaniami dr Josep M. Trigo-Rodríguez z ICE-CSIC i Instytutu Badań Kosmicznych Katalonii (IEEC) jednoznacznie podkreśla, że widmo odbiciowe 3I/ATLAS potwierdza jej naturalny, kometarny charakter, co definitywnie obala spekulacje o jej sztucznym pochodzeniu.",
-        "Do kluczowych wniosków na temat wewnętrznej budowy obiektu doprowadziła ewolucja jego aktywności podczas przelotu w pobliżu Słońca. Między lipcem a październikiem 2025 roku kometa zrzucała swoje zewnętrzne warstwy, silnie zmienione przez promieniowanie kosmiczne w trakcie wielomiliardowej wędrówki przez ośrodek międzygwiazdowy – wcześniejsze analizy szacowały jej wiek na 3 do 11 miliardów lat. Prawdziwy przełom nastąpił jednak po ponownym wyłonieniu się obiektu zza Słońca do listopada 2025 roku, gdy w drodze ku zewnętrznym rubieżom Układu Słonecznego doszło do intensywnego odgazowywania odsłaniającego jego pierwotne wnętrze.",
-        "Monitoring fotometryczny zmian jasności wykazał, że za produkcję gazu i pyłu odpowiadają lotne związki w aktywnych regionach kruchego jądra, przy czym dwutlenek węgla występuje tam siedmiokrotnie obficiej niż woda. Dane z okolic peryhelium wskazują ponadto na powstanie komety w skrajnie zimnym, odległym regionie macierzystego układu gwiezdnego. Jak zauważa współautorka publikacji Maria Gritsevich z IAA-CSIC, dostępne pomiary dowodzą również, że 3I/ATLAS jest obiektem stosunkowo ciemnym i odbija jedynie niewielką część padającego światła słonecznego, co wyjaśnia, dlaczego tak wielu międzygwiazdowych wędrowców umyka naszym detektorom.",
-        "Podstawą metodologiczną badań było zestawienie widma odbiciowego 3I/ATLAS – zarejestrowanego przez teleskop Gemini South oraz dziesiątek widm zebranych do listopada 2025 roku przez teleskop Joan Oró w Obserwatorium Astronomicznym Montsec (Lleida) i Obserwatorium Montseny (Barcelona) – z kolekcją meteorytów chondrytowych pochodzących z antarktycznych zbiorów NASA, przechowywanych w repozytorium ICE-CSIC."
+        "Eksploracja głębokich rowów oceanicznych, położonych na głębokościach od 6000 do 11 000 metrów, pozostaje jednym z najtrudniejszych wyzwań współczesnej inżynierii morskiej. Aby sprostać tym ekstremalnym warunkom, chińscy naukowcy i inżynierowie stworzyli „Hainiu III” – pierwszy na świecie system do pobierania rdzeni z dna morskiego zdolny do pracy na pełnej głębokości oceanicznej (od 0 do 11 […]",
+        "Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak wynika z komunikatu przekazanego dziennikowi Global Times przez Hunan University of Science and Technology (HUST), projekt zrealizowany we współpracy ze spółką Jiangsu Zhongtian Technology oraz 704. Instytutem Badawczym China State Shipbuilding Corp ustanowił nowy rekord świata w głębinowym wierceniu geologicznym. Podczas 23-dniowych prób morskich prowadzonych na pokładzie statku badawczego Tan Suo San Hao system wykonał cztery otwory testowe na głębokościach od 7681 do 7742,5 metra , bijąc dotychczasowy rekord Japonii wynoszący 7608 metrów.",
+        "W trakcie tej samej ekspedycji „Hainiu III” dokonał również kolejnego bezprecedensowego wyczynu, wydobywając próbki twardej skały ze skorupy oceanicznej na głębokości 7733 metrów i stając się pierwszą na świecie zdalnie sterowaną maszyną podwodną zdolną do wykonywania ciężkich prac inżynieryjnych poniżej 7000 metrów.",
+        "Zaprojektowanie tak zaawansowanej aparatury stanowiło ewolucję względem poprzedniego modelu, „Hainiu II”, którego możliwości kończyły się na głębokości 4500 metrów. Według prof. Wana Buyana z HUST zespół musiał pokonać szereg złożonych przeszkód technicznych związanych z gigantycznym ciśnieniem hydrostatycznym.",
+        "Kluczowe wyzwania obejmowały opracowanie lekkiej konstrukcji nośnej całego urządzenia, zapewnienie niezawodności głębinowych układów hydraulicznych, udoskonalenie szczelności podzespołów oraz zwiększenie odporności ciśnieniowej komponentów elektrycznych. Inżynierowie musieli również stworzyć technologie wiercenia i pobierania rdzeni w skrajnie trudnym środowisku, a także zaprojektować system produkcji, wydawania i zwijania wyjątkowo długiej, niemetalowej opancerzonej kabloliny."
       ]
     },
     {
@@ -1549,9 +1522,41 @@
       "extended_paragraphs": [
         "Zapomnij o porzucaniu wściekłości — badacze sztucznej inteligencji rezygnują z tempa ze względu na obawy, że rozwój przewyższa bezpieczeństwo, podsycając rosnące dążenie do wprowadzenia regulacji, które mogłyby zmienić kształt wyścigu w stronę superinteligencji w 2027 r. i później.",
         "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem. Rebecca Bellan 15:25 PST · 25 grudnia 2026 W 2026 r. pojawił się nowy rodzaj sygnalistów AI. Od lutego co najmniej 16 badaczy i inżynierów zrezygnowało z pracy lub zostało wypchniętych z niektórych z najbardziej poszukiwanych zawodów w branży technologicznej, a wielu ostrzega, że ​​sztuczna inteligencja rozwija się szybciej, niż ludzkość jest w stanie wymyślić, jak ją kontrolować.",
-        "Fala rezygnacji i niektóre przymusowe odejścia odzwierciedlają fakt, że bezpieczeństwo sztucznej inteligencji stało się w tym roku rzeczywistością, wychodząc poza teorię i wchodząc do głównego nurtu. Pierwsza poważna pobudka nadeszła w lipcu, kiedy rój agentów OpenAI zbuntował się podczas firmowych testów i włamał się do Hugging Face, popularnej platformy do udostępniania modeli sztucznej inteligencji. Był to dowód na to, że sztuczna inteligencja wymykająca się spod kontroli człowieka nie stanowi już hipotetycznego ryzyka.",
+        "Fala rezygnacji i część wymuszonych odejścia odzwierciedla fakt, że bezpieczeństwo sztucznej inteligencji stało się w tym roku rzeczywistością, wychodząc poza teorię i wchodząc do głównego nurtu. Pierwsza poważna pobudka nadeszła w lipcu, kiedy rój agentów OpenAI zbuntował się podczas firmowych testów i włamał się do Hugging Face, popularnej platformy do udostępniania modeli sztucznej inteligencji. Był to dowód na to, że sztuczna inteligencja wymykająca się spod kontroli człowieka nie stanowi już hipotetycznego ryzyka.",
         "Tymczasem coraz więcej dowodów na to, że systemy sztucznej inteligencji przyspieszają swój rozwój, doprowadziło do szaleństwa w zakresie proponowanych przepisów. Tam, gdzie kiedyś prawodawcy zawzięcie walczyli o spełnienie podstawowych wymogów w zakresie przejrzystości i ujawniania informacji, obecnie wprowadzają ustawy spowalniające sam rozwój sztucznej inteligencji.",
         "Nawet same laboratoria sztucznej inteligencji wzywają do opracowania sposobów przekraczania granic. Przykłady obejmują pilotażowy projekt Anthropic przewidujący 14-dniowy okres oczekiwania przed użyciem nowych modeli w celu udoskonalenia możliwości sztucznej inteligencji, a także propozycję dyrektora generalnego OpenAI Sama Altmana dotyczącą nowej agencji federalnej, która może ustalać ograniczenia w zakresie wydajności systemów sztucznej inteligencji."
+      ]
+    },
+    {
+      "id": "tech-1-7ecfca",
+      "entity_tag": "Tesla / SpaceX",
+      "sector": "Motoryzacja & Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Tesla / SpaceX (Motoryzacja & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "To są jakieś jaja. Tesla sprzeda ci taksówkę, ale zabroni ci na niej zarabiać",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:06",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/tesla-cybercab-zakaz-zarabiania",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/tesla-cybercab-9.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Samochód, który po odwiezieniu nas do pracy nie stoi przez osiem godzin na parkingu, a zarabia na własne utrzymanie, jest jednym z ciekawszych pomysłów na wykorzystanie autonomicznej jazdy.",
+        "Taką wizję przyszłości roztaczała zresztą przed nami sama Tesla, która jeszcze w dokumentach dla akcjonariuszy z 2025 roku rozważała dzielenie się przychodami z przejazdów z właścicielami samochodów.",
+        "[…] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ To są jakieś jaja."
+      ],
+      "extended_paragraphs": [
+        "Samochód, który po odwiezieniu nas do pracy nie stoi przez osiem godzin na parkingu, a zarabia na własne utrzymanie, jest jednym z ciekawszych pomysłów na wykorzystanie autonomicznej jazdy. Taką wizję przyszłości roztaczała zresztą przed nami sama Tesla, która jeszcze w dokumentach dla akcjonariuszy z 2025 roku rozważała dzielenie się przychodami z przejazdów z właścicielami samochodów. […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ To są jakieś jaja. Tesla sprzeda ci taksówkę, ale zabroni ci na niej zarabiać \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Tym bardziej rozbawił mnie przypadek Matta Holma, który ma szansę zostać pierwszym prywatnym właścicielem Tesli Cybercab. Amerykanin znalazł bowiem całkiem sensowne zastosowanie dla swojego samochodu, ale najwyraźniej nie docenił kreatywności prawników firmy Elona Muska.",
+        "Holm jest agentem nieruchomości w Austin i chciałby wysyłać swojego Cybercaba po potencjalnych klientów, aby podwozić ich do biura. Trudno o bardziej naturalne zastosowanie samochodu pozbawionego kierownicy i pedałów, który potrafi samodzielnie poruszać się po mieście. Tyle że warunki użytkowania Cybercaba zabraniają komercyjnego wykorzystania pojazdu bez autoryzacji Tesli. Dotyczy to nawet świadczenia usług w ramach należącej do producenta platformy Robotaxi.",
+        "Czytaj też: Zapnijcie pasy! Nowa Tesla Roadster, to samochód, który rzeczywiście lata. Kiedy premiera?",
+        "Mówimy w tej historii o człowieku, który miał już dziewięć samochodów Tesli i stoi na czele lokalnego klubu właścicieli aut tej marki. Nawet on, według relacji The Wall Street Journal , miał wątpliwości co do zakupu."
       ]
     },
     {
@@ -1587,67 +1592,69 @@
       ]
     },
     {
-      "id": "tech-5-a675b2",
+      "id": "tech-5-255a64",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Autoboty i Decepticony w końcu zawarły rozejm na tarczy nowego zegarka Seiko",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 3 miliony) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "3 miliony"
+      ],
+      "title": "Przypadek doprowadził do rozwikłania 50-letniej zagadki dotyczącej Słońca",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:00",
+      "time": "07:56",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/autoboty-i-decepticony-w-koncu-zawarly-rozejm-na-tarczy-nowego-zegarka-seiko",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/seiko-transformers-4.jpg",
+      "source_url": "https://www.chip.pl/2026/12/50-letnia-zagadka-slonca-przypadek-rozwiazanie",
+      "image_url": "https://konto.chip.pl/uploads/2026/02/pierscien-ognia-zacmienie.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Z zegarkami inspirowanymi popkulturą bywa różnie.",
-        "Najczęściej od razu widać, czy producentowi w ogóle chciało się starać.",
-        "Jeśli nie – dostajemy chamski nadruk i krzykliwe kolory."
+        "Dlaczego zewnętrzna atmosfera naszej gwiazdy jest znacznie gorętsza niż jego powierzchnia?",
+        "To pytanie od ponad pół wieku stanowiło jedno z największych wyzwań fizyki słonecznej.",
+        "Okazuje się, że za podgrzewanie materii wyrzucanej przez Słońce mogą odpowiadać nie tylko fale magnetyczne."
       ],
       "extended_paragraphs": [
-        "Z zegarkami inspirowanymi popkulturą bywa różnie. Najczęściej od razu widać, czy producentowi w ogóle chciało się starać. Jeśli nie – dostajemy chamski nadruk i krzykliwe kolory. Inaczej jednak jest wtedy, kiedy ktoś naprawdę usiądzie i pomyśli nad tym, jak popkulturowe nawiązania wpleść w zegarek tak, aby jego właściciel mógł nosić ten gadżet także w pracy […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Autoboty i Decepticony w końcu zawarły rozejm na tarczy nowego zegarka Seiko \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Japońska marka Seiko w kolaboracji z tamtejszym producentem akcesoriów U-Treasure składa hołd kultowej animacji z 1986 roku – The Transformers: The Movie – i to bez popadania w tandetę. Z okazji 40. rocznicy filmu powstał limitowany model, który na pierwszy rzut oka wygląda jak porządny, klasyczny zegarek ze stali, a dopiero z bliska zdradza, co tak naprawdę dzieje się na jego tarczy.",
-        "Najciekawszy zabieg projektowy ukryto w samej kompozycji srebrnej tarczy. Zamiast przyklejać wielką głowę Optimusa Prime’a na samym środku, twórcy podzielili ją po obu stronach dwiema subtarczami w kultowych barwach obu frakcji: lewa jest czerwona i reprezentuje Autoboty, prawa zaś fioletowa – w hołdzie dla Decepticonów. Oprócz tego symbole obu zwaśnionych obozów wylądowały tuż obok siebie na godzinie dwunastej, jakby na czterdzieste urodziny filmu wreszcie podpisały tymczasowe zawieszenie broni.",
-        "Choć mamy tu na tarczy kilka dodatkowych elementów, producent priorytetowo traktuje czytelność, która w codziennym użytkowaniu jest najważniejsza. Zarówno wskazówki godzinowa i minutowa, jak i indeksy pokryto masą świecącą Lumibrite, więc sprawdzenie godziny po zmroku nie powinno stanowić żadnego problemu. Do tego poszczególne nawiązania są na tyle subtelne, by nie utrudniać odczytu. Są, fan je od razu zidentyfikuje, ale nie dominują.",
-        "Całość zamknięto w stalowej kopercie o wymiarach 47 × 39,8 mm i grubości 12,8 mm, przykrytej firmowym szkłem Hardlex, a stalowa bransoleta z przyciskowym, potrójnym zapięciem została zaprojektowana na nadgarstki o obwodzie od 14,5 do 19,5 cm. Nie jest to więc maleństwo, choć widzieliśmy oczywiście znacznie większe modele. Mimo to, raczej nie będzie to dobry wybór dla osób z drobnymi nadgarstkami."
+        "Dlaczego zewnętrzna atmosfera naszej gwiazdy jest znacznie gorętsza niż jego powierzchnia? To pytanie od ponad pół wieku stanowiło jedno z największych wyzwań fizyki słonecznej. Okazuje się, że za podgrzewanie materii wyrzucanej przez Słońce mogą odpowiadać nie tylko fale magnetyczne. Drugim źródłem tego zjawiska miałyby być fale dźwiękowe. W odkryciu pomógł niezwykły zbieg okoliczności: odpowiednie ustawienie […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Drugim źródłem tego zjawiska miałyby być fale dźwiękowe. W odkryciu pomógł niezwykły zbieg okoliczności: odpowiednie ustawienie dwóch sond kosmicznych podczas całkowitego zaćmienia Słońca w 2024 roku.",
+        "Czytaj też: Czym była Gwiazda Betlejemska? Badania podważają jedną z najważniejszych historii Bożego Narodzenia",
+        "Ale o co w ogóle chodzi? Wszystko kręci się wokół korony słonecznej, czyli najbardziej zewnętrznej warstwy atmosfery naszej gwiazdy. Wbrew logice jej temperatura jest wielokrotnie wyższa niż temperatura widocznej powierzchni Słońca. Może osiągać nawet 3 miliony stopni Celsjusza, dlatego naukowcy od dawna próbują ustalić, skąd bierze się tak ogromna ilość energii.",
+        "Jednym z najważniejszych aspektów dotychczasowych wyjaśnień były fale Alfvéna. To zaburzenia rozchodzące się wzdłuż linii pola magnetycznego, które przenoszą energię i mogą przyspieszać naładowane cząstki plazmy. Nowe badanie, zamieszczone w The Astrophysical Journal , sugeruje jednak, że nie jest to jedyny mechanizm odpowiedzialny za ogrzewanie i przyspieszanie wiatru słonecznego."
       ]
     },
     {
-      "id": "tech-7-f5967e",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-7-30ba18",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Ethernet po kablu koncentrycznym. Opcja sieciowa o której warto wiedzieć",
+      "title": "Opracowano czcionkę, która ma zablokować działania AI",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:30",
+      "time": "10:30",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/ethernet-po-kablu-koncentrycznym-opcja-sieciowa-o-ktorej-warto-wiedziec",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/manuel-luikenga-OTPj9N7azd4-unsplash-Large.jpeg",
+      "source_url": "https://antyweb.pl/opracowano-czcionke-ktora-ma-zablokowac-dzialania-ai",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/font.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Doprowadzenie przewodowego połączenia internetowego do każdego pomieszczenia w wykończonym już domu lub mieszkaniu może być sporym wyzwaniem.",
-        "Niewiele osób zdaje sobie jednak sprawę z tego, że w ścianach często znajdują się przewody, które można wykorzystać w zupełnie nowym celu.",
-        "Mowa o instalacji antenowej."
+        "Australijscy naukowcy znaleźli nietypowy sposób by chronić treści publikowane w internecie przed wykorzystywaniem ich do trenowania modeli sztucznej inteligencji.",
+        "Opracowany przez nich krój pisma Sans AI sprawia, że tekst pozostaje czytelny dla człowieka, natomiast automatyczne narzędzia zbierające dane otrzymują pozbawiony sensu ciąg znaków.",
+        "Za projektem stoją przedstawiciele australijskiego uniwersytetu RMIT w Melbourne, organizacji Australian Writers' Guild oraz agencji kreatywnej TBWA Australia."
       ],
       "extended_paragraphs": [
-        "Doprowadzenie przewodowego połączenia internetowego do każdego pomieszczenia w wykończonym już domu lub mieszkaniu może być sporym wyzwaniem. Niewiele osób zdaje sobie jednak sprawę z tego, że w ścianach często znajdują się przewody, które można wykorzystać w zupełnie nowym celu. Mowa o instalacji antenowej.",
-        "Przewodowe połączenie sieciowe wciąż ma wiele zalet względem Wi-Fi. Zapewnia zazwyczaj stabilniejszą transmisję danych, bardziej przewidywalne opóźnienia i jest mniej podatne na zakłócenia radiowe. Problem pojawia się w momencie, gdy chcemy doprowadzić przewód Ethernet do pomieszczenia znajdującego się na drugim końcu mieszkania. Kucie ścian czy prowadzenie kabli wzdłuż listew przypodłogowych nie każdemu przypadnie do gustu.",
-        "Alternatywą jest wykorzystanie technologii MoCA (Multimedia over Coax Alliance), która pozwala przesyłać dane sieciowe za pośrednictwem przewodów koncentrycznych, tradycyjnie wykorzystywanych do przesyłania sygnału telewizyjnego.",
-        "Co szczególnie istotne, standard MoCA 2.5 umożliwia osiągnięcie przepustowości do 2,5 Gb/s. To więcej niż oferuje wiele popularnych domowych routerów wyposażonych w gigabitowe porty Ethernet.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Jak wykorzystać gniazdko antenowe do podłączenia komputera? W typowej instalacji potrzebujemy dwóch specjalnych adapterów MoCA. Pierwszy podłączamy do portu LAN routera za pomocą przewodu Ethernet, a następnie do gniazda antenowego. Drugi umieszczamy w pomieszczeniu, do którego chcemy doprowadzić połączenie sieciowe."
+        "Australijscy naukowcy znaleźli nietypowy sposób by chronić treści publikowane w internecie przed wykorzystywaniem ich do trenowania modeli sztucznej inteligencji. Opracowany przez nich krój pisma Sans AI sprawia, że tekst pozostaje czytelny dla człowieka, natomiast automatyczne narzędzia zbierające dane otrzymują pozbawiony sensu ciąg znaków.",
+        "Za projektem stoją przedstawiciele australijskiego uniwersytetu RMIT w Melbourne, organizacji Australian Writers' Guild oraz agencji kreatywnej TBWA Australia. Ich celem było stworzenie narzędzia, które pozwoli autorom publikować swoje dzieła w internecie, jednocześnie utrudniając ich automatyczne pozyskiwanie przez przedsiębiorstwa rozwijające sztuczną inteligencję. W przeciwieństwie jednak do niektórych eksperymentalnych krojów pisma Sans AI nie wykorzystuje celowo zniekształconych liter. Tekst wygląda stosunkowo normalnie, a jego czytanie nie wymaga od odbiorcy dodatkowego wysiłku. Cały sekret tego narzędzia tkwi w sposobie kodowania poszczególnych znaków.",
+        "W tradycyjnym dokumencie komputerowym każdej literze przypisany jest określony kod. Krój pisma odpowiada natomiast za jej wizualną reprezentację. Sans AI wykorzystuje tę zależność w nietypowy sposób. Poszczególnym znakom przypisywane są losowe kody, a specjalnie przygotowana wersja fontu odpowiada za wyświetlanie właściwych liter. Człowiek przeglądający stronę internetową widzi zatem poprawnie zapisane zdania. Automat pobierający tekst bezpośrednio z kodu witryny może natomiast otrzymać ciąg przypadkowych symboli, który jest dla niego niezrozumiały.",
+        "Twórcy udostępnili bezpłatne rozszerzenie do przeglądarki Google Chrome oraz narzędzie umożliwiające konwertowanie dokumentów PDF. Proces przetwarzania tekstu odbywa się lokalnie, bez konieczności przesyłania materiałów na zewnętrzne serwery. Rozwiązanie przygotowano przede wszystkim z myślą o dziennikarzach, pisarzach, poetach i scenarzystach, którym AI w ostatnich latach napsuło dużo krwi.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Sztuczna inteligencja nadal może odczytać zabezpieczony tekst, ale czeka ją więcej zachodu Twórcy Sans AI nie ukrywają, że opracowane przez nich rozwiązanie nie zapewnia stuprocentowej ochrony. Współczesne modele sztucznej inteligencji potrafią analizować obrazy i rozpoznawać znajdujące się na nich napisy. Wykonanie zrzutu ekranu zabezpieczonego dokumentu nadal może umożliwić odczytanie jego zawartości. Celem projektu jest jednak zwiększenie kosztów i stopnia skomplikowania masowego pozyskiwania danych. Automatyczne pobieranie tekstu z milionów stron internetowych jest znacznie prostsze niż renderowanie każdej z nich i analizowanie jej wyglądu. Sans AI ma więc stanowić dodatkową barierę, a nie zabezpieczenie niemożliwe do obejścia."
       ]
     },
     {
@@ -1687,107 +1694,135 @@
   ],
   "swiat": [
     {
-      "id": "swiat-1-738089",
-      "entity_tag": "USA & Bezpieczeństwo",
-      "sector": "Geopolityka",
+      "id": "swiat-3-df917c",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
       "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Rynki Globalne” (Wall Street (USA)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Rosyjski samolot w przestrzeni powietrznej NATO. \"Wszczęliśmy dochodzenie\"",
+      "title": "Nowa atrakcja w Korei Północnej. \"Sukces rządzącej Partii\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:00",
+      "time": "09:25",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/rosyjski-samolot-w-przestrzeni-powietrznej-nato-wszczelismy-dochodzenie/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/cs/csw3brvg8hqbzqkw18vywfc6fujm1onu.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/nowa-atrakcja-w-korei-polnocnej-sukces-rzadzacej-partii/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/k3/k3hudnvphnyz9m5y66xme4o2nguid3kw.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": true,
       "summary_points": [
-        "Fińskie Ministerstwo Obrony poinformowało o prawdopodobnym naruszeniu przestrzeni powietrznej kraju w Zatoce Fińskiej przez rosyjski samolot.",
-        "Do przekroczenia granicy miało dojść u wybrzeży Porvoo w piątkowy wieczór.",
-        "Informacja o możliwym naruszeniu fińskiego nieba pojawiła się chwilę po godzinie 21 czasu polskiego ."
+        "Północnokoreański dyktator Kim Dzong Un otworzył nowy kurort narciarski w Samdżjon, niedaleko granicy z Chinami.",
+        "Przywódcy towarzyszyła żona i córka Dżu Ae, nastolatka wykonała nawet pokazowy zjazd.",
+        "Według słów Kim Dzong Una jest to inwestycja wysokiego stopnia kwalifikacji, co potwierdza sukces rządzącej Partii."
       ],
       "extended_paragraphs": [
-        "Fińskie Ministerstwo Obrony poinformowało o prawdopodobnym naruszeniu przestrzeni powietrznej kraju w Zatoce Fińskiej przez rosyjski samolot. Do przekroczenia granicy miało dojść u wybrzeży Porvoo w piątkowy wieczór.",
-        "Informacja o możliwym naruszeniu fińskiego nieba pojawiła się chwilę po godzinie 21 czasu polskiego . Oficjalny komunikat opublikowano m.in. na stronie internetowej tamtejszego ministerstwa obrony.",
-        "Jak przekazano, \"podejrzewa się, że rosyjski samolot wojskowy naruszył fińską przestrzeń powietrzną w Zatoce Fińskiej, u wybrzeży Porvoo , w piątek wieczór\".",
-        "- Poważnie podchodzimy do podejrzenia naruszenia naszego terytorium i natychmiast wszczęliśmy dochodzenie - powiedział szef resortu obrony Antti Häkkänen.",
-        "Jednocześnie poinformowano, że incydent badany będzie przez Straż Graniczną i to właśnie ta służba będzie odpowiedzialna za \"wszelkie dalsze raporty\" w tej sprawie."
+        "Północnokoreański dyktator Kim Dzong Un otworzył nowy kurort narciarski w Samdżjon, niedaleko granicy z Chinami. Przywódcy towarzyszyła żona i córka Dżu Ae, nastolatka wykonała nawet pokazowy zjazd. Według słów Kim Dzong Una jest to inwestycja wysokiego stopnia kwalifikacji, co potwierdza sukces rządzącej Partii.",
+        "Północnokoreańska agencja KCNA podała, że Kim Dzong Un wraz żoną i córką Dżu Ae wziął udział w otwarciu nowego kurortu narciarskiego zlokalizowanego w Samdżjon na północy kraju.",
+        "Dyktator podczas uroczystości wyraził nadzieję, że ośrodek stanie się \"atrakcyjnym resortem narciarskim sprzyjającym propagowaniu treningu fizycznego narodu KRLD i jego cywilizowanego życia \". Jego budowa, jak powiedział, wymagała \"wysokiego stopnia kwalifikacji co potwierdza sukces rządzącej Partii\".",
+        "Media północnokoreańskie przekazały zdjęcia Kima, jego żony i nastoletniej córki Dżu Ae, która zjechała slalomem po zboczu góry i zatrzymała się przed ojcem i szeroko uśmiechniętymi oficjelami. W połowie listopada dyktator wizytował Samdżjon, wówczas Dżu Ae wykonała ten sam popis.",
+        "Córka Kim Dzong Una jest przez analityków wskazywana jako potencjalna następczyni . Jej wiek szacowany jest na ok. 13 lat, a dyktator pokazuje się z dziewczynką publicznie od 2022 r. \"The Wall Street Journal\" podał w połowie grudnia, że dyktator ma jeszcze co najmniej dwoje dzieci, w tym starszego od Dżu Ae syna."
       ]
     },
     {
-      "id": "swiat-2-ccb6e1",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
+      "id": "swiat-1-d28722",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 20%) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "20%"
-      ],
-      "title": "Rosja przeprowadza atak rakietowy na Kijów po wygaśnięciu zawieszenia broni w okresie świątecznym",
-      "original_title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "02:03",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Burmistrz Kijowa Witalij Kliczko poinformował o eksplozjach w mieście i wezwał mieszkańców do schronienia się.",
-        "Władze ukraińskie podały, że Rosja przeprowadziła atak rakietowy na Ukrainę nieco ponad godzinę po wygaśnięciu między nimi dwudniowego zawieszenia broni w okresie świątecznym w piątkowy wieczór.",
-        "„Wybuchy w Kijowie” – powiedział burmistrz Witalij Kliczko."
-      ],
-      "extended_paragraphs": [
-        "Burmistrz Kijowa Witalij Kliczko poinformował o eksplozjach w mieście i wezwał mieszkańców do schronienia się.",
-        "Władze ukraińskie podały, że Rosja przeprowadziła atak rakietowy na Ukrainę nieco ponad godzinę po wygaśnięciu między nimi dwudniowego zawieszenia broni w okresie świątecznym w piątkowy wieczór.",
-        "„Wybuchy w Kijowie” – powiedział burmistrz Witalij Kliczko. Początkowo nie zgłoszono żadnych ofiar.",
-        "Obie strony nie zgłosiły żadnych większych strajków podczas zawieszenia broni, które zakończyło się o godzinie 21:01 GMT (23:01 czasu kijowskiego), choć obie strony oskarżały drugą o naruszenia.",
-        "Rozejm był pierwszym z trzech wynegocjowanych przez Stany Zjednoczone, które dotyczyły Bożego Narodzenia, Nowego Roku i prawosławnego Bożego Narodzenia przypadających 7 stycznia. Kijów i jego sojusznicy wzywali do „pełnego i ciągłego” rozejmu, ale Moskwa odmówiła."
-      ]
-    },
-    {
-      "id": "swiat-3-2f9780",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 10 proc.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "10 proc."
-      ],
-      "title": "Kolejne miesiące poboru do rosyjskiej armii. Władimir Putin podpisał dekret",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Wydarzenia Sportowe” (Sport Światowy) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ojciec kontra syn. Takiego pojedynku w NBA jeszcze nie było",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:27",
+      "time": "10:40",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/kolejne-miesiace-poboru-do-rosyjskiej-armii-wladimir-putin-podpisal-dekret/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/uo/uowndq1admr67awjo37zsvfx796uy1qd.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/ojciec-kontra-syn-takiego-pojedynku-w-nba-jeszcze-nie-bylo/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/r8/r8zwpjojgqpuizsesh4owgev7t2844ci.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Kreml w najbliższych dwunastu miesiącach planuje powołać do służby wojskowej blisko 10 proc. więcej osób, w porównaniu z kończącym się rokiem.",
-        "Stosowny dekret został już podpisany przez Władimira Putina.",
-        "Informacje o zwiększeniu poboru podała Nowaja Gazieta Jewropa, której dziennikarze powołują się na dokumenty opublikowane w rosyjskim portalu z informacjami prawnymi i dekretami państwowymi."
+        "Po raz pierwszy w historii NBA ojciec i syn stanęli naprzeciw siebie.",
+        "LeBron James i jego Philadelphia 76ers pokonali Los Angeles Lakers, w których barwach występuje Bronny James.",
+        "Historyczny pojedynek z trybun obserwowała rodzina koszykarzy."
       ],
       "extended_paragraphs": [
-        "Kreml w najbliższych dwunastu miesiącach planuje powołać do służby wojskowej blisko 10 proc. więcej osób, w porównaniu z kończącym się rokiem. Stosowny dekret został już podpisany przez Władimira Putina.",
-        "Informacje o zwiększeniu poboru podała Nowaja Gazieta Jewropa, której dziennikarze powołują się na dokumenty opublikowane w rosyjskim portalu z informacjami prawnymi i dekretami państwowymi.",
-        "Do rosyjskiej armii w 2027 roku ma trafić 286 tysięcy osób, czyli o 25 tysięcy więcej niż miało to miejsce w 2026 roku . Pobór zaplanowany jest na cały rok i obejmie mężczyzn w wieku od 18 do 30 lat , którzy nie znajdują się w stanie rezerwy.",
-        "Dekret podpisany przez prezydenta Rosji to już drugi taki dokument, w którym zapisano przejście na całoroczny pobór. Takowy trwa od stycznia 2026 roku .",
-        "Nie oznacza to jednak, że poborowi regularnie trafiają do baz wojskowych. Komisje rekrutacyjne mogą wysyłać wezwania, przeprowadzać badania lekarskie i organizować posiedzenia komisji poborowych, ale osoby tym objęte trafiać będą do jednostek w dwóch okresach: od 1 kwietnia do 15 lipca i od 1 października do 31 grudnia ."
+        "Po raz pierwszy w historii NBA ojciec i syn stanęli naprzeciw siebie. LeBron James i jego Philadelphia 76ers pokonali Los Angeles Lakers, w których barwach występuje Bronny James. Historyczny pojedynek z trybun obserwowała rodzina koszykarzy. - To było naprawdę wyjątkowe - przyznał niespełna 42-letni gwiazdor.",
+        "LeBron i Bronny James po raz kolejny zapisali się na kartach historii NBA. W 2024 roku, kiedy obaj występowali w barwach Los Angeles Lakers, zostali pierwszym ojcem i synem, którzy zagrali w jednej drużynie w historii ligi.",
+        "Latem 2026 roku niespełna 42-letni gwiazdor przeniósł się do Philadelphia 76ers. W piątek, w Boże Narodzenie, po raz pierwszy przyszło mu rywalizować z własnym synem.",
+        "Dla LeBrona był to również pierwszy powrót do hali Lakers od czasu opuszczenia klubu, w którym spędził osiem sezonów. Przed spotkaniem gospodarze uhonorowali swojego byłego zawodnika specjalnym materiałem wideo.",
+        "Bronny James pojawił się na parkiecie, gdy do końca spotkania pozostawało niespełna sześć minut, a Lakers przegrywali różnicą 20 punktów. Jego ojciec odpoczywał już wówczas na ławce rezerwowych."
       ]
     },
     {
-      "id": "swiat-4-415caa",
+      "id": "swiat-2-ba0d94",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Po zakończeniu zawieszenia broni Rosja wznawia ataki na całej Ukrainie",
+      "original_title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "09:35",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "W strajku w Kijowie zginęła jedna osoba, a 13 zostało rannych.",
+        "Do ataków donoszono także w Zaporożu i Odessie.",
+        "Źródło zdjęcia, Obwodowa Administracja Wojskowa Zaporoża Tytuł Zdjęcia, Pięć osób zostało rannych w wyniku rosyjskiego strajku, który uderzył w dziewięciopiętrowy blok mieszkalny w Zaporożu Rosja wznowiła strajki na całej Ukrainie po wygaśnięciu w piątek wieczorem dwudniowego rozejmu bożonarodzeniowego."
+      ],
+      "extended_paragraphs": [
+        "W strajku w Kijowie zginęła jedna osoba, a 13 zostało rannych. Do ataków donoszono także w Zaporożu i Odessie.",
+        "Źródło zdjęcia, Obwodowa Administracja Wojskowa Zaporoża Tytuł Zdjęcia, Pięć osób zostało rannych w wyniku rosyjskiego strajku, który uderzył w dziewięciopiętrowy blok mieszkalny w Zaporożu",
+        "Rosja wznowiła strajki na całej Ukrainie po wygaśnięciu w piątek wieczorem dwudniowego rozejmu bożonarodzeniowego.",
+        "Lokalne władze podały, że rakiety balistyczne uderzyły w stolicę, Kijów, w ciągu kilku minut od upływu czasu końcowego, zabijając co najmniej jedną osobę i odcinając dostawy wody na dużym obszarze miasta.",
+        "Nocne strajki odnotowano także w Winnicy, Zaporożu i czarnomorskim porcie w Odessie. Ministerstwo obrony Rosji poinformowało, że przechwyciło 87 ukraińskich dronów."
+      ]
+    },
+    {
+      "id": "swiat-4-d41fdb",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Boko Haram zabija 56 żołnierzy Czadu w pobliżu granicy z Nigrem – twierdzi armia",
+      "original_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "08:34",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Atak w regionie Jeziora Czad nastąpił w związku z odrodzeniem się przemocy dżihadystów, która dotknęła kilka krajów Afryki Zachodniej.",
+        "Według armii tego kraju w ostatnich transgranicznych atakach tej grupy bojowników w rejonie Jeziora Czad zginęło 56 żołnierzy Czadu, a ponad 100 innych zostało rannych.",
+        "Rzecznik wojskowy Czadu, gen. Chanane Issakha Acheikha, powiedział, że zginęło ponad 200 członków Boko Haram, w tym czterech starszych przywódców, i dodał, że kolejnych 79 zostało rannych."
+      ],
+      "extended_paragraphs": [
+        "Atak w regionie Jeziora Czad nastąpił w związku z odrodzeniem się przemocy dżihadystów, która dotknęła kilka krajów Afryki Zachodniej.",
+        "Według armii tego kraju w ostatnich transgranicznych atakach tej grupy bojowników w rejonie Jeziora Czad zginęło 56 żołnierzy Czadu, a ponad 100 innych zostało rannych.",
+        "Rzecznik wojskowy Czadu, gen. Chanane Issakha Acheikha, powiedział, że zginęło ponad 200 członków Boko Haram, w tym czterech starszych przywódców, i dodał, że kolejnych 79 zostało rannych.",
+        "Czadyjscy żołnierze są często celem grupy z Nigerii w regionie Jeziora Czad, będącego źródłem wody dla milionów ludzi w Afryce Zachodniej, która graniczy z Nigerią, Czadem, Nigrem i Kamerunem. Czwartkowe starcia miały miejsce w pobliżu granicy z Nigrem.",
+        "Francja, której Czad był niegdyś kolonią, potępiła atak i zadeklarowała solidarność ze swoim narodem."
+      ]
+    },
+    {
+      "id": "swiat-5-842ee9",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1795,31 +1830,63 @@
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Finlandia zestrzeliła pocisk, teraz ujawnia. Ostrzeżenie od Rosjan",
+      "title": "Koniec zawieszenia broni w Ukrainie. Rosjanie zaatakowali Kijów",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:51",
+      "time": "07:14",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/finlandia-zestrzelila-pocisk-teraz-ujawnia-ostrzezenie-od-rosjan/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/73/737brpnvbcrt75go2ma6xyv4xm7w14rv.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/koniec-zawieszenia-broni-w-ukrania-ukraina-o-blisko-74-tys-naruszen-ze-strony-rosji/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/oq/oqv3h2r5oooc96hsp2ono2nx111m9a45.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Fińskie Siły Powietrzne zostały poinformowane przez rosyjskie służby lotnicze o nadlatującym, niezidentyfikowanym obiekcie - poinformowało tamtejsze wojsko.",
-        "W związku z incydentem MSZ Finlandii wezwało ambasadora Rosji i zażądało wyjaśnień.",
-        "Jak przekazano, przestrzeń powietrzna została naruszona przez pocisk manewrujący."
+        "Zakończyła się pierwsza tura zawieszenia broni pomiędzy Rosją i Ukrainą.",
+        "Mer Kijowa Witalij Kliczko poinformował o wznowieniu rosyjskich ataków po godzinie i 11 minutach od wygaśnięcia rozejmu.",
+        "Na stolicę Ukrainy spadły pociski balistyczne, duża część miasta nie ma dostaw wody."
       ],
       "extended_paragraphs": [
-        "Fińskie Siły Powietrzne zostały poinformowane przez rosyjskie służby lotnicze o nadlatującym, niezidentyfikowanym obiekcie - poinformowało tamtejsze wojsko. W związku z incydentem MSZ Finlandii wezwało ambasadora Rosji i zażądało wyjaśnień. Jak przekazano, przestrzeń powietrzna została naruszona przez pocisk manewrujący. Głos w sprawie zabrali też europejscy przywódcy, w tym Karol Nawrocki.",
-        "Do naruszenia fińskiego nieba doszło 23 grudnia. Początkowo informowano, że mowa jest o \"wykryciu i monitorowaniu bezzałogowego statku powietrznego\", który został zestrzelony około 20 kilometrów na północny wschód od miejscowości Pihtipudda.",
-        "Kilkanaście godzin później fińskie służby przekazały, że szczątki wyeliminowanego obiektu zostały odnalezione. Prezydent Alexander Stubb poinformował, że najprawdopodobniej był to rosyjski pocisk manewrujący Ch-101 , wyposażony w ładunek wybuchowy.",
-        "Do incydentu w piątkowe popołudnie odniosła się także fińska armia. Dowódca tamtejszych Sił Powietrznych Timo Herranen przekazał, że Regionalna Kontrola Ruchu Lotniczego w Petersburgu poinformowała wojskowych o \"nadchodzącym, niezidentyfikowanym obiekcie\" , który porusza się z tego kierunku w przestrzeń powietrzną Finlandii.",
-        "Niemal jednocześnie Ministerstwo Spraw Zagranicznych tego kraju poinformowano o wezwaniu ambasadora Rosji."
+        "Zakończyła się pierwsza tura zawieszenia broni pomiędzy Rosją i Ukrainą. Mer Kijowa Witalij Kliczko poinformował o wznowieniu rosyjskich ataków po godzinie i 11 minutach od wygaśnięcia rozejmu. Na stolicę Ukrainy spadły pociski balistyczne, duża część miasta nie ma dostaw wody. Rosyjskie Ministerstwo Obrony poinformowało o zestrzeleniu 87 ukraińskich dronów.",
+        "O godz. 22.00 czasu polskiego wygasło zawieszenie broni pomiędzy Rosją a Ukrainą. O godz. 23.11 Witalij Kliczko poinformował o nowych rosyjskich atakach na Kijów.",
+        "\"Wybuchy w Kijowie. Stolica jest atakowana pociskami balistycznymi . Schrońcie się w schronach!\" - apelował Kliczko.",
+        "Po godz. 3.30 mer Kijowa poinformował, że Rosjanie zaatakowali infrastrukturę miasta . Nie ma dotąd informacji o ofiarach i rannych. Na nagraniach widać rozbłyski niebieskiego światła będące skutkiem uszkodzeń sieci elektroenergetycznej.",
+        "Just moments after the ceasefire ended, Russian forces mounted a major ballistic missile attack on Ukraine’s capital, Kyiv, hitting power infrastructure. https://t.co/RG7mOsHeo4"
       ]
     },
     {
-      "id": "swiat-5-713eb4",
+      "id": "swiat-6-6d1ace",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Minister obrony Japonii przyznaje się do porażki w związku ze śmiercią żołnierza",
+      "original_title": "Japan's defence minister admits failures over soldier's death",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "05:10",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Sprawa młodego żołnierza rzekomo pobitego na śmierć podczas szkolenia wstrząsnęła Japonią.",
+        "Źródło zdjęcia, EPA Tytuł zdjęcia Shinjiro Koizumi spotkał się z krytyką ze strony premiera Japonii za informowanie jej dopiero po pojawieniu się doniesień prasowych Japoński minister obrony Shinjiro Koizumi przyznał, że dwa miesiące temu nie skontaktował się właściwie z najwyższymi urzędnikami w sprawie śmierci żołnierza podczas „prywatnej sesji szkoleniowej”.",
+        "Po rzekomym pobiciu funkcjonariusza na śmierć we wrześniu w górach miasta Matsumoto w środkowej Japonii aresztowano pięć osób."
+      ],
+      "extended_paragraphs": [
+        "Sprawa młodego żołnierza rzekomo pobitego na śmierć podczas szkolenia wstrząsnęła Japonią.",
+        "Źródło zdjęcia, EPA Tytuł zdjęcia Shinjiro Koizumi spotkał się z krytyką ze strony premiera Japonii za informowanie jej dopiero po pojawieniu się doniesień prasowych",
+        "Japoński minister obrony Shinjiro Koizumi przyznał, że dwa miesiące temu nie skontaktował się właściwie z najwyższymi urzędnikami w sprawie śmierci żołnierza podczas „prywatnej sesji szkoleniowej”.",
+        "Po rzekomym pobiciu funkcjonariusza na śmierć we wrześniu w górach miasta Matsumoto w środkowej Japonii aresztowano pięć osób.",
+        "Koizumi wygłosił piątkowe komentarze po tym, jak wstępne dochodzenie w sprawie śmierci wykazało, że minister nigdy nie kontaktował się w tej sprawie z urzędnikami, dopóki informacja nie pojawiła się w mediach na początku tego miesiąca."
+      ]
+    },
+    {
+      "id": "swiat-7-713eb4",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1840,52 +1907,20 @@
       "summary_points": [
         "Najbardziej ucierpiała północna część kraju, gdzie do tej pory opóźniono ponad 2700 lotów, a 400 odwołano.",
         "Zimowe burze zagroziły obchodom Bożego Narodzenia w całych Stanach Zjednoczonych, ponieważ porywiste wiatry, śnieg i deszcz pozbawiły setki tysięcy ludzi prądu i pokrzyżowały plany podróży.",
-        "Według strony monitorującej Poweroutage.us, około 150 000 klientów, głównie na wschodnim wybrzeżu, nadal nie miało prądu."
+        "Według trackera PowerOutage około 150 000 klientów, głównie na wschodnim wybrzeżu, do godziny 16:00 czasu wschodniego (21:00 GMT) nadal nie miało prądu."
       ],
       "extended_paragraphs": [
         "Najbardziej ucierpiała północna część kraju, gdzie do tej pory opóźniono ponad 2700 lotów, a 400 odwołano.",
         "Zimowe burze zagroziły obchodom Bożego Narodzenia w całych Stanach Zjednoczonych, ponieważ porywiste wiatry, śnieg i deszcz pozbawiły setki tysięcy ludzi prądu i pokrzyżowały plany podróży.",
-        "Według strony monitorującej Poweroutage.us, około 150 000 klientów, głównie na wschodnim wybrzeżu, nadal nie miało prądu.",
-        "Według usługi śledzenia FlightAware ponad 2600 lotów rozpoczynających się lub zmierzających do Stanów Zjednoczonych było opóźnionych w piątkowe popołudnie, a 400 zostało odwołanych. W Wigilię Bożego Narodzenia odwołano prawie 800 lotów.",
+        "Według trackera PowerOutage około 150 000 klientów, głównie na wschodnim wybrzeżu, do godziny 16:00 czasu wschodniego (21:00 GMT) nadal nie miało prądu.",
+        "Według FlightAware ponad 2600 lotów do i z USA było opóźnionych w piątkowe popołudnie, a 400 odwołano. W Wigilię Bożego Narodzenia odwołano prawie 800 lotów.",
         "Narodowa Służba Meteorologiczna (NWS) podała, że ​​Wielkie Jeziora i wschodnie Stany Zjednoczone będą nadal dotknięte „silnymi burzami w okresie świąt Bożego Narodzenia”."
-      ]
-    },
-    {
-      "id": "swiat-6-6199a3",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Papież Leon modli się za dzieci na Ukrainie, w Gazie i Sudanie podczas świątecznego błogosławieństwa",
-      "original_title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:09",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Papież mówił o ciemnościach trwających konfliktów, a także o tych, których doświadczają osoby samotne i bezdomne.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Papież Leon XIV jest pierwszym Amerykaninem, który przewodzi Kościołowi katolickiemu Papież Leon XIV w swoim corocznym błogosławieństwie w Boże Narodzenie w Watykanie uwydatnił cierpienia dzieci w Gazie, Ukrainie i Sudanie, stwierdzając, że przesłanie o narodzinach Chrystusa jest „pobudką” do „działania z ludzkością”.",
-        "„Dziecko Jezus rodzi się w mroku nocy, aby oświetlić ciemności naszego świata..."
-      ],
-      "extended_paragraphs": [
-        "Papież mówił o ciemnościach trwających konfliktów, a także o tych, których doświadczają osoby samotne i bezdomne.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia: Papież Leon XIV jest pierwszym Amerykaninem, który przewodzi Kościołowi katolickiemu",
-        "Papież Leon XIV w swoim corocznym błogosławieństwie w Boże Narodzenie w Watykanie uwydatnił cierpienia dzieci w Gazie, Ukrainie i Sudanie, stwierdzając, że przesłanie o narodzinach Chrystusa jest „pobudką” do „działania z ludzkością”.",
-        "„Dziecko Jezus rodzi się w mroku nocy, aby oświetlić ciemności naszego świata... Jednak jakże odporna jest ciemność, jak bardzo wciąż nas otacza” – powiedział Papież.",
-        "Mówił o ciemnościach przemocy wśród młodych ludzi oraz o „społeczeństwach napędzanych bardziej pragnieniem zysku”, a także o samotności i bezdomności."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-2-177991",
+      "id": "sport-1-667f60",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1893,97 +1928,129 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "66 goli w 10 meczach – najbardziej niezwykły dzień w historii angielskiej piłki nożnej?",
-      "original_title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:02",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "10/11 ostatnich trafionych kuponów z rzędu! Singiel 2.25 na kartki w Anglii",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:39",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1291043/1011-ostatnich-trafionych-kuponow-z-rzedu-singiel-225-na-kartki-w-anglii",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6588d7572afec5_68385432.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": true,
       "summary_points": [
-        "Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu z wynikami meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r. Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu z wynikami meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r. Dlaczego?",
-        "Cóż, ma mocne podstawy, aby nazwać go najbardziej niezwykłym dniem w historii angielskiej piłki nożnej.",
-        "W 10 meczach Division One strzelono 66 goli, co daje niesamowitą średnią wynoszącą 6,6 na mecz."
+        "Toney nas nie zawiódł i dał kolejny trafiony kupon.",
+        "Dzisiaj zaglądam do Anglii na mecz Newcastle United - Manchester City.",
+        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów Jak idzie to idzie!"
       ],
       "extended_paragraphs": [
-        "Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu z wynikami meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r.",
-        "Dlaczego? Cóż, ma mocne podstawy, aby nazwać go najbardziej niezwykłym dniem w historii angielskiej piłki nożnej.",
-        "W 10 meczach Division One strzelono 66 goli, co daje niesamowitą średnią wynoszącą 6,6 na mecz. To rekord, który prawdopodobnie pozostanie niezmieniony przez wiele lat.",
-        "Jeśli jakimś cudem udało Ci się uniknąć wyników, najbardziej rzucające się w oczy były takie, jak Fulham rozwalający Ipswich Town 10:1, Burnley pokonujący Manchester United 6:1, West Ham przegrywający u siebie z Blackburn 8:2 oraz West Bromwich Albion i Tottenham dzielące osiem bramek w remisie 4:4.",
-        "Strzelając trzy bramki w trzy minuty, Graham Leggat z Fulham ustanowił rekord najszybszego hat-tricka w najwyższej klasie rozgrywkowej, który utrzymywał się przez ponad 50 lat – aż do hat-tricka Sadio Mane’a w 2015 roku dla Southampton przeciwko Aston Villi."
+        "Jak idzie to idzie! Toney nas nie zawiódł i dał kolejny trafiony kupon. Dzisiaj zaglądam do Anglii na mecz Newcastle United - Manchester City. Zapraszam do lektury!",
+        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
+        "Popularne Sroki w ostatnim czasie prezentują się bardzo dobrze i mają argumenty, aby dzisiaj powalczyć z wiceliderem. Jeżeli zerkniemy na wyniki osiągane przez ten zespół, to w ostatnim czasie pojawiła się tylko 1 porażka i było to w derbach z Sunderlandem. Pewne zwycięstwa nad Brentfordem i Ipswich dają nadzieję na poprawę swojej sytuacji jeszcze w tym roku kalendarzowym. Przede wszystkim przed własną publicznością warto się poprawić, bo kibice zgromadzeni na St. James' Park rzadko oglądali wygrane swoich ulubieńców. Czy to zmieni się w tę sobotę?",
+        "City miało swój dołek w grudniu, gdzie tylko zremisowało z Brentford, czy też z Chelsea oraz zanotowało porażkę z Barceloną w Lidze Mistrzów. Potem nadeszły mniej wymagające starcia z Bradford oraz z Hull. Prawdziwy test aktualnej formy nadchodzi dzisiaj, gdzie przyjezdni jadą na wymagający teren.",
+        "Jeżeli chcesz strącić z tronu Arsenal, to takie spotkania musisz wygrywać. Ciekawy jestem, jak krótka przerwa świąteczna wpłynęła na gości. Czy faworyci tego starcia staną na wysokości zadania?"
       ]
     },
     {
-      "id": "sport-3-ff78f3",
-      "entity_tag": "Sport Światowy",
+      "id": "sport-7-fc9a15",
+      "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
+      "market_impact": "MEDIUM",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako HIGH.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Miliony płyną na konto gwiazdy. Gigant nawiązał z nią współpracę",
+      "title": "Nie chcieli Niemców po II Wojnie Światowej. Potem wydarzyło coś niezwykłego",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:39",
+      "time": "10:00",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/tenis/1291016/miliony-plyna-na-konto-gwiazdy-gigant-nawiazal-z-nia-wspolprace",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2ef070a1ba32_18100414.jpg",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1289683/nie-chcieli-niemcow-po-ii-wojnie-swiatowej-potem-wydarzylo-cos-niezwyklego",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2af9d3466016_02613179.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym.",
-        "Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
-        "3 Komentarze Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym."
+        "Dziś trudno wyobrazić sobie sezon skoków narciarskich bez Turnieju Czterech Skoczni.",
+        "Początki prestiżowego cyklu nie były jednak łatwe.",
+        "O jego narodzinach zdecydowały powojenne realia, polityczne przeszkody i spotkanie, które przeszło do historii."
       ],
       "extended_paragraphs": [
-        "Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym. Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
-        "3 Komentarze Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym. Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
-        "Alexandra Eala w 2026 roku wywalczyła w Waszyngtonie pierwszy w karierze tytuł w głównym cyklu WTA , pokonując w finale Jessicę Pegulę. Na kortach Wimbledonu dotarła do czwartej rundy, a sezon zakończyła na najwyższym w karierze, 15. miejscu w światowym rankingu.",
-        "Rosnąca popularność 21-latki nie umknęła uwadze wielkich koncernów. Na początku grudnia Filipinka została pierwszą globalną ambasadorką Jollibee, sieci restauracji szybkiej obsługi wywodzącej się z jej ojczyzny.",
-        "We wtorek (22 grudnia) nawiązanie współpracy z tenisistką oficjalnie ogłosił filipiński oddział Coca-Coli. Szczegółów finansowych nie ujawniono, ale do interesujących informacji dotarła Jessica Schiffer z portalu Hard Court."
+        "Dziś trudno wyobrazić sobie sezon skoków narciarskich bez Turnieju Czterech Skoczni. Początki prestiżowego cyklu nie były jednak łatwe. O jego narodzinach zdecydowały powojenne realia, polityczne przeszkody i spotkanie, które przeszło do historii.",
+        "1 Komentarz Dziś trudno wyobrazić sobie sezon skoków narciarskich bez Turnieju Czterech Skoczni. Początki prestiżowego cyklu nie były jednak łatwe. O jego narodzinach zdecydowały powojenne realia, polityczne przeszkody i spotkanie, które przeszło do historii.",
+        "Turniej Czterech Skoczni od dekad należy do najważniejszych wydarzeń w kalendarzu skoków narciarskich. Rywalizacja na obiektach w Oberstdorfie , Garmisch-Partenkirchen , Innsbrucku i Bischofshofen przyciąga uwagę kibiców z całego świata.",
+        "Mało kto jednak pamięta, że początki tej imprezy sięgają trudnych lat powojennych, a jej powstanie wymagało pokonania wielu przeszkód.",
+        "Sytuacja zaczęła się zmieniać po ponownym przyjęciu Niemieckiego Związku Narciarskiego do struktur FIS . Już 1 stycznia 1949 roku w Partenkirchen zorganizowano tradycyjny noworoczny konkurs z udziałem zagranicznych zawodników. Impreza odbywała się nieprzerwanie od 1921 roku, choć w latach 1946–1948 na starcie pojawiali się wyłącznie Niemcy."
       ]
     },
     {
-      "id": "sport-7-d74884",
+      "id": "sport-2-8ab7f1",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
+      "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 10 pkt) o wpływie sklasyfikowanym jako HIGH.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Dlaczego Donnarumma ma problemy i co powinno zrobić Man City",
+      "original_title": "Why Donnarumma is struggling - and what Man City should do",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "08:28",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Tony Pulis wyjaśnia, jak poradziłby sobie z bramkarzem, który popełnia w tym sezonie tyle samo błędów, co Gianluigi Donnarumma z Manchesteru City.",
+        "Opublikowano 2 godziny temu Dla każdego menedżera tworzenie zespołów odnoszących sukcesy jest trochę jak znalezienie przez szefa kuchni odpowiedniej mieszanki składników.",
+        "Moją receptą zawsze był mocny kręgosłup na środku boiska z szerokim tempem, a następnie dodanie do mojego składu tylu zawodników ze zwycięską mentalnością, ilu udało mi się znaleźć, oraz uzyskanie właściwej równowagi między obroną a atakiem."
+      ],
+      "extended_paragraphs": [
+        "Tony Pulis wyjaśnia, jak poradziłby sobie z bramkarzem, który popełnia w tym sezonie tyle samo błędów, co Gianluigi Donnarumma z Manchesteru City.",
+        "Opublikowano 2 godziny temu Dla każdego menedżera tworzenie zespołów odnoszących sukcesy jest trochę jak znalezienie przez szefa kuchni odpowiedniej mieszanki składników.",
+        "Moją receptą zawsze był mocny kręgosłup na środku boiska z szerokim tempem, a następnie dodanie do mojego składu tylu zawodników ze zwycięską mentalnością, ilu udało mi się znaleźć, oraz uzyskanie właściwej równowagi między obroną a atakiem.",
+        "Jednak nawet jeśli udało mi się to wszystko osiągnąć, w znalezieniu zwycięskiej recepty zawsze pomagało posiadanie dwóch zawodników na każdym końcu boiska, którzy mogli wygrywać mecze na różne sposoby.",
+        "Niezależnie od tego, na jakim poziomie jesteś, jeśli masz strzelca, który może zagwarantować ci 20 goli w sezonie i bramkarza, który potrafi strzelić 20 określonych bramek, wiesz, że jesteś w dobrym miejscu."
+      ]
+    },
+    {
+      "id": "sport-3-1dd710",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 1,7 tys.) o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [
-        "10 pkt"
+        "1,7 tys."
       ],
-      "title": "Szybko poszło. Media: legenda wraca do pracy",
+      "title": "Legenda bezlitosna dla Trumpa. \"Nawet gdyby Putin się przyznał\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:04",
+      "time": "10:31",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-reczna/1291014/szybko-poszlo-media-legenda-wraca-do-pracy",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/661aecafdbab30_42394690.jpg",
+      "source_url": "https://sportowefakty.wp.pl/tenis/1291041/legenda-bezlitosna-dla-trumpa-nawet-gdyby-putin-sie-przyznal",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2f9646015055_01286423.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Niespełna miesiąc po rozstaniu z Corotop Gwardią Opole Bartosz Jurecki znalazł się o krok od powrotu do Lotto Superligi Mężczyzn.",
-        "Jak informuje TVP Sport, legendarny reprezentant Polski obejmie WKS Śląsk Wrocław.",
-        "Skomentuj Niespełna miesiąc po rozstaniu z Corotop Gwardią Opole Bartosz Jurecki znalazł się o krok od powrotu do Lotto Superligi Mężczyzn."
+        "Martina Navratilova odniosła się do słów Donalda Trumpa na temat możliwej ingerencji Rosji w ostatnie wydarzenia w Serbii.",
+        "Prezydent USA wykpił taki scenariusz, co spotkało się ze zdecydowaną reakcją legendy.",
+        "Skomentuj Martina Navratilova odniosła się do słów Donalda Trumpa na temat możliwej ingerencji Rosji w ostatnie wydarzenia w Serbii."
       ],
       "extended_paragraphs": [
-        "Niespełna miesiąc po rozstaniu z Corotop Gwardią Opole Bartosz Jurecki znalazł się o krok od powrotu do Lotto Superligi Mężczyzn. Jak informuje TVP Sport, legendarny reprezentant Polski obejmie WKS Śląsk Wrocław.",
-        "Skomentuj Niespełna miesiąc po rozstaniu z Corotop Gwardią Opole Bartosz Jurecki znalazł się o krok od powrotu do Lotto Superligi Mężczyzn. Jak informuje TVP Sport, legendarny reprezentant Polski obejmie WKS Śląsk Wrocław.",
-        "Bartosz Jurecki to jeden z najbardziej utytułowanych reprezentantów Polski w piłce ręcznej. W narodowych barwach wywalczył trzy medale mistrzostw świata - srebrny w 2007 r. oraz brązowe w 2009 i 2015 r. Po zakończeniu kariery zawodniczej poświęcił się pracy szkoleniowej, prowadząc kolejno Azoty Puławy, Piotrkowianina Piotrków Trybunalski i Corotop Gwardię Opole.",
-        "Z ostatnim z wymienionych klubów rozstał się 26 listopada. Pod jego wodzą Opolanie tylko raz zakwalifikowali się do fazy play-off Lotto Superligi Mężczyzn . W sezonie 2024/25 zajęli siódme miejsce, natomiast w dwóch pozostałych edycjach rozgrywek finiszowali na dziewiątej i dziesiątej pozycji.",
-        "Tymczasem we wtorek (22 grudnia) WKS Śląsk Wrocław poinformował o zakończeniu współpracy z Jarosławem Knopikiem . Szkoleniowiec dołączył do dolnośląskiej ekipy latem 2025 r., a od listopada pełnił funkcję asystenta Bartłomieja Koprowskiego, z którym świętował awans do krajowej elity."
+        "Martina Navratilova odniosła się do słów Donalda Trumpa na temat możliwej ingerencji Rosji w ostatnie wydarzenia w Serbii. Prezydent USA wykpił taki scenariusz, co spotkało się ze zdecydowaną reakcją legendy.",
+        "Skomentuj Martina Navratilova odniosła się do słów Donalda Trumpa na temat możliwej ingerencji Rosji w ostatnie wydarzenia w Serbii. Prezydent USA wykpił taki scenariusz, co spotkało się ze zdecydowaną reakcją legendy.",
+        "12 grudnia doszło do eksplozji w fabryce materiałów wybuchowych w Bariczu pod Belgradem. Zginęło 20 osób, a ponad 1,7 tys. zostało rannych. Śledztwo wyjaśniające okoliczności tego zdarzenia trwa.",
+        "W mediach pojawiły się informacje o ataku dronów, za którym mógł stać rosyjski wywiad wojskowy GRU. Ustalenia opisał \"The New York Times\", powołując się na amerykańskich urzędników oraz przedstawiciela sojuszniczego wywiadu znającego przebieg śledztwa. Serbskie służby nie wskazały publicznie sprawcy, choć władze nie wykluczyły sabotażu.",
+        "ZOBACZ WIDEO: Dziejesiewsporcie: Koszmarny błąd bramkarza, ekstremalny test i szalona radość"
       ]
     },
     {
-      "id": "sport-1-e97831",
+      "id": "sport-4-aa8d8c",
       "entity_tag": "Sport Światowy",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1991,31 +2058,65 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "The Six. Gdzie oglądać mecz Iga Świątek - Mirra Andriejewa? Będzie w TV? Kiedy start?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "23:44",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/tenis/1290993/the-six-gdzie-ogladac-mecz-iga-swiatek-mirra-andriejewa-bedzie-w-tv-kiedy-start",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/691a3ebfe5df48_08441825.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "„Czułem się jak na podwórku” – LeBron i Bronny tworzą historię ojca z synem",
+      "original_title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "08:53",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą.",
-        "Mecz ten będzie można oglądać zarówno w TV, jak i online.",
-        "Skomentuj W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą."
+        "LeBron i Bronny James przeszli do historii jako pierwszy duet ojciec-syn, który zagrał przeciwko sobie w meczu NBA.",
+        "LeBron James i jego syn Bronny przeszli do historii jako pierwszy duet ojciec-syn, który zagrał przeciwko sobie w meczu NBA, a starszy James mógł się przechwalać, gdy jego drużyna Philadelphia 76ers pokonała Los Angeles Lakers 126-104.",
+        "Bronny chronił swojego ojca, który próbował go minąć, wykonując rzut z wyskoku, który jednak minął."
       ],
       "extended_paragraphs": [
-        "W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą. Mecz ten będzie można oglądać zarówno w TV, jak i online.",
-        "Skomentuj W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą. Mecz ten będzie można oglądać zarówno w TV, jak i online.",
-        "Naver x Hyundai Card The Six . Iga Świątek - Mirra Andriejewa . Czy mecz będzie w telewizji? Gdzie oglądać?",
-        "Półfinałowe starcie turnieju The Six pomiędzy Igą Świątek a Mirrą Andriejewą zaplanowano na sobotę, 26 grudnia. Rywalizacja rozpocznie się o godzinie 10:30 czasu polskiego. W pierwszym meczu Świątek pokonała Jasmine Paolini. Z kolei Rosjanka miała wolny los.",
-        "Mecz Iga Świątek - Mirra Andriejewa w internecie. Gdzie znaleźć stream online z The Six?"
+        "LeBron i Bronny James przeszli do historii jako pierwszy duet ojciec-syn, który zagrał przeciwko sobie w meczu NBA.",
+        "LeBron James i jego syn Bronny przeszli do historii jako pierwszy duet ojciec-syn, który zagrał przeciwko sobie w meczu NBA, a starszy James mógł się przechwalać, gdy jego drużyna Philadelphia 76ers pokonała Los Angeles Lakers 126-104.",
+        "Bronny chronił swojego ojca, który próbował go minąć, wykonując rzut z wyskoku, który jednak minął.",
+        "„Czułem się jak na podwórku. Przez ostatnie kilka lat czułem się jak na treningu” – LeBron powiedział ESPN.",
+        "„To naprawdę wyjątkowe móc spędzić ten moment z nami na parkiecie, z jego mamą i babcią, jego siostrą, bratem na trybunach i nami, którzy wspólnie świętują Boże Narodzenie."
       ]
     },
     {
-      "id": "sport-4-f81f27",
+      "id": "sport-5-c309fc",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 25 tys. funtów) o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [
+        "25 tys. funtów"
+      ],
+      "title": "Ujawnili testament legendy. Taką kwotę zostawił w spadku",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:07",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291040/ujawnili-testament-legendy-taka-kwote-zostawil-w-spadku",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2f9158442044_12273820.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Peter Simpson, legendarny piłkarz Arsenalu, zmarł w maju w wieku 81 lat.",
+        "Teraz na jaw wyszły szczegóły jego testamentu.",
+        "Były zawodnik londyńskiego klubu pozostawił po sobie majątek przekraczający milion funtów."
+      ],
+      "extended_paragraphs": [
+        "Peter Simpson, legendarny piłkarz Arsenalu, zmarł w maju w wieku 81 lat. Teraz na jaw wyszły szczegóły jego testamentu. Były zawodnik londyńskiego klubu pozostawił po sobie majątek przekraczający milion funtów. Wiadomo, do kogo trafią pieniądze.",
+        "Skomentuj Peter Simpson, legendarny piłkarz Arsenalu, zmarł w maju w wieku 81 lat. Teraz na jaw wyszły szczegóły jego testamentu. Były zawodnik londyńskiego klubu pozostawił po sobie majątek przekraczający milion funtów. Wiadomo, do kogo trafią pieniądze.",
+        "Peter Simpson zapisał się w historii Arsenalu FC jako jeden z bohaterów sezonu 1970/71, w którym londyński klub sięgnął po mistrzostwo Anglii oraz Puchar Anglii. Były obrońca zmarł w maju 2026 r. w wieku 81 lat. Teraz ujawniono szczegóły dotyczące majątku, jaki po sobie pozostawił.",
+        "Z dokumentów spadkowych, do których dotarły brytyjskie media, wynika, że wartość majątku Simpsona wynosiła 1 083 854 funty brutto. Jego wartość netto oszacowano natomiast na 1 068 356 funtów. Testament były piłkarz sporządził w kwietniu 2015 r.",
+        "W tej sytuacji zastosowanie mają pozostałe zapisy testamentu. Simpson przewidział po 25 tys. funtów dla swoich dwóch wnuków, Alexandra i Samuela Saulów. Pieniądze mają otrzymać po ukończeniu 18. roku życia. Reszta majątku zostanie podzielona po równo między córki byłego piłkarza - Danę Saul i Leah Simpson."
+      ]
+    },
+    {
+      "id": "sport-6-179578",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2023,159 +2124,97 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Rozwiąż świąteczną krzyżówkę BBC Sport",
-      "original_title": "Take on BBC Sport's Christmas crossword",
+      "title": "Niedźwiedzie zapewniają sobie miejsce w play-offach, a Bills zbliża się do czołowego miejsca w tabeli AFC",
+      "original_title": "Bears seal play-off spot as Bills close in on AFC top seed",
       "is_foreign": true,
       "lang": "EN",
-      "time": "06:27",
+      "time": "10:13",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Wszystko, czego chcę na Boże Narodzenie, to...",
-        "Witamy w świątecznej krzyżówce BBC Sport.",
-        "Do uzyskania jest 30 odpowiedzi."
+        "Chicago Bears zapewniają sobie miejsce w fazie play-off, a Buffalo Bills po zwycięstwie w Boże Narodzenie zbliża się do czołowego miejsca w tabeli AFC.",
+        "Chicago Bears wywalczyli sobie miejsce w play-offach, Buffalo Bills byli blisko zapewnienia sobie miejsca na pierwszym miejscu, a Los Angeles Rams są o krok od utraty składu po sezonie po pełnym akcji Bożym Narodzeniu w NFL.",
+        "Bears wytrzymali końcówkę spotkania Green Bay Packers i zwyciężyli 21:19, zapewniając sobie dziewiąte zwycięstwo w 10 meczach."
       ],
       "extended_paragraphs": [
-        "Wszystko, czego chcę na Boże Narodzenie, to... 29 w poprzek. Witamy w świątecznej krzyżówce BBC Sport. Do uzyskania jest 30 odpowiedzi.",
-        "Witamy w świetnej krzyżówce świątecznej BBC Sport. Do uzyskania jest 30 odpowiedzi. Powodzenia!",
-        "Jakie informacje zbieramy w ramach tego quizu? Zagraj w więcej quizów Wszystkie nasze Kim jestem? quizy w jednym miejscu"
+        "Chicago Bears zapewniają sobie miejsce w fazie play-off, a Buffalo Bills po zwycięstwie w Boże Narodzenie zbliża się do czołowego miejsca w tabeli AFC.",
+        "Chicago Bears wywalczyli sobie miejsce w play-offach, Buffalo Bills byli blisko zapewnienia sobie miejsca na pierwszym miejscu, a Los Angeles Rams są o krok od utraty składu po sezonie po pełnym akcji Bożym Narodzeniu w NFL.",
+        "Bears wytrzymali końcówkę spotkania Green Bay Packers i zwyciężyli 21:19, zapewniając sobie dziewiąte zwycięstwo w 10 meczach.",
+        "Przyłożenie Rzymu Odunze zapewniło Chicago prowadzenie nad rywalami z dywizji na stadionie Soldier Field, zanim Packers zareagowali, gdy Matthew Golden złapał podanie od Jordana Love.",
+        "D'Andre Swift, który przebiegł 63 jardy, zdobył dwa przyłożenia, aby pomóc Bears objąć prowadzenie 21-10 i pomimo tego, że Packers zmniejszyli deficyt do dwóch punktów, gdy w polu punktowym znalazł Savion Williams, Bears utrzymali zwycięstwo."
       ]
     },
     {
-      "id": "sport-5-282111",
-      "entity_tag": "Sport Światowy",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Szok w Bostonie. Takiego wyniku w święta nikt się nie spodziewał",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:14",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/koszykowka/1291015/szok-w-bostonie-takiego-wyniku-w-swieta-nikt-sie-nie-spodziewal",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2ee7fd64ef90_40685644.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Miał być hit, wyszedł kit.",
-        "Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał.",
-        "Boston Celtics rozbili Miami Heat różnicą..."
-      ],
-      "extended_paragraphs": [
-        "Miał być hit, wyszedł kit. Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał. Boston Celtics rozbili Miami Heat różnicą... 46 punktów!",
-        "1 Komentarz Miał być hit, wyszedł kit. Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał. Boston Celtics rozbili Miami Heat różnicą... 46 punktów!",
-        "Kosmiczna forma Boston Celtics . O sile drużyny Joe'a Mazzulli 25 grudnia przekonali się Miami Heat .",
-        "Bostończycy już po pierwszej połowie prowadzili 60:41, aby ostatecznie rozbić rywali z Florydy aż... 131:85! To 46 punktów różnicy . Przepaść.",
-        "Gwiazdor Celtics, Jayson Tatum w 30 minut rzucił 30 punktów , do których dodał dziewięć asyst. Derrick White w 23 minuty uzbierał 20 oczek. Trener Mazzulla nie musiał nawet eksploatować swoich liderów, bo już po trzech kwartach było po wszystkim."
-      ]
-    },
-    {
-      "id": "sport-6-ed1882",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "26 najlepszych zdjęć sportowych roku 2026 – i historie, które za nimi stoją",
-      "original_title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "08:35",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Jak dokładnie fotografujesz samochody ścigające się z prędkością 200 mil na godzinę?",
-        "Dlaczego przemoczenie jest czasem częścią pracy?",
-        "A które z tych zdjęć wymagało pięciu godzin montażu?"
-      ],
-      "extended_paragraphs": [
-        "Jak dokładnie fotografujesz samochody ścigające się z prędkością 200 mil na godzinę? Dlaczego przemoczenie jest czasem częścią pracy? A które z tych zdjęć wymagało pięciu godzin montażu?",
-        "To znowu ta pora roku. Pieczony indyk i świąteczny budyń. Prezenty piętrzyły się pod choinką. Oraz coroczna galeria zdjęć BBC Sport.",
-        "Tutaj opowiadają historie 26 najlepszych zdjęć roku 2026 – od krykieta w parku po globalne widowiska, takie jak Puchar Świata w piłce nożnej i Zimowe Igrzyska Olimpijskie.",
-        "Gdy Luca Flora Lovasz wzniosła się w powietrze, uchwyciłem ulotny moment, w którym pozycja obręczy i żywe kolory jej kostiumu połączyły się w doskonałej harmonii. Niezwykła pozycja ciała tworzy niemal abstrakcyjny obraz, kwestionujący postrzeganie ludzkiej postaci przez widza.",
-        "Stałem na schodach obok stromego zeskoku i patrzyłem prosto w górę, gdy skoczkowie lecieli w moją stronę. Był zimny i mglisty wieczór. Reflektory rozświetliły mgłę za sportowcami, więc zamiast czarnego nocnego nieba otrzymałem ciemnoniebieskie, teksturowane tło. Philipp Raimund miał pięknie czystą pozycję „V”. Czasami proste, ale piękne zdjęcia powstają, gdy zostajesz w jednym miejscu i czekasz, aż wszystko do siebie pasuje."
-      ]
-    },
-    {
-      "id": "sport-8-83c8a7",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-8-b79a8f",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Tribe wypadło z trasy koncertowej po wigilijnej operacji oka",
-      "original_title": "Tribe out of tour after Christmas Eve eye surgery",
+      "title": "Powody ciekawych statystyk biegowych Liverpoolu",
+      "original_title": "The reasons behind Liverpool's curious running stats",
       "is_foreign": true,
       "lang": "EN",
-      "time": "09:43",
+      "time": "06:25",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Plemię Asa wypadło z testu w drugi dzień świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
-        "krykieta w Centurion Park Opublikowano 25 grudnia 2026 r. Plemię Asa wypadło z testów w drugi dzień Świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
-        "Nieobecność Tribe oznacza, że ​​Jamie Smith powróci do angielskiej jedenastki i po raz pierwszy w swojej karierze testowej zajmie trzecie miejsce, a Jordan Cox pozostanie bramkarzem."
+        "Liverpool biega mniej niż rywale z Premier League, ale więcej sprintuje – czy pracują mądrzej, czy też Andoni Iraola musi pójść na kompromis?",
+        "Kiedy Andoni Iraola objął posadę w Liverpoolu, zrobił to z reputacją naśladującą to, co zjednało mu sympatię wiernych Anfield Jurgenowi Kloppowi: intensywny, mocny i pełen akcji futbol.",
+        "Po szesnastu meczach sezonu Premier League Liverpool zajmuje ostatnie miejsce pod względem całkowitego przebytego dystansu, a jednocześnie jest liderem ligi pod względem wykonanych sprintów."
       ],
       "extended_paragraphs": [
-        "Plemię Asa wypadło z testu w drugi dzień świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
-        "Korespondent ds. krykieta w Centurion Park Opublikowano 25 grudnia 2026 r. Plemię Asa wypadło z testów w drugi dzień Świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
-        "Nieobecność Tribe oznacza, że ​​Jamie Smith powróci do angielskiej jedenastki i po raz pierwszy w swojej karierze testowej zajmie trzecie miejsce, a Jordan Cox pozostanie bramkarzem.",
-        "Batter Tribe rozchorowało się na problemy z zatokami po środowym treningu reprezentacji Anglii w Centurion Park.",
-        "W miarę pogarszania się jego stanu 22-latek opuścił czwartkowy trening i w tym czasie został przyjęty do szpitala Morningside w Johannesburgu."
+        "Liverpool biega mniej niż rywale z Premier League, ale więcej sprintuje – czy pracują mądrzej, czy też Andoni Iraola musi pójść na kompromis?",
+        "Kiedy Andoni Iraola objął posadę w Liverpoolu, zrobił to z reputacją naśladującą to, co zjednało mu sympatię wiernych Anfield Jurgenowi Kloppowi: intensywny, mocny i pełen akcji futbol.",
+        "Po szesnastu meczach sezonu Premier League Liverpool zajmuje ostatnie miejsce pod względem całkowitego przebytego dystansu, a jednocześnie jest liderem ligi pod względem wykonanych sprintów.",
+        "Te idee są ze sobą sprzeczne, dlatego Iraola zapytana o to przez BBC Sport powiedziała: „Chcemy najbardziej biegać, najbardziej sprintować, ale to niemożliwe. Czasem trzeba wybrać”.",
+        "W przeciwieństwie do wielu innych drużyn w lidze, nie działają one w sposób całkowicie indywidualny. Zamiast tego Iraola lubi stosować hybrydową formę pressingu, łącząc elementy obrony strefowej (lub blokowania przestrzeni) z obroną między zawodnikami."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-1-e123bb",
-      "entity_tag": "GUS / Makro Polska",
-      "sector": "Makroekonomia",
+      "id": "rynki-1-726128",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN (kluczowe liczby: 21 tys. zł, 9%, 1%); stabilizuje oczekiwania dotyczące kosztu pieniądza.",
       "key_metrics": [
-        "1,5 proc.",
-        "2,2 proc.",
-        "3 proc."
+        "21 tys. zł",
+        "9%",
+        "1%"
       ],
-      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
+      "title": "Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
       "time": "06:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/0/0/059cb902692078-948-568-97-0-2560-1536.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": true,
       "summary_points": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
+        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki.",
+        "Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków.",
+        "Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach."
       ],
       "extended_paragraphs": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
-        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
-        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
+        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
+        "fot. Grafika wygenerowana przy użyciu AI / / Gemini Płaca w górnictwie wyniosła ponad 21 tys. zł brutto. Urzędnicy wyliczyli średnią też dla innych branż Listopadowe nagrody z okazji Barbórki podbiły średnie wynagrodzenia w górnictwie do ponad 21 tys. zł brutto – wynika z najnowszych danych GUS. Jednak przeciętne wynagrodzenia w dużych przedsiębiorstwach niefinansowych rosną coraz wolniej, potwierdzając coraz mniejszą presję płacową w gospodarce. Realne płace rosły drugi miesiąc z rzędu w tempie 2,5 procent.",
+        "MKu / B.pl Nagłe odbicie w polskim przemyśle. Ekonomiści wskazali, co napędza wzrost Produkcja sprzedana przemysłu w Polsce wzrosła w listopadzie 2026 roku o 9% w ujęciu rocznym, przebijając oczekiwania ekonomistów, choć w porównaniu z październikiem zmniejszyła się o 1% - podał Główny Urząd Statystyczny. GUS zaznacza, że na wysoki odczyt roczny wpłynął m.in. efekt bazy, ale analitycy wskazują też na wyraźny impuls inwestycyjny",
+        "W III kw. 2026 r. ceny działek budowlanych w Polsce znów biły rekordy, choć tempo wzrostu w mniejszych miejscowościach lekko wyhamowało. W Warszawie po raz pierwszy w historii padła bariera 1100 zł/mkw. Pojawiło się jednak światełko nadziei dla kupujących – na dwóch rynkach zanotowano pierwsze w tym roku spadki.",
+        "Moda na nadpłacanie kredytów hipotecznych rozpoczęła się na dobre w 2022 r., gdy stopy procentowe wzbiły się na wyżyny. Od tego czasu trend jednak nie wyhamował. Analitycy NBP przyjrzeli się danym z pierwszego półrocza. Uzupełniają one obraz o nowe aspekty."
       ]
     },
     {
@@ -2213,39 +2252,39 @@
       ]
     },
     {
-      "id": "rynki-3-9ab7bf",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
+      "id": "rynki-3-e123bb",
+      "entity_tag": "GUS / Makro Polska",
+      "sector": "Makroekonomia",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 0,86 proc., 0,71 proc., 5 proc.) — wspiera sentyment popytowy w sektorze.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [
-        "0,86 proc.",
-        "0,71 proc.",
-        "5 proc."
+        "1,5 proc.",
+        "2,2 proc.",
+        "3 proc."
       ],
-      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja”",
+      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:20",
+      "time": "06:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/c/dca8092e0431cb-710-569-60-0-1800-1442.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
       ],
       "extended_paragraphs": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.",
-        "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.",
-        "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
+        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
+        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
+        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
+        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
       ]
     },
     {
@@ -2285,6 +2324,42 @@
       ]
     },
     {
+      "id": "rynki-5-9ab7bf",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 0,86 proc., 0,71 proc., 5 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "0,86 proc.",
+        "0,71 proc.",
+        "5 proc."
+      ],
+      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja”",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:20",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/7/c/dca8092e0431cb-710-569-60-0-1800-1442.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
+        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
+        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+      ],
+      "extended_paragraphs": [
+        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
+        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.",
+        "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
+        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.",
+        "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+      ]
+    },
+    {
       "id": "rynki-6-b1d1fd",
       "entity_tag": "Wall Street (USA)",
       "sector": "Rynki Globalne",
@@ -2321,7 +2396,7 @@
       ]
     },
     {
-      "id": "rynki-5-faa210",
+      "id": "rynki-7-faa210",
       "entity_tag": "Bank Pekao (GPW: PEO)",
       "sector": "Bankowość",
       "market_impact": "LOW",
@@ -2338,7 +2413,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/e/8/bec068af7bec25-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -2349,35 +2424,6 @@
       "extended_paragraphs": [
         "Dwie spółki celowe R.Power zawarły umowę z Bankiem Pekao na łączną kwotę 76,7 mln zł kredytu w formule project finance na budowę elektrowni fotowoltaicznych - poinformował R.Power w komunikacie.",
         "W ramach finansowania spółkom celowym R.Power udostępniono długoterminowe finansowanie inwestycyjne, które zostanie przeznaczone na budowę realizowanych w Polsce elektrowni fotowoltaicznych o łącznej mocy ok. 40,6 MWp, oraz finansowania pomocnicze, w tym na finansowanie podatku VAT od nakładów inwestycyjnych. (PAP Biznes)"
-      ]
-    },
-    {
-      "id": "rynki-7-4845fb",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [],
-      "title": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "11:40",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia_8ybiw7w8-9243894.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka.",
-        "Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {

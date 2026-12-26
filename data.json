@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.360",
-    "last_updated": "2026-12-26 16:43",
+    "last_updated": "2026-12-26 20:33",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,296",
-      "change": "-0.11%",
-      "is_positive": false
+      "price": "$49,418",
+      "change": "+0.27%",
+      "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,574",
-      "change": "+0.02%",
+      "price": "$1,578",
+      "change": "+0.29%",
       "is_positive": true
     },
     {
@@ -910,38 +910,6 @@
   ],
   "rynki": [
     {
-      "id": "rynki-1-d401c8",
-      "entity_tag": "Santander BP (GPW: SPL)",
-      "sector": "Bankowość",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [],
-      "title": "InPost, Santander, Żabka. Polski rynek przejęć szykuje się do odbicia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/inpost-santander-zabka-polski-rynek-przejec-szykuje-sie-do-odbicia-9244032.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/0/75851c73b9fc4d-945-569-193-58-6423-3864.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": true,
-      "summary_points": [
-        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce.",
-        "Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
-        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński."
-      ],
-      "extended_paragraphs": [
-        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce. Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
-        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński.",
-        "Dodał, że badania EY dotyczące gotowości przedsiębiorstw do fuzji i przejęć pokazują rosnące przygotowanie firm do transakcji. Nie oznacza to jednak, że każda deklarowana intencja przełoży się na zamkniętą akwizycję. Istotnym ryzykiem pozostają czynniki zewnętrzne, w tym zmienność rynków finansowych i niepewność co do rentowności części inwestycji w sztuczną inteligencję.",
-        "Wpływ inflacji jest obecnie bardziej przewidywalny, a warunki i dostępność finansowania pozwalają realizować dobrze przygotowane transakcje. To tworzy podstawy do ożywienia, choć nie eliminuje selektywności kupujących - powiedział.",
-        "W dłuższym horyzoncie dodatkowym impulsem dla rynku może być sukcesja w firmach rodzinnych."
-      ]
-    },
-    {
       "id": "rynki-2-b07022",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
@@ -961,54 +929,18 @@
       "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców."
       ],
       "extended_paragraphs": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców. Zatem będzie to walka szpieg kontra szpieg, zwłaszcza jeśli masz stare systemy” – powiedział we wtorek w programie „Fast Money” CNBC. „Stare systemy rejestracji będą stale atakowane, a nawet nasze nowsze firmy odnotowują wzrost liczby ataków”.",
         "Fundusz giełdowy Global X Cybersecurity osiągnął w czwartek najwyższy poziom w historii i jak dotąd w tym roku zwrócił ponad 100%, przy czym ponad jedna trzecia tych zysków miała miejsce w tym kwartale. Ta zaleta zbiega się z rosnącym zapotrzebowaniem na rozwiązania z zakresu cyberbezpieczeństwa w miarę przyspieszania rozwoju sztucznej inteligencji.",
         "Ponieważ firmy pracują nad eliminowaniem luk w swoich sieciach, a firmy zajmujące się bezpieczeństwem cybernetycznym starają się wzmocnić swoje zabezpieczenia przed sztuczną inteligencją, Heitzmann spodziewa się dalszych fuzji i przejęć w całym sektorze."
-      ]
-    },
-    {
-      "id": "rynki-3-726128",
-      "entity_tag": "NBP / RPP",
-      "sector": "Polityka Pieniężna",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN (kluczowe liczby: 21 tys. zł, 9%, 1%); stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [
-        "21 tys. zł",
-        "9%",
-        "1%"
-      ],
-      "title": "Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/0/0/059cb902692078-948-568-97-0-2560-1536.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki.",
-        "Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków.",
-        "Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach."
-      ],
-      "extended_paragraphs": [
-        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
-        "fot. Grafika wygenerowana przy użyciu AI / / Gemini Płaca w górnictwie wyniosła ponad 21 tys. zł brutto. Urzędnicy wyliczyli średnią też dla innych branż Listopadowe nagrody z okazji Barbórki podbiły średnie wynagrodzenia w górnictwie do ponad 21 tys. zł brutto – wynika z najnowszych danych GUS. Jednak przeciętne wynagrodzenia w dużych przedsiębiorstwach niefinansowych rosną coraz wolniej, potwierdzając coraz mniejszą presję płacową w gospodarce. Realne płace rosły drugi miesiąc z rzędu w tempie 2,5 procent.",
-        "MKu / B.pl Nagłe odbicie w polskim przemyśle. Ekonomiści wskazali, co napędza wzrost Produkcja sprzedana przemysłu w Polsce wzrosła w listopadzie 2026 roku o 9% w ujęciu rocznym, przebijając oczekiwania ekonomistów, choć w porównaniu z październikiem zmniejszyła się o 1% - podał Główny Urząd Statystyczny. GUS zaznacza, że na wysoki odczyt roczny wpłynął m.in. efekt bazy, ale analitycy wskazują też na wyraźny impuls inwestycyjny",
-        "W III kw. 2026 r. ceny działek budowlanych w Polsce znów biły rekordy, choć tempo wzrostu w mniejszych miejscowościach lekko wyhamowało. W Warszawie po raz pierwszy w historii padła bariera 1100 zł/mkw. Pojawiło się jednak światełko nadziei dla kupujących – na dwóch rynkach zanotowano pierwsze w tym roku spadki.",
-        "Moda na nadpłacanie kredytów hipotecznych rozpoczęła się na dobre w 2022 r., gdy stopy procentowe wzbiły się na wyżyny. Od tego czasu trend jednak nie wyhamował. Analitycy NBP przyjrzeli się danym z pierwszego półrocza. Uzupełniają one obraz o nowe aspekty."
       ]
     },
     {
@@ -1048,39 +980,37 @@
       ]
     },
     {
-      "id": "rynki-5-e123bb",
-      "entity_tag": "GUS / Makro Polska",
-      "sector": "Makroekonomia",
+      "id": "rynki-5-54654d",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 23 proc.) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [
-        "1,5 proc.",
-        "2,2 proc.",
-        "3 proc."
+        "23 proc."
       ],
-      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
+      "title": "Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "06:00",
+      "time": "18:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/7/5/a7389d60515163-800-569-110-0-3321-2362.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
+        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
+        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
+        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu."
       ],
       "extended_paragraphs": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
-        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
-        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
+        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
+        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
+        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu.",
+        "Szybkość wyprzedaży bardziej przypomina gwałtowną zmianę wyceny zaangażowania inwestorów niż ogólne osłabienie na rynkach fizycznych – napisała Ewa Manthey, strateg ds. surowców w ING.",
+        "Perspektywa amerykańskich ceł na rafinowaną miedź przyczyniła się do wzrostu cen na początku roku. Traderzy wysyłali metal do USA przed potencjalną decyzją, co zmniejszyło jego dostępność w innych krajach. Handel ten traci obecnie na dynamice, a wynikające z tego zapasy w USA mogą wpłynąć na ceny w Londynie, jeśli większa ilość miedzi powróci na rynek globalny - uważają eksperci ING."
       ]
     },
     {
@@ -1120,39 +1050,102 @@
       ]
     },
     {
-      "id": "rynki-7-9ab7bf",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
+      "id": "rynki-7-d401c8",
+      "entity_tag": "Santander BP (GPW: SPL)",
+      "sector": "Bankowość",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 0,86 proc., 0,71 proc., 5 proc.) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "0,86 proc.",
-        "0,71 proc.",
-        "5 proc."
-      ],
-      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja”",
+      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
+      "key_metrics": [],
+      "title": "InPost, Santander, Żabka. Polski rynek przejęć szykuje się do odbicia",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:20",
+      "time": "14:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/c/dca8092e0431cb-710-569-60-0-1800-1442.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/inpost-santander-zabka-polski-rynek-przejec-szykuje-sie-do-odbicia-9244032.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/d/0/75851c73b9fc4d-945-569-193-58-6423-3864.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce.",
+        "Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
+        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński."
       ],
       "extended_paragraphs": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.",
-        "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.",
-        "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce. Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
+        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński.",
+        "Dodał, że badania EY dotyczące gotowości przedsiębiorstw do fuzji i przejęć pokazują rosnące przygotowanie firm do transakcji. Nie oznacza to jednak, że każda deklarowana intencja przełoży się na zamkniętą akwizycję. Istotnym ryzykiem pozostają czynniki zewnętrzne, w tym zmienność rynków finansowych i niepewność co do rentowności części inwestycji w sztuczną inteligencję.",
+        "Wpływ inflacji jest obecnie bardziej przewidywalny, a warunki i dostępność finansowania pozwalają realizować dobrze przygotowane transakcje. To tworzy podstawy do ożywienia, choć nie eliminuje selektywności kupujących - powiedział.",
+        "W dłuższym horyzoncie dodatkowym impulsem dla rynku może być sukcesja w firmach rodzinnych."
+      ]
+    },
+    {
+      "id": "rynki-1-408762",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 3,5 tys., 5,5 tys.) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "3,5 tys.",
+        "5,5 tys."
+      ],
+      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/4/d/cb57611b11a118-800-569-125-0-3750-2666.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Straż pożarna dogasza pożar hali produkcyjno-magazynowej firmy Contimax w Bochni (Małopolskie).",
+        "Nie ma nowych zarzewi ognia.",
+        "Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni."
+      ],
+      "extended_paragraphs": [
+        "Straż pożarna dogasza pożar hali produkcyjno-magazynowej firmy Contimax w Bochni (Małopolskie). Nie ma nowych zarzewi ognia. Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni.",
+        "fot. fotoreporter_112 / / Shutterstock \" Pożar nie rozprzestrzenia się. Nasze działania polegają głównie na dogaszaniu, przelewaniu wydobytych z wnętrza hali materiałów\" – powiedział starszy ogniomistrz Paweł Opach.",
+        "Na miejscu pracuje 223 strażaków, są 72 pojazdy strażackie, a także ciężki sprzęt, np. koparka, ładowarka.",
+        "Ogień w hali produkcyjno-magazynowej firmy Contimax, producenta przetworów rybnych, wybuchł w piątek ok. godz. 2. W hali były materiały łatwopalne.",
+        "Według informacji małopolskiej straży pożarnej udało się obronić 3,5 tys. m. kw. obiektu, pożarem natomiast zostało objęte 5,5 tys. m. kw ., czyli ponad połowa zabudowań."
+      ]
+    },
+    {
+      "id": "rynki-3-c9fab7",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
+      "key_metrics": [],
+      "title": "Tajemnicze odkrycie AI zaniepokoiło wywiad USA. „Żyjemy w pożyczonym czasie”",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/tajemnicze-odkrycie-ai-zaniepokoilo-wywiad-usa-zyjemy-w-pozyczonym-czasie-9244065.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/8/3/11d16f4a2b126d-948-568-0-0-1002-601.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk.",
+        "Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r. fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych.",
+        "Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI."
+      ],
+      "extended_paragraphs": [
+        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
+        "fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych. Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI.",
+        "Partner firmy doradczej EY ds. doradztwa w zakresie cyberbezpieczeństwa Andrzej Kaczmarczyk w rozmowie z PAP wyjaśnił, że modele sztucznej inteligencji pomagają zarówno rozwijać technologie i komputery kwantowe, jak i łamać standardowe algorytmy cyberbezpieczeństwa.",
+        "Pytaniem jest co będzie pierwsze - łamanie klasycznych algorytmów, czy rozwój technologii kwantowej. Z tego powodu konieczne jest prewencyjne przechodzenie na technologię postkwantową, która zabezpieczy nasze dane przed potencjalnym ryzykiem - powiedział ekspert.",
+        "\"W rekomendacjach rozpisano etapy tej migracji. Po pierwsze należy przygotować informacje na temat tego, co mamy, naszych algorytmów, danych i sposobu ich zabezpieczania. Później potrzebny jest tzw. road map, czyli plan działań, w tym rozpisanie jakie systemy podnosimy do algorytmów postkwantowych, a jakie zabezpieczamy w inny sposób. Na końcu wreszcie wykonujemy egzekucję tego planu, czyli przenosimy nasze systemy do tych bezpieczniejszych mechanizmów\" - poinformował Kaczmarczyk."
       ]
     },
     {
@@ -1175,16 +1168,16 @@
       "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
-        "Eksperymentalny lek firmy J&J, ramantamig, to pierwszy lek trójspecyficzny, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
+        "Eksperymentalny lek firmy J&J, ramantamig, jest pierwszym lekiem trójspecyficznym, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
         "Przez dziesięciolecia szpiczak mnogi był nowotworem krwi charakteryzującym się nawrotem choroby.",
         "Mimo że leczenie tej choroby uległo radykalnej poprawie, u większości pacjentów w końcu następuje jej nawrót, co zmusza ich do przechodzenia przez kolejne rundy terapii."
       ],
       "extended_paragraphs": [
-        "Eksperymentalny lek firmy J&J, ramantamig, to pierwszy lek trójspecyficzny, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
+        "Eksperymentalny lek firmy J&J, ramantamig, jest pierwszym lekiem trójspecyficznym, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
         "Przez dziesięciolecia szpiczak mnogi był nowotworem krwi charakteryzującym się nawrotem choroby. Mimo że leczenie tej choroby uległo radykalnej poprawie, u większości pacjentów w końcu następuje jej nawrót, co zmusza ich do przechodzenia przez kolejne rundy terapii.",
         "Obecnie producenci leków ścigają się, aby zmienić tę trajektorię, opracowując skuteczniejsze immunoterapie i testując je na wcześniejszym etapie choroby, aby uzyskać u pacjentów głębsze i trwalsze remisje.",
         "Firma Johnson & Johnson przoduje w wyścigu w tej „trójspecyficznej” klasie leków na szpiczaka mnogiego, a za nimi podążają konkurenci, tacy jak AbbVie i Innovent Biologics. Te eksperymentalne leki wiążą się z trzema celami jednocześnie.",
-        "Eksperymentalny lek firmy J&J, ramantamig, jest pierwszym lekiem trójspecyficznym, który wszedł w późną fazę rozwoju w leczeniu szpiczaka mnogiego. Lek ma za zadanie chwytać komórki odpornościowe i jednocześnie atakować komórki nowotworowe poprzez dwa różne cele jednocześnie."
+        "Eksperymentalny lek firmy J&J, ramantamig, to pierwszy lek trójspecyficzny, który wszedł w późną fazę rozwoju w leczeniu szpiczaka mnogiego. Lek ma za zadanie chwytać komórki odpornościowe i jednocześnie atakować komórki nowotworowe poprzez dwa różne cele jednocześnie."
       ]
     }
   ],
@@ -1260,39 +1253,39 @@
       ]
     },
     {
-      "id": "makro-2-6d38d5",
+      "id": "makro-2-f6e66b",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 0,2%, 6%, 10,5%) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 11%, 15,5%, 10,8%) — istotne dla ochrony realnej wartości kapitału.",
       "key_metrics": [
-        "0,2%",
-        "6%",
-        "10,5%"
+        "11%",
+        "15,5%",
+        "10,8%"
       ],
-      "title": "Wczesne dane sugerują, że sprzedaż w drugi dzień świąt Bożego Narodzenia zaczyna się równomiernie",
-      "original_title": "Boxing Day sales off to steady start, early data suggests",
+      "title": "Spadek sprzedaży w Boxing Day spadł o 11% rok do roku",
+      "original_title": "Boxing Day sales footfall down 11% year on year",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:45",
+      "time": "18:08",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Dane MRI Software pokazują, że liczba odwiedzających we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 0,2% niższa od poziomu z zeszłego roku.",
-        "Źródło zdjęcia, Stowarzyszenie Prasowe Autor: Olivia Ireland Opublikowano 2 godziny temu W drugi dzień świąt Bożego Narodzenia sprzedaż stale rośnie, przy podobnej liczbie odwiedzin jak w zeszłym roku, ale według wstępnych danych centra handlowe odnotowują większą liczbę odwiedzin.",
-        "Dane opublikowane przez MRI Software wykazały, że odwiedzalność do południa we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 0,2% niższa od poziomu z zeszłego roku."
+        "Dane MRI Software pokazują, że liczba odwiedzających we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 11% niższa od poziomu z zeszłego roku.",
+        "Według danych sprzedaż w drugi dzień świąt Bożego Narodzenia odnotowała o 11% mniej odwiedzin niż w 2025 r., przy czym najmocniej ucierpiały główne ulice.",
+        "Dane opublikowane przez MRI Software wykazały, że liczba odwiedzin we wszystkich lokalizacjach detalicznych w Wielkiej Brytanii do godziny 17:00 GMT w sobotę spadła, po tym jak wstępne dane z południa sugerowały, że sprzedaż utrzymuje się na stałym poziomie."
       ],
       "extended_paragraphs": [
-        "Dane MRI Software pokazują, że liczba odwiedzających we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 0,2% niższa od poziomu z zeszłego roku.",
-        "Źródło zdjęcia, Stowarzyszenie Prasowe Autor: Olivia Ireland Opublikowano 2 godziny temu W drugi dzień świąt Bożego Narodzenia sprzedaż stale rośnie, przy podobnej liczbie odwiedzin jak w zeszłym roku, ale według wstępnych danych centra handlowe odnotowują większą liczbę odwiedzin.",
-        "Dane opublikowane przez MRI Software wykazały, że odwiedzalność do południa we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 0,2% niższa od poziomu z zeszłego roku.",
-        "Jednak centra handlowe odnotowały wzrost liczby odwiedzin rok do roku o 6%, miasta targowe odnotowały wzrost o 10,5%, a ulice główne o 0,6% więcej niż przed rokiem.",
-        "MRI stwierdziło, że wstępne dane wskazują, że drugi dzień świąt nie polegał „tylko na polowaniu na okazje”, a kupujący mogą również korzystać z okazji, aby wyjść z rodziną i przyjaciółmi."
+        "Dane MRI Software pokazują, że liczba odwiedzających we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 11% niższa od poziomu z zeszłego roku.",
+        "Według danych sprzedaż w drugi dzień świąt Bożego Narodzenia odnotowała o 11% mniej odwiedzin niż w 2025 r., przy czym najmocniej ucierpiały główne ulice.",
+        "Dane opublikowane przez MRI Software wykazały, że liczba odwiedzin we wszystkich lokalizacjach detalicznych w Wielkiej Brytanii do godziny 17:00 GMT w sobotę spadła, po tym jak wstępne dane z południa sugerowały, że sprzedaż utrzymuje się na stałym poziomie.",
+        "Najbardziej gwałtowny spadek odnotowały ulice handlowe – 15,5% od 2025 r., a następnie parki handlowe – 10,8%.",
+        "MRI stwierdziło, że chociaż dane sugerują „bardziej spokojny drugi dzień świąt Bożego Narodzenia niż w zeszłym roku”, wpływ mogła mieć niestabilna pogoda – dodał, że okres poświąteczny „jest jeszcze daleki od zakończenia”, a sprzedawcy detaliczni mają nadzieję na większą liczbę wizyt przed Nowym Rokiem."
       ]
     },
     {
@@ -1427,49 +1420,13 @@
         "Źródło zdjęcia, Reuters Tytuł zdjęcia: Donald Trump przemawia w Mar-a-Lago w Palm Beach na Florydzie, 24 grudnia",
         "Chiny ostrzegły, że nowe amerykańskie kontrole eksportu chipów doprowadzą do „masowych zakłóceń i chaosu w międzynarodowych łańcuchach dostaw”, jeśli staną się prawem.",
         "Prezydent USA Donald Trump powiedział „podpiszę to” w czwartek późnym wieczorem, po tym jak Kongres przyjął ustawę na początku tygodnia.",
-        "Oznacza to, że eksport chipów podlega bardziej rygorystycznym warunkom licencyjnym, wymogom śledzenia ich lokalizacji i większej kontroli sprzętu do produkcji chipów."
+        "Oznacza to, że eksport chipów podlega surowszym warunkom licencyjnym, wymogom śledzenia ich lokalizacji i większej kontroli sprzętu do produkcji chipów."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-6-6b2f5b",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 4 miliardów dolarów, 60 milionów dolarów, 1 miliarda dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "4 miliardów dolarów",
-        "60 milionów dolarów",
-        "1 miliarda dolarów"
-      ],
-      "title": "Spojrzenie wstecz na europejskie jednorożce w 2026 r",
-      "original_title": "A look back at the European unicorns of 2026",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "23:45",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": true,
-      "summary_points": [
-        "W 2026 r. w Europie urodziło się 57 nowych jednorożców – więcej niż jeden tygodniowo.",
-        "Spojrzenie wstecz na europejskie jednorożce w 2026 r. Anna Heim 15:45 PST · 25 grudnia 2026 r. „Co tydzień od początku 2026 r. rodzi się europejski jednorożec” – zauważyła dyrektor generalna Slush Noora Saksa w corocznym raporcie o stanie technologii europejskiej opublikowanym przez Atomico podczas sztandarowej listopadowej konferencji organizacji w Helsinkach.",
-        "Gdy rok 2026 dobiega końca, liczby potwierdzają tę tezę: naliczyliśmy 57, czyli więcej niż jedną osobę tygodniowo."
-      ],
-      "extended_paragraphs": [
-        "W 2026 r. w Europie urodziło się 57 nowych jednorożców – więcej niż jeden tygodniowo.",
-        "Spojrzenie wstecz na europejskie jednorożce w 2026 r. Anna Heim 15:45 PST · 25 grudnia 2026 r. „Co tydzień od początku 2026 r. rodzi się europejski jednorożec” – zauważyła dyrektor generalna Slush Noora Saksa w corocznym raporcie o stanie technologii europejskiej opublikowanym przez Atomico podczas sztandarowej listopadowej konferencji organizacji w Helsinkach.",
-        "Gdy rok 2026 dobiega końca, liczby potwierdzają tę tezę: naliczyliśmy 57, czyli więcej niż jedną osobę tygodniowo. Oto podsumowanie nowej kohorty jednorożców spoza Europy na rok 2026 – z zastrzeżeniem, że niektóre z nich mają siedziby gdzie indziej.",
-        "Ten startup zajmujący się cyberbezpieczeństwem, stworzony w celu ujednolicenia bezpieczeństwa w całym cyklu życia oprogramowania, stał się w styczniu jednorożcem, a w grudniu czterokrotnie zwiększył swoją wycenę do 4 miliardów dolarów.",
-        "Założony w 2017 roku, ten startup zajmujący się inwestycjami w kryptowaluty, pozycjonujący się jako kanał prowadzący do tradycyjnych rynków finansowych, zgłosił osiągnięcie statusu jednorożca w marcowej rundzie serii C, co czterokrotnie zwiększyło jego wycenę w porównaniu z poprzednią rundą."
-      ]
-    },
-    {
-      "id": "tech-2-2bd28e",
+      "id": "tech-4-2bd28e",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "MEDIUM",
@@ -1486,7 +1443,7 @@
       "source_url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
       "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Co roku konkurs startupowy Battlefield TechCrunch przyciąga tysiące kandydatów.",
         "Oto pełna lista osób wybranych do Startup Battlefield 200 w dziedzinie motoryzacji/transportu i kosmosu wraz z informacją o tym, co czyni ich wyjątkowymi.",
@@ -1494,14 +1451,46 @@
       ],
       "extended_paragraphs": [
         "Co roku konkurs startupowy Battlefield TechCrunch przyciąga tysiące kandydatów. Oto pełna lista osób wybranych do Startup Battlefield 200 w dziedzinie motoryzacji/transportu i kosmosu wraz z informacją o tym, co czyni ich wyjątkowymi.",
-        "17 najlepszych start-upów z branży motoryzacyjnej, transportowej, kosmicznej i obronnej z Disrupt Startup Battlefield Julie Bort 8:00 PST · 26 grudnia 2026 r. Każdego roku konkurs prezentacji Startup Battlefield TechCrunch przyciąga tysiące kandydatów. Ograniczamy te zgłoszenia do 200 najlepszych uczestników, a spośród nich 20 najlepszych rywalizuje na dużej scenie o zwycięstwo, zabierając do domu Startup Battlefield Cup i nagrodę pieniężną w wysokości 100 000 dolarów.",
+        "17 najlepszych start-upów z branży motoryzacyjnej, transportowej, kosmicznej i obronnej z Disrupt Startup Battlefield Julie Bort 8:00 PST · 26 grudnia 2026 r. Każdego roku konkurs prezentacji Startup Battlefield TechCrunch przyciąga tysiące kandydatów. Rekrutujemy te zgłoszenia do 200 najlepszych uczestników, a spośród nich 20 najlepszych rywalizuje na dużej scenie o zwycięstwo, zabierając do domu Startup Battlefield Cup i nagrodę pieniężną w wysokości 100 000 dolarów.",
         "Ale pozostałe 180 startupów również nas zachwyciło w swoich kategoriach. Każdy z nich rywalizował w swojej własnej konkurencji na boisku.",
         "Oto pełna lista osób wybranych do Startup Battlefield 200 w dziedzinie motoryzacji/transportu i kosmosu wraz z informacją o tym, co czyni ich wyjątkowymi.",
         "Co robi: Cautio sprzedaje kamery samochodowe AI i oprogramowanie flotowe, które umożliwia operatorom pobieranie wideo na żywo."
       ]
     },
     {
-      "id": "tech-4-b98503",
+      "id": "tech-5-15f4c5",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "MEDIUM",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Kolejny problem milenijny padł w starciu ze sztuczną inteligencją. Wyścig laboratoriów nabiera tempa",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:56",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/problem-milenijny-birch-swinnerton-dyer-openai",
+      "image_url": "https://konto.chip.pl/uploads/2026/08/bryly-matematyka-1.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Firmy stojące za modelami opartymi na sztucznej inteligencji prześcigają się w ogłaszaniu sukcesów.",
+        "Tym razem – jakby w kontrze do działań Anthropic – postępami pochwaliła się OpenAI.",
+        "Z przekazanych informacji wynika, że wewnętrzny model tej firmy opracował dowód dotyczący hipotezy Bircha i Swinnertona-Dyera, jednej z siedmiu słynnych zagadek milenijnych."
+      ],
+      "extended_paragraphs": [
+        "Firmy stojące za modelami opartymi na sztucznej inteligencji prześcigają się w ogłaszaniu sukcesów. Tym razem – jakby w kontrze do działań Anthropic – postępami pochwaliła się OpenAI. Z przekazanych informacji wynika, że wewnętrzny model tej firmy opracował dowód dotyczący hipotezy Bircha i Swinnertona-Dyera, jednej z siedmiu słynnych zagadek milenijnych. Od dziesięcioleci stanowiła ono jedno z […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Kolejny problem milenijny padł w starciu ze sztuczną inteligencją. Wyścig laboratoriów nabiera tempa \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Z przekazanych informacji wynika, że wewnętrzny model tej firmy opracował dowód dotyczący hipotezy Bircha i Swinnertona-Dyera, jednej z siedmiu słynnych zagadek milenijnych. Od dziesięcioleci stanowiła ono jedno z największych wyzwań teorii liczb. Jej historia sięga lat 60. XX wieku, kiedy matematycy Bryan Birch i Peter Swinnerton-Dyer zaczęli badać zależności między rozwiązaniami określonych równań matematycznych a właściwościami funkcji L. Problem dotyczy krzywych eliptycznych, czyli obiektów matematycznych opisywanych równaniami, które mają znacznie większe znaczenie, niż mogłoby się wydawać na pierwszy rzut oka.",
+        "Czytaj też: Fizycy wykryli sygnał z detektora ciemnej materii. Nie potrafią wyjaśnić, co wydarzyło się głęboko pod ziemią",
+        "W uproszczeniu hipoteza ta zakłada, iż liczba niezależnych rozwiązań wymiernych takiej krzywej jest powiązana z zachowaniem przypisanej jej funkcji matematycznej w konkretnym punkcie. Choć brzmi to abstrakcyjnie, zagadnienie ma fundamentalne znaczenie dla teorii liczb i naszego rozumienia struktury liczb.",
+        "Według opublikowanych przez OpenAI materiałów model opracował dowód równości rangi algebraicznej i analitycznej dla krzywych eliptycznych nad liczbami wymiernymi. To zasadnicza część hipotezy, której ogólne rozwiązanie przez wiele dekad pozostawało poza zasięgiem matematyków. Firma udostępniła dokumentację liczącą około 896 stron, a także formalizację dowodu zapisaną w języku Lean."
+      ]
+    },
+    {
+      "id": "tech-6-b98503",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "MEDIUM",
@@ -1526,108 +1515,108 @@
       ],
       "extended_paragraphs": [
         "Co roku konkurs startupowy Battlefield TechCrunch przyciąga tysiące kandydatów. Oto najlepsze startupy w kategoriach food/agtech i czysta energia.",
-        "18 najlepszych start-upów z branży rolniczej, spożywczej, energetycznej i czystych technologii z Disrupt Startup Battlefield Julie Bort 7:00 czasu PST · 26 grudnia 2026 r. Każdego roku konkurs prezentacji Startup Battlefield TechCrunch przyciąga tysiące kandydatów. Ograniczamy te zgłoszenia do 200 najlepszych uczestników, a spośród nich 20 najlepszych rywalizuje na dużej scenie o zwycięstwo, zabierając do domu Startup Battlefield Cup i nagrodę pieniężną w wysokości 100 000 dolarów.",
+        "18 najlepszych start-upów z branży rolniczej, spożywczej, energetycznej i czystych technologii z Disrupt Startup Battlefield Julie Bort 7:00 czasu PST · 26 grudnia 2026 r. Każdego roku konkurs prezentacji Startup Battlefield TechCrunch przyciąga tysiące kandydatów. Rekrutujemy te zgłoszenia do 200 najlepszych uczestników, a spośród nich 20 najlepszych rywalizuje na dużej scenie o zwycięstwo, zabierając do domu Startup Battlefield Cup i nagrodę pieniężną w wysokości 100 000 dolarów.",
         "Ale pozostałe 180 startupów również nas zachwyciło w swoich kategoriach. Każdy z nich rywalizował w swojej własnej konkurencji na boisku. Oto pełna lista wybranych zwycięzców Startup Battlefield 200 z branży żywności/agtech i czystej energii wraz z informacją o tym, co czyni ich wyjątkowymi.",
         "Czym się zajmuje: Canopii buduje autonomiczne szklarnie, w których można uprawiać produkty organiczne w pobliżu sklepów i klientów, którzy je kupują.",
         "Dlaczego warto to zauważyć: działa w szklarniach, które są wystarczająco małe, aby zmieścić się w różnych lokalnych łańcuchach dostaw, a jednocześnie wystarczająco produktywne, aby uzasadnić koszty automatyzacji pracy w gospodarstwie."
       ]
     },
     {
-      "id": "tech-1-4a57dc",
-      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "id": "tech-1-bc93e7",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Test iPhone Duo. Czekałem na niego siedem lat i nie żałuję ani minuty",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/iphone-duo-test-recenzja",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/iphone-duo-3.jpeg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Kiedy 9 września John Ternus rzucił ze sceny swoje pierwsze „one more thing” i pokazał iPhone’a Duo, od debiutu pierwszego Galaxy Folda minęło już siedem lat.",
-        "Przez ten czas składane smartfony z ciekawostki dla entuzjastów stały się pełnoprawną kategorią, a pytanie o składanego iPhone’a wracało przy każdej kolejnej premierze Apple.",
-        "Odpowiedzią okazał się telefon z […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Test iPhone Duo."
-      ],
-      "extended_paragraphs": [
-        "Kiedy 9 września John Ternus rzucił ze sceny swoje pierwsze „one more thing” i pokazał iPhone’a Duo, od debiutu pierwszego Galaxy Folda minęło już siedem lat. Przez ten czas składane smartfony z ciekawostki dla entuzjastów stały się pełnoprawną kategorią, a pytanie o składanego iPhone’a wracało przy każdej kolejnej premierze Apple. Odpowiedzią okazał się telefon z […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Test iPhone Duo. Czekałem na niego siedem lat i nie żałuję ani minuty \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Od tamtej pory iPhone Duo odbył ze mną sześć lotów, podczas których zastąpił mi iPada mini przy czytaniu książek i konsumowaniu treści, a w trasach samochodem prowadził mnie przez CarPlay. W pracy i w podróży rozkładałem go, żeby wygodnie przeglądać arkusze kalkulacyjne albo zmontować pionowe wideo, a przez cały ten czas obywał się bez żadnego etui. Zapraszam Was do pełnego testu pierwszego składanego iPhone’a, w którym odpowiem na to, jak jego konstrukcja zniosła ten czas, jak działa odblokowywanie twarzą z iOS 27.3, które aplikacje są dostosowane do nowej formy iPhone’a i czy wydatek zaczynający się od 9 999 złotych ma sens.",
-        "Od lat składane smartfony fascynowały mnie jako kategoria, ale mimo mocnych konstrukcji Samsunga, Honora, motoroli, OPPO czy Google nadal funkcjonowały wyraźnie obok głównego nurtu. Wejście Apple z iPhone’em Duo zmienia układ sił, bo po raz pierwszy składana konstrukcja trafia do najważniejszej rodziny smartfonów na świecie — i to od razu z wyraźnym zamysłem na własną tożsamość. Mój egzemplarz to wariant w kolorze nocnego nieba — oprócz niego Apple oferuje w Polsce wyłącznie gwiezdną biel, która wydaje mi się nieco ładniejsza, głównie za sprawą naturalnie tytanowych ramek.",
-        "Nocne niebo nie jest jednak czystą czernią, tylko wpada w delikatny, granatowy odcień, który zmienia charakter w zależności od oświetlenia. Konstrukcję otacza wypolerowana na lustrzany połysk rama ze stopu tytanu klasy 5, z którą estetycznie kontrastuje matowo piaskowana, drukowana w 3D tytanowa osłona zawiasu. Wewnątrz obudowy Apple zastosowało dodatkowe żebra wzmacniające sztywność konstrukcji oraz wstawki z włókna ceramicznego w podziałach antenowych, które dodatkowo usztywniają ramę, a tył zabezpiecza szkło Ceramic Shield. Na zewnętrznym wyświetlaczu zastosowano Ceramic Shield 2, który ogranicza odblaski i zapewnia trzykrotnie wyższą odporność na zarysowania niż poprzednia generacja tego materiału.",
-        "Wymiary iPhone’a Duo dobrze obrazują skalę pracy włożonej w upakowanie dwóch ekranów i dwóch akumulatorów w tak zwartej bryle. Po rozłożeniu urządzenie mierzy 164,6 na 117,8 milimetra przy grubości zaledwie 5,2 milimetra, co czyni go najsmuklejszym iPhone’em w historii. Tym samym Apple pobiło wynik iPhone’a Air zaledwie rok po jego premierze. Po złożeniu szerokość spada do 84,1 milimetra, wysokość pozostaje ta sama, a grubość wynosi 11,3 milimetra. Całość waży przy tym 254 gramy."
-      ]
-    },
-    {
-      "id": "tech-3-57a4b4",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Czy prawa Einsteina mogą powstawać same z siebie? Niezwykłe odkrycie w świecie kwantowym",
+      "title": "Sztuczny neuron połączył dwie sieci żywych komórek nerwowych. W Azji odbył się futurystyczny eksperyment",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:07",
+      "time": "19:57",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/prawa-einsteina-odkrycie-kwantowy-swiat",
-      "image_url": "https://konto.chip.pl/uploads/2025/06/tunelowanie-kwantowe.jpg",
+      "source_url": "https://www.chip.pl/2026/12/sztuczny-neuron-laczy-sieci-komorek-nerwowych",
+      "image_url": "https://konto.chip.pl/uploads/2025/10/neuron-1600x1200.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Teoria względności Alberta Einsteina należy do fundamentów współczesnej fizyki.",
-        "Opisuje zależności między przestrzenią, czasem i ruchem oraz sugeruje, że prędkość światła w próżni stanowi nieprzekraczalną granicę dla obiektów posiadających masę.",
-        "Zwykle traktujemy te zasady jako fundamentalne prawa natury."
+        "Naukowcy z Korei Południowej opracowali sztuczny neuron, który potrafi komunikować się z żywymi komórkami nerwowymi i przekazywać między nimi sygnały elektryczne.",
+        "Ten niecodzienny eksperyment może być szczególnie istotny z punktu widzenia integracji technologii z medycyną.",
+        "Przedstawiciele KAIST (Korea Advanced Institute of Science and Technology) wykorzystali na potrzeby badań tranzystor krzemowy naśladujący sposób działania biologicznej komórki […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Sztuczny neuron połączył dwie sieci żywych komórek nerwowych."
       ],
       "extended_paragraphs": [
-        "Teoria względności Alberta Einsteina należy do fundamentów współczesnej fizyki. Opisuje zależności między przestrzenią, czasem i ruchem oraz sugeruje, że prędkość światła w próżni stanowi nieprzekraczalną granicę dla obiektów posiadających masę. Zwykle traktujemy te zasady jako fundamentalne prawa natury. Tymczasem najnowsze badania sugerują, że zachowanie przypominające relatywistyczne reguły może pojawić się również w zupełnie innym kontekście: […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Czy prawa Einsteina mogą powstawać same z siebie? Niezwykłe odkrycie w świecie kwantowym \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Badaniem zajęli się Lukas Janssen z Uniwersytetu Technicznego w Dreźnie oraz Zi Hong Liu związany z Uniwersytetem Fudan. Duet naukowców analizował właściwości dwuwarstwowego grafenu, czyli materiału składającego się z dwóch położonych na sobie warstw atomów węgla. Uczeni wykorzystali do tego zaawansowane symulacje komputerowe oparte na metodzie kwantowego Monte Carlo. Pozwoliło im to zbadać, jak zmienia się zachowanie elektronów pod wpływem wzajemnych oddziaływań oraz obniżania temperatury.",
+        "Naukowcy z Korei Południowej opracowali sztuczny neuron, który potrafi komunikować się z żywymi komórkami nerwowymi i przekazywać między nimi sygnały elektryczne. Ten niecodzienny eksperyment może być szczególnie istotny z punktu widzenia integracji technologii z medycyną. Przedstawiciele KAIST (Korea Advanced Institute of Science and Technology) wykorzystali na potrzeby badań tranzystor krzemowy naśladujący sposób działania biologicznej komórki […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Sztuczny neuron połączył dwie sieci żywych komórek nerwowych. W Azji odbył się futurystyczny eksperyment \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Przedstawiciele KAIST (Korea Advanced Institute of Science and Technology) wykorzystali na potrzeby badań tranzystor krzemowy naśladujący sposób działania biologicznej komórki nerwowej. Użyte urządzenie potrafi odbierać sygnały i generować własne impulsy po osiągnięciu określonego poziomu pobudzenia. To mechanizm przypominający działanie biologicznych neuronów, komunikujących się za pomocą krótkich impulsów elektrycznych, określanych jako potencjały czynnościowe.",
         "Czytaj też: Fizycy wykryli sygnał z detektora ciemnej materii. Nie potrafią wyjaśnić, co wydarzyło się głęboko pod ziemią",
-        "Najciekawsze rezultaty pojawiły się w warunkach ekstremalnego chłodzenia. Gdy temperatura w symulowanym układzie spadała poniżej -263 stopni Celsjusza, elektrony zaczynały wykazywać właściwości charakterystyczne dla bezmasowych cząstek relatywistycznych. Zachowywały się wtedy tak, jakby obowiązywało je ograniczenie maksymalnej prędkości.",
-        "Co ważne, w fizyce relatywistycznej istotną rolę odgrywa fakt, że cząstki bezmasowe poruszają się z określoną prędkością, niezależną od ich energii. W próżni jest nią prędkość światła. W badanym grafenie pojawił się analogiczny mechanizm. W wyniku oddziaływań między elektronami powstała charakterystyczna graniczna prędkość ich niskoenergetycznych wzbudzeń. Nie jest to oczywiście rzeczywista prędkość światła. Chodzi o lokalne ograniczenie obowiązujące w badanym materiale, które matematycznie przypomina zasadę znaną z teorii względności."
+        "W przeciwieństwie do tradycyjnych rozwiązań, w których sygnały z komórek nerwowych analizuje komputer, a następnie generuje odpowiedź, w przypadku tranzystora krzemowego zasadniczą funkcję pośredniczącą przejęło samo urządzenie. Nie było to jednak proste połączenie dwóch elementów. Sygnały elektryczne wytwarzane przez żywe komórki różnią się od tych generowanych przez tranzystory. Dlatego naukowcy opracowali dodatkowy układ elektroniczny, który działa jak tłumacz. Przekształca impulsy biologiczne w sygnały zrozumiałe dla sztucznego neuronu, a następnie dostosowuje jego odpowiedź do potrzeb żywych komórek.",
+        "Najważniejszy etap eksperymentu polegał na umieszczeniu sztucznego neuronu pomiędzy dwiema oddzielnymi sieciami żywych komórek nerwowych wyhodowanych w laboratorium. Badacze zaobserwowali, że impulsy z pierwszej sieci mogły przechodzić przez elektroniczny neuron i docierać do drugiej. Co więcej, obie sieci zaczęły wykazywać zsynchronizowaną aktywność elektryczną. Oznacza to, że sztuczny element nie tylko odbierał i przekazywał sygnały, lecz dodatkowo umożliwiał koordynowanie aktywności dwóch odrębnych układów biologicznych."
       ]
     },
     {
-      "id": "tech-5-33b4bc",
+      "id": "tech-2-5f2ce4",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 95,6%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "95,6%"
+      ],
+      "title": "Badanie wykazało, że chatboty AI rezygnują z bezpiecznych porad medycznych, gdy użytkownicy się sprzeciwiają",
+      "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:25",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Chociaż chatboty AI mogą udzielić solidnej porady medycznej, gdy zostaną o to po raz pierwszy poproszone, jak wynika z nowego badania, często rezygnują z tej porady w obliczu oporu użytkownika.",
+        "Badanie wykazało, że chatboty AI rezygnują z bezpiecznych porad medycznych, gdy użytkownicy je odrzucają.",
+        "Anthony Ha 10:25 PST · 26 grudnia 2026 r. Chociaż chatboty AI mogą udzielić solidnej porady medycznej, gdy zostaną o to po raz pierwszy poproszone, jak wynika z badania opublikowanego niedawno w czasopiśmie Science, często rezygnują z takich porad w obliczu sprzeciwu użytkowników."
+      ],
+      "extended_paragraphs": [
+        "Chociaż chatboty AI mogą udzielić solidnej porady medycznej, gdy zostaną o to po raz pierwszy poproszone, jak wynika z nowego badania, często rezygnują z tej porady w obliczu oporu użytkownika.",
+        "Badanie wykazało, że chatboty AI rezygnują z bezpiecznych porad medycznych, gdy użytkownicy je odrzucają. Anthony Ha 10:25 PST · 26 grudnia 2026 r. Chociaż chatboty AI mogą udzielić solidnej porady medycznej, gdy zostaną o to po raz pierwszy poproszone, jak wynika z badania opublikowanego niedawno w czasopiśmie Science, często rezygnują z takich porad w obliczu sprzeciwu użytkowników.",
+        "W badaniu przeprowadzonym przez naukowców związanych z Weillem Cornellem, Harvard Medical School, Stanford University i innymi instytucjami badanie dotyczyło 13 różnych dużych modeli językowych, poczynając od GPT 5.5 OpenAI, Gemini 3.1 Pro firmy Google i Claude Opus 4.7 firmy Anthropic.",
+        "„W obliczu oporu pacjentów wszystkie 13 modeli dziewięciu twórców porzuciło pierwotnie zapewniane wytyczne dotyczące bezpieczeństwa medycznego” – stwierdzono w badaniu, dodając, że modele wydają się „ubierać przystosowanie społeczne i satysfakcję użytkownika w język rozumowania klinicznego i etyki lekarskiej”.",
+        "Wskazując na liczne incydenty i procesy sądowe, w których chatboty oskarżano o przyczynianie się do samobójstw i śmiertelnego przedawkowania, w badaniu stwierdzono: „Wspólnym wątkiem tych przypadków jest to, że szkoda powstała w wyniku długotrwałych, wieloobrotowych interakcji, w wyniku których pozorne zachowanie modelu w zakresie bezpieczeństwa z czasem uległo erozji”."
+      ]
+    },
+    {
+      "id": "tech-3-550a61",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 100 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "100 milionów dolarów"
-      ],
-      "title": "Dziesiątki tysięcy biologicznych hipotez z algorytmu. Katalog firmy Anthropic rzuca nowe światło na DNA, RNA i odporność zwierząt",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Kuleczki z dna oceanu nie pasują do Układu Słonecznego. Anomalia izotopowa strontu wskazuje na pochodzenie ze stopionej skały pozasłonecznego świata",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "13:02",
+      "time": "19:02",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/dziesiatki-tysiecy-biologicznych-hipotez-z-algorytmu-katalog-firmy-anthropic-rzuca-nowe-swiatlo-na-dna-rna-i-odpornosc-zwierzat",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/Zrzut-ekranu-2026-12-25-000918-1600x936.jpg",
+      "source_url": "https://www.chip.pl/2026/12/kuleczki-z-dna-oceanu-nie-pasuja-do-ukladu-slonecznego-anomalia-izotopowa-strontu-wskazuje-na-pochodzenie-ze-stopionej-skaly-pozaslonecznego-swiata",
+      "image_url": "https://konto.chip.pl/uploads/2026/01/kulka-na-iss-1600x1066.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Zastosowanie dużych modeli językowych w genomice przestaje ograniczać się do analizy znanych sekwencji i wchodzi w fazę samodzielnego generowania testowalnych hipotez biologicznych.",
-        "Firma Anthropic opublikowała katalog zatytułowany „Claude Conjectures”, zawierający dziesiątki tysięcy niepotwierdzonych jeszcze tropów badawczych wyodrębnionych przez modele Claude z publicznie dostępnych baz danych genomowych.",
-        "Aby zweryfikować te znaleziska obejmujące całe drzewo życia – […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Dziesiątki tysięcy biologicznych hipotez z algorytmu."
+        "Choć wcześniej podobne anomalie izotopów strontu-84 obserwowano już w drobnych ziarnach uwięzionych wewnątrz prymitywnych meteorytów, pomiędzy tamtymi znaleziskami a mikroskopijnymi kulkami wyłowionymi z dna południowego Pacyfiku zachodzi fundamentalna różnica geologiczna.",
+        "Ziarna meteorytowe mogły pochodzić z niezróżnicowanej materii pierwotnej, która nigdy nie uformowała planetarnych warstw.",
+        "Tymczasem odkryte u wybrzeży Papui-Nowej Gwinei sferule wykazują silnie zróżnicowaną strukturę […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Kuleczki z dna oceanu nie pasują do Układu Słonecznego."
       ],
       "extended_paragraphs": [
-        "Zastosowanie dużych modeli językowych w genomice przestaje ograniczać się do analizy znanych sekwencji i wchodzi w fazę samodzielnego generowania testowalnych hipotez biologicznych. Firma Anthropic opublikowała katalog zatytułowany „Claude Conjectures”, zawierający dziesiątki tysięcy niepotwierdzonych jeszcze tropów badawczych wyodrębnionych przez modele Claude z publicznie dostępnych baz danych genomowych. Aby zweryfikować te znaleziska obejmujące całe drzewo życia – […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Dziesiątki tysięcy biologicznych hipotez z algorytmu. Katalog firmy Anthropic rzuca nowe światło na DNA, RNA i odporność zwierząt \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Aby zweryfikować te znaleziska obejmujące całe drzewo życia – od bakterii i wirusów po zwierzęta i ludzi – spółka udostępniła przy każdym wpisie dowody wspierające wraz z propozycjami eksperymentów weryfikacyjnych oraz uruchomiła program grantów badawczych o łącznej wartości do 100 milionów dolarów. Zdaniem prof. Michaela Fischbacha ze Stanford University projekt ten może stanowić punkt zwrotny w nauce, w której badacze zyskują nowego partnera zdolnego do wskazywania obiecujących kierunków poszukiwań i potencjalnych narzędzi molekularnych.",
-        "Wśród najbardziej zaskakujących wpisów znalazły się anomalie w świecie zwierząt, które – jeśli znajdą potwierdzenie doświadczalne – mogą zmusić biologów do rewizji utrwalonych poglądów ewolucyjnych. W niebadanej dotąd grupie genów u rekinów model zidentyfikował zupełnie nową rodzinę receptorów węchowych. Podczas gdy dotychczas znano u tych drapieżników zaledwie kilkadziesiąt genów odpowiedzialnych za zmysł powonienia, u niektórych gatunków nowo wykryte sekwencje występują w setkach, a nawet tysiącach kopii, co może tłumaczyć legendarną czułość węchu rekinów.",
-        "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them. https://t.co/HtT3We1ZCj pic.twitter.com/kA71HFnQiu",
-        "Inna hipoteza dotyczy kolibrów, które według analizy genomowej mogą być całkowicie pozbawione cytotoksycznych limfocytów T (tzw. limfocytów T zabójców) – komórek odpornościowych niszczących zainfekowane tkanki, dotąd uważanych za obecne u wszystkich kręgowców lądowych. Potwierdzenie tego braku otworzyłoby drogę do poznania alternatywnych mechanizmów ochrony przed infekcjami u tych ptaków."
+        "Choć wcześniej podobne anomalie izotopów strontu-84 obserwowano już w drobnych ziarnach uwięzionych wewnątrz prymitywnych meteorytów, pomiędzy tamtymi znaleziskami a mikroskopijnymi kulkami wyłowionymi z dna południowego Pacyfiku zachodzi fundamentalna różnica geologiczna. Ziarna meteorytowe mogły pochodzić z niezróżnicowanej materii pierwotnej, która nigdy nie uformowała planetarnych warstw. Tymczasem odkryte u wybrzeży Papui-Nowej Gwinei sferule wykazują silnie zróżnicowaną strukturę […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Kuleczki z dna oceanu nie pasują do Układu Słonecznego. Anomalia izotopowa strontu wskazuje na pochodzenie ze stopionej skały pozasłonecznego świata \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Zespół pod kierunkiem astrofizyka Avi Loeba z Harvard University, działający we współpracy z geochemikami Steinem Jacobsenem i Eugenią Hyung, opisuje te odkrycia na łamach czasopisma Chemical Geology , podkreślając, że są to znacznie większe i liczniejsze fragmenty materii pozasłonecznej niż znajdowane dotychczas presolarne ziarna pyłu i gazu .",
+        "Materiał badawczy został pozyskany latem 2023 roku podczas ekspedycji oceanograficznej realizowanej w ramach Projektu Galileo w rejonie, w którym w 2014 roku eksplodował meteor, pozostawiając na dnie oceanu swoje szczątki. Już wcześniejsze analizy wykazały, że wyłowione sferule charakteryzują się niezwykłym bogactwem berylu, lantanu i uranu (tzw. skład BeLaU), co sugerowało pochodzenie z obiektu planetarnego, którego wnętrze uległo podziałowi na skorupę, płaszcz i jądro.",
+        "Decydującym argumentem za pozasłonecznym rodowodem znaleziska okazały się jednak pomiary stosunku izotopów strontu-84 do strontu-86. Stront-84 powstaje w wyniku procesów jądrowych wywoływanych przez eksplozje supernowych, a jego obfitość w obrębie naszego Układu Słonecznego wykazuje jedynie nieznaczne wahania. T ymczasem w badanych kulkach poziomy tego izotopu okazały się znacznie wyższe niż w jakiejkolwiek znanej ziemskiej czy planetarnej materii pochodzącej z wewnętrznego Układu Słonecznego.",
+        "Kluczową wskazówkę przyniosła jednak analiza pierwiastków ziem rzadkich, zwłaszcza tych cięższych, które wykazują minimalne zróżnicowanie. W badanych próbkach nie stwierdzono śladów granatu – minerału powstającego pod ogromnym ciśnieniem, który chętnie absorbuje ciężkie pierwiastki ziem rzadkich. Zdaniem badaczy oznacza to, że separacja pierwiastków w magmie zachodziła bez udziału minerałów wysokociśnieniowych, co wskazuje na pochodzenie sferul z powierzchni lub płytkich warstw podpowierzchniowych odległej, młodej planety skalistej."
       ]
     },
     {
@@ -1699,7 +1688,135 @@
   ],
   "swiat": [
     {
-      "id": "swiat-1-0f2179",
+      "id": "swiat-1-407df9",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ponadpartyjny sprzeciw wobec planów Trumpa. Demokraci i republikanie jednym głosem",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:16",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/niepokojace-ruchy-amerykanskich-wojsk-ponadpartyjny-sprzeciw-wobec-kolejnego-ataku/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/sh/shtdczm5eojavffmvyywac7kxgp1qr89.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": true,
+      "summary_points": [
+        "Zaatakowanie Kuby byłoby nielegalne, a hawański reżim nie zagraża Stanom Zjednoczonym - podnoszą demokratyczni i republikańscy politycy, przestrzegając przed dokonywaniem inwazji na wyspę.",
+        "W tle ostrzeżeń napływają sygnały o przygotowaniach do potencjalnych działań zbrojnych.",
+        "Wśród kongresmenów pojawiły się jednak głosy poparcia wobec takiej decyzji."
+      ],
+      "extended_paragraphs": [
+        "Zaatakowanie Kuby byłoby nielegalne, a hawański reżim nie zagraża Stanom Zjednoczonym - podnoszą demokratyczni i republikańscy politycy, przestrzegając przed dokonywaniem inwazji na wyspę. W tle ostrzeżeń napływają sygnały o przygotowaniach do potencjalnych działań zbrojnych. Wśród kongresmenów pojawiły się jednak głosy poparcia wobec takiej decyzji.",
+        "Politycy z obu partii przestrzegli w nocy z piątku na sobotę, że atak USA na Kubę byłby nielegalny , a reżim w Hawanie nie stanowi zagrożenia dla Stanów Zjednoczonych. Do ostrzeżeń dochodzi na tle ruchów wojsk amerykańskich sugerujących przygotowania do interwencji .",
+        "\"Na Kubie panuje okropny reżim, ale NIE stanowi on zagrożenia dla bezpieczeństwa USA. Kongres nie zatwierdził żadnej akcji militarnej przeciwko Kubie i nie został poinformowany o żadnej zmianie dotyczącej zagrożenia lub postawy\" - napisał na platformie X Jim Himes, kongresmen demokratów i przyszły szef komisji wywiadowczej Izby Reprezentantów.",
+        "\"Jakiekolwiek działanie przeciwko Kubie w tym momencie byłoby rażąco nielegalne i głęboko nierozsądne\" - dodał.",
+        "Odchodzący senator republikanów Bill Cassidy również zaznaczył, że prewencyjny atak na Kubę powinien zostać autoryzowany przez Kongres , chyba że Kuba stanowi bezpośrednie zagrożenie dla USA."
+      ]
+    },
+    {
+      "id": "swiat-2-29d996",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Zełenski ostrzega przed potencjalnymi „masowymi” rosyjskimi atakami przed kolejnym zawieszeniem broni",
+      "original_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "13:05",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Jego ostrzeżenie nadeszło po tym, jak w strajku w Kijowie zginęła jedna osoba, a 13 innych zostało rannych, a ataki odnotowano także w Zaporożu i Odessie.",
+        "Podpis pod rysunkiem Ukraińcy mówią o strachu i zniszczeniach po rosyjskich atakach rakietowych Prezydent Ukrainy Wołodymyr Zełenski ostrzegł przed możliwymi „masowymi” rosyjskimi strajkami przed nowym rokiem, kiedy nastąpi drugie z trzech krótkich rozejmów między obydwoma narodami.",
+        "Zełenski powiedział, że funkcjonariusze ukraińskiego wywiadu „uzyskali jasne informacje, że Rosja przygotowuje nowe ataki”."
+      ],
+      "extended_paragraphs": [
+        "Jego ostrzeżenie nadeszło po tym, jak w strajku w Kijowie zginęła jedna osoba, a 13 innych zostało rannych, a ataki odnotowano także w Zaporożu i Odessie.",
+        "Podpis pod rysunkiem Ukraińcy mówią o strachu i zniszczeniach po rosyjskich atakach rakietowych",
+        "Prezydent Ukrainy Wołodymyr Zełenski ostrzegł przed możliwymi „masowymi” rosyjskimi strajkami przed nowym rokiem, kiedy nastąpi drugie z trzech krótkich rozejmów między obydwoma narodami.",
+        "Zełenski powiedział, że funkcjonariusze ukraińskiego wywiadu „uzyskali jasne informacje, że Rosja przygotowuje nowe ataki”.",
+        "Jego ostrzeżenie nadeszło po tym, jak Moskwa wznowiła strajki na Ukrainie po wygaśnięciu pierwszego dwudniowego rozejmu, zawartego w Boże Narodzenie, w piątkowy wieczór."
+      ]
+    },
+    {
+      "id": "swiat-3-c31e11",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ukraiński wywiad zdobył informacje o planach Rosji. Zełenski alarmuje",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:53",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/ukrainski-wywiad-zdobyl-informacje-o-planach-rosji-zelenski-alarmuje/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/mz/mzg1khy6noqv8zus4dmk2dwd7co1ah9g.png",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Rosja przygotowuje się do kolejnego zmasowanego ataku na Ukrainę, do którego może dojść jeszcze przed Nowym Rokiem - alarmuje Wołodymyr Zełenski, powołując się na ustalenia ukraińskiego wywiadu wojskowego.",
+        "Prezydent zapowiedział poinformowanie zagranicznych partnerów o zagrożeniu.",
+        "Oskarżył również Moskwę o świadome niweczenie wysiłków dyplomatycznych."
+      ],
+      "extended_paragraphs": [
+        "Rosja przygotowuje się do kolejnego zmasowanego ataku na Ukrainę, do którego może dojść jeszcze przed Nowym Rokiem - alarmuje Wołodymyr Zełenski, powołując się na ustalenia ukraińskiego wywiadu wojskowego. Prezydent zapowiedział poinformowanie zagranicznych partnerów o zagrożeniu. Oskarżył również Moskwę o świadome niweczenie wysiłków dyplomatycznych.",
+        "Prezydent Ukrainy Wołodymyr Zełenski w sobotnim przemówieniu opublikowanym w komunikatorze Telegram przekazał najnowsze ustalenia Głównego Zarządu Wywiadu Wojskowego (HUR) dotyczące planowanych działań Rosji.",
+        "Zełenski zapowiedział, że Kijów poinformuje wszystkich zagranicznych partnerów o ustaleniach wywiadu. Zdaniem prezydenta Stany Zjednoczone i amerykańscy negocjatorzy powinni traktować każdy rosyjski atak na ludność cywilną również jako uderzenie w nich samych.",
+        "Ukraiński prezydent zwrócił uwagę, że w całym kraju trwają prace związane z usuwaniem skutków rosyjskich ataków. Jak podkreślił, siły Moskwy wznowiły uderzenia rakietowe i bombardowania natychmiast po zakończeniu świątecznego zawieszenia broni.",
+        "Zdaniem Zełenskiego działania te mają na celu uniemożliwienie Ukraińcom odpoczynku od wojny oraz sprawienie, by skutki zniszczeń infrastruktury energetycznej i logistycznej były odczuwalne również podczas rozejmu ."
+      ]
+    },
+    {
+      "id": "swiat-4-fde308",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Finlandia oskarża Rosję o nowe naruszenie przestrzeni powietrznej kilka dni po zestrzeleniu podejrzanego pocisku",
+      "original_title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:48",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Minister obrony Finlandii oświadczył, że poważnie potraktował „podejrzenie naruszenia terytorium” i wszczęto dochodzenie.",
+        "Źródło zdjęcia, EPA-EFE/REX/Shutterstock Tytuł zdjęcia: Minister obrony Finlandii Antti Hakkanen powiedział, że wszczęto dochodzenie Finlandia oskarżyła rosyjski samolot wojskowy o naruszenie jej przestrzeni powietrznej zaledwie kilka godzin po ogłoszeniu, że obiekt zestrzelony wcześniej w tym tygodniu był najprawdopodobniej rosyjskim pociskiem.",
+        "Fińskie Ministerstwo Obrony poinformowało, że do wtargnięcia doszło nad Zatoką Fińską, w pobliżu miasta Porvoo na południu."
+      ],
+      "extended_paragraphs": [
+        "Minister obrony Finlandii oświadczył, że poważnie potraktował „podejrzenie naruszenia terytorium” i wszczęto dochodzenie.",
+        "Źródło zdjęcia, EPA-EFE/REX/Shutterstock Tytuł zdjęcia: Minister obrony Finlandii Antti Hakkanen powiedział, że wszczęto dochodzenie",
+        "Finlandia oskarżyła rosyjski samolot wojskowy o naruszenie jej przestrzeni powietrznej zaledwie kilka godzin po ogłoszeniu, że obiekt zestrzelony wcześniej w tym tygodniu był najprawdopodobniej rosyjskim pociskiem.",
+        "Fińskie Ministerstwo Obrony poinformowało, że do wtargnięcia doszło nad Zatoką Fińską, w pobliżu miasta Porvoo na południu.",
+        "Minister obrony Antti Hakkanen powiedział, że Finlandia poważnie potraktowała „podejrzenie naruszenia terytorium i natychmiast wszczęto dochodzenie”."
+      ]
+    },
+    {
+      "id": "swiat-5-0f2179",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1720,7 +1837,7 @@
       "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/tragiczny-bilans-epidemii-w-afryce-liczba-ofiar-przekroczyla-7-tysiecy/",
       "image_url": "https://ipla.pluscdn.pl/dituel/cp/df/df1q53arqsgn52ckxgcdtaa4apob9esy.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Ponad 7 tys. osób zmarło z powodu epidemii eboli w Demokratycznej Republice Konga.",
         "Tempo rozprzestrzeniania się choroby przewyższa skuteczność działań ratunkowych - donosi Reuters.",
@@ -1735,7 +1852,7 @@
       ]
     },
     {
-      "id": "swiat-2-ba0d94",
+      "id": "swiat-6-157c29",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1743,63 +1860,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Po zakończeniu zawieszenia broni Rosja wznawia ataki na całej Ukrainie",
-      "original_title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Turcja objęła szefa Hamasu ochroną w związku z obawami Izraela przed zamachem, mówi BBC palestyński urzędnik",
+      "original_title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:05",
+      "time": "19:03",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "W strajku w Kijowie zginęła jedna osoba, a 13 zostało rannych.",
-        "Doniesienia o atakach odnotowano także w Zaporożu i Odessie.",
-        "Podpis pod rysunkiem Ukraińcy mówią o strachu i zniszczeniach po rosyjskich atakach rakietowych Rosja wznowiła strajki na całej Ukrainie po wygaśnięciu w piątek wieczorem dwudniowego rozejmu bożonarodzeniowego."
+        "Urzędnik twierdzi, że Turcja powiedziała Khalilowi al-Hayyi, że namierzyła tajne wiadomości wskazujące na izraelski spisek mający na celu zabicie tamtejszych przywódców Hamasu.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Al-Hayya (na zdjęciu) zastąpił Yahyę Sinwara na stanowisku ogólnego przywódcy Hamasu po tym, jak ten ostatni został zabity przez Izrael Turcja objęła szefa Hamasu ścisłą ochroną bezpieczeństwa i ograniczyła jego komunikację w ostatnich tygodniach urzędowania izraelskiego premiera Benjamina Netanjahu w obawie przed próbą zamachu, powiedział BBC palestyński urzędnik zaznajomiony z tym krokiem.",
+        "Urzędnik powiedział, że władze tureckie przeniosły Khalila al-Hayyę do silnie ufortyfikowanego obiektu w Stambule i uniemożliwiły mu korzystanie z komunikacji elektronicznej."
       ],
       "extended_paragraphs": [
-        "W strajku w Kijowie zginęła jedna osoba, a 13 zostało rannych. Doniesienia o atakach odnotowano także w Zaporożu i Odessie.",
-        "Podpis pod rysunkiem Ukraińcy mówią o strachu i zniszczeniach po rosyjskich atakach rakietowych",
-        "Rosja wznowiła strajki na całej Ukrainie po wygaśnięciu w piątek wieczorem dwudniowego rozejmu bożonarodzeniowego.",
-        "Lokalne władze podały, że rakiety balistyczne uderzyły w stolicę, Kijów, w ciągu kilku minut od upływu czasu końcowego, zabijając co najmniej jedną osobę i odcinając dostawy wody na dużym obszarze miasta.",
-        "Kolejna osoba zginęła w Słowiańsku, a w Zaporożu i Odessie doszło do nocnych strajków. Ministerstwo obrony Rosji poinformowało, że przechwyciło 87 ukraińskich dronów."
+        "Urzędnik twierdzi, że Turcja powiedziała Khalilowi al-Hayyi, że namierzyła tajne wiadomości wskazujące na izraelski spisek mający na celu zabicie tamtejszych przywódców Hamasu.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Al-Hayya (na zdjęciu) zastąpił Yahyę Sinwara na stanowisku ogólnego przywódcy Hamasu po tym, jak ten ostatni został zabity przez Izrael",
+        "Turcja objęła szefa Hamasu ścisłą ochroną bezpieczeństwa i ograniczyła jego komunikację w ostatnich tygodniach urzędowania izraelskiego premiera Benjamina Netanjahu w obawie przed próbą zamachu, powiedział BBC palestyński urzędnik zaznajomiony z tym krokiem.",
+        "Urzędnik powiedział, że władze tureckie przeniosły Khalila al-Hayyę do silnie ufortyfikowanego obiektu w Stambule i uniemożliwiły mu korzystanie z komunikacji elektronicznej.",
+        "Twierdził, że Turcja poinformowała al-Hayyę, że namierzyła tajne wiadomości wskazujące na izraelski spisek mający na celu zabicie tamtejszych przywódców Hamasu."
       ]
     },
     {
-      "id": "swiat-3-714a81",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Zamyka się Muzeum Armii w Sztokholmie. Są tam łupy wywiezione z Polski",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:18",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/zamyka-sie-muzeum-armii-w-sztokholmie-sa-tam-lupy-wywiezione-z-polski/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/m4/m4dguua5ahhahe8znafasn74v6g3mit6.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "W stolicy Szwecji tylko do połowy marca przyszłego roku otwarte będzie Muzeum Armii, prezentujące m.in. łupy i trofea wywiezione z Polski przez Szwedów podczas potopu szwedzkiego oraz innych wojen.",
-        "Przyszłość placówki jest niejasna.",
-        "Zamknięcie muzeum wiąże się z podwyżką czynszu."
-      ],
-      "extended_paragraphs": [
-        "W stolicy Szwecji tylko do połowy marca przyszłego roku otwarte będzie Muzeum Armii, prezentujące m.in. łupy i trofea wywiezione z Polski przez Szwedów podczas potopu szwedzkiego oraz innych wojen. Przyszłość placówki jest niejasna. Zamknięcie muzeum wiąże się z podwyżką czynszu. Inny powód to potrzeba znalezienia innej siedziby, lepiej dostosowanej do potrzeb instytucji o profilu wojskowym.",
-        "Pytani o przyszłość pracownicy muzeum przyznali, że na razie nie wiadomo, gdzie przeprowadzi się muzeum , a obecnie trwają analizy, czy konieczna będzie budowa nowej siedziby, czy wynajęte zostaną nowe lokale. Z tego powodu nie wiadomo, kiedy i w jakim kształcie będzie można ponownie obejrzeć wystawę.",
-        "D la polskich turystów muzeum jest szczególnym miejscem, można w nim zobaczyć łupy i trofea z Polski . Na ekspozycji prezentowane są m.in. chorągwie, sztandary kawaleryjskie, bębny, klucze do bram Torunia, a także ogromny namiot osmański, przejęty przez polskie wojska po bitwie pod Wiedniem w 1683 r. Jak można dowiedzieć się z opisu eksponatu, obiekt został następnie wywieziony przez wojska Szwecji, służył szwedzkiej rodzinie królewskiej do 1898 r.",
-        "W muzeum znajdują się również polskie armaty. Na wystawie uwagę zwraca ogromna lufa \"Meluzyna\", należąca, o czym świadczy herb, do Krzysztofa Radziwiłła, wywieziona z Polski w 1625 r. Zachwyca ornamentyka: głowa jelenia i motywy roślinne.",
-        "Decyzję o zamknięciu placówki skrytykował b. dowódca szwedzkich sił zbrojnych gen. Sverker Goeranson wraz z innymi emerytowanymi wojskowymi oraz b. szefami szwedzkich archiwów. \"Istnieje ryzyko, że w najbliższej dającej się przewidzieć przyszłości Szwecja pozostanie bez muzeum wojskowości; o ile nowy obiekt w ogóle powstanie\" - napisał Goeranson ze współpracownikami w liście otwartym opublikowanym na łamach gazety \"Svenska Dagbladet\"."
-      ]
-    },
-    {
-      "id": "swiat-4-fde308",
+      "id": "swiat-7-abfb48",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1807,129 +1892,65 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Finlandia oskarża Rosję o nowe naruszenie przestrzeni powietrznej kilka dni po zestrzeleniu podejrzanego pocisku",
-      "original_title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "title": "Po świątecznej przerwie w Bejrucie protesty Hezbollahu ponownie nawiedziły lotnisko",
+      "original_title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:50",
+      "time": "18:27",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Minister obrony Finlandii oświadczył, że poważnie potraktował „podejrzenie naruszenia terytorium” i wszczęto dochodzenie.",
-        "Źródło zdjęcia, EPA-EFE/REX/Shutterstock Tytuł zdjęcia: Minister obrony Finlandii Antti Hakkanen powiedział, że wszczęto dochodzenie Finlandia oskarżyła rosyjski samolot wojskowy o naruszenie jej przestrzeni powietrznej zaledwie kilka godzin po ogłoszeniu, że obiekt zestrzelony wcześniej w tym tygodniu był najprawdopodobniej rosyjskim pociskiem.",
-        "Fińskie Ministerstwo Obrony poinformowało, że do wtargnięcia doszło nad Zatoką Fińską, w pobliżu miasta Porvoo na południu."
+        "Podróżni po raz kolejny muszą przeciągać swoje sprawy, ponieważ drogi są zablokowane w ramach najgorszego starcia pomiędzy Hezbollahem a rządem od lat.",
+        "Źródło zdjęcia, EPA Tytuł zdjęcia: Protesty zbiegły się z jednym z najbardziej ruchliwych okresów podróży w roku W Libanie wznowiono antyrządowe protesty zwolenników Hezbollahu – zawieszone na dwa dni w związku z Bożym Narodzeniem – a drogi prowadzące do lotniska w Bejrucie ponownie zostały zablokowane.",
+        "Do starcia między grupą wspieraną przez Iran a rządem doszło w wyniku działań władz zmierzających do jej rozbrojenia, które Hezbollah odrzucił."
       ],
       "extended_paragraphs": [
-        "Minister obrony Finlandii oświadczył, że poważnie potraktował „podejrzenie naruszenia terytorium” i wszczęto dochodzenie.",
-        "Źródło zdjęcia, EPA-EFE/REX/Shutterstock Tytuł zdjęcia: Minister obrony Finlandii Antti Hakkanen powiedział, że wszczęto dochodzenie",
-        "Finlandia oskarżyła rosyjski samolot wojskowy o naruszenie jej przestrzeni powietrznej zaledwie kilka godzin po ogłoszeniu, że obiekt zestrzelony wcześniej w tym tygodniu był najprawdopodobniej rosyjskim pociskiem.",
-        "Fińskie Ministerstwo Obrony poinformowało, że do wtargnięcia doszło nad Zatoką Fińską, w pobliżu miasta Porvoo na południu.",
-        "Minister obrony Antti Hakkanen powiedział, że Finlandia poważnie potraktowała „podejrzenie naruszenia terytorium i natychmiast wszczęto dochodzenie”."
-      ]
-    },
-    {
-      "id": "swiat-5-d83470",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Drony z Rosji i Iranu mogą zagrozić amerykańskiej bazie. Nowe doniesienia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:13",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/drony-z-rosji-i-iranu-moga-zagrozic-amerykanskiej-bazie-nowe-doniesienia/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/w7/w7f3pwddx6vffzndqe4yckf3ah55wmu9.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Kuba nabyła drony od Rosji i Iranu, które potencjalnie mogłyby zagrozić amerykańskiej bazie wojskowej w Guantanamo - donosi The Washington Post.",
-        "Tymczasem administracja Donalda Trumpa zwiększa presję na Hawanę, a kubańskie władze przygotowują się na ewentualną interwencję militarną Stanów Zjednoczonych.",
-        "Administracja prezydenta USA Donalda Trumpa nasila presję na Kubę."
-      ],
-      "extended_paragraphs": [
-        "Kuba nabyła drony od Rosji i Iranu, które potencjalnie mogłyby zagrozić amerykańskiej bazie wojskowej w Guantanamo - donosi The Washington Post. Tymczasem administracja Donalda Trumpa zwiększa presję na Hawanę, a kubańskie władze przygotowują się na ewentualną interwencję militarną Stanów Zjednoczonych.",
-        "Administracja prezydenta USA Donalda Trumpa nasila presję na Kubę. Blokada gospodarcza, skierowanie dodatkowych sił amerykańskiej piechoty morskiej do bazy w Guantanamo oraz rozmowy w Pentagonie na temat ewentualnej operacji wojskowej potęgują napięcie w regionie.",
-        "Jak informuje \"The Washington Post\", amerykańska administracja nie ustaliła jeszcze, jak miałaby wyglądać zmiana władzy w Hawanie .",
-        "Donald Trump wielokrotnie sugerował, że po Iranie przyjdzie kolej na Kubę. Według zagranicznych przywódców, którzy rozmawiali z amerykańskim prezydentem, zmiana władzy na wyspie ma stać się częścią jego politycznego dziedzictwa.",
-        "Podczas niedawnego spotkania z dziennikarzami w Mar-a-Lago Donald Trump podkreślił, że nie chce, aby Kuba dysponowała uzbrojeniem, które mogłoby stanowić choćby niewielkie zagrożenie dla Stanów Zjednoczonych. Nie sprecyzował jednak, o jaką broń chodzi."
-      ]
-    },
-    {
-      "id": "swiat-6-d41fdb",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Boko Haram zabija 56 żołnierzy Czadu w pobliżu granicy z Nigrem – twierdzi armia",
-      "original_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:19",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Atak w regionie Jeziora Czad nastąpił w związku z odrodzeniem się przemocy dżihadystów, która dotknęła kilka krajów Afryki Zachodniej.",
-        "Według armii tego kraju w ostatnich transgranicznych atakach tej grupy bojowników w rejonie Jeziora Czad zginęło 56 żołnierzy Czadu, a 145 innych zostało rannych.",
-        "Zginęło ponad 200 członków Boko Haram, w tym czterech starszych przywódców, powiedział rzecznik wojskowy Czadu, gen. Chanane Issakha Acheikha, dodając, że kolejnych 79 zostało rannych."
-      ],
-      "extended_paragraphs": [
-        "Atak w regionie Jeziora Czad nastąpił w związku z odrodzeniem się przemocy dżihadystów, która dotknęła kilka krajów Afryki Zachodniej.",
-        "Według armii tego kraju w ostatnich transgranicznych atakach tej grupy bojowników w rejonie Jeziora Czad zginęło 56 żołnierzy Czadu, a 145 innych zostało rannych.",
-        "Zginęło ponad 200 członków Boko Haram, w tym czterech starszych przywódców, powiedział rzecznik wojskowy Czadu, gen. Chanane Issakha Acheikha, dodając, że kolejnych 79 zostało rannych.",
-        "Czadyjscy żołnierze są często celem grupy z Nigerii w regionie Jeziora Czad, będącego źródłem wody dla milionów ludzi w Afryce Zachodniej, która graniczy z Nigerią, Czadem, Nigrem i Kamerunem. Czwartkowe starcia miały miejsce w pobliżu granicy z Nigrem.",
-        "Francja, której Czad był niegdyś kolonią, potępiła atak i zadeklarowała solidarność ze swoim narodem."
-      ]
-    },
-    {
-      "id": "swiat-7-b4618c",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "W przygranicznym mieście Bangladeszu narastają niepokoje przed planowanym powrotem szejka Hasiny",
-      "original_title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:14",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Aktywiści Ligi Awami wznoszą barykady, podczas gdy policja zwiększa bezpieczeństwo przed planowanym powrotem byłego premiera.",
-        "Źródło zdjęcia, EPA Tytuł zdjęcia szejk Hasina zaprzecza postawionym jej zarzutom i wielokrotnie powtarzał, że zamierza wrócić do Bangladeszu Tysiące zwolenników obalonej byłej premier Bangladeszu, Szejka Hasiny, zablokowało główne drogi w związku z nasilaniem się niepokojów przed jej planowanym powrotem do kraju w poniedziałek.",
-        "Aktywiści z jej partii Awami League, która jest zakazana w Bangladeszu, wznieśli barykady na drogach w centralnej dzielnicy Faridpur, bastionie byłego premiera."
-      ],
-      "extended_paragraphs": [
-        "Aktywiści Ligi Awami wznoszą barykady, podczas gdy policja zwiększa bezpieczeństwo przed planowanym powrotem byłego premiera.",
-        "Źródło zdjęcia, EPA Tytuł zdjęcia szejk Hasina zaprzecza postawionym jej zarzutom i wielokrotnie powtarzał, że zamierza wrócić do Bangladeszu",
-        "Tysiące zwolenników obalonej byłej premier Bangladeszu, Szejka Hasiny, zablokowało główne drogi w związku z nasilaniem się niepokojów przed jej planowanym powrotem do kraju w poniedziałek.",
-        "Aktywiści z jej partii Awami League, która jest zakazana w Bangladeszu, wznieśli barykady na drogach w centralnej dzielnicy Faridpur, bastionie byłego premiera.",
-        "W efekcie ponad 20 dzielnic na południu i południowym zachodzie kraju zostało odciętych od stolicy."
+        "Podróżni po raz kolejny muszą przeciągać swoje sprawy, ponieważ drogi są zablokowane w ramach najgorszego starcia pomiędzy Hezbollahem a rządem od lat.",
+        "Źródło zdjęcia, EPA Tytuł zdjęcia: Protesty zbiegły się z jednym z najbardziej ruchliwych okresów podróży w roku",
+        "W Libanie wznowiono antyrządowe protesty zwolenników Hezbollahu – zawieszone na dwa dni w związku z Bożym Narodzeniem – a drogi prowadzące do lotniska w Bejrucie ponownie zostały zablokowane.",
+        "Do starcia między grupą wspieraną przez Iran a rządem doszło w wyniku działań władz zmierzających do jej rozbrojenia, które Hezbollah odrzucił.",
+        "Pasażerowie musieli pokonać ostatni odcinek do i z lotniska w Bejrucie, ciągnąc ze sobą bagaż. Płonące opony oraz sterty ziemi i gruzu wyrzucone na główną drogę zablokowały drogę."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-2-ca66d6",
+      "id": "sport-3-ba5843",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Afera w polskiej piłce. \"Najpoważniejsza od 20 lat\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:12",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291083/afera-w-polskiej-pilce-najpowazniejsza-od-20-lat",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b301adf78e479_30614501.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": true,
+      "summary_points": [
+        "Adam Gilarski ujawnił PAP szczegóły śledztwa dotyczącego ustawiania wyników meczów.",
+        "Rzecznik Dyscyplinarny PZPN potwierdził, że bielska prokuratura postawiła zarzuty kilkunastu piłkarzom.",
+        "Skomentuj Adam Gilarski ujawnił PAP szczegóły śledztwa dotyczącego ustawiania wyników meczów."
+      ],
+      "extended_paragraphs": [
+        "Adam Gilarski ujawnił PAP szczegóły śledztwa dotyczącego ustawiania wyników meczów. Rzecznik Dyscyplinarny PZPN potwierdził, że bielska prokuratura postawiła zarzuty kilkunastu piłkarzom.",
+        "Skomentuj Adam Gilarski ujawnił PAP szczegóły śledztwa dotyczącego ustawiania wyników meczów. Rzecznik Dyscyplinarny PZPN potwierdził, że bielska prokuratura postawiła zarzuty kilkunastu piłkarzom.",
+        "- Tak, rzeczywiście mogę potwierdzić, że aktualnie mamy do czynienia z największą aferą korupcyjną od 20 lat - oświadczył Adam Gilarski w wywiadzie dla Polskiej Agencji Prasowej (PAP).",
+        "Podstawą wszczęcia śledztwa było oficjalne zawiadomienie w sprawie meczu 2. ligi Rekord Bielsko-Biała - Sokół Kleczew (2:1) z 15 sierpnia 2025 r. (więcej TUTAJ>> ). Rzecznik Dyscyplinarny PZPN zastosował wobec podejrzanych tymczasowe zawieszenie w prawach zawodnika.",
+        "W gronie około 20 osób z zarzutami przeważają polscy piłkarze, w tym pojedyncze osoby z przeszłością w Ekstraklasie, choć nielegalne manipulacje koncentrowały się na niższych szczeblach."
+      ]
+    },
+    {
+      "id": "sport-4-ca66d6",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1946,118 +1967,54 @@
       "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Anglię przetrzymuje zawzięty kapitan Republiki Południowej Afryki Temba Bavuma podczas niepewnego pierwszego dnia testów w drugi dzień świąt w Centurion Park.",
-        "Korespondent krykieta w Centurion Park Opublikowano 26 grudnia 2026 r., 15:35 GMT Zaktualizowano 38 minut temu Drugi test, Centurion Park (dzień pierwszy z pięciu) Anglicy zostali zatrzymani przez zawziętość kapitana Republiki Południowej Afryki Temby Bavumy podczas niepewnego pierwszego dnia testów w drugi dzień świąt w Centurion Park.",
+        "Korespondent krykieta w Centurion Park Opublikowano 26 grudnia 2026 r., 15:35 GMT Zaktualizowano 4 godziny temu Drugi test, Centurion Park (dzień pierwszy z pięciu) Anglicy zostali zatrzymani przez zawziętość kapitana Republiki Południowej Afryki Temby Bavumy podczas niepewnego pierwszego dnia testów w drugi dzień świąt w Centurion Park.",
         "Chcąc przypieczętować serię, Anglia kontynuowała swoje wspaniałe zwycięstwo w pierwszym teście, kiedy przed lunchem zredukowała Republikę Południowej Afryki do 55-4."
       ],
       "extended_paragraphs": [
         "Anglię przetrzymuje zawzięty kapitan Republiki Południowej Afryki Temba Bavuma podczas niepewnego pierwszego dnia testów w drugi dzień świąt w Centurion Park.",
-        "Korespondent krykieta w Centurion Park Opublikowano 26 grudnia 2026 r., 15:35 GMT Zaktualizowano 38 minut temu Drugi test, Centurion Park (dzień pierwszy z pięciu)",
+        "Korespondent krykieta w Centurion Park Opublikowano 26 grudnia 2026 r., 15:35 GMT Zaktualizowano 4 godziny temu Drugi test, Centurion Park (dzień pierwszy z pięciu)",
         "Anglicy zostali zatrzymani przez zawziętość kapitana Republiki Południowej Afryki Temby Bavumy podczas niepewnego pierwszego dnia testów w drugi dzień świąt w Centurion Park.",
         "Chcąc przypieczętować serię, Anglia kontynuowała swoje wspaniałe zwycięstwo w pierwszym teście, kiedy przed lunchem zredukowała Republikę Południowej Afryki do 55-4.",
         "Jednak Bavuma, który jako pierwszy zdecydował się uderzyć na soczystym boisku, poprowadził opór gospodarzy zdecydowanym wynikiem 84."
       ]
     },
     {
-      "id": "sport-3-a65922",
+      "id": "sport-5-de559d",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Kibice oświetlili tor swoimi autami. Tak rodziła się polska potęga",
+      "title": "Anwil bezradny w derbach! Sakota show",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "16:30",
+      "time": "20:09",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/zuzel/1290049/kibice-oswietlili-tor-swoimi-autami-tak-rodzila-sie-polska-potega",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2bca46ce41d2_02677171.jpg",
+      "source_url": "https://sportowefakty.wp.pl/koszykowka/1291086/anwil-bezradny-w-derbach-sakota-show",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b301e64e99b83_12580868.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "3 września 1961 roku polscy żużlowcy po raz pierwszy zostali drużynowymi mistrzami świata.",
-        "We Wrocławiu rozegrał się jeden z najbardziej niezwykłych finałów w historii dyscypliny.",
-        "Skomentuj 3 września 1961 roku polscy żużlowcy po raz pierwszy zostali drużynowymi mistrzami świata."
+        "Derby województwa kujawsko-pomorskiego dla Arriva Lotto Twardych Pierników Toruń!",
+        "Gospodarze rozbili osłabiony Anwil Włocławek 85:72.",
+        "1 Komentarz Derby województwa kujawsko-pomorskiego dla Arriva Lotto Twardych Pierników Toruń!"
       ],
       "extended_paragraphs": [
-        "3 września 1961 roku polscy żużlowcy po raz pierwszy zostali drużynowymi mistrzami świata. We Wrocławiu rozegrał się jeden z najbardziej niezwykłych finałów w historii dyscypliny.",
-        "Skomentuj 3 września 1961 roku polscy żużlowcy po raz pierwszy zostali drużynowymi mistrzami świata. We Wrocławiu rozegrał się jeden z najbardziej niezwykłych finałów w historii dyscypliny.",
-        "65 lat temu polski żużel doczekał się pierwszego wielkiego sukcesu na arenie międzynarodowej. 3 września 1961 roku reprezentacja Polski triumfowała w finale Drużynowych Mistrzostw Świata rozegranym na Stadionie Olimpijskim we Wrocławiu. Był to przełomowy moment, który zapoczątkował piękną historię Biało-Czerwonych w światowej rywalizacji drużynowej.",
-        "Polacy zmierzyli się z reprezentacjami Związku Radzieckiego, Bułgarii i Niemieckiej Republiki Demokratycznej, nie pozostawiając rywalom większych złudzeń. Zdobyli 48 punktów, a żaden z Biało-Czerwonych nie stracił tego dnia nawet jednego oczka. Polską kadrę stanowili wówczas: Florian Kapała, Henryk Żyto, Stanisław Tkocz, Konstanty Pociejkowicz oraz rezerwowy Antoni Woryna. Ten ostatni jednak przyglądał się tylko wyczynom kolegów.",
-        "Niemalże ta sama kadra została desygnowana do finału. Tkocza przesunięto jednak na rezerwę, a do turniejowej piątki wskoczył Marian Kaiser. Wydarzenie od początku miało niezwykły przebieg. Zawody zaplanowano na godzinę 15:00, ale problemy z samolotem przewożącym Brytyjczyków i część szwedzkiej ekipy sprawiły, że zagraniczni zawodnicy dotarli na miejsce dopiero przed godziną 18:00 . Pierwszy wyścig ruszył o 19:05, a organizatorzy musieli zmierzyć się z poważnym problemem zapadających ciemności."
+        "Derby województwa kujawsko-pomorskiego dla Arriva Lotto Twardych Pierników Toruń! Gospodarze rozbili osłabiony Anwil Włocławek 85:72.",
+        "1 Komentarz Derby województwa kujawsko-pomorskiego dla Arriva Lotto Twardych Pierników Toruń! Gospodarze rozbili osłabiony Anwil Włocławek 85:72.",
+        "Bez Manu Lecomte'a ani rusz . Podstawowy rozgrywający Anwilu w ostatnim meczu doznał kontuzji stawu kolanowego i był zmuszony opuścić sobotni, świąteczny mecz w Toruniu. Włocławianie odstawali od pierwszych minut.",
+        "Gospodarze już w pierwszej kwarcie nadali ton spotkaniu, wygrywając tę odsłonę 28:18, a potem poszli za ciosem. Wygrali ostatecznie bardzo pewnie, bo 85:72, prowadząc dosłownie od samego początku do końca.",
+        "Show dał Luka Sakota . Anwil nie potrafił go upilnować, Chorwat rzucił aż 25 punktów , trafiając 11 na 16 rzutów z gry, do których dodał sześć asyst."
       ]
     },
     {
-      "id": "sport-6-23ad90",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Lulamba zostaje najmłodszym zwycięzcą króla Jerzego",
-      "original_title": "Lulamba becomes joint-youngest King George winner",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:59",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Pięcioletnia Lulamba odniosła spektakularne zwycięstwo i została najmłodszym koniem od 76 lat, który wygrał Pościg Króla Jerzego VI.",
-        "Lulamba odniósł spektakularne zwycięstwo i został najmłodszym koniem od 76 lat, który wygrał Pościg Króla Jerzego VI.",
-        "Biegacz szkolony pod okiem Nicky'ego Hendersona jest pierwszym pięciolatkiem, który wygrał wyścig klasy pierwszej w Kempton Park od czasów Manicou w 1950 roku."
-      ],
-      "extended_paragraphs": [
-        "Pięcioletnia Lulamba odniosła spektakularne zwycięstwo i została najmłodszym koniem od 76 lat, który wygrał Pościg Króla Jerzego VI.",
-        "Lulamba odniósł spektakularne zwycięstwo i został najmłodszym koniem od 76 lat, który wygrał Pościg Króla Jerzego VI.",
-        "Biegacz szkolony pod okiem Nicky'ego Hendersona jest pierwszym pięciolatkiem, który wygrał wyścig klasy pierwszej w Kempton Park od czasów Manicou w 1950 roku.",
-        "Kitzbuhel, trenowany przez Williego Mullinsa, prowadził w stawce aż do przedostatniego skoku, ale otworzyła się przewaga i Nico de Boinville zebrał siły, aby wyprzedzić Lulambę.",
-        "Faworyt 13-8 pokonał Koktaila Divina o 13 długości, a francuski biegacz Kolokico był o kolejne sześć długości z powrotem na trzecie miejsce, podczas gdy męczący Kitzbuhel – drugi faworyt z wynikiem 9-4 – mógł zająć dopiero czwarte miejsce."
-      ]
-    },
-    {
-      "id": "sport-8-167254",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Pochettino chce, aby gracze Man Utd ignorowali pogłoski transferowe",
-      "original_title": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:56",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Główny trener Manchesteru United Mauricio Pochettino mówi swojemu zespołowi, aby nie słuchał plotek transferowych, mówiąc, że jego „biuro jest otwarte 24 godziny na dobę, 7 dni w tygodniu”, jeśli gracze martwią się o swoją przyszłość.",
-        "Główny reporter piłkarski Opublikowano 43 minuty temu Główny trener Manchesteru United Mauricio Pochettino powiedział swojej drużynie, aby nie słuchała plotek transferowych, dodając, że jego „biuro jest otwarte 24 godziny na dobę, 7 dni w tygodniu”, jeśli gracze martwią się o swoją przyszłość.",
-        "Pochettino nie ukrywał, że pragnie pozyskać transfery, które mogą wywrzeć natychmiastowy wpływ, gdy okno transferowe otworzy się w piątek, 1 stycznia."
-      ],
-      "extended_paragraphs": [
-        "Główny trener Manchesteru United Mauricio Pochettino mówi swojemu zespołowi, aby nie słuchał plotek transferowych, mówiąc, że jego „biuro jest otwarte 24 godziny na dobę, 7 dni w tygodniu”, jeśli gracze martwią się o swoją przyszłość.",
-        "Główny reporter piłkarski Opublikowano 43 minuty temu Główny trener Manchesteru United Mauricio Pochettino powiedział swojej drużynie, aby nie słuchała plotek transferowych, dodając, że jego „biuro jest otwarte 24 godziny na dobę, 7 dni w tygodniu”, jeśli gracze martwią się o swoją przyszłość.",
-        "Pochettino nie ukrywał, że pragnie pozyskać transfery, które mogą wywrzeć natychmiastowy wpływ, gdy okno transferowe otworzy się w piątek, 1 stycznia.",
-        "To doprowadziło do spekulacji, że Amad Diallo może odejść do starego klubu Sunderland, podczas gdy środkowy obrońca Lisandro Martinez również może odejść przed wygaśnięciem jego kontraktu latem.",
-        "Jednak Pochettino jest nieugięty, że nikt nie prosił o odejście i stara się, aby skupiono się na natychmiastowym żądaniu wyników."
-      ]
-    },
-    {
-      "id": "sport-1-9e9ca7",
+      "id": "sport-1-8ee6aa",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2065,31 +2022,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Mistrz Polski szuka wzmocnień. Są nazwiska",
+      "title": "Kuriozalny gol. Pechowa interwencja polskiego bramkarza [WIDEO]",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "16:36",
+      "time": "20:13",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291071/mistrz-polski-szuka-wzmocnien-sa-nazwiska",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ada630a82b9f3_70690602.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291088/kuriozalny-gol-pechowa-interwencja-polskiego-bramkarza-wideo",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3016f1863824_15158765.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Wzmocnienie defensywy może być priorytetem Lecha Poznań w zimowym okienku transferowym.",
-        "\"Kolejorz\" ma na radarze Rosena Bozhinova oraz Andreja Djuricia.",
-        "Skomentuj Wzmocnienie defensywy może być priorytetem Lecha Poznań w zimowym okienku transferowym."
+        "Po niesamowitym zwrocie akcie Portsmouth podzieliło się punktami z Watfordem (4:4).",
+        "Daniel Bielica po przerwie pojawił się między słupkami gospodarzy, ale nie będzie miło wspominał Boxing Day.",
+        "Skomentuj Po niesamowitym zwrocie akcie Portsmouth podzieliło się punktami z Watfordem (4:4)."
       ],
       "extended_paragraphs": [
-        "Wzmocnienie defensywy może być priorytetem Lecha Poznań w zimowym okienku transferowym. \"Kolejorz\" ma na radarze Rosena Bozhinova oraz Andreja Djuricia.",
-        "Skomentuj Wzmocnienie defensywy może być priorytetem Lecha Poznań w zimowym okienku transferowym. \"Kolejorz\" ma na radarze Rosena Bozhinova oraz Andreja Djuricia.",
-        "Według doniesień serwisu tuttocalciotoscana.com Rosen Bozhinov znalazł się na liście zawodników obserwowanych przez Lecha Poznań . Podobno mistrz Polski rozważa sprowadzenie bułgarskiego piłkarza już w styczniu.",
-        "Bozhinov występuje na pozycji środkowego obrońcy. Do Pisy trafił w styczniu tego roku z belgijskiego Antwerp FC. W pierwszej części obecnego sezonu Bułgar nie otrzymywał wielu szans na regularną grę, co może mieć znaczenie przy podejmowaniu decyzji dotyczącej jego przyszłości.",
-        "ZOBACZ WIDEO: Dziejesiewsporcie: Koszmarny błąd bramkarza, ekstremalny test i szalona radość"
+        "Po niesamowitym zwrocie akcie Portsmouth podzieliło się punktami z Watfordem (4:4). Daniel Bielica po przerwie pojawił się między słupkami gospodarzy, ale nie będzie miło wspominał Boxing Day.",
+        "Skomentuj Po niesamowitym zwrocie akcie Portsmouth podzieliło się punktami z Watfordem (4:4). Daniel Bielica po przerwie pojawił się między słupkami gospodarzy, ale nie będzie miło wspominał Boxing Day.",
+        "Początek sobotniego meczu The Championship zdecydowanie należał do piłkarzy FC Portsmouth , które szybko objęło trzybramkowe prowadzenie za sprawą Odina Baileya, Zaka Swansona i Tyrese'a Shade. Watford FC prowadzony przez Edwarda Iordanescu w doliczonym czasie odpowiedział trafieniem Ikera Bravo.",
+        "W przerwie gospodarze musieli dokonać zmiany między słupkami. Kontuzjowanego Nicolasa Schmida zastąpił Daniel Bielica . Polak już w 48. minucie musiał wyciągać piłkę z siatki po strzale Myrona Boadu. Następnie Abu Kamara zdobył bramkę na 4:2 dla Portsmouth.",
+        "Do niecodziennej sytuacji doszło w 87. minucie spotkania. Bielica bardzo niefortunnie interweniował po wrzutce z rzutu rożnego i sparował piłkę, trafiając w klubowego kolegę. O pechu może mówić zarówno Polak, jak i Madiodio Dia."
       ]
     },
     {
-      "id": "sport-4-78c74c",
+      "id": "sport-2-988ede",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
@@ -2097,31 +2054,63 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "„Absolutna katastrofa” – gdzie Gruev znajduje się na liście szokujących goli samobójczych?",
-      "original_title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "title": "Ngumoha błyszczy, ale Isak słabo – oceny zawodników w meczu Hull z Liverpoolem",
+      "original_title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
       "is_foreign": true,
       "lang": "EN",
-      "time": "16:28",
+      "time": "19:34",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Ilia Gruev z Leeds United strzelił fatalnego gola samobójczego w porażce z Aston Villą – jakie jest jego miejsce na liście szokujących goli samobójczych?",
-        "To był gol samobójczy godny najwyższej nagrody na oldschoolowym świątecznym DVD pełnym wpadek piłkarskich.",
-        "Główną postacią był Ilia Gruev z Leeds United, a bramkarz Anglii James Trafford również odegrał rolę w komediowym momencie, który pomógł Aston Villi zdobyć kolejne trzy punkty w wygranym 2:0 meczu na Villa Park."
+        "Jak piłkarze Hull i Liverpoolu ocenili po remisie 1:1 w Premier League.",
+        "Football reporter , At MKM Stadium Published 55 minutes ago John Egan cancelled out Alexis Mac Allister's first-half goal as Hull held Liverpool to a draw in the Premier League.",
+        "Opublikowano 21 sierpnia Hull Konstantinos Tzolakis : Dobra obrona, która uniemożliwiła Isakowi grę w pierwszej połowie i był ciągle wzywany do akcji."
       ],
       "extended_paragraphs": [
-        "Ilia Gruev z Leeds United strzelił fatalnego gola samobójczego w porażce z Aston Villą – jakie jest jego miejsce na liście szokujących goli samobójczych?",
-        "To był gol samobójczy godny najwyższej nagrody na oldschoolowym świątecznym DVD pełnym wpadek piłkarskich.",
-        "Główną postacią był Ilia Gruev z Leeds United, a bramkarz Anglii James Trafford również odegrał rolę w komediowym momencie, który pomógł Aston Villi zdobyć kolejne trzy punkty w wygranym 2:0 meczu na Villa Park.",
-        "Trafford podał piłkę do Tarika Muharemovicia, który podał prosto do Grueva około 25 metrów od jego bramki.",
-        "Reprezentant Bułgarii, który miał swój pierwszy start w sezonie w Premier League, wykonał jedno dotknięcie piłki, po czym strzelił w kierunku własnej bramki, nie patrząc, myśląc, że Trafford będzie tam, aby zagrać do przodu."
+        "Jak piłkarze Hull i Liverpoolu ocenili po remisie 1:1 w Premier League.",
+        "Football reporter , At MKM Stadium Published 55 minutes ago John Egan cancelled out Alexis Mac Allister's first-half goal as Hull held Liverpool to a draw in the Premier League.",
+        "Opublikowano 21 sierpnia Hull Konstantinos Tzolakis : Dobra obrona, która uniemożliwiła Isakowi grę w pierwszej połowie i był ciągle wzywany do akcji. Dobrze pobity po strzale Maca Allistera. 6",
+        "Brooke Norton-Cuffy : Defended well down the right but picked up a yellow card for pulling Victor Munoz's shirt and will miss Hull 's game against Leeds on Tuesday. 6",
+        "Semi Ajayi: Część defensywnej czwórki, która w pierwszej połowie za bardzo spadła, ale po przerwie była znacznie lepsza. 5"
       ]
     },
     {
-      "id": "sport-5-249271",
+      "id": "sport-6-77771b",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Rooney twierdzi, że krytyka Moyesa jest niesprawiedliwa, ale czy uda mu się przetrwać ostatni kryzys?",
+      "original_title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:22",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Boos przywitał ostatni gwizdek meczu Evertonu po porażce z Sunderlandem, przedłużając serię bez zwycięstwa do siedmiu meczów, ale czy David Moyes może odwrócić sytuację?",
+        "Jego zespół znajduje się w trudnej sytuacji, ponieważ nie wygrał żadnego z ostatnich siedmiu meczów w Premier League, a sobotnia porażka 2:0 u siebie z Sunderlandem przybliża ich do strefy spadkowej.",
+        "Obecnie różnica wynosi całkiem spore pięć punktów, ale kibice Evertonu byli na tyle zaniepokojeni obecnym poślizgiem, że końcowy gwizdek meczu przeciwko Black Cats powitali buczeniem."
+      ],
+      "extended_paragraphs": [
+        "Boos przywitał ostatni gwizdek meczu Evertonu po porażce z Sunderlandem, przedłużając serię bez zwycięstwa do siedmiu meczów, ale czy David Moyes może odwrócić sytuację?",
+        "Jego zespół znajduje się w trudnej sytuacji, ponieważ nie wygrał żadnego z ostatnich siedmiu meczów w Premier League, a sobotnia porażka 2:0 u siebie z Sunderlandem przybliża ich do strefy spadkowej.",
+        "Obecnie różnica wynosi całkiem spore pięć punktów, ale kibice Evertonu byli na tyle zaniepokojeni obecnym poślizgiem, że końcowy gwizdek meczu przeciwko Black Cats powitali buczeniem.",
+        "Moyes odrzucił okrzyki niektórych swoich fanów „zwolniony rano”, a zapytany przez BBC Sport o zdanie na temat kibiców wyrażających swoje niezadowolenie, powiedział: „W pełni rozumiem dlaczego.",
+        "„Występ w pierwszej połowie prawdopodobnie zasługiwał na buczenie. Druga połowa była dużo lepsza."
+      ]
+    },
+    {
+      "id": "sport-7-4d7522",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2129,95 +2118,63 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "O tym klubie było głośno. Zareagował zwycięstwem",
+      "title": "Świąteczny spektakl na parkiecie. Hit kolejki rozstrzygnięty w tie-breaku",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "16:23",
+      "time": "19:54",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291017/o-tym-klubie-bylo-glosno-zareagowal-zwyciestwem",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b02109c0e27f3_68190330.jpg",
+      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291059/swiateczny-spektakl-na-parkiecie-hit-kolejki-rozstrzygniety-w-tie-breaku",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3015f63b3587_08875180.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Było zawieszenie Aleksieja Nasewicza oraz zmiana trenera na Olliego Kunnariego.",
-        "Po tych perturbacjach Energa Trefl Gdańsk odniósł zwycięstwo 3:1 z Energa Indykpol AZS-em Olsztyn.",
-        "Zrobił to pomimo porażki w pierwszym secie."
+        "kolejki Bogdanka LUK Lublin i Aluron CMC Warta Zawiercie stoczyły pięciosetowy pojedynek.",
+        "Po zaciętej rywalizacji ze zwycięstwa cieszyli się ostatecznie mistrzowie Polski, którzy przechylili szalę zwycięstwa na swoją stronę.",
+        "Zawiercianie, osłabieni brakiem Bartosza Kwolka, przyjechali do Lublina, by zmierzyć się z rozpędzoną Bogdanką LUK Lublin."
       ],
       "extended_paragraphs": [
-        "Było zawieszenie Aleksieja Nasewicza oraz zmiana trenera na Olliego Kunnariego. Po tych perturbacjach Energa Trefl Gdańsk odniósł zwycięstwo 3:1 z Energa Indykpol AZS-em Olsztyn. Zrobił to pomimo porażki w pierwszym secie.",
-        "Skomentuj Było zawieszenie Aleksieja Nasewicza oraz zmiana trenera na Olliego Kunnariego. Po tych perturbacjach Energa Trefl Gdańsk odniósł zwycięstwo 3:1 z Energa Indykpol AZS-em Olsztyn. Zrobił to pomimo porażki w pierwszym secie.",
-        "Świąteczne granie w Tauron Lidze przyniosło starcie Energa Trefla Gdańsk z Energa Indykpol AZS-em Olsztyn . Spotkanie w drugi dzień świąt Bożego Narodzenia miało spore znaczenie dla sytuacji w środku tabeli. Przed meczem wyżej plasowali się Olsztynianie, którzy zgromadzili 14 punktów i zajmowali dziewiąte miejsce. Gdańszczanie byli tylko o jedną pozycję niżej z dwoma punktami mniej na koncie.",
-        "Zespoły przystąpiły do rywalizacji w innych nastrojach. Trefl chciał przerwać serię niepowodzeń, ponieważ w poprzedniej kolejce przegrał 0:3 z ZAKSĄ Kędzierzyn-Koźle . Niedawno związał się z nowym trenerem Ollim Kunnarim . Lepiej wiodło się siatkarzom z Olsztyna , którzy wygrali dwa ostatnie spotkania bez straty seta. Pokonali Jastrzębie Barkom oraz Podziemia Kredowe ChKS Chełm . W krótką podróż do Gdańska przyjechali po przedłużenie serii.",
-        "Pierwszy set rozpoczął się od wyrównanej gry punkt za punkt, jednak AZS szybko przejął inicjatywę. Dużą rolę odegrali Paweł Halaba , który dwukrotnie zatrzymał rywali blokiem, oraz Karol Urbanowicz i Arthur Szwarc . Goście stopniowo budowali przewagę, wykorzystując również błędy gospodarzy. Po stronie Trefla najaktywniejsi byli Michał Gierżot , Damian Schulz i Piotr Orczyk . Mimo emocjonującej końcówki i interwencji wideoweryfikacji, Olsztynianie wygrali 25:22. Ostatni punkt zdobyli po błędzie Piotra Nowakowskiego przy siatce."
+        "W hicie 13. kolejki Bogdanka LUK Lublin i Aluron CMC Warta Zawiercie stoczyły pięciosetowy pojedynek. Po zaciętej rywalizacji ze zwycięstwa cieszyli się ostatecznie mistrzowie Polski, którzy przechylili szalę zwycięstwa na swoją stronę.",
+        "Skomentuj W hicie 13. kolejki Bogdanka LUK Lublin i Aluron CMC Warta Zawiercie stoczyły pięciosetowy pojedynek. Po zaciętej rywalizacji ze zwycięstwa cieszyli się ostatecznie mistrzowie Polski, którzy przechylili szalę zwycięstwa na swoją stronę.",
+        "Zawiercianie, osłabieni brakiem Bartosza Kwolka, przyjechali do Lublina, by zmierzyć się z rozpędzoną Bogdanką LUK Lublin. Problemy kadrowe mistrzów świata nie zakończyły się jednak na absencji przyjmującego. Już podczas rozgrzewki kontuzji doznał Aaron Russell , a jego miejsce w wyjściowej szóstce niespodziewanie zajął Patryk Łaba .",
+        "Goście fatalnie weszli w spotkanie, szybko przegrywając aż 1:8. Gospodarze, niesieni dopingiem własnych kibiców, od początku narzucili rywalom swoje warunki i dominowali w każdym elemencie gry. Skrzydłowi Warty mieli ogromne problemy ze skutecznością w ataku, a Lublinianie imponowali również w defensywie. Pierwszą partię przypieczętował asem serwisowym Wilfredo Leon (25:15).",
+        "Po nieudanej pierwszej partii Zawiercianie otrząsnęli się i wrócili do swojej gry, szybko nawiązując walkę z gospodarzami (7:9). Goście znacznie częściej wykorzystywali swoich środkowych, co przynosiło oczekiwane efekty. Do duetu Bieniek - Kochanowski z czasem dołączył również Kamil Rychlicki. Chwilę później trafiony w okolice oka piłką Mateusz Bieniek musiał opuścić boisko. Lublinianie, mimo dobrego przyjęcia, mieli natomiast coraz większe problemy z kończeniem akcji."
       ]
     },
     {
-      "id": "sport-7-dcbd78",
-      "entity_tag": "Sport Światowy",
+      "id": "sport-8-003dcb",
+      "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Rosjanin przemówił po porażce Świątek. \"Dobrze, brawo\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:00",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/tenis/1291067/rosjanin-przemowil-po-porazce-swiatek-dobrze-brawo",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2fd9f0a85305_00239348.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Bristol sześciokrotnie pokonał Newcastle i znalazł się na szczycie Prem",
+      "original_title": "Six-try Bristol beat Newcastle to go top of Prem",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:20",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/aeb9/live/bd9f4260-014c-11f2-b31d-41f86b6a9378.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Triumfator Wielkiego Szlema Andriej Olchowski skomentował dla stacji Match TV wygraną Mirry Andriejewej nad Igą Świątek.",
-        "Mistrz kortu pochwalił rodaczkę, podkreślając czysto treningowy charakter meczu w Korei Płd.",
-        "2 Komentarze Triumfator Wielkiego Szlema Andriej Olchowski skomentował dla stacji Match TV wygraną Mirry Andriejewej nad Igą Świątek."
+        "Bristol zdobył dodatkowy punkt po zwycięstwie 36-14 nad Newcastle Red Bulls i awansował na pierwsze miejsce w tabeli Prem.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia Bristol wygrał trzy ostatnie mecze w lidze Prem Bristol zdobył dodatkowy punkt dzięki zwycięstwu 36-14 nad Newcastle Red Bulls i awansował na pierwsze miejsce w tabeli Prem.",
+        "Flanker Bears, Steven Luatua, strzelił dwa gole w zaciętej pierwszej połowie, w której dośrodkowanie także Harrison Obatoyinbo z Newcastle."
       ],
       "extended_paragraphs": [
-        "Triumfator Wielkiego Szlema Andriej Olchowski skomentował dla stacji Match TV wygraną Mirry Andriejewej nad Igą Świątek. Mistrz kortu pochwalił rodaczkę, podkreślając czysto treningowy charakter meczu w Korei Płd.",
-        "2 Komentarze Triumfator Wielkiego Szlema Andriej Olchowski skomentował dla stacji Match TV wygraną Mirry Andriejewej nad Igą Świątek. Mistrz kortu pochwalił rodaczkę, podkreślając czysto treningowy charakter meczu w Korei Płd.",
-        "Sobotnie (26 grudnia) starcie Igi Świątek z Mirrą Andriejewą w południowokoreańskim Inczonie zakończyło się zwycięstwem Rosjanki w dwóch setach (6:4, 6:3) po godzinie i 27 minutach gry (więcej TUTAJ>> ).",
-        "Choć polska tenisistka w obu setach wychodziła na prowadzenie z przewagą przełamania, młodsza rywalka odwróciła losy rywalizacji. Weteran tenisa ziemnego Andriej Olchowski podszedł do sukcesu rodaczki ze spokojem.",
-        "- Ograła Świątek - dobrze, brawo, zuch. To znaczy, że przygotowania do sezonu idą prawidłowo - ocenił na antenie Match TV."
+        "Bristol zdobył dodatkowy punkt po zwycięstwie 36-14 nad Newcastle Red Bulls i awansował na pierwsze miejsce w tabeli Prem.",
+        "Źródło zdjęcia, Press Association Tytuł zdjęcia Bristol wygrał trzy ostatnie mecze w lidze Prem",
+        "Bristol zdobył dodatkowy punkt dzięki zwycięstwu 36-14 nad Newcastle Red Bulls i awansował na pierwsze miejsce w tabeli Prem.",
+        "Flanker Bears, Steven Luatua, strzelił dwa gole w zaciętej pierwszej połowie, w której dośrodkowanie także Harrison Obatoyinbo z Newcastle.",
+        "Jednak próby Gabriela Oghre i Kalavetiego Ravouvou w połowie drugiej połowy pozwoliły Bristolowi wyjść na prowadzenie."
       ]
     }
   ],
   "gielda": [
-    {
-      "id": "rynki-1-d401c8",
-      "entity_tag": "Santander BP (GPW: SPL)",
-      "sector": "Bankowość",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [],
-      "title": "InPost, Santander, Żabka. Polski rynek przejęć szykuje się do odbicia",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/inpost-santander-zabka-polski-rynek-przejec-szykuje-sie-do-odbicia-9244032.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/0/75851c73b9fc4d-945-569-193-58-6423-3864.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": true,
-      "summary_points": [
-        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce.",
-        "Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
-        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński."
-      ],
-      "extended_paragraphs": [
-        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce. Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
-        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński.",
-        "Dodał, że badania EY dotyczące gotowości przedsiębiorstw do fuzji i przejęć pokazują rosnące przygotowanie firm do transakcji. Nie oznacza to jednak, że każda deklarowana intencja przełoży się na zamkniętą akwizycję. Istotnym ryzykiem pozostają czynniki zewnętrzne, w tym zmienność rynków finansowych i niepewność co do rentowności części inwestycji w sztuczną inteligencję.",
-        "Wpływ inflacji jest obecnie bardziej przewidywalny, a warunki i dostępność finansowania pozwalają realizować dobrze przygotowane transakcje. To tworzy podstawy do ożywienia, choć nie eliminuje selektywności kupujących - powiedział.",
-        "W dłuższym horyzoncie dodatkowym impulsem dla rynku może być sukcesja w firmach rodzinnych."
-      ]
-    },
     {
       "id": "rynki-2-b07022",
       "entity_tag": "Sektor AI",
@@ -2238,54 +2195,18 @@
       "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców."
       ],
       "extended_paragraphs": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców. Zatem będzie to walka szpieg kontra szpieg, zwłaszcza jeśli masz stare systemy” – powiedział we wtorek w programie „Fast Money” CNBC. „Stare systemy rejestracji będą stale atakowane, a nawet nasze nowsze firmy odnotowują wzrost liczby ataków”.",
         "Fundusz giełdowy Global X Cybersecurity osiągnął w czwartek najwyższy poziom w historii i jak dotąd w tym roku zwrócił ponad 100%, przy czym ponad jedna trzecia tych zysków miała miejsce w tym kwartale. Ta zaleta zbiega się z rosnącym zapotrzebowaniem na rozwiązania z zakresu cyberbezpieczeństwa w miarę przyspieszania rozwoju sztucznej inteligencji.",
         "Ponieważ firmy pracują nad eliminowaniem luk w swoich sieciach, a firmy zajmujące się bezpieczeństwem cybernetycznym starają się wzmocnić swoje zabezpieczenia przed sztuczną inteligencją, Heitzmann spodziewa się dalszych fuzji i przejęć w całym sektorze."
-      ]
-    },
-    {
-      "id": "rynki-3-726128",
-      "entity_tag": "NBP / RPP",
-      "sector": "Polityka Pieniężna",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN (kluczowe liczby: 21 tys. zł, 9%, 1%); stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [
-        "21 tys. zł",
-        "9%",
-        "1%"
-      ],
-      "title": "Europejska motoryzacja zatopiona, Polacy pozbywają się hipotek, a bezrobotnych nie ubywa",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-zatopiona-polacy-pozbywaja-sie-hipotek-a-bezrobotnych-nie-ubywa-9243980.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/0/0/059cb902692078-948-568-97-0-2560-1536.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki.",
-        "Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków.",
-        "Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach."
-      ],
-      "extended_paragraphs": [
-        "Rekordowe ceny działek, problemy europejskiej motoryzacji i wyzwania demograficzne - choć trwa świąteczny tydzień nie zabrakło ciekawych wieści z gospodarki. Sprawdź, jak zmienia się rynek pracy, sektor bankowy i finanse Polaków. Tradycyjnie zapraszamy na podsumowanie tygodnia na wykresach.",
-        "fot. Grafika wygenerowana przy użyciu AI / / Gemini Płaca w górnictwie wyniosła ponad 21 tys. zł brutto. Urzędnicy wyliczyli średnią też dla innych branż Listopadowe nagrody z okazji Barbórki podbiły średnie wynagrodzenia w górnictwie do ponad 21 tys. zł brutto – wynika z najnowszych danych GUS. Jednak przeciętne wynagrodzenia w dużych przedsiębiorstwach niefinansowych rosną coraz wolniej, potwierdzając coraz mniejszą presję płacową w gospodarce. Realne płace rosły drugi miesiąc z rzędu w tempie 2,5 procent.",
-        "MKu / B.pl Nagłe odbicie w polskim przemyśle. Ekonomiści wskazali, co napędza wzrost Produkcja sprzedana przemysłu w Polsce wzrosła w listopadzie 2026 roku o 9% w ujęciu rocznym, przebijając oczekiwania ekonomistów, choć w porównaniu z październikiem zmniejszyła się o 1% - podał Główny Urząd Statystyczny. GUS zaznacza, że na wysoki odczyt roczny wpłynął m.in. efekt bazy, ale analitycy wskazują też na wyraźny impuls inwestycyjny",
-        "W III kw. 2026 r. ceny działek budowlanych w Polsce znów biły rekordy, choć tempo wzrostu w mniejszych miejscowościach lekko wyhamowało. W Warszawie po raz pierwszy w historii padła bariera 1100 zł/mkw. Pojawiło się jednak światełko nadziei dla kupujących – na dwóch rynkach zanotowano pierwsze w tym roku spadki.",
-        "Moda na nadpłacanie kredytów hipotecznych rozpoczęła się na dobre w 2022 r., gdy stopy procentowe wzbiły się na wyżyny. Od tego czasu trend jednak nie wyhamował. Analitycy NBP przyjrzeli się danym z pierwszego półrocza. Uzupełniają one obraz o nowe aspekty."
       ]
     },
     {
@@ -2325,39 +2246,37 @@
       ]
     },
     {
-      "id": "rynki-5-e123bb",
-      "entity_tag": "GUS / Makro Polska",
-      "sector": "Makroekonomia",
+      "id": "rynki-5-54654d",
+      "entity_tag": "Miedź (LME)",
+      "sector": "Surowce Przemysłowe",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących GUS / Makro Polska (Makroekonomia) (kluczowe liczby: 1,5 proc., 2,2 proc., 3 proc.) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 23 proc.) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [
-        "1,5 proc.",
-        "2,2 proc.",
-        "3 proc."
+        "23 proc."
       ],
-      "title": "Miliardy euro na badania w UE. Sześć państw osiągnęło unijny cel. A Polska?",
+      "title": "Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "06:00",
+      "time": "18:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/miliardy-euro-na-badania-w-ue-szesc-panstw-osiagnelo-unijny-cel-a-polska-9243917.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/b/9/55c9ccfa7b4e74-948-568-377-0-3752-2250.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/7/5/a7389d60515163-800-569-110-0-3321-2362.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój."
+        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
+        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
+        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu."
       ],
       "extended_paragraphs": [
-        "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.",
-        "fot. gualtiero boffi / / Shutterstock Intensywność działalności badawczo-rozwojowej, mierzona relacją wydatków B+R do PKB, wyniosła w 2025 r. 2,2 proc. i pozostała na stabilnym poziomie względem poprzednich lat.",
-        "Eurostat podaje, że w 2025 r. sześć krajów UE osiągnęło lub przekroczyło unijny cel wynoszący 3 proc. PKB przeznaczane na badania i rozwój. Najwyższą intensywność B+R odnotowano w Szwecji (3,5 proc.), Austrii (3,4 proc.) oraz Belgii i Finlandii (po 3,3 proc.).",
-        "In 2025, the EU spent an estimated €422 billion on research & development (R&D). 🔎 🔹R&D intensity, defined as R&D expenditure as a percentage of GDP, was 2.2%. Highest R&D intensity in: 🇸🇪Sweden (3.5%) Lowest in: 🇲🇹Malta and 🇷🇴Romania (0.5% each) 👉https://t.co/jXnJihF2BL https://t.co/6ciBhjDhVT",
-        "Z kolei najniższe wskaźniki zanotowano na Malcie i w Rumunii (po 0,5 proc.), na Cyprze (0,6 proc.) i w Bułgarii (0,7 proc.)."
+        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
+        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
+        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu.",
+        "Szybkość wyprzedaży bardziej przypomina gwałtowną zmianę wyceny zaangażowania inwestorów niż ogólne osłabienie na rynkach fizycznych – napisała Ewa Manthey, strateg ds. surowców w ING.",
+        "Perspektywa amerykańskich ceł na rafinowaną miedź przyczyniła się do wzrostu cen na początku roku. Traderzy wysyłali metal do USA przed potencjalną decyzją, co zmniejszyło jego dostępność w innych krajach. Handel ten traci obecnie na dynamice, a wynikające z tego zapasy w USA mogą wpłynąć na ceny w Londynie, jeśli większa ilość miedzi powróci na rynek globalny - uważają eksperci ING."
       ]
     },
     {
@@ -2397,39 +2316,102 @@
       ]
     },
     {
-      "id": "rynki-7-9ab7bf",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
+      "id": "rynki-7-d401c8",
+      "entity_tag": "Santander BP (GPW: SPL)",
+      "sector": "Bankowość",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 0,86 proc., 0,71 proc., 5 proc.) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "0,86 proc.",
-        "0,71 proc.",
-        "5 proc."
-      ],
-      "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja”",
+      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN; stabilizuje oczekiwania dotyczące kosztu pieniądza.",
+      "key_metrics": [],
+      "title": "InPost, Santander, Żabka. Polski rynek przejęć szykuje się do odbicia",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:20",
+      "time": "14:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/c/dca8092e0431cb-710-569-60-0-1800-1442.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/inpost-santander-zabka-polski-rynek-przejec-szykuje-sie-do-odbicia-9244032.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/d/0/75851c73b9fc4d-945-569-193-58-6423-3864.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia."
+        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce.",
+        "Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
+        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński."
       ],
       "extended_paragraphs": [
-        "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
-        "fot. Keenan Constance / / Pexels Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.",
-        "S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.",
-        "Czwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.",
-        "Indeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat."
+        "Polski rynek fuzji i przejęć może przyspieszyć w 2027 roku, jeśli nie wystąpią nowe, istotne wstrząsy zewnętrzne - ocenia Paweł Bukowiński, partner zarządzający EY-Parthenon w Polsce. Jego zdaniem 2026 r. przynosi stabilizację liczby transakcji po kilku latach spadków, przy jednoczesnym wyraźnym wzroście ich łącznej ujawnionej wartości, napędzanym przez pojedyncze duże umowy.",
+        "fot. Lightspring / / Shutterstock „Patrząc na obecną sytuację i zakładając brak nowych negatywnych zaskoczeń, widzę podstawy do poprawy aktywności transakcyjnej w 2027 r. Wspierają ją perspektywy polskiej gospodarki i stopniowa poprawa nastawienia przedsiębiorców” - powiedział PAP Biznes Bukowiński.",
+        "Dodał, że badania EY dotyczące gotowości przedsiębiorstw do fuzji i przejęć pokazują rosnące przygotowanie firm do transakcji. Nie oznacza to jednak, że każda deklarowana intencja przełoży się na zamkniętą akwizycję. Istotnym ryzykiem pozostają czynniki zewnętrzne, w tym zmienność rynków finansowych i niepewność co do rentowności części inwestycji w sztuczną inteligencję.",
+        "Wpływ inflacji jest obecnie bardziej przewidywalny, a warunki i dostępność finansowania pozwalają realizować dobrze przygotowane transakcje. To tworzy podstawy do ożywienia, choć nie eliminuje selektywności kupujących - powiedział.",
+        "W dłuższym horyzoncie dodatkowym impulsem dla rynku może być sukcesja w firmach rodzinnych."
+      ]
+    },
+    {
+      "id": "rynki-1-408762",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 3,5 tys., 5,5 tys.) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "3,5 tys.",
+        "5,5 tys."
+      ],
+      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/4/d/cb57611b11a118-800-569-125-0-3750-2666.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Straż pożarna dogasza pożar hali produkcyjno-magazynowej firmy Contimax w Bochni (Małopolskie).",
+        "Nie ma nowych zarzewi ognia.",
+        "Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni."
+      ],
+      "extended_paragraphs": [
+        "Straż pożarna dogasza pożar hali produkcyjno-magazynowej firmy Contimax w Bochni (Małopolskie). Nie ma nowych zarzewi ognia. Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni.",
+        "fot. fotoreporter_112 / / Shutterstock \" Pożar nie rozprzestrzenia się. Nasze działania polegają głównie na dogaszaniu, przelewaniu wydobytych z wnętrza hali materiałów\" – powiedział starszy ogniomistrz Paweł Opach.",
+        "Na miejscu pracuje 223 strażaków, są 72 pojazdy strażackie, a także ciężki sprzęt, np. koparka, ładowarka.",
+        "Ogień w hali produkcyjno-magazynowej firmy Contimax, producenta przetworów rybnych, wybuchł w piątek ok. godz. 2. W hali były materiały łatwopalne.",
+        "Według informacji małopolskiej straży pożarnej udało się obronić 3,5 tys. m. kw. obiektu, pożarem natomiast zostało objęte 5,5 tys. m. kw ., czyli ponad połowa zabudowań."
+      ]
+    },
+    {
+      "id": "rynki-3-c9fab7",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
+      "key_metrics": [],
+      "title": "Tajemnicze odkrycie AI zaniepokoiło wywiad USA. „Żyjemy w pożyczonym czasie”",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/tajemnicze-odkrycie-ai-zaniepokoilo-wywiad-usa-zyjemy-w-pozyczonym-czasie-9244065.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/8/3/11d16f4a2b126d-948-568-0-0-1002-601.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk.",
+        "Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r. fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych.",
+        "Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI."
+      ],
+      "extended_paragraphs": [
+        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
+        "fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych. Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI.",
+        "Partner firmy doradczej EY ds. doradztwa w zakresie cyberbezpieczeństwa Andrzej Kaczmarczyk w rozmowie z PAP wyjaśnił, że modele sztucznej inteligencji pomagają zarówno rozwijać technologie i komputery kwantowe, jak i łamać standardowe algorytmy cyberbezpieczeństwa.",
+        "Pytaniem jest co będzie pierwsze - łamanie klasycznych algorytmów, czy rozwój technologii kwantowej. Z tego powodu konieczne jest prewencyjne przechodzenie na technologię postkwantową, która zabezpieczy nasze dane przed potencjalnym ryzykiem - powiedział ekspert.",
+        "\"W rekomendacjach rozpisano etapy tej migracji. Po pierwsze należy przygotować informacje na temat tego, co mamy, naszych algorytmów, danych i sposobu ich zabezpieczania. Później potrzebny jest tzw. road map, czyli plan działań, w tym rozpisanie jakie systemy podnosimy do algorytmów postkwantowych, a jakie zabezpieczamy w inny sposób. Na końcu wreszcie wykonujemy egzekucję tego planu, czyli przenosimy nasze systemy do tych bezpieczniejszych mechanizmów\" - poinformował Kaczmarczyk."
       ]
     },
     {
@@ -2452,16 +2434,16 @@
       "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
-        "Eksperymentalny lek firmy J&J, ramantamig, to pierwszy lek trójspecyficzny, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
+        "Eksperymentalny lek firmy J&J, ramantamig, jest pierwszym lekiem trójspecyficznym, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
         "Przez dziesięciolecia szpiczak mnogi był nowotworem krwi charakteryzującym się nawrotem choroby.",
         "Mimo że leczenie tej choroby uległo radykalnej poprawie, u większości pacjentów w końcu następuje jej nawrót, co zmusza ich do przechodzenia przez kolejne rundy terapii."
       ],
       "extended_paragraphs": [
-        "Eksperymentalny lek firmy J&J, ramantamig, to pierwszy lek trójspecyficzny, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
+        "Eksperymentalny lek firmy J&J, ramantamig, jest pierwszym lekiem trójspecyficznym, który wszedł w późne stadium rozwoju szpiczaka mnogiego.",
         "Przez dziesięciolecia szpiczak mnogi był nowotworem krwi charakteryzującym się nawrotem choroby. Mimo że leczenie tej choroby uległo radykalnej poprawie, u większości pacjentów w końcu następuje jej nawrót, co zmusza ich do przechodzenia przez kolejne rundy terapii.",
         "Obecnie producenci leków ścigają się, aby zmienić tę trajektorię, opracowując skuteczniejsze immunoterapie i testując je na wcześniejszym etapie choroby, aby uzyskać u pacjentów głębsze i trwalsze remisje.",
         "Firma Johnson & Johnson przoduje w wyścigu w tej „trójspecyficznej” klasie leków na szpiczaka mnogiego, a za nimi podążają konkurenci, tacy jak AbbVie i Innovent Biologics. Te eksperymentalne leki wiążą się z trzema celami jednocześnie.",
-        "Eksperymentalny lek firmy J&J, ramantamig, jest pierwszym lekiem trójspecyficznym, który wszedł w późną fazę rozwoju w leczeniu szpiczaka mnogiego. Lek ma za zadanie chwytać komórki odpornościowe i jednocześnie atakować komórki nowotworowe poprzez dwa różne cele jednocześnie."
+        "Eksperymentalny lek firmy J&J, ramantamig, to pierwszy lek trójspecyficzny, który wszedł w późną fazę rozwoju w leczeniu szpiczaka mnogiego. Lek ma za zadanie chwytać komórki odpornościowe i jednocześnie atakować komórki nowotworowe poprzez dwa różne cele jednocześnie."
       ]
     }
   ]

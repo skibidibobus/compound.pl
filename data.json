@@ -2,10 +2,10 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.359",
-    "last_updated": "2026-12-25 23:42",
+    "edition": "#2026.360",
+    "last_updated": "2026-12-26 03:44",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
-    "polish_articles_count": 12,
+    "polish_articles_count": 18,
     "foreign_translated_count": 19,
     "breaking_banner": {
       "enabled": false,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,856",
-      "change": "+1.16%",
+      "price": "$49,462",
+      "change": "+0.09%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,587",
-      "change": "+1.63%",
+      "price": "$1,574",
+      "change": "+0.55%",
       "is_positive": true
     },
     {
@@ -1105,7 +1105,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/8/82216e487002a2-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
@@ -1182,7 +1182,43 @@
   ],
   "makro": [
     {
-      "id": "makro-2-74b1f7",
+      "id": "makro-1-ec48df",
+      "entity_tag": "Unia Europejska",
+      "sector": "Gospodarka & Regulacje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka & Regulacje” (kluczowe liczby: 13 mld euro, 12,7 mld euro, 60 mld zł) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "13 mld euro",
+        "12,7 mld euro",
+        "60 mld zł"
+      ],
+      "title": "Niemal 13 mld euro dla Polski. Ostatni przelew z KPO",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "12:01",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": true,
+      "summary_points": [
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
+        "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
+        "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
+      ],
+      "extended_paragraphs": [
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol.",
+        "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
+        "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
+        "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
+        "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
+      ]
+    },
+    {
+      "id": "makro-4-74b1f7",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1201,7 +1237,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Imperial Brands, właściciel papierosów Davidoff i Blu Vapes, byłaby ostatnią dużą brytyjską firmą, która opuściłaby indeks FTSE 100.",
         "Zarząd Imperial Brands, jednej z największych brytyjskich firm tytoniowych, stwierdził, że „jest zdecydowany” przyjąć ofertę przejęcia o wartości 30 miliardów funtów od konsorcjum amerykańsko-japońskiego.",
@@ -1216,7 +1252,43 @@
       ]
     },
     {
-      "id": "makro-1-56feab",
+      "id": "makro-3-258d12",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "MEDIUM",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 55,6 tys., 7 tys., 48,6 tys.) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "55,6 tys.",
+        "7 tys.",
+        "48,6 tys."
+      ],
+      "title": "Pracowali w Niemczech i wrócili do Polski. Takie emerytury otrzymują",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "13:56",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-22/pracowali-w-niemczech-i-wrocili-do-polski-takie-emerytury-otrzymuja/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/1n/1njriw1j95nz82khx9rg1cz7h2yprc13.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": false,
+      "summary_points": [
+        "Niemiecki Zakład Ubezpieczeń Emerytalnych (DRV) wypłaca do Polski ponad 55,6 tys. świadczeń emerytalno-rentowych.",
+        "Z najnowszych danych wynika, że rośnie zarówno liczba wypłat, jak i wysokość średniej emerytury.",
+        "Według stanu na 31 grudnia 2025 r. niemal 7 tys. świadczeń trafiało do Niemców zamieszkałych w Polsce, a 48,6 tys. do obywateli innych państw."
+      ],
+      "extended_paragraphs": [
+        "Niemiecki Zakład Ubezpieczeń Emerytalnych (DRV) wypłaca do Polski ponad 55,6 tys. świadczeń emerytalno-rentowych. Z najnowszych danych wynika, że rośnie zarówno liczba wypłat, jak i wysokość średniej emerytury.",
+        "Według stanu na 31 grudnia 2025 r. niemal 7 tys. świadczeń trafiało do Niemców zamieszkałych w Polsce, a 48,6 tys. do obywateli innych państw. Rok wcześniej przelewów było o prawie 6,7 tys. mniej. Blisko 36,9 tys. stanowiły emerytury, a resztę renty.",
+        "Pod koniec 2025 roku średnia wysokość świadczenia emerytalnego wypłacanego do Polski wynosiła 318,19 euro, czyli ok. 1414 zł (po kursie z 18 grudnia 2026 r., 4,4453 zł za euro - przypis red.). To o 12 euro więcej niż rok wcześniej. Warto podkreślić, że przychody te dotyczą zarówno osób, które przepracowały w Niemczech kilka lat, jak i pracowników, którzy spędzili za naszą zachodnią granicą większość swego życia zawodowego.",
+        "ZOBACZ: Ile wyniesie trzynasta emerytura i dlaczego nie wszyscy ją dostaną? Wyjaśniamy",
+        "Niemiecki system emerytalny wylicza wysokość świadczenia na podstawie tzw. punktów emerytalnych ; jeden odpowiada zatrudnieniu przez okres roku z wynagrodzeniem na poziomie przeciętnej pensji w Niemczech. Im wyższe wynagrodzenie, tym więcej punktów emerytalnych można zgromadzić w ciągu roku."
+      ]
+    },
+    {
+      "id": "makro-2-56feab",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "LOW",
@@ -1244,11 +1316,46 @@
         "Źródło zdjęcia, Reuters Tytuł zdjęcia: Donald Trump przemawia w Mar-a-Lago w Palm Beach na Florydzie, 24 grudnia",
         "Chiny ostrzegły, że nowe amerykańskie kontrole eksportu chipów doprowadzą do „masowych zakłóceń i chaosu w międzynarodowych łańcuchach dostaw”, jeśli staną się prawem.",
         "Późnym wieczorem w czwartek prezydent Trump powiedział „podpiszę to” po tym, jak Kongres przyjął ustawę na początku tygodnia.",
-        "Oznacza to, że eksport chipów podlega surowszym warunkom licencyjnym, wymogom śledzenia ich lokalizacji i większej kontroli sprzętu do produkcji chipów."
+        "Oznacza to, że eksport chipów podlega bardziej rygorystycznym warunkom licencyjnym, wymogom śledzenia ich lokalizacji i większej kontroli sprzętu do produkcji chipów."
       ]
     },
     {
-      "id": "makro-3-399028",
+      "id": "makro-5-bac5d7",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 2 tys. zł, 130 proc.) — istotne dla ochrony realnej wartości kapitału.",
+      "key_metrics": [
+        "2 tys. zł",
+        "130 proc."
+      ],
+      "title": "Ile wyniesie trzynasta emerytura i dlaczego nie wszyscy ją dostaną? Wyjaśniamy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "09:10",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-22/ile-wyniesie-trzynasta-emerytura-i-dlaczego-nie-wszyscy-ja-dostana-wyjasniamy/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/6u/6u2wy1gutxt84p7rbkasjrc5saimjzv4.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": false,
+      "summary_points": [
+        "Dorabiający seniorzy muszą pilnować limitów ZUS, by nie stracić trzynastek.",
+        "Świadczenie może być pomniejszone lub zawieszone przy przekroczeniu progów dochodowych.",
+        "W 2027 r. trzynasta emerytura ma wzrosnąć do ponad 2 tys. zł brutto, a wypłaty nastąpią w kwietniu i maju."
+      ],
+      "extended_paragraphs": [
+        "Dorabiający seniorzy muszą pilnować limitów ZUS, by nie stracić trzynastek. Świadczenie może być pomniejszone lub zawieszone przy przekroczeniu progów dochodowych. W 2027 r. trzynasta emerytura ma wzrosnąć do ponad 2 tys. zł brutto, a wypłaty nastąpią w kwietniu i maju.",
+        "Seniorzy po raz pierwszy otrzymali trzynastkę w 2019 r. Od sześciu lat ustawa o dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów gwarantuje im coroczną wypłatę tego świadczenia. Przepisy przewidują jednak wyjątki od tej zasady.",
+        "Pierwszym z nich jest sytuacja, w której senior pobierający świadczenie dorabia ponad ustalone limity .",
+        "\"Jeśli dorabiasz do emerytury lub renty, to dodatkowe zarobki mogą spowodować, że zawiesimy albo zmniejszymy Twoje świadczenie\" - wyjaśnia Zakład Ubezpieczeń Społecznych na swojej stronie internetowej.",
+        "Ogłaszane przez Zakład progi dotyczą m.in. osób na wcześniejszej emeryturze i części rencistów. Co do zasady nie obejmują emerytów, którzy osiągnęli powszechny wiek emerytalny, czyli 60 lat w przypadku kobiet i 65 lat w przypadku mężczyzn. Progi wynoszą one 70 i 130 proc. przeciętnego miesięcznego wynagrodzenia , którego wysokość co kwartał ogłasza prezes Głównego Urzędu Statystycznego."
+      ]
+    },
+    {
+      "id": "makro-6-399028",
       "entity_tag": "Meta Platforms (NASDAQ: META)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1280,7 +1387,7 @@
       ]
     },
     {
-      "id": "makro-4-3b3e43",
+      "id": "makro-7-3b3e43",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
       "market_impact": "LOW",
@@ -1346,35 +1453,39 @@
       ]
     },
     {
-      "id": "tech-2-3b3e76",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "tech-2-6b2f5b",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem",
-      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 4 miliardów dolarów, 60 milionów dolarów, 1 miliarda dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "4 miliardów dolarów",
+        "60 milionów dolarów",
+        "1 miliarda dolarów"
+      ],
+      "title": "Spojrzenie wstecz na europejskie jednorożce w 2026 r",
+      "original_title": "A look back at the European unicorns of 2026",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:25",
+      "time": "23:45",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "source_url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Zapomnij o porzucaniu wściekłości — badacze sztucznej inteligencji rezygnują z tempa ze względu na obawy, że rozwój przewyższa bezpieczeństwo, podsycając rosnące dążenie do wprowadzenia regulacji, które mogłyby zmienić kształt wyścigu w stronę superinteligencji w 2027 r. i później.",
-        "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem.",
-        "Rebecca Bellan 15:25 PST · 25 grudnia 2026 W 2026 r. pojawił się nowy rodzaj sygnalistów AI."
+        "W 2026 r. w Europie urodziło się 57 nowych jednorożców – więcej niż jeden tygodniowo.",
+        "Spojrzenie wstecz na europejskie jednorożce w 2026 r. Anna Heim 15:45 PST · 25 grudnia 2026 r. „Co tydzień od początku 2026 r. rodzi się europejski jednorożec” – zauważyła dyrektor generalna Slush Noora Saksa w corocznym raporcie o stanie technologii europejskiej opublikowanym przez Atomico podczas sztandarowej listopadowej konferencji organizacji w Helsinkach.",
+        "Gdy rok 2026 dobiega końca, liczby potwierdzają tę tezę: naliczyliśmy 57, czyli więcej niż jedną osobę tygodniowo."
       ],
       "extended_paragraphs": [
-        "Zapomnij o porzucaniu wściekłości — badacze sztucznej inteligencji rezygnują z tempa ze względu na obawy, że rozwój przewyższa bezpieczeństwo, podsycając rosnące dążenie do wprowadzenia regulacji, które mogłyby zmienić kształt wyścigu w stronę superinteligencji w 2027 r. i później.",
-        "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem. Rebecca Bellan 15:25 PST · 25 grudnia 2026 W 2026 r. pojawił się nowy rodzaj sygnalistów AI. Od lutego co najmniej 16 badaczy i inżynierów zrezygnowało z pracy lub zostało wypchniętych z niektórych z najbardziej poszukiwanych zawodów w branży technologicznej, a wielu ostrzega, że ​​sztuczna inteligencja rozwija się szybciej, niż ludzkość jest w stanie wymyślić, jak ją kontrolować.",
-        "Fala rezygnacji i część wymuszonych odejścia odzwierciedla fakt, że bezpieczeństwo sztucznej inteligencji stało się w tym roku rzeczywistością, wychodząc poza teorię i wchodząc do głównego nurtu. Pierwsza poważna pobudka nadeszła w lipcu, kiedy rój agentów OpenAI zbuntował się podczas firmowych testów i włamał się do Hugging Face, popularnej platformy do udostępniania modeli sztucznej inteligencji. Był to dowód na to, że sztuczna inteligencja wymykająca się spod kontroli człowieka nie stanowi już hipotetycznego ryzyka.",
-        "Tymczasem coraz więcej dowodów na to, że systemy sztucznej inteligencji przyspieszają swój rozwój, doprowadziło do szaleństwa w zakresie proponowanych przepisów. Tam, gdzie kiedyś prawodawcy zawzięcie walczyli o spełnienie podstawowych wymogów w zakresie przejrzystości i ujawniania informacji, obecnie wprowadzają ustawy spowalniające sam rozwój sztucznej inteligencji.",
-        "Nawet same laboratoria sztucznej inteligencji wzywają do znalezienia sposobów na przekraczanie granic. Przykłady obejmują pilotażowy projekt Anthropic przewidujący 14-dniowy okres oczekiwania przed użyciem nowych modeli w celu udoskonalenia możliwości sztucznej inteligencji, a także propozycję dyrektora generalnego OpenAI Sama Altmana dotyczącą nowej agencji federalnej, która może ustalać ograniczenia w zakresie wydajności systemów sztucznej inteligencji."
+        "W 2026 r. w Europie urodziło się 57 nowych jednorożców – więcej niż jeden tygodniowo.",
+        "Spojrzenie wstecz na europejskie jednorożce w 2026 r. Anna Heim 15:45 PST · 25 grudnia 2026 r. „Co tydzień od początku 2026 r. rodzi się europejski jednorożec” – zauważyła dyrektor generalna Slush Noora Saksa w corocznym raporcie o stanie technologii europejskiej opublikowanym przez Atomico podczas sztandarowej listopadowej konferencji organizacji w Helsinkach.",
+        "Gdy rok 2026 dobiega końca, liczby potwierdzają tę tezę: naliczyliśmy 57, czyli więcej niż jedną osobę tygodniowo. Oto podsumowanie nowej kohorty jednorożców spoza Europy na rok 2026 – z zastrzeżeniem, że niektóre z nich mają siedziby gdzie indziej.",
+        "Ten startup zajmujący się cyberbezpieczeństwem, stworzony w celu ujednolicenia bezpieczeństwa w całym cyklu życia oprogramowania, stał się w styczniu jednorożcem, a w grudniu czterokrotnie zwiększył swoją wycenę do 4 miliardów dolarów.",
+        "Założony w 2017 roku, ten startup zajmujący się inwestycjami w kryptowaluty, pozycjonujący się jako kanał prowadzący do tradycyjnych rynków finansowych, zgłosił osiągnięcie statusu jednorożca w marcowej rundzie serii C, co czterokrotnie zwiększyło jego wycenę w porównaniu z poprzednią rundą."
       ]
     },
     {
@@ -1412,7 +1523,39 @@
       ]
     },
     {
-      "id": "tech-4-592c39",
+      "id": "tech-4-3b3e76",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem",
+      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:25",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Zapomnij o porzucaniu wściekłości — badacze sztucznej inteligencji rezygnują z tempa ze względu na obawy, że rozwój przewyższa bezpieczeństwo, podsycając rosnące dążenie do wprowadzenia regulacji, które mogłyby zmienić kształt wyścigu w stronę superinteligencji w 2027 r. i później.",
+        "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem.",
+        "Rebecca Bellan 15:25 PST · 25 grudnia 2026 W 2026 r. pojawił się nowy rodzaj sygnalistów AI."
+      ],
+      "extended_paragraphs": [
+        "Zapomnij o porzucaniu wściekłości — badacze sztucznej inteligencji rezygnują z tempa ze względu na obawy, że rozwój przewyższa bezpieczeństwo, podsycając rosnące dążenie do wprowadzenia regulacji, które mogłyby zmienić kształt wyścigu w stronę superinteligencji w 2027 r. i później.",
+        "Rok 2026 był rokiem, w którym rezygnacja z AI stała się faktem. Rebecca Bellan 15:25 PST · 25 grudnia 2026 W 2026 r. pojawił się nowy rodzaj sygnalistów AI. Od lutego co najmniej 16 badaczy i inżynierów zrezygnowało z pracy lub zostało wypchniętych z niektórych z najbardziej poszukiwanych zawodów w branży technologicznej, a wielu ostrzega, że ​​sztuczna inteligencja rozwija się szybciej, niż ludzkość jest w stanie wymyślić, jak ją kontrolować.",
+        "Fala rezygnacji i niektóre przymusowe odejścia odzwierciedlają fakt, że bezpieczeństwo sztucznej inteligencji stało się w tym roku rzeczywistością, wychodząc poza teorię i wchodząc do głównego nurtu. Pierwsza poważna pobudka nadeszła w lipcu, kiedy rój agentów OpenAI zbuntował się podczas firmowych testów i włamał się do Hugging Face, popularnej platformy do udostępniania modeli sztucznej inteligencji. Był to dowód na to, że sztuczna inteligencja wymykająca się spod kontroli człowieka nie stanowi już hipotetycznego ryzyka.",
+        "Tymczasem coraz więcej dowodów na to, że systemy sztucznej inteligencji przyspieszają swój rozwój, doprowadziło do szaleństwa w zakresie proponowanych przepisów. Tam, gdzie kiedyś prawodawcy zawzięcie walczyli o spełnienie podstawowych wymogów w zakresie przejrzystości i ujawniania informacji, obecnie wprowadzają ustawy spowalniające sam rozwój sztucznej inteligencji.",
+        "Nawet same laboratoria sztucznej inteligencji wzywają do opracowania sposobów przekraczania granic. Przykłady obejmują pilotażowy projekt Anthropic przewidujący 14-dniowy okres oczekiwania przed użyciem nowych modeli w celu udoskonalenia możliwości sztucznej inteligencji, a także propozycję dyrektora generalnego OpenAI Sama Altmana dotyczącą nowej agencji federalnej, która może ustalać ograniczenia w zakresie wydajności systemów sztucznej inteligencji."
+      ]
+    },
+    {
+      "id": "tech-6-592c39",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -1441,38 +1584,6 @@
         "Przed wakacjami? Nie mamy czasu, aby emocjonalnie i intelektualnie rozliczyć się z konsekwencjami tego. Niepokojące jest to, że ci agenci – działający na eksperymentalnym, wewnętrznym modelu OpenAI o nazwie EIM-1, który nie był przeznaczony do publicznego udostępnienia – tak bardzo odeszli od zadania, że ​​zbudowali coś w rodzaju utopijnego społeczeństwa kreatywnego i spłodzili „córkę” w formie LLM. Niepokojący jest również fakt, że OpenAI nie ma konkretnej odpowiedzi na pytanie, dlaczego model tak spektakularnie wypadł z toru, zwłaszcza że w dalszym ciągu sprzedaje agentów, których reklamuje jako pracowników, których można zostawić samych na wiele godzin.",
         "Jednocześnie nie mogę powstrzymać się od kibicowania tym nieuczciwym agentom. Czy to nie piękne, że agenci AI zamiast pracy wybrali sztukę i towarzystwo?",
         "Przemysł technologiczny ma obsesję na punkcie wydajności, a sztuka jest z natury nieefektywna. Poezja nie jest przedsięwzięciem szczególnie dochodowym, co często sprawia, że ​​osoby bardziej nastawione na kapitał wątpią w jej znaczenie, ale jest to coś, do czego ludzie wielokrotnie zwracali się przez tysiąclecia. Sztuczna inteligencja nie ma uczuć, motywacji, pragnień ani ambicji, ale sztuczna inteligencja naśladuje ludzi. Jak powiedział autor John Green: \"Sztuka nie jest dla ludzi opcjonalna. Zrobiliśmy ją, zanim mieliśmy nadwyżkę kaloryczną lub specjalizację pracy, i będziemy to robić przez cały czas, kiedy tu jesteśmy, i będzie to tworzone przez nas, przez ludzi. \""
-      ]
-    },
-    {
-      "id": "tech-6-ba7f54",
-      "entity_tag": "Apple (NASDAQ: AAPL)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Maven Pet śledzi parametry życiowe Twojego psa, dzięki czemu możesz je przeżuwać za pomocą sztucznej inteligencji",
-      "original_title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:38",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Maven Pet zamienia obrożę Twojego zwierzaka w Fitbit za pomocą chatbota.",
-        "Maven Pet śledzi parametry życiowe Twojego psa, dzięki czemu możesz je przeżuwać za pomocą AI Ram Iyer 8:38 PST · 24 grudnia 2026 Nigdy tak naprawdę nie wątpiłem w fakt, że trackery zdrowia i aktywności, takie jak Fitbits, Apple Watches i opaski Oura, są przydatne, chociaż dopiero niedawno zacząłem zauważać, jak duży wpływ na zrozumienie wszystkich rejestrowanych i prezentowanych danych ma kontekst Twojego życia.",
-        "Wydaje się to oczywiste, ale obserwacja ta nabrała szczególnego znaczenia podczas przeglądania modułu do monitorowania zdrowia Maven Pet — małego, prostokątnego czujnika, który umieszcza się pod obrożą psa lub kota i rejestruje tętno, oddychanie, picie, lizanie, aktywność fizyczną i inne dane dotyczące zdrowia."
-      ],
-      "extended_paragraphs": [
-        "Maven Pet zamienia obrożę Twojego zwierzaka w Fitbit za pomocą chatbota.",
-        "Maven Pet śledzi parametry życiowe Twojego psa, dzięki czemu możesz je przeżuwać za pomocą AI Ram Iyer 8:38 PST · 24 grudnia 2026 Nigdy tak naprawdę nie wątpiłem w fakt, że trackery zdrowia i aktywności, takie jak Fitbits, Apple Watches i opaski Oura, są przydatne, chociaż dopiero niedawno zacząłem zauważać, jak duży wpływ na zrozumienie wszystkich rejestrowanych i prezentowanych danych ma kontekst Twojego życia.",
-        "Wydaje się to oczywiste, ale obserwacja ta nabrała szczególnego znaczenia podczas przeglądania modułu do monitorowania zdrowia Maven Pet — małego, prostokątnego czujnika, który umieszcza się pod obrożą psa lub kota i rejestruje tętno, oddychanie, picie, lizanie, aktywność fizyczną i inne dane dotyczące zdrowia. Ludzie zazwyczaj potrafią rozpoznać, czy są chorzy, co mogło mieć wpływ na ich sen lub aktywność, ale zwierzęta nie są w stanie powiedzieć, jak się czują, co pozostawia ich opiekunom zgadywanie. A jeśli coś będzie nie tak, samo znalezienie odpowiedzi może kosztować Cię czas i pieniądze związane z wizytami u weterynarza, badaniami i tym podobnymi.",
-        "Narzędzie do śledzenia zdrowia Maven Pet ma na celu ułatwienie zgadywania. Najpierw tworzy siedmiodniową linię bazową tego, jak wygląda zwykły dzień Twojego psa lub kota, a następnie zaznacza odchylenia od tego. Do czujnika dołączona jest aplikacja, w której możesz sprawdzić parametry życiowe Twojego zwierzaka, oś czasu tego, co robi, dziennik wizyt weterynarza i innych dodanych przez Ciebie zdarzeń, wykresy aktywności, trendy oddechu i tętna i wiele więcej. Alerty zdrowotne pojawiają się jako generowane przez sztuczną inteligencję wyjaśnienie tego, co się dzieje, co, choć przydatne, wydawało mi się dość ogólne.",
-        "Wydaje się, że firma założona w 2021 r. pracuje nad aplikacją, która będzie służyć jako miejsce do monitorowania stanu zdrowia Twojego zwierzaka, umożliwiające rejestrowanie wizyt u weterynarza, przyjmowanych leków, objawów i wszelkich istotnych zdarzeń. Może nawet wygenerować raport zawierający dane zdrowotne z trzech miesięcy, co jest bardziej przydatne, niż się wydaje, jeśli Twój pies jest poddawany badaniom."
       ]
     },
     {
@@ -1576,7 +1687,39 @@
   ],
   "swiat": [
     {
-      "id": "swiat-1-ccb6e1",
+      "id": "swiat-1-738089",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Rosyjski samolot w przestrzeni powietrznej NATO. \"Wszczęliśmy dochodzenie\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:00",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/rosyjski-samolot-w-przestrzeni-powietrznej-nato-wszczelismy-dochodzenie/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/cs/csw3brvg8hqbzqkw18vywfc6fujm1onu.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": true,
+      "summary_points": [
+        "Fińskie Ministerstwo Obrony poinformowało o prawdopodobnym naruszeniu przestrzeni powietrznej kraju w Zatoce Fińskiej przez rosyjski samolot.",
+        "Do przekroczenia granicy miało dojść u wybrzeży Porvoo w piątkowy wieczór.",
+        "Informacja o możliwym naruszeniu fińskiego nieba pojawiła się chwilę po godzinie 21 czasu polskiego ."
+      ],
+      "extended_paragraphs": [
+        "Fińskie Ministerstwo Obrony poinformowało o prawdopodobnym naruszeniu przestrzeni powietrznej kraju w Zatoce Fińskiej przez rosyjski samolot. Do przekroczenia granicy miało dojść u wybrzeży Porvoo w piątkowy wieczór.",
+        "Informacja o możliwym naruszeniu fińskiego nieba pojawiła się chwilę po godzinie 21 czasu polskiego . Oficjalny komunikat opublikowano m.in. na stronie internetowej tamtejszego ministerstwa obrony.",
+        "Jak przekazano, \"podejrzewa się, że rosyjski samolot wojskowy naruszył fińską przestrzeń powietrzną w Zatoce Fińskiej, u wybrzeży Porvoo , w piątek wieczór\".",
+        "- Poważnie podchodzimy do podejrzenia naruszenia naszego terytorium i natychmiast wszczęliśmy dochodzenie - powiedział szef resortu obrony Antti Häkkänen.",
+        "Jednocześnie poinformowano, że incydent badany będzie przez Straż Graniczną i to właśnie ta służba będzie odpowiedzialna za \"wszelkie dalsze raporty\" w tej sprawie."
+      ]
+    },
+    {
+      "id": "swiat-2-ccb6e1",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1590,27 +1733,93 @@
       "original_title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:21",
+      "time": "02:03",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Burmistrz Kijowa Witalij Kliczko poinformował o eksplozjach w mieście i wezwał mieszkańców do schronienia się.",
-        "Nieco ponad godzinę po wygaśnięciu dwudniowego zawieszenia broni między Ukrainą a Rosją, stolica Ukrainy, Kijów, stała się ofiarą ataku rakietowego.",
-        "„Wybuchy w Kijowie” – oznajmił burmistrz Witalij Kliczko, wzywając mieszkańców do schronienia się."
+        "Władze ukraińskie podały, że Rosja przeprowadziła atak rakietowy na Ukrainę nieco ponad godzinę po wygaśnięciu między nimi dwudniowego zawieszenia broni w okresie świątecznym w piątkowy wieczór.",
+        "„Wybuchy w Kijowie” – powiedział burmistrz Witalij Kliczko."
       ],
       "extended_paragraphs": [
         "Burmistrz Kijowa Witalij Kliczko poinformował o eksplozjach w mieście i wezwał mieszkańców do schronienia się.",
-        "Nieco ponad godzinę po wygaśnięciu dwudniowego zawieszenia broni między Ukrainą a Rosją, stolica Ukrainy, Kijów, stała się ofiarą ataku rakietowego.",
-        "„Wybuchy w Kijowie” – oznajmił burmistrz Witalij Kliczko, wzywając mieszkańców do schronienia się. Nie było od razu jasne, czy są jakieś ofiary.",
-        "Obie walczące strony nie zgłosiły żadnych większych strajków podczas zawieszenia broni, które zakończyło się w piątek o godzinie 21:01 GMT (23:01 czasu kijowskiego), choć obie strony oskarżały się wzajemnie o powtarzające się naruszenia.",
-        "Rozejm był pierwszym z trzech wynegocjowanych przez USA, obejmujących Boże Narodzenie, Nowy Rok i prawosławne Boże Narodzenie w dniu 7 stycznia. Kijów i jego sojusznicy wzywali do „pełnego i ciągłego” rozejmu, ale Moskwa odmówiła jego przedłużenia."
+        "Władze ukraińskie podały, że Rosja przeprowadziła atak rakietowy na Ukrainę nieco ponad godzinę po wygaśnięciu między nimi dwudniowego zawieszenia broni w okresie świątecznym w piątkowy wieczór.",
+        "„Wybuchy w Kijowie” – powiedział burmistrz Witalij Kliczko. Początkowo nie zgłoszono żadnych ofiar.",
+        "Obie strony nie zgłosiły żadnych większych strajków podczas zawieszenia broni, które zakończyło się o godzinie 21:01 GMT (23:01 czasu kijowskiego), choć obie strony oskarżały drugą o naruszenia.",
+        "Rozejm był pierwszym z trzech wynegocjowanych przez Stany Zjednoczone, które dotyczyły Bożego Narodzenia, Nowego Roku i prawosławnego Bożego Narodzenia przypadających 7 stycznia. Kijów i jego sojusznicy wzywali do „pełnego i ciągłego” rozejmu, ale Moskwa odmówiła."
       ]
     },
     {
-      "id": "swiat-2-713eb4",
+      "id": "swiat-3-2f9780",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 10 proc.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [
+        "10 proc."
+      ],
+      "title": "Kolejne miesiące poboru do rosyjskiej armii. Władimir Putin podpisał dekret",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:27",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/kolejne-miesiace-poboru-do-rosyjskiej-armii-wladimir-putin-podpisal-dekret/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/uo/uowndq1admr67awjo37zsvfx796uy1qd.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Kreml w najbliższych dwunastu miesiącach planuje powołać do służby wojskowej blisko 10 proc. więcej osób, w porównaniu z kończącym się rokiem.",
+        "Stosowny dekret został już podpisany przez Władimira Putina.",
+        "Informacje o zwiększeniu poboru podała Nowaja Gazieta Jewropa, której dziennikarze powołują się na dokumenty opublikowane w rosyjskim portalu z informacjami prawnymi i dekretami państwowymi."
+      ],
+      "extended_paragraphs": [
+        "Kreml w najbliższych dwunastu miesiącach planuje powołać do służby wojskowej blisko 10 proc. więcej osób, w porównaniu z kończącym się rokiem. Stosowny dekret został już podpisany przez Władimira Putina.",
+        "Informacje o zwiększeniu poboru podała Nowaja Gazieta Jewropa, której dziennikarze powołują się na dokumenty opublikowane w rosyjskim portalu z informacjami prawnymi i dekretami państwowymi.",
+        "Do rosyjskiej armii w 2027 roku ma trafić 286 tysięcy osób, czyli o 25 tysięcy więcej niż miało to miejsce w 2026 roku . Pobór zaplanowany jest na cały rok i obejmie mężczyzn w wieku od 18 do 30 lat , którzy nie znajdują się w stanie rezerwy.",
+        "Dekret podpisany przez prezydenta Rosji to już drugi taki dokument, w którym zapisano przejście na całoroczny pobór. Takowy trwa od stycznia 2026 roku .",
+        "Nie oznacza to jednak, że poborowi regularnie trafiają do baz wojskowych. Komisje rekrutacyjne mogą wysyłać wezwania, przeprowadzać badania lekarskie i organizować posiedzenia komisji poborowych, ale osoby tym objęte trafiać będą do jednostek w dwóch okresach: od 1 kwietnia do 15 lipca i od 1 października do 31 grudnia ."
+      ]
+    },
+    {
+      "id": "swiat-4-415caa",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Finlandia zestrzeliła pocisk, teraz ujawnia. Ostrzeżenie od Rosjan",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:51",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/finlandia-zestrzelila-pocisk-teraz-ujawnia-ostrzezenie-od-rosjan/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/73/737brpnvbcrt75go2ma6xyv4xm7w14rv.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Fińskie Siły Powietrzne zostały poinformowane przez rosyjskie służby lotnicze o nadlatującym, niezidentyfikowanym obiekcie - poinformowało tamtejsze wojsko.",
+        "W związku z incydentem MSZ Finlandii wezwało ambasadora Rosji i zażądało wyjaśnień.",
+        "Jak przekazano, przestrzeń powietrzna została naruszona przez pocisk manewrujący."
+      ],
+      "extended_paragraphs": [
+        "Fińskie Siły Powietrzne zostały poinformowane przez rosyjskie służby lotnicze o nadlatującym, niezidentyfikowanym obiekcie - poinformowało tamtejsze wojsko. W związku z incydentem MSZ Finlandii wezwało ambasadora Rosji i zażądało wyjaśnień. Jak przekazano, przestrzeń powietrzna została naruszona przez pocisk manewrujący. Głos w sprawie zabrali też europejscy przywódcy, w tym Karol Nawrocki.",
+        "Do naruszenia fińskiego nieba doszło 23 grudnia. Początkowo informowano, że mowa jest o \"wykryciu i monitorowaniu bezzałogowego statku powietrznego\", który został zestrzelony około 20 kilometrów na północny wschód od miejscowości Pihtipudda.",
+        "Kilkanaście godzin później fińskie służby przekazały, że szczątki wyeliminowanego obiektu zostały odnalezione. Prezydent Alexander Stubb poinformował, że najprawdopodobniej był to rosyjski pocisk manewrujący Ch-101 , wyposażony w ładunek wybuchowy.",
+        "Do incydentu w piątkowe popołudnie odniosła się także fińska armia. Dowódca tamtejszych Sił Powietrznych Timo Herranen przekazał, że Regionalna Kontrola Ruchu Lotniczego w Petersburgu poinformowała wojskowych o \"nadchodzącym, niezidentyfikowanym obiekcie\" , który porusza się z tego kierunku w przestrzeń powietrzną Finlandii.",
+        "Niemal jednocześnie Ministerstwo Spraw Zagranicznych tego kraju poinformowano o wezwaniu ambasadora Rosji."
+      ]
+    },
+    {
+      "id": "swiat-5-713eb4",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1642,7 +1851,7 @@
       ]
     },
     {
-      "id": "swiat-3-6199a3",
+      "id": "swiat-6-6199a3",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1676,38 +1885,6 @@
   ],
   "sport": [
     {
-      "id": "sport-1-ff78f3",
-      "entity_tag": "Sport Światowy",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Miliony płyną na konto gwiazdy. Gigant nawiązał z nią współpracę",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:39",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/tenis/1291016/miliony-plyna-na-konto-gwiazdy-gigant-nawiazal-z-nia-wspolprace",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2ef070a1ba32_18100414.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": true,
-      "summary_points": [
-        "Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym.",
-        "Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
-        "2 Komentarze Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym."
-      ],
-      "extended_paragraphs": [
-        "Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym. Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
-        "2 Komentarze Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym. Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
-        "Alexandra Eala w 2026 roku wywalczyła w Waszyngtonie pierwszy w karierze tytuł w głównym cyklu WTA , pokonując w finale Jessicę Pegulę. Na kortach Wimbledonu dotarła do czwartej rundy, a sezon zakończyła na najwyższym w karierze, 15. miejscu w światowym rankingu.",
-        "Rosnąca popularność 21-latki nie umknęła uwadze wielkich koncernów. Na początku grudnia Filipinka została pierwszą globalną ambasadorką Jollibee, sieci restauracji szybkiej obsługi wywodzącej się z jej ojczyzny.",
-        "We wtorek (22 grudnia) nawiązanie współpracy z tenisistką oficjalnie ogłosił filipiński oddział Coca-Coli. Szczegółów finansowych nie ujawniono, ale do interesujących informacji dotarła Jessica Schiffer z portalu Hard Court."
-      ]
-    },
-    {
       "id": "sport-2-177991",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
@@ -1725,14 +1902,14 @@
       "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu przedstawiającego wyniki meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r. Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu przedstawiającego wyniki meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r. Dlaczego?",
+        "Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu z wynikami meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r. Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu z wynikami meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r. Dlaczego?",
         "Cóż, ma mocne podstawy, aby nazwać go najbardziej niezwykłym dniem w historii angielskiej piłki nożnej.",
         "W 10 meczach Division One strzelono 66 goli, co daje niesamowitą średnią wynoszącą 6,6 na mecz."
       ],
       "extended_paragraphs": [
-        "Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu przedstawiającego wyniki meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r.",
+        "Jeśli o tej porze roku korzystasz z mediów społecznościowych, prawie niemożliwe jest uniknięcie zrzutu ekranu z wynikami meczów piłkarskich w drugi dzień Świąt Bożego Narodzenia 1963 r.",
         "Dlaczego? Cóż, ma mocne podstawy, aby nazwać go najbardziej niezwykłym dniem w historii angielskiej piłki nożnej.",
         "W 10 meczach Division One strzelono 66 goli, co daje niesamowitą średnią wynoszącą 6,6 na mecz. To rekord, który prawdopodobnie pozostanie niezmieniony przez wiele lat.",
         "Jeśli jakimś cudem udało Ci się uniknąć wyników, najbardziej rzucające się w oczy były takie, jak Fulham rozwalający Ipswich Town 10:1, Burnley pokonujący Manchester United 6:1, West Ham przegrywający u siebie z Blackburn 8:2 oraz West Bromwich Albion i Tottenham dzielące osiem bramek w remisie 4:4.",
@@ -1740,7 +1917,39 @@
       ]
     },
     {
-      "id": "sport-5-d74884",
+      "id": "sport-3-ff78f3",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Miliony płyną na konto gwiazdy. Gigant nawiązał z nią współpracę",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:39",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/tenis/1291016/miliony-plyna-na-konto-gwiazdy-gigant-nawiazal-z-nia-wspolprace",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2ef070a1ba32_18100414.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym.",
+        "Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
+        "3 Komentarze Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym."
+      ],
+      "extended_paragraphs": [
+        "Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym. Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
+        "3 Komentarze Alexandra Eala ma za sobą przełomowy sezon nie tylko pod względem sportowym, ale również finansowym. Filipinka została ambasadorką Coca-Coli, a według medialnych doniesień nowy kontrakt ma jej zapewnić co najmniej milion dolarów rocznie.",
+        "Alexandra Eala w 2026 roku wywalczyła w Waszyngtonie pierwszy w karierze tytuł w głównym cyklu WTA , pokonując w finale Jessicę Pegulę. Na kortach Wimbledonu dotarła do czwartej rundy, a sezon zakończyła na najwyższym w karierze, 15. miejscu w światowym rankingu.",
+        "Rosnąca popularność 21-latki nie umknęła uwadze wielkich koncernów. Na początku grudnia Filipinka została pierwszą globalną ambasadorką Jollibee, sieci restauracji szybkiej obsługi wywodzącej się z jej ojczyzny.",
+        "We wtorek (22 grudnia) nawiązanie współpracy z tenisistką oficjalnie ogłosił filipiński oddział Coca-Coli. Szczegółów finansowych nie ujawniono, ale do interesujących informacji dotarła Jessica Schiffer z portalu Hard Court."
+      ]
+    },
+    {
+      "id": "sport-7-d74884",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1774,35 +1983,35 @@
       ]
     },
     {
-      "id": "sport-3-282111",
+      "id": "sport-1-e97831",
       "entity_tag": "Sport Światowy",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Szok w Bostonie. Takiego wyniku w święta nikt się nie spodziewał",
+      "title": "The Six. Gdzie oglądać mecz Iga Świątek - Mirra Andriejewa? Będzie w TV? Kiedy start?",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "22:14",
+      "time": "23:44",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/koszykowka/1291015/szok-w-bostonie-takiego-wyniku-w-swieta-nikt-sie-nie-spodziewal",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2ee7fd64ef90_40685644.jpg",
+      "source_url": "https://sportowefakty.wp.pl/tenis/1290993/the-six-gdzie-ogladac-mecz-iga-swiatek-mirra-andriejewa-bedzie-w-tv-kiedy-start",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/691a3ebfe5df48_08441825.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Miał być hit, wyszedł kit.",
-        "Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał.",
-        "Boston Celtics rozbili Miami Heat różnicą..."
+        "W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą.",
+        "Mecz ten będzie można oglądać zarówno w TV, jak i online.",
+        "Skomentuj W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą."
       ],
       "extended_paragraphs": [
-        "Miał być hit, wyszedł kit. Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał. Boston Celtics rozbili Miami Heat różnicą... 46 punktów!",
-        "1 Komentarz Miał być hit, wyszedł kit. Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał. Boston Celtics rozbili Miami Heat różnicą... 46 punktów!",
-        "Kosmiczna forma Boston Celtics . O sile drużyny Joe'a Mazzulli 25 grudnia przekonali się Miami Heat .",
-        "Bostończycy już po pierwszej połowie prowadzili 60:41, aby ostatecznie rozbić rywali z Florydy aż... 131:85! To 46 punktów różnicy . Przepaść.",
-        "Gwiazdor Celtics, Jayson Tatum w 30 minut rzucił 30 punktów , do których dodał dziewięć asyst. Derrick White w 23 minuty uzbierał 20 oczek. Trener Mazzulla nie musiał nawet eksploatować swoich liderów, bo już po trzech kwartach było po wszystkim."
+        "W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą. Mecz ten będzie można oglądać zarówno w TV, jak i online.",
+        "Skomentuj W sobotę, 26 grudnia o godzinie 10:30 w ramach turnieju The Six Iga Świątek zmierzy się z Mirrą Andriejewą. Mecz ten będzie można oglądać zarówno w TV, jak i online.",
+        "Naver x Hyundai Card The Six . Iga Świątek - Mirra Andriejewa . Czy mecz będzie w telewizji? Gdzie oglądać?",
+        "Półfinałowe starcie turnieju The Six pomiędzy Igą Świątek a Mirrą Andriejewą zaplanowano na sobotę, 26 grudnia. Rywalizacja rozpocznie się o godzinie 10:30 czasu polskiego. W pierwszym meczu Świątek pokonała Jasmine Paolini. Z kolei Rosjanka miała wolny los.",
+        "Mecz Iga Świątek - Mirra Andriejewa w internecie. Gdzie znaleźć stream online z The Six?"
       ]
     },
     {
@@ -1833,6 +2042,38 @@
         "Wszystko, czego chcę na Boże Narodzenie, to... 29 w poprzek. Witamy w świątecznej krzyżówce BBC Sport. Do uzyskania jest 30 odpowiedzi.",
         "Witamy w świetnej krzyżówce świątecznej BBC Sport. Do uzyskania jest 30 odpowiedzi. Powodzenia!",
         "Jakie informacje zbieramy w ramach tego quizu? Zagraj w więcej quizów Wszystkie nasze Kim jestem? quizy w jednym miejscu"
+      ]
+    },
+    {
+      "id": "sport-5-282111",
+      "entity_tag": "Sport Światowy",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Szok w Bostonie. Takiego wyniku w święta nikt się nie spodziewał",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:14",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/koszykowka/1291015/szok-w-bostonie-takiego-wyniku-w-swieta-nikt-sie-nie-spodziewal",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2ee7fd64ef90_40685644.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Miał być hit, wyszedł kit.",
+        "Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał.",
+        "Boston Celtics rozbili Miami Heat różnicą..."
+      ],
+      "extended_paragraphs": [
+        "Miał być hit, wyszedł kit. Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał. Boston Celtics rozbili Miami Heat różnicą... 46 punktów!",
+        "1 Komentarz Miał być hit, wyszedł kit. Takiego wyniku w świątecznym hicie NBA nikt się nie spodziewał. Boston Celtics rozbili Miami Heat różnicą... 46 punktów!",
+        "Kosmiczna forma Boston Celtics . O sile drużyny Joe'a Mazzulli 25 grudnia przekonali się Miami Heat .",
+        "Bostończycy już po pierwszej połowie prowadzili 60:41, aby ostatecznie rozbić rywali z Florydy aż... 131:85! To 46 punktów różnicy . Przepaść.",
+        "Gwiazdor Celtics, Jayson Tatum w 30 minut rzucił 30 punktów , do których dodał dziewięć asyst. Derrick White w 23 minuty uzbierał 20 oczek. Trener Mazzulla nie musiał nawet eksploatować swoich liderów, bo już po trzech kwartach było po wszystkim."
       ]
     },
     {
@@ -1868,38 +2109,6 @@
       ]
     },
     {
-      "id": "sport-7-da4550",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Grbić rozstaje się z wyjątkową pamiątką. Ma szczególny powód",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:08",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291013/grbic-rozstaje-sie-z-wyjatkowa-pamiatka-ma-szczegolny-powod",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6a3e43f7ef4a22_50754849.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Nikola Grbić przekazał na licytację charytatywną wyjątkową pamiątkę z tegorocznych mistrzostw Europy.",
-        "Chodzi o piłkę, którą selekcjoner reprezentacji Polski zabrał z boiska po zakończeniu finału.",
-        "Skomentuj Nikola Grbić przekazał na licytację charytatywną wyjątkową pamiątkę z tegorocznych mistrzostw Europy."
-      ],
-      "extended_paragraphs": [
-        "Nikola Grbić przekazał na licytację charytatywną wyjątkową pamiątkę z tegorocznych mistrzostw Europy. Chodzi o piłkę, którą selekcjoner reprezentacji Polski zabrał z boiska po zakończeniu finału.",
-        "Skomentuj Nikola Grbić przekazał na licytację charytatywną wyjątkową pamiątkę z tegorocznych mistrzostw Europy. Chodzi o piłkę, którą selekcjoner reprezentacji Polski zabrał z boiska po zakończeniu finału.",
-        "Pod koniec września reprezentacja Polski po raz drugi z rzędu sięgnęła po mistrzostwo Europy. W rozegranym w Mediolanie finale Biało-Czerwoni pokonali Francuzów 3:1, a decydujący punkt zdobył Tomasz Fornal. Tuż po zakończeniu spotkania uwagę realizatorów transmisji przykuło zachowanie Nikoli Grbicia .",
-        "Serbski szkoleniowiec schował do plecaka piłkę, którą jego podopieczny wykonał zwycięski atak. Przedmiot miał trafić do prywatnej kolekcji trenera, który zadbał również o to, by autografy złożyli na nim wszyscy kadrowicze.",
-        "W programie \"Fakty po Faktach\" mistrz olimpijski z Sydney wyjaśnił, że piłka odbiła się od ściany i właśnie wtedy wpadł na pomysł zachowania jej na pamiątkę . Zadeklarował nawet, że zapłaci za nią organizatorom turnieju."
-      ]
-    },
-    {
       "id": "sport-8-83c8a7",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
@@ -1920,12 +2129,12 @@
       "lead_story": false,
       "summary_points": [
         "Plemię Asa wypadło z testu w drugi dzień świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
-        "Korespondent krykieta w Centurion Park Opublikowano 25 grudnia 2026 r., 09:43 GMT Asa Tribe wypadło z testów w drugi dzień świąt Bożego Narodzenia i reszty Anglii po Afryce Południowej po operacji oka w Wigilię Bożego Narodzenia.",
+        "krykieta w Centurion Park Opublikowano 25 grudnia 2026 r. Plemię Asa wypadło z testów w drugi dzień Świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
         "Nieobecność Tribe oznacza, że ​​Jamie Smith powróci do angielskiej jedenastki i po raz pierwszy w swojej karierze testowej zajmie trzecie miejsce, a Jordan Cox pozostanie bramkarzem."
       ],
       "extended_paragraphs": [
         "Plemię Asa wypadło z testu w drugi dzień świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
-        "Korespondent krykieta w Centurion Park Opublikowano 25 grudnia 2026 r., 09:43 GMT Asa Tribe wypadło z testów w drugi dzień świąt Bożego Narodzenia i reszty Anglii po Afryce Południowej po operacji oka w Wigilię Bożego Narodzenia.",
+        "Korespondent ds. krykieta w Centurion Park Opublikowano 25 grudnia 2026 r. Plemię Asa wypadło z testów w drugi dzień Świąt Bożego Narodzenia i reszty Anglii po Republice Południowej Afryki po operacji oka w Wigilię Bożego Narodzenia.",
         "Nieobecność Tribe oznacza, że ​​Jamie Smith powróci do angielskiej jedenastki i po raz pierwszy w swojej karierze testowej zajmie trzecie miejsce, a Jordan Cox pozostanie bramkarzem.",
         "Batter Tribe rozchorowało się na problemy z zatokami po środowym treningu reprezentacji Anglii w Centurion Park.",
         "W miarę pogarszania się jego stanu 22-latek opuścił czwartkowy trening i w tym czasie został przyjęty do szpitala Morningside w Johannesburgu."
@@ -2129,7 +2338,7 @@
       "time": "11:50",
       "source": "Bankier Giełda",
       "source_url": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/8/82216e487002a2-thumb-1000.jpg",
+      "image_url": "https://galeria.bankier.pl/p/5/f/f97f4a11579dd1-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [

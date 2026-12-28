@@ -3,10 +3,10 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.362",
-    "last_updated": "2026-12-28 02:30",
+    "last_updated": "2026-12-28 10:35",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
-    "polish_articles_count": 18,
-    "foreign_translated_count": 19,
+    "polish_articles_count": 12,
+    "foreign_translated_count": 18,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -73,24 +73,24 @@
       "symbol": "ZŁOTO (g)",
       "name": "Złoto NBP (PLN/g)",
       "group": "commodities",
-      "price": "476.90 zł",
-      "change": "-1.87%",
-      "is_positive": false
+      "price": "481.18 zł",
+      "change": "+0.90%",
+      "is_positive": true
     },
     {
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$48,680",
-      "change": "-0.98%",
+      "price": "$48,230",
+      "change": "-3.12%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,563",
-      "change": "-0.83%",
+      "price": "$1,534",
+      "change": "-3.70%",
       "is_positive": false
     },
     {
@@ -910,7 +910,79 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-b07022",
+      "id": "rynki-1-3f2524",
+      "entity_tag": "Rynek Nieruchomości",
+      "sector": "Nieruchomości",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Nieruchomości (Nieruchomości) (kluczowe liczby: 900 mln zł, 2,8 tys., 3 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "900 mln zł",
+        "2,8 tys.",
+        "3 proc."
+      ],
+      "title": "Robyg wyda do 900 mln zł na nowe grunty. Deweloper stawia na duże miasta",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:35",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/robyg-w-27-chce-przebic-sprzedaz-z-26-rozbudowe-oferty-planuje-przede-wszystkim-w-warszawie-wywiad-9244169.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/c/9/14e642cd65245a-948-567-0-49-1920-1149.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "Robyg zakłada w 2026 r. sprzedaż ok. 2,8 tys. mieszkań, a w 2027 r. chce ten poziom przebić.",
+        "Rozbudowę oferty planuje przede wszystkim w Warszawie, a na nowym rynku – w Krakowie – ma zakupiony grunt i przygotowuje inwestycje – poinformowali PAP Biznes przedstawiciele spółki.",
+        "Robyg podchodzi selektywnie do zakupu nowych gruntów i nie wyklucza przejęć."
+      ],
+      "extended_paragraphs": [
+        "Robyg zakłada w 2026 r. sprzedaż ok. 2,8 tys. mieszkań, a w 2027 r. chce ten poziom przebić. Rozbudowę oferty planuje przede wszystkim w Warszawie, a na nowym rynku – w Krakowie – ma zakupiony grunt i przygotowuje inwestycje – poinformowali PAP Biznes przedstawiciele spółki. Robyg podchodzi selektywnie do zakupu nowych gruntów i nie wyklucza przejęć.",
+        "fot. Robyg / / materiały dla mediów \"Zwykle trzeci i czwarty kwartał są mocne sprzedażowo i oczekujemy, że zwłaszcza grudzień będzie bardzo dobry. Sprzedaż w Warszawie w tym roku będzie wysoka w czwartym kwartale. Spodziewamy się, że będziemy blisko naszego celu sprzedażowego” – powiedział Eyal Keltsh, prezes zarządu Robyg.",
+        "W 2026 r. Robyg planuje osiągnąć sprzedaż około 2.800 lokali. W okresie trzech kwartałów 2026 r. zakontraktował blisko 2.050 lokali. W perspektywie średnioterminowej deweloper dąży do sprzedaży 4.500–5.000 lokali rocznie.",
+        "\"Dokładnego celu sprzedażowego na przyszły rok jeszcze nie podajemy, ale będzie to poziom wyższy niż oczekiwany na 2026 r. Będziemy mieć mocną ofertę zarówno w Warszawie, jak i w Trójmieście\" – powiedział przewodniczący rady nadzorczej Oscar Kazanelson.",
+        "\"Wszystkie mieszkania, które miały być uznane w przychodach w 2026 roku, zostały sprzedane na koniec trzeciego kwartału, a większość sprzedaży w czwartym kwartale dotyczy projektów, które zostaną uznane w 2027 roku\" – powiedział Kazanelson."
+      ]
+    },
+    {
+      "id": "rynki-2-bc4057",
+      "entity_tag": "Fed (USA)",
+      "sector": "Banki Centralne",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 1,25%, 1,5%, 2,5%).",
+      "key_metrics": [
+        "1,25%",
+        "1,5%",
+        "2,5%"
+      ],
+      "title": "Rezerwa Federalna jest „najniebezpieczniejszym wrogiem” Stanów Zjednoczonych, mówi Trump, wzywając do obniżenia stóp procentowych",
+      "original_title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "02:29",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108577075-1798065667536-gettyimages-2310650504-TRUMP_FARM_BILL.jpeg?v=1798065702&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": false,
+      "summary_points": [
+        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje wezwania do obniżenia stóp procentowych.",
+        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
+        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”."
+      ],
+      "extended_paragraphs": [
+        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump",
+        "Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje wezwania do obniżenia stóp procentowych.",
+        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
+        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”.",
+        "Prezydent USA podkreślił stopy procentowe stosowane przez gospodarki, w tym Szwajcarię, Japonię i strefę euro, i powtórzył, że Stany Zjednoczone powinny „płacić najniższe stopy procentowe na świecie”. Część danych była nieaktualna i wskazywała, że ​​stopy Banku Japonii wynoszą 1,25% zamiast 1,5%, a Europejski Bank Centralny – 2,5% zamiast 2,75%. „Prawie wszystkie kraje, które płacą niższą stopę procentową niż my, są w znacznym stopniu subsydiowane przez Stany Zjednoczone i mają znacznie mniejszą zdolność kredytową” – stwierdził."
+      ]
+    },
+    {
+      "id": "rynki-4-b07022",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
@@ -929,22 +1001,22 @@
       "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców."
       ],
       "extended_paragraphs": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców. Zatem będzie to walka szpieg kontra szpieg, zwłaszcza jeśli masz stare systemy” – powiedział we wtorek w programie „Fast Money” CNBC. „Stare systemy rejestracji będą stale atakowane, a nawet nasze nowsze firmy odnotowują wzrost liczby ataków”.",
         "Fundusz giełdowy Global X Cybersecurity osiągnął w czwartek najwyższy poziom w historii i jak dotąd w tym roku zwrócił ponad 100%, przy czym ponad jedna trzecia tych zysków miała miejsce w tym kwartale. Ta zaleta zbiega się z rosnącym zapotrzebowaniem na rozwiązania z zakresu cyberbezpieczeństwa w miarę przyspieszania rozwoju sztucznej inteligencji.",
         "Ponieważ firmy pracują nad eliminowaniem luk w swoich sieciach, a firmy zajmujące się bezpieczeństwem cybernetycznym starają się wzmocnić swoje zabezpieczenia przed sztuczną inteligencją, Heitzmann spodziewa się dalszych fuzji i przejęć w całym sektorze."
       ]
     },
     {
-      "id": "rynki-4-8a0f50",
+      "id": "rynki-6-8a0f50",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -980,113 +1052,77 @@
       ]
     },
     {
-      "id": "rynki-6-b1d1fd",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 6,4 miliarda dolarów, 3,8%, 73%) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "6,4 miliarda dolarów",
-        "3,8%",
-        "73%"
-      ],
-      "title": "Wskaźnik choinki wskazuje na ostrożne wydatki konsumenckie",
-      "original_title": "Christmas tree indicator points to cautious consumer spending",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:27",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108573321-1797952941566-108573321-1797522811966-gettyimages-2308329996-2308329996.jpg?v=1797952957&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
-        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
-        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji."
-      ],
-      "extended_paragraphs": [
-        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
-        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
-        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji. Analitycy z Wall Street od dawna śledzą sprzedaż drzew, która jest wczesnym barometrem zdrowia gospodarstw domowych.",
-        "Biorąc pod uwagę październikowy wskaźnik cen osobistych wydatków konsumpcyjnych, który wzrósł o 3,8% w porównaniu z rokiem poprzednim, szacuje się, że około 6,4 miliarda dolarów, które Amerykanie wydadzą w tym roku na drzewa, daje wgląd w finanse gospodarstw domowych.",
-        "Spencer Hanus, dyrektor i starszy analityk ds. badań w Wolfe Research, uważa sprzedaż choinek za jeden z kluczowych czynników wpływających na to, jak konsumenci radzą sobie w okresie świątecznym. „Uważamy, że wskazuje to na presję, z jaką borykają się konsumenci, którzy wciąż żyją od wypłaty do wypłaty”."
-      ]
-    },
-    {
-      "id": "rynki-7-54654d",
+      "id": "rynki-5-191a04",
       "entity_tag": "Miedź (LME)",
       "sector": "Surowce Przemysłowe",
-      "market_impact": "HIGH",
+      "market_impact": "MEDIUM",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 23 proc.) — wymaga obserwacji marż i wsparć cenowych.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 0,40 proc., 4 proc., 1,17 proc.) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [
-        "23 proc."
+        "0,40 proc.",
+        "4 proc.",
+        "1,17 proc."
       ],
-      "title": "Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum",
+      "title": "Ceny miedzi pod presją po decyzji władz Chile. Wydobycie wstrzymane",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "08:04",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/5/a7389d60515163-800-569-110-0-3321-2362.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/ceny-miedzi-pod-presja-po-decyzji-wladz-chile-wydobycie-wstrzymane-9244148.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/8/3f1457f4fed800-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
-        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
-        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu."
+        "Notowania miedzi na giełdach w poniedziałek się wahają - informują maklerzy.",
+        "Na Comex w Nowym Jorku miedź kosztuje 5,4915 USD za funt, niżej o 0,40 proc. Metal stracił w tym roku na Comex 4 proc. Na giełdzie metali SFE w Szanghaju miedź jest wyceniana po 93 120 juanów za tonę, po zwyżce o 1,17 proc. i spadku od początku roku o 1,9 proc. Zamknięcie kopalni miedzi Los Bronces w Chile, która należy do koncernu Anglo American, spotęgowało na rynkach obawy dotyczące globalnej podaży metalu.",
+        "weekend zamknięto Los Bronces - po problemach z wyciekami do ujęć wody pitnej w stolicy Chile - Santiago."
       ],
       "extended_paragraphs": [
-        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
-        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
-        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu.",
-        "Szybkość wyprzedaży bardziej przypomina gwałtowną zmianę wyceny zaangażowania inwestorów niż ogólne osłabienie na rynkach fizycznych – napisała Ewa Manthey, strateg ds. surowców w ING.",
-        "Perspektywa amerykańskich ceł na rafinowaną miedź przyczyniła się do wzrostu cen na początku roku. Traderzy wysyłali metal do USA przed potencjalną decyzją, co zmniejszyło jego dostępność w innych krajach. Handel ten traci obecnie na dynamice, a wynikające z tego zapasy w USA mogą wpłynąć na ceny w Londynie, jeśli większa ilość miedzi powróci na rynek globalny - uważają eksperci ING."
+        "Notowania miedzi na giełdach w poniedziałek się wahają - informują maklerzy.",
+        "Na Comex w Nowym Jorku miedź kosztuje 5,4915 USD za funt, niżej o 0,40 proc. Metal stracił w tym roku na Comex 4 proc.",
+        "Na giełdzie metali SFE w Szanghaju miedź jest wyceniana po 93 120 juanów za tonę, po zwyżce o 1,17 proc. i spadku od początku roku o 1,9 proc.",
+        "Zamknięcie kopalni miedzi Los Bronces w Chile, która należy do koncernu Anglo American, spotęgowało na rynkach obawy dotyczące globalnej podaży metalu.",
+        "W ub. weekend zamknięto Los Bronces - po problemach z wyciekami do ujęć wody pitnej w stolicy Chile - Santiago."
       ]
     },
     {
-      "id": "rynki-1-f8b84e",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "rynki-7-e19213",
+      "entity_tag": "Ropa Naftowa",
+      "sector": "Surowce Energetyczne",
       "market_impact": "MEDIUM",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 40 proc., 25 proc., 8 proc.) — wspiera sentyment popytowy w sektorze.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Ropa Naftowa (Surowce Energetyczne) (kluczowe liczby: 0,32 proc.) — wspiera sentyment popytowy w sektorze.",
       "key_metrics": [
-        "40 proc.",
-        "25 proc.",
-        "8 proc."
+        "0,32 proc."
       ],
-      "title": "Sztuczna inteligencja skróci awarie prądu o 40 proc. Raport EY pokazuje potencjał",
+      "title": "Kolejny tankowiec trafiony pociskiem. Ceny ropy nieznacznie rosną",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "10:00",
+      "time": "07:45",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/sztuczna-inteligencja-skroci-awarie-pradu-o-40-proc-raport-ey-pokazuje-potencjal-9244078.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/f/6f04308871d74a-948-566-0-34-1000-598.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/kolejny-tankowiec-trafiony-pociskiem-ceny-ropy-nieznacznie-rosna-9244145.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/8/6/c4b84679734755-948-567-0-34-1000-599.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Pierwsze analizowane wdrożenia AI w sektorze energetycznym wskazują na możliwość obniżenia kosztów operacyjnych o 10–25 proc., zwiększenia wydajności o 3–8 proc. oraz poprawy efektywności energetycznej o 5–8 proc. - wynika z raportu EY \"Sztuczna inteligencja a energetyka: wzajemna zależność\".",
-        "fot. Magdalena Teterdynko / / Shutterstock Podano, że najbardziej bezpośrednie zastosowania AI w elektroenergetyce dotyczą prognozowania i niezawodności.",
-        "Rozwiązania mogą poprawić dokładność prognozowania obciążenia nawet o 35 proc., ograniczyć nieplanowane przerwy w dostawach energii o 20–30 proc. i skrócić czas trwania awarii do 40 proc. Modele analizujące dane pomiarowe pomagają wcześniej identyfikować nieprawidłowości, planować prace utrzymaniowe i lepiej wykorzystywać istniejącą infrastrukturę ."
+        "Ceny ropy na świecie rosną nieznacznie, po wcześniejszym spadku.",
+        "Inwestorzy oceniają sytuację w cieśninie Ormuz i ataki na tankowce - podają maklerzy.",
+        "fot. QiuJu Song / / Shutterstock Baryłka ropy West Texas Intermediate w dostawach na II jest na NYMEX w Nowym Jorku po 81,19 USD - wyżej o 0,32 proc. Tankowiec został trafiony niezidentyfikowanym pociskiem u wybrzeży Omanu – poinformowała w niedzielę brytyjska agencja monitorująca bezpieczeństwo żeglugi (UKMTO)."
       ],
       "extended_paragraphs": [
-        "Pierwsze analizowane wdrożenia AI w sektorze energetycznym wskazują na możliwość obniżenia kosztów operacyjnych o 10–25 proc., zwiększenia wydajności o 3–8 proc. oraz poprawy efektywności energetycznej o 5–8 proc. - wynika z raportu EY \"Sztuczna inteligencja a energetyka: wzajemna zależność\".",
-        "fot. Magdalena Teterdynko / / Shutterstock Podano, że najbardziej bezpośrednie zastosowania AI w elektroenergetyce dotyczą prognozowania i niezawodności. Rozwiązania mogą poprawić dokładność prognozowania obciążenia nawet o 35 proc., ograniczyć nieplanowane przerwy w dostawach energii o 20–30 proc. i skrócić czas trwania awarii do 40 proc.",
-        "Modele analizujące dane pomiarowe pomagają wcześniej identyfikować nieprawidłowości, planować prace utrzymaniowe i lepiej wykorzystywać istniejącą infrastrukturę .",
-        "Wskazano, że znaczenie tych rozwiązań rośnie wraz z rozwojem rozproszonych zasobów energetycznych. Dachowa fotowoltaika, magazyny energii i ładowarki samochodów elektrycznych zwiększają liczbę zasobów, których pracę trzeba prognozować i koordynować w czasie rzeczywistym.",
-        "W przypadku koordynacji rozproszonych zasobów energetycznych, takich jak dachowa fotowoltaika, magazyny energii i pojazdy elektryczne, analizy wskazują na możliwość poprawy wykorzystania DER o 20–40 proc."
+        "Ceny ropy na świecie rosną nieznacznie, po wcześniejszym spadku. Inwestorzy oceniają sytuację w cieśninie Ormuz i ataki na tankowce - podają maklerzy.",
+        "fot. QiuJu Song / / Shutterstock Baryłka ropy West Texas Intermediate w dostawach na II jest na NYMEX w Nowym Jorku po 81,19 USD - wyżej o 0,32 proc.",
+        "Tankowiec został trafiony niezidentyfikowanym pociskiem u wybrzeży Omanu – poinformowała w niedzielę brytyjska agencja monitorująca bezpieczeństwo żeglugi (UKMTO).",
+        "Do ataku doszło w odległości 18 mil morskich (ok. 33 km) na północny wschód od miasta Chasab, położonego na omańskim półwyspie Musandam, u wejścia do cieśniny Ormuz.",
+        "Według najnowszego raportu międzynarodowego centrum informacji morskiej (JMIC) od 1 marca w Zatoce Perskiej, cieśninie Ormuz i Zatoce Omańskiej potwierdzono 251 ataków na statki, a od początku grudnia w samej cieśninie Ormuz trafionych zostało 16 jednostek."
       ]
     },
     {
-      "id": "rynki-3-408762",
+      "id": "rynki-3-ea715b",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -1094,59 +1130,25 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni",
+      "title": "WIBOR znika z nowych umów. Bank Pocztowy przechodzi na POLSTR 1M",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "09:35",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/4/d/cb57611b11a118-800-569-125-0-3750-2666.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/wibor-znika-z-nowych-umow-bank-pocztowy-przechodzi-na-polstr-1m-9244163.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/4/3/3a27fa97ec2c6d-948-568-0-303-4032-2416.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Akcja gaśnicza po pożarze, który wybuchł w nocy z czwartku na piątek w zakładzie firmy przetwórstwa rybnego w Bochni, jest „na ostatniej prostej”, ale potrwa na pewno jeszcze co najmniej najbliższą noc – wynika z informacji przekazanych PAP przez Pawła Opacha z bocheńskiej PSP.",
-        "fot. fotoreporter_112 / / Shutterstock - Jesteśmy na ostatniej prostej.",
-        "Nie przewidujemy nieoczekiwanych zdarzeń."
+        "Bank Pocztowy rozpoczął sprzedaż kredytów gotówkowych opartych na nowym wskaźniku referencyjnym POLSTR 1M Stopa Składana, podał bank.",
+        "Zastąpi on dotychczas stosowany WIBOR 6M we wszystkich nowo zawieranych umowach o kredyt gotówkowy banku ze zmiennym oprocentowaniem.",
+        "Bank wdraża nowe rozwiązania jeszcze przed terminem przewidzianym w harmonogramie ogólnorynkowej reformy wskaźników referencyjnych, podkreślono."
       ],
       "extended_paragraphs": [
-        "Akcja gaśnicza po pożarze, który wybuchł w nocy z czwartku na piątek w zakładzie firmy przetwórstwa rybnego w Bochni, jest „na ostatniej prostej”, ale potrwa na pewno jeszcze co najmniej najbliższą noc – wynika z informacji przekazanych PAP przez Pawła Opacha z bocheńskiej PSP.",
-        "fot. fotoreporter_112 / / Shutterstock - Jesteśmy na ostatniej prostej. Nie przewidujemy nieoczekiwanych zdarzeń. Najgorsze mamy za sobą – powiedział w sobotę wieczorem PAP starszy ogniomistrz Paweł Opach.",
-        "Jak wyjaśnił, płomieni ognia nigdzie nie ma. Trwające dogaszanie polega na żmudnym przelewaniu wody do środka hali, by schłodzić to miejsce i nie dopuścić do powstania nowego zarzewia ognia. Woda do wnętrza obiektu podawana jest przez otwory w poszyciu hali. Wcześniej w sobotę zakończyło się wydobywanie materiałów z wnętrza hali - głównie tworzyw sztucznych wykorzystywanych do pakowania produktów.",
-        "Na miejscu jest ok. 180 strażaków oraz ok. 45 samochodów . Dogaszanie, choć zmierza ku końcowi, to – według starszego ogniomistrza – potrwa jeszcze przez co najmniej całą najbliższą noc.",
-        "Policja, wraz z prokuraturą i biegłym z zakresu pożarnictwa, będą ustalać przyczyny i okoliczności zdarzenia, gdy powoli na to temperatura. – Oględziny będą możliwe po zakończeniu akcji gaśniczej – powiedziała w sobotę PAP rzecznik prasowy Komendy Wojewódzkiej Policji w Krakowie podinsp. Katarzyna Cisło."
-      ]
-    },
-    {
-      "id": "rynki-5-c9fab7",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [],
-      "title": "Tajemnicze odkrycie AI zaniepokoiło wywiad USA. „Żyjemy w pożyczonym czasie”",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/tajemnicze-odkrycie-ai-zaniepokoilo-wywiad-usa-zyjemy-w-pozyczonym-czasie-9244065.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/8/3/11d16f4a2b126d-948-568-0-0-1002-601.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk.",
-        "Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r. fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych.",
-        "Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI."
-      ],
-      "extended_paragraphs": [
-        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
-        "fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych. Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI.",
-        "Partner firmy doradczej EY ds. doradztwa w zakresie cyberbezpieczeństwa Andrzej Kaczmarczyk w rozmowie z PAP wyjaśnił, że modele sztucznej inteligencji pomagają zarówno rozwijać technologie i komputery kwantowe, jak i łamać standardowe algorytmy cyberbezpieczeństwa.",
-        "Pytaniem jest co będzie pierwsze - łamanie klasycznych algorytmów, czy rozwój technologii kwantowej. Z tego powodu konieczne jest prewencyjne przechodzenie na technologię postkwantową, która zabezpieczy nasze dane przed potencjalnym ryzykiem - powiedział ekspert.",
-        "\"W rekomendacjach rozpisano etapy tej migracji. Po pierwsze należy przygotować informacje na temat tego, co mamy, naszych algorytmów, danych i sposobu ich zabezpieczania. Później potrzebny jest tzw. road map, czyli plan działań, w tym rozpisanie jakie systemy podnosimy do algorytmów postkwantowych, a jakie zabezpieczamy w inny sposób. Na końcu wreszcie wykonujemy egzekucję tego planu, czyli przenosimy nasze systemy do tych bezpieczniejszych mechanizmów\" - poinformował Kaczmarczyk."
+        "Bank Pocztowy rozpoczął sprzedaż kredytów gotówkowych opartych na nowym wskaźniku referencyjnym POLSTR 1M Stopa Składana, podał bank. Zastąpi on dotychczas stosowany WIBOR 6M we wszystkich nowo zawieranych umowach o kredyt gotówkowy banku ze zmiennym oprocentowaniem. Bank wdraża nowe rozwiązania jeszcze przed terminem przewidzianym w harmonogramie ogólnorynkowej reformy wskaźników referencyjnych, podkreślono.",
+        "fot. Monika Dekrewicz / / Bankier.pl \"Od 18 grudnia wszystkie nowo zawierane umowy o kredyt gotówkowy Banku Pocztowego ze zmiennym oprocentowaniem, w których dotychczas wykorzystywany był WIBOR 6M, będą oparte na nowym wskaźniku POLSTR 1M Stopa Składana. Zmiana obejmie ofertę dostępną zarówno w placówkach, jak i w kanałach zdalnych. Sam proces ubiegania się o kredyt pozostanie dla klientów bez zmian\" - czytamy w komunikacie.",
+        "Bank Pocztowy z Grupy Poczta Polska prowadzi obsługę bankową klientów indywidualnych oraz korporacyjnych na terenie całego kraju, oferując usługi finansowe w placówkach sieci własnej, w sieci Poczty Polskiej oraz przez bankowość internetową i mobilną."
       ]
     },
     {
@@ -1184,111 +1186,35 @@
   ],
   "makro": [
     {
-      "id": "makro-1-ec48df",
-      "entity_tag": "Unia Europejska",
-      "sector": "Gospodarka & Regulacje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka & Regulacje” (kluczowe liczby: 13 mld euro, 12,7 mld euro, 60 mld zł) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "13 mld euro",
-        "12,7 mld euro",
-        "60 mld zł"
-      ],
-      "title": "Niemal 13 mld euro dla Polski. Ostatni przelew z KPO",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "12:01",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": true,
-      "summary_points": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
-        "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
-        "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
-      ],
-      "extended_paragraphs": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol.",
-        "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
-        "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
-        "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
-        "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
-      ]
-    },
-    {
-      "id": "makro-3-258d12",
+      "id": "makro-1-c8d78f",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 55,6 tys., 7 tys., 48,6 tys.) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "55,6 tys.",
-        "7 tys.",
-        "48,6 tys."
-      ],
-      "title": "Pracowali w Niemczech i wrócili do Polski. Takie emerytury otrzymują",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "13:56",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-22/pracowali-w-niemczech-i-wrocili-do-polski-takie-emerytury-otrzymuja/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/1n/1njriw1j95nz82khx9rg1cz7h2yprc13.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Niemiecki Zakład Ubezpieczeń Emerytalnych (DRV) wypłaca do Polski ponad 55,6 tys. świadczeń emerytalno-rentowych.",
-        "Z najnowszych danych wynika, że rośnie zarówno liczba wypłat, jak i wysokość średniej emerytury.",
-        "Według stanu na 31 grudnia 2025 r. niemal 7 tys. świadczeń trafiało do Niemców zamieszkałych w Polsce, a 48,6 tys. do obywateli innych państw."
-      ],
-      "extended_paragraphs": [
-        "Niemiecki Zakład Ubezpieczeń Emerytalnych (DRV) wypłaca do Polski ponad 55,6 tys. świadczeń emerytalno-rentowych. Z najnowszych danych wynika, że rośnie zarówno liczba wypłat, jak i wysokość średniej emerytury.",
-        "Według stanu na 31 grudnia 2025 r. niemal 7 tys. świadczeń trafiało do Niemców zamieszkałych w Polsce, a 48,6 tys. do obywateli innych państw. Rok wcześniej przelewów było o prawie 6,7 tys. mniej. Blisko 36,9 tys. stanowiły emerytury, a resztę renty.",
-        "Pod koniec 2025 roku średnia wysokość świadczenia emerytalnego wypłacanego do Polski wynosiła 318,19 euro, czyli ok. 1414 zł (po kursie z 18 grudnia 2026 r., 4,4453 zł za euro - przypis red.). To o 12 euro więcej niż rok wcześniej. Warto podkreślić, że przychody te dotyczą zarówno osób, które przepracowały w Niemczech kilka lat, jak i pracowników, którzy spędzili za naszą zachodnią granicą większość swego życia zawodowego.",
-        "ZOBACZ: Ile wyniesie trzynasta emerytura i dlaczego nie wszyscy ją dostaną? Wyjaśniamy",
-        "Niemiecki system emerytalny wylicza wysokość świadczenia na podstawie tzw. punktów emerytalnych ; jeden odpowiada zatrudnieniu przez okres roku z wynagrodzeniem na poziomie przeciętnej pensji w Niemczech. Im wyższe wynagrodzenie, tym więcej punktów emerytalnych można zgromadzić w ciągu roku."
-      ]
-    },
-    {
-      "id": "makro-6-f6e66b",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 11%, 15,5%, 10,8%) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "11%",
-        "15,5%",
-        "10,8%"
-      ],
-      "title": "Spadek sprzedaży w Boxing Day spadł o 11% rok do roku",
-      "original_title": "Boxing Day sales footfall down 11% year on year",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [],
+      "title": "„Nie noszę rozmiaru 10!” - Twoje prawa do zwrotu prezentów świątecznych",
+      "original_title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "is_foreign": true,
       "lang": "EN",
-      "time": "18:08",
+      "time": "09:25",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Dane MRI Software pokazują, że liczba odwiedzających we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 11% niższa od poziomu z zeszłego roku.",
-        "Według danych sprzedaż w drugi dzień świąt Bożego Narodzenia odnotowała o 11% mniej odwiedzin niż w 2025 r., przy czym najmocniej ucierpiały główne ulice.",
-        "Dane opublikowane przez MRI Software wykazały, że liczba odwiedzin we wszystkich lokalizacjach detalicznych w Wielkiej Brytanii do godziny 17:00 GMT w sobotę spadła, po tym jak wstępne dane z południa sugerowały, że sprzedaż utrzymuje się na stałym poziomie."
+        "Konsumenci mają różne prawa do zwrotu, wymiany lub zwrotu pieniędzy, ale o tej porze roku sklepy często dokładają wszelkich starań.",
+        "Twoje prawa zazwyczaj zależą od sposobu i miejsca zakupu, a wielu sprzedawców detalicznych jest bardziej elastycznych, niż jest to konieczne, ponieważ wiedzą, że dobra wola może zapewnić lojalność klientów.",
+        "Jeśli coś jest uszkodzone lub wadliwe, zwrot i wymiana powinny być dość łatwe, ale jeśli coś nie odpowiada Twojemu gustowi lub dostaniesz ubrania, które nie pasują, wówczas przysługujących Ci mniej praw."
       ],
       "extended_paragraphs": [
-        "Dane MRI Software pokazują, że liczba odwiedzających we wszystkich lokalizacjach handlowych w Wielkiej Brytanii była o 11% niższa od poziomu z zeszłego roku.",
-        "Według danych sprzedaż w drugi dzień świąt Bożego Narodzenia odnotowała o 11% mniej odwiedzin niż w 2025 r., przy czym najmocniej ucierpiały główne ulice.",
-        "Dane opublikowane przez MRI Software wykazały, że liczba odwiedzin we wszystkich lokalizacjach detalicznych w Wielkiej Brytanii do godziny 17:00 GMT w sobotę spadła, po tym jak wstępne dane z południa sugerowały, że sprzedaż utrzymuje się na stałym poziomie.",
-        "Najbardziej gwałtowny spadek odnotowały ulice handlowe – 15,5% od 2025 r., a następnie parki handlowe – 10,8%.",
-        "MRI stwierdziło, że chociaż dane sugerują „bardziej spokojny drugi dzień świąt Bożego Narodzenia niż w zeszłym roku”, wpływ mogła mieć niestabilna pogoda – dodał, że okres poświąteczny „jest jeszcze daleki od zakończenia”, a sprzedawcy detaliczni mają nadzieję na większą liczbę wizyt przed Nowym Rokiem."
+        "Konsumenci mają różne prawa do zwrotu, wymiany lub zwrotu pieniędzy, ale o tej porze roku sklepy często dokładają wszelkich starań.",
+        "Twoje prawa zazwyczaj zależą od sposobu i miejsca zakupu, a wielu sprzedawców detalicznych jest bardziej elastycznych, niż jest to konieczne, ponieważ wiedzą, że dobra wola może zapewnić lojalność klientów.",
+        "Jeśli coś jest uszkodzone lub wadliwe, zwrot i wymiana powinny być dość łatwe, ale jeśli coś nie odpowiada Twojemu gustowi lub dostaniesz ubrania, które nie pasują, wówczas przysługujących Ci mniej praw.",
+        "Oto pięć rzeczy, które warto wiedzieć przed podjęciem trudnej rozmowy z przyjacielem lub krewnym na temat prezentu, który Ci kupił.",
+        "Technicznie rzecz biorąc, klientem mającym wszelkie prawa jest osoba, która kupiła prezent, a nie ta, która go otrzymała."
       ]
     },
     {
@@ -1304,7 +1230,7 @@
       "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "is_foreign": true,
       "lang": "EN",
-      "time": "22:57",
+      "time": "08:29",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
@@ -1312,15 +1238,47 @@
       "lead_story": false,
       "summary_points": [
         "Donald Trump powiedział, że ustawa zaszkodzi stosunkom USA z Chinami, ale nadal pozwoli na jej dalszy rozwój bez jego podpisu.",
-        "Źródło zdjęcia, Reuters Autor: Nadine Yousif Opublikowano 27 grudnia 2026 r. Prezydent USA Donald Trump powiedział, że nie podpisze ustawy nakładającej bardziej rygorystyczne ograniczenia na eksport chipów AI, nazywając to „niepotrzebnym” i argumentując, że wyrządziłoby to „poważną szkodę” stosunkom USA-Chiny.",
-        "Niedzielne oświadczenie Trumpa oznacza odwrócenie się od jego stanowiska, które zajmował wcześniej w tym tygodniu, kiedy zapowiadał, że podpisze ustawę uchwaloną przez Kongres w grudniu."
+        "Źródło zdjęcia, Reuters Autor: Nadine Yousif i Osmond Chia Opublikowano 27 grudnia 2026 r. Zaktualizowano 2 godziny temu Prezydent USA Donald Trump powiedział, że nie podpisze ustawy nakładającej bardziej rygorystyczne ograniczenia na eksport chipów AI, nazywając to „niepotrzebnym” i argumentując, że wyrządziłoby to „poważną szkodę” stosunkom USA-Chiny.",
+        "Niedzielne oświadczenie Trumpa oznacza odwrócenie jego stanowiska na początku tego tygodnia, kiedy zapowiadał, że podpisze ustawę uchwaloną przez Kongres w grudniu."
       ],
       "extended_paragraphs": [
         "Donald Trump powiedział, że ustawa zaszkodzi stosunkom USA z Chinami, ale nadal pozwoli na jej dalszy rozwój bez jego podpisu.",
-        "Źródło zdjęcia, Reuters Autor: Nadine Yousif Opublikowano 27 grudnia 2026 r. Prezydent USA Donald Trump powiedział, że nie podpisze ustawy nakładającej bardziej rygorystyczne ograniczenia na eksport chipów AI, nazywając to „niepotrzebnym” i argumentując, że wyrządziłoby to „poważną szkodę” stosunkom USA-Chiny.",
-        "Niedzielne oświadczenie Trumpa oznacza odwrócenie się od jego stanowiska, które zajmował wcześniej w tym tygodniu, kiedy zapowiadał, że podpisze ustawę uchwaloną przez Kongres w grudniu.",
+        "Źródło zdjęcia, Reuters Autor: Nadine Yousif i Osmond Chia Opublikowano 27 grudnia 2026 r. Zaktualizowano 2 godziny temu Prezydent USA Donald Trump powiedział, że nie podpisze ustawy nakładającej bardziej rygorystyczne ograniczenia na eksport chipów AI, nazywając to „niepotrzebnym” i argumentując, że wyrządziłoby to „poważną szkodę” stosunkom USA-Chiny.",
+        "Niedzielne oświadczenie Trumpa oznacza odwrócenie jego stanowiska na początku tego tygodnia, kiedy zapowiadał, że podpisze ustawę uchwaloną przez Kongres w grudniu.",
         "Kongres przyjął jednomyślnie ustawę o modernizacji kontroli eksportu, a prawodawcy stwierdzili, że pomoże ona chronić bezpieczeństwo narodowe i amerykański sektor technologiczny.",
         "Ustawodawstwo łączy pięć oddzielnych ustaw w jeden, którego celem jest ograniczenie sprzedaży sprzętu do produkcji chipów półprzewodnikowych do Chin i innych krajów uważanych za amerykańskich przeciwników."
+      ]
+    },
+    {
+      "id": "makro-3-8df329",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [],
+      "title": "Singapur staje się pierwszym krajem, który pobiera opłaty za Megaspeed w związku ze skandalem dotyczącym chipów Nvidii",
+      "original_title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "03:37",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Firma jest badana w związku z rzekomym przemytem chipów i romansem byłego dyrektora wykonawczego z Jensenem Huangiem.",
+        "Singapur wniósł oskarżenie karne przeciwko Megaspeed, firmie technologicznej będącej w centrum rozwijającego się skandalu Nvidii.",
+        "Megaspeed była mało znaną firmą z siedzibą w Singapurze aż do października, kiedy wyszło na jaw, że dyrektor naczelny Nvidii Jensen Huang miał romans z byłym dyrektorem Megaspeed, podejrzanym o szpiegostwo chińskiego rządu."
+      ],
+      "extended_paragraphs": [
+        "Firma jest badana w związku z rzekomym przemytem chipów i romansem byłego dyrektora wykonawczego z Jensenem Huangiem.",
+        "Singapur wniósł oskarżenie karne przeciwko Megaspeed, firmie technologicznej będącej w centrum rozwijającego się skandalu Nvidii.",
+        "Megaspeed była mało znaną firmą z siedzibą w Singapurze aż do października, kiedy wyszło na jaw, że dyrektor naczelny Nvidii Jensen Huang miał romans z byłym dyrektorem Megaspeed, podejrzanym o szpiegostwo chińskiego rządu.",
+        "W poniedziałek firmie Megaspeed postawiono dwa zarzuty związane z przemieszczaniem chipów Nvidii na mocy prawa antykorupcyjnego, co czyni ją pierwszym krajem na świecie, który postawił firmie zarzuty.",
+        "Stany Zjednoczone również prowadzą obecnie dochodzenie w sprawie Megaspeed, podejrzewając, że narusza ona amerykańską kontrolę eksportu, pomagając w wysyłaniu chipów Nvidii do Chin."
       ]
     },
     {
@@ -1354,137 +1312,39 @@
         "Problemy wynikają z połączenia niedoborów kadrowych, prac inżynieryjnych i akcji protestacyjnych.",
         "Data 27 grudnia jest już tradycyjnie pracowitym dniem na drogach i kolei, ponieważ świąteczni podróżnicy przemieszczają się między swoimi planami bożonarodzeniowymi i sylwestrowymi."
       ]
-    },
-    {
-      "id": "makro-5-bac5d7",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 2 tys. zł, 130 proc.) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "2 tys. zł",
-        "130 proc."
-      ],
-      "title": "Ile wyniesie trzynasta emerytura i dlaczego nie wszyscy ją dostaną? Wyjaśniamy",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "09:10",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-22/ile-wyniesie-trzynasta-emerytura-i-dlaczego-nie-wszyscy-ja-dostana-wyjasniamy/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/6u/6u2wy1gutxt84p7rbkasjrc5saimjzv4.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Dorabiający seniorzy muszą pilnować limitów ZUS, by nie stracić trzynastek.",
-        "Świadczenie może być pomniejszone lub zawieszone przy przekroczeniu progów dochodowych.",
-        "W 2027 r. trzynasta emerytura ma wzrosnąć do ponad 2 tys. zł brutto, a wypłaty nastąpią w kwietniu i maju."
-      ],
-      "extended_paragraphs": [
-        "Dorabiający seniorzy muszą pilnować limitów ZUS, by nie stracić trzynastek. Świadczenie może być pomniejszone lub zawieszone przy przekroczeniu progów dochodowych. W 2027 r. trzynasta emerytura ma wzrosnąć do ponad 2 tys. zł brutto, a wypłaty nastąpią w kwietniu i maju.",
-        "Seniorzy po raz pierwszy otrzymali trzynastkę w 2019 r. Od sześciu lat ustawa o dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów gwarantuje im coroczną wypłatę tego świadczenia. Przepisy przewidują jednak wyjątki od tej zasady.",
-        "Pierwszym z nich jest sytuacja, w której senior pobierający świadczenie dorabia ponad ustalone limity .",
-        "\"Jeśli dorabiasz do emerytury lub renty, to dodatkowe zarobki mogą spowodować, że zawiesimy albo zmniejszymy Twoje świadczenie\" - wyjaśnia Zakład Ubezpieczeń Społecznych na swojej stronie internetowej.",
-        "Ogłaszane przez Zakład progi dotyczą m.in. osób na wcześniejszej emeryturze i części rencistów. Co do zasady nie obejmują emerytów, którzy osiągnęli powszechny wiek emerytalny, czyli 60 lat w przypadku kobiet i 65 lat w przypadku mężczyzn. Progi wynoszą one 70 i 130 proc. przeciętnego miesięcznego wynagrodzenia , którego wysokość co kwartał ogłasza prezes Głównego Urzędu Statystycznego."
-      ]
-    },
-    {
-      "id": "makro-7-d01986",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Zachowaj etykiety i sprzedaj od razu - jak zarobić na niechcianych prezentach świątecznych",
-      "original_title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "09:50",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Eksperci dzielą się swoimi wskazówkami – od utrzymywania etykiet w nienaruszonym stanie po unikanie oszustów internetowych.",
-        "Moglibyśmy zwrócić lub podarować przedmiot, ale istnieje inna możliwość: sprzedaż go na platformie używanej lub odsprzedaży.",
-        "Tutaj eksperci dzielą się wskazówkami, jak zarobić na niechcianych prezentach świątecznych, unikając jednocześnie pułapek."
-      ],
-      "extended_paragraphs": [
-        "Eksperci dzielą się swoimi wskazówkami – od utrzymywania etykiet w nienaruszonym stanie po unikanie oszustów internetowych.",
-        "Moglibyśmy zwrócić lub podarować przedmiot, ale istnieje inna możliwość: sprzedaż go na platformie używanej lub odsprzedaży.",
-        "Tutaj eksperci dzielą się wskazówkami, jak zarobić na niechcianych prezentach świątecznych, unikając jednocześnie pułapek.",
-        "Wiele osób nadal szuka okazji w okresie bezpośrednio po Bożym Narodzeniu, a inne wydają pieniądze na prezenty lub bony, mówi Jasmine Birtles, założycielka MoneyMagpie, witryny poświęconej finansom osobistym.",
-        "Jeśli więc masz zamiar coś sprzedać, zrób to „od razu” na platformach takich jak eBay, Vinted, Facebook Marketplace czy Gumtree."
-      ]
     }
   ],
   "tech": [
     {
-      "id": "tech-1-5251dd",
-      "entity_tag": "Złoto (XAU/USD)",
-      "sector": "Surowce Szlachetne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "id": "tech-1-08fe34",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Złote nanocząstki tworzą kryształy, jakich jeszcze nie widzieliśmy. Naukowcy złamali znane zasady",
+      "title": "Technologia z zaświatów wraca w collabie z Supreme. Poczuj się jak Christopher Nolan",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:00",
+      "time": "10:30",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/zlote-nanoczastki-nieznane-dotychczas-krysztaly",
-      "image_url": "https://konto.chip.pl/uploads/2023/10/zloto.jpg",
+      "source_url": "https://www.chip.pl/2026/12/kamera-super-8-od-kodak-w-wersji-supreme",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/Super-8-kodak-supreme-chip.pl-2.jpeg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": true,
       "summary_points": [
-        "Złoto od tysięcy lat znajduje się w centrum zainteresowania ludzkości, ale w skali nanometrycznej metal ten potrafi zachowywać się w zaskakujący sposób.",
-        "Najlepszym tego dowodem jest odkrycie naukowców z Massachusetts Institute of Technology, którzy wykazali, iż miniaturowe cząstki złota mogą samodzielnie organizować się w struktury krystaliczne, których wcześniej nie widzieliśmy w materiałach zbudowanych z nanocząstek.",
-        "Cząstki musiały mieć określony kształt albo specjalnie przygotowane obszary powierzchni, które umożliwiały im łączenie się z konkretną liczbą sąsiadów."
+        "Część trzecia Diuny, Odyseja oraz Werwulf, to część tytułów, po których się oczekuje w nadchodzącym roku nominacji do Oscara.",
+        "Mają one jednak coś jeszcze wspólnego, a mianowicie coraz bardziej zdecydowany powrót reżyserów do kamer w klasycznym, analogowym stylu zamiast cyfrowych.",
+        "Supreme i Kodak wspólnie oddają w ręce fanów próbkę kinowego świata."
       ],
       "extended_paragraphs": [
-        "Złoto od tysięcy lat znajduje się w centrum zainteresowania ludzkości, ale w skali nanometrycznej metal ten potrafi zachowywać się w zaskakujący sposób. Najlepszym tego dowodem jest odkrycie naukowców z Massachusetts Institute of Technology, którzy wykazali, iż miniaturowe cząstki złota mogą samodzielnie organizować się w struktury krystaliczne, których wcześniej nie widzieliśmy w materiałach zbudowanych z nanocząstek. […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Dotychczas naukowcy zajmujący się tworzeniem kryształów z nanocząstek zakładali, że odpowiednie uporządkowanie materiału wymaga sztywnych połączeń między jego elementami. Cząstki musiały mieć określony kształt albo specjalnie przygotowane obszary powierzchni, które umożliwiały im łączenie się z konkretną liczbą sąsiadów. Zespół kierowany przez Roba Macfarlane’a postanowił sprawdzić, czy możliwe jest osiągnięcie podobnego efektu przy wykorzystaniu znacznie bardziej elastycznych połączeń.",
-        "Czytaj też: Rekordowe zagęszczenie ultrazimnych neutronów. Źródło SuperSUN przybliża fizyków do rozwikłania zagadki",
-        "On i jego współpracownicy pokryli nanocząstki złota miękkimi łańcuchami polimerowymi. Jeden koniec każdego łańcucha był przytwierdzony do powierzchni złotej cząstki, natomiast drugi zawierał dodatni albo ujemny ładunek elektryczny. Następnie uczeni zmieszali dwa rodzaje nanocząstek w wodzie.",
-        "Przeciwne ładunki przyciągały się, powodując początkowo powstawanie chaotycznych skupisk. Naukowcy dodali więc sól, aby osłabić oddziaływanie elektrostatyczne, a następnie stopniowo ją usuwali. Dzięki temu cząstki otrzymały czas na uporządkowanie się w stabilne struktury. Proces powstawania kryształów dało się śledzić za pomocą promieniowania rentgenowskiego w ośrodku Advanced Photon Source."
-      ]
-    },
-    {
-      "id": "tech-3-e2b282",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Rekordowe zagęszczenie ultrazimnych neutronów. Źródło SuperSUN przybliża fizyków do rozwikłania zagadki",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:02",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/rekordowe-zageszczenie-ultrazimnych-neutronow-zrodlo-supersun-przybliza-fizykow-do-rozwiklania-zagadki",
-      "image_url": "https://konto.chip.pl/uploads/2024/08/fuzja-reakcja-1600x1200.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Jednym z największych nierozwiązanych problemów współczesnej fizyki pozostaje kosmiczna asymetria materii i antymaterii – mimo że Model Standardowy z ogromną precyzją opisuje fundamentalne oddziaływania cząstek, wciąż nie potrafi w pełni wyjaśnić, dlaczego we Wszechświecie obserwujemy zdecydowaną dominację materii.",
-        "Kluczową wskazówką w poszukiwaniu nowej fizyki wykraczającej poza dotychczasowe teorie może okazać się precyzyjny pomiar trwałego elektrycznego […] W Instytucie Laue-Langevin (ILL) w Grenoble we Francji badacze pracujący pod kierunkiem prof. dr. Skylera Degenkolba zdołali zgromadzić niemal cztery miliony ultrazimnych neutronów w nowym źródle SuperSUN, osiągając najwyższą w historii gęstość ich przechowywania: 273 neutrony na centymetr sześcienny.",
-        "Choć swobodne neutrony – w przeciwieństwie do tych związanych wewnątrz gęstych jąder atomowych – są cząstkami niestabilnymi i ulegają rozpadowi, po dostatecznym obniżeniu energii kinetycznej nabywają unikalnych właściwości."
-      ],
-      "extended_paragraphs": [
-        "Jednym z największych nierozwiązanych problemów współczesnej fizyki pozostaje kosmiczna asymetria materii i antymaterii – mimo że Model Standardowy z ogromną precyzją opisuje fundamentalne oddziaływania cząstek, wciąż nie potrafi w pełni wyjaśnić, dlaczego we Wszechświecie obserwujemy zdecydowaną dominację materii. Kluczową wskazówką w poszukiwaniu nowej fizyki wykraczającej poza dotychczasowe teorie może okazać się precyzyjny pomiar trwałego elektrycznego […]",
-        "W Instytucie Laue-Langevin (ILL) w Grenoble we Francji badacze pracujący pod kierunkiem prof. dr. Skylera Degenkolba zdołali zgromadzić niemal cztery miliony ultrazimnych neutronów w nowym źródle SuperSUN, osiągając najwyższą w historii gęstość ich przechowywania: 273 neutrony na centymetr sześcienny. Choć swobodne neutrony – w przeciwieństwie do tych związanych wewnątrz gęstych jąder atomowych – są cząstkami niestabilnymi i ulegają rozpadowi, po dostatecznym obniżeniu energii kinetycznej nabywają unikalnych właściwości. Jako tzw. neutrony ultrazimne przestają przenikać przez materię i zaczynają odbijać się od odpowiednio powlekanych powierzchni zbiorników, co pozwala na ich długotrwałe magazynowanie i precyzyjne badanie.",
-        "Fundamentem działania instalacji SuperSUN jest drastyczne wyhamowanie cząstek w środowisku kriogenicznym. Naukowcy kierują wiązkę zimnych neutronów przez ciekły hel schłodzony poniżej temperatury 0,6 kelwina, w którym cząstki przekazują niemal całą swoją energię kinetyczną otaczającemu ośrodkowi, zwalniając na tyle, by dały się uwięzić w naczyniu pomiarowym. Oprócz samego rekordu zagęszczenia zespół opracował również metody sterowania rozkładem energii zgromadzonych cząstek poprzez precyzyjną regulację czasu ich akumulacji oraz przetrzymywania w pułapce.",
-        "Jak podkreśla p rof. Degenkolb , pomiary oparte na tak dużej statystyce cząstek wymusiły na badaczach znacznie głębsze zrozumienie procesów zmieniających właściwości neutronów podczas ich przechowywania, co z kolei bezpośrednio przekłada się na większą kontrolę nad eksperymentem. Zapewnienie większego i bardziej przewidywalnego źródła ultrazimnych neutronów otwiera przed fizyką cząstek elementarnych nowe możliwości przeprowadzania ultra-precyzyjnych pomiarów – zarówno w badaniach podstawowych, jak i w eksperymentach stosowanych."
+        "Część trzecia Diuny, Odyseja oraz Werwulf, to część tytułów, po których się oczekuje w nadchodzącym roku nominacji do Oscara. Mają one jednak coś jeszcze wspólnego, a mianowicie coraz bardziej zdecydowany powrót reżyserów do kamer w klasycznym, analogowym stylu zamiast cyfrowych. Supreme i Kodak wspólnie oddają w ręce fanów próbkę kinowego świata. Supreme wyciąga z zaświatów […]",
+        "Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Supreme wyciąga z zaświatów technologię Kodaka, która teraz dzięki statusowi firmy, będzie mogła przyciągnąć uwagę jeszcze większej ilości osób. Wszystko to w ramach rozszerzonego, zimowego katalogu, do którego wpadło wiele artykułów , także technologicznych, których zwykle byśmy nie łączyli z marką odzieżową: Dyson V12, zestawy mikrofonów, czy kamera analogowa Super 8.",
+        "Na ile wyceniacie wideo zrobione w starym stylu, którego limit to 3 minuty nagrania? Bo Supreme wraz z Kodakiem dołączyli do niego kwotę o wysokości 6,598 dolarów. Naturalnie to nie jest cała historia tego produktu, lecz może mieć ona kluczowe znaczenie przed podjęciem decyzji o zakupie czegoś, co będzie raczej zabawką niż poważnym instrumentem twórczym.",
+        "Niemniej, każdy kto by się jednak zdecydował na zakup tej kamery, otrzymałby kawałek ciekawej historii i to na dwóch poziomach. Po pierwsze na płaszczyźnie czysto historycznej, gdyż początki Super 8, a dokładnie mówiąc 8-mm Type S , sięgają drugiej połowy lat 60. ubiegłego wieku. To wtedy firma Kodak unowocześniła swój wówczas 30 letni standard 8-mm do ulepszonej formy Super 8.",
+        "Czytaj też: Czy to dron? Czy to kamera? To HOVERAir VERSA i być może ma to sporo sensu"
       ]
     },
     {
@@ -1517,6 +1377,38 @@
         "Wiadomość do prawodawców została podobno wysłana w czasie wakacji i ma zupełnie inny ton niż czwartkowe oświadczenie Trumpa, że ​​podpisze ustawę po przeczytaniu jej tego wieczoru. Po oświadczeniu Trumpa Chiny oświadczyły, że w odpowiedzi zastosują „zdecydowane środki zaradcze”.",
         "W przesłaniu Trumpa do Republikanów podobno skarżył się, że oba kraje przeszły „od pokoju, harmonii, przyjaźni i sukcesu, jak nigdy wcześniej w przypadku Chin, do stanu wojennego, a wszystko to w ciągu kilku minut”.",
         "Powiedział także, że tam, gdzie wcześniej nie było możliwości, aby Chiny „nigdy nie rozważały, dopóki jestem prezydentem, ataku na Tajwan – teraz ten atak jest nieunikniony!”"
+      ]
+    },
+    {
+      "id": "tech-3-0f0a61",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Pamięć komputera może pomieścić znacznie więcej. Naukowcy odkryli coś niezwykłego",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "09:51",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/pamiec-komputera-tlenek-cyrkonu-ferroelektrycznosc",
+      "image_url": "https://konto.chip.pl/uploads/2021/10/Najbardziej-zaawansowane-produkcyjnie-kosci-DRAM-DDR5-Samsunga-juz-w-produkcji-3.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Gdyby o pojemności pamięci komputera decydowało wyłącznie to, jak mały fragment materiału potrafimy zmusić do przechowywania informacji, to zapewne już dawno mielibyśmy znacznie pojemniejsze układy.",
+        "Sęk w tym, że samo zapisanie zera lub jedynki jest tylko częścią problemu.",
+        "Trzeba jeszcze zapewnić możliwość odczytu, zmiany i wieloletniego utrzymywania informacji, a im mniejsze struktury próbujemy wykorzystać, tym […] powrót Tech Testy Moto Nauka Publicystyka Najbardziej zaawansowane kości DRAM, DDR5 Samsunga, DRAM DDR5 Samsunga Chcesz czytać więcej treści jak „ Pamięć komputera może pomieścić znacznie więcej."
+      ],
+      "extended_paragraphs": [
+        "Gdyby o pojemności pamięci komputera decydowało wyłącznie to, jak mały fragment materiału potrafimy zmusić do przechowywania informacji, to zapewne już dawno mielibyśmy znacznie pojemniejsze układy. Sęk w tym, że samo zapisanie zera lub jedynki jest tylko częścią problemu. Trzeba jeszcze zapewnić możliwość odczytu, zmiany i wieloletniego utrzymywania informacji, a im mniejsze struktury próbujemy wykorzystać, tym […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Najbardziej zaawansowane kości DRAM, DDR5 Samsunga, DRAM DDR5 Samsunga Chcesz czytać więcej treści jak „ Pamięć komputera może pomieścić znacznie więcej. Naukowcy odkryli coś niezwykłego \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Zespół badaczy współpracujących m.in. z Uniwersytetem Waszyngtona w St. Louis przyjrzał się tlenkowi cyrkonu (ZrO2), czyli materiałowi blisko spokrewnionemu z dobrze znaną branży półprzewodników hafnią. Zamiast jednak projektować kolejne miniaturowe tranzystory, tym razem naukowcy skupili się na zachowaniu elektrycznie spolaryzowanych obszarów wewnątrz kryształu. Dzięki mikroskopii elektronowej zaobserwowali struktury o powierzchni mniejszej niż 1 nanometr kwadratowy, a więc tak niewielkie, że zaczynamy mówić o manipulowaniu materią niemal na poziomie pojedynczych atomów.",
+        "Kluczem do zrozumienia tego odkrycia jest ferroelektryczność, czyli właściwość materiału pozwalająca zachować określony kierunek polaryzacji elektrycznej nawet po usunięciu zewnętrznego pola. Kierunek ten można zmieniać, a dwa odmienne stany potencjalnie wykorzystać do reprezentowania komputerowego zera i jedynki. Właśnie dlatego ferroelektryki od dawna interesują inżynierów projektujących pamięci nieulotne, które nie wymagają ciągłego zasilania do podtrzymywania zapisanych informacji.",
+        "Czytaj też: Komputer kwantowy odtworzył zjawisko, które zmieniło sposób myślenia o polu magnetycznym",
+        "Naukowcy wykorzystali warstwę tlenku cyrkonu o grubości 10 nanometrów, w której znaleźli domeny ferroelektryczne o szerokości około 0,27 nanometra i wymiarze w drugim kierunku od około 1 do 2,75 nanometra. Daje to powierzchnię rzutu wynoszącą zaledwie 0,27-0,75 nm². Mówimy więc o jednych z najmniejszych domen ferroelektrycznych, jakie badacze dotychczas zaobserwowali. Dlatego też sam rozmiar robi wrażenie, ale dla mnie ciekawsze jest to, jak materiałowi udaje się zachować takie struktury."
       ]
     },
     {
@@ -1554,35 +1446,35 @@
       ]
     },
     {
-      "id": "tech-5-f1e349",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-5-59839a",
+      "entity_tag": "CD Projekt (GPW: CDR)",
+      "sector": "Gaming & Tech",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół CD Projekt (GPW: CDR) (Gaming & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Fizycy odkryli rodzaj promieniotwórczości, o którym ludzkość nie miała pojęcia. Dostrzegli niezwykły mechanizm rozpadu",
+      "title": "Wiedźmin 4 dostanie własne Night City. Redzi mają znacznie większe ambicje, niż sądziłem",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "17:58",
+      "time": "08:55",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/nieznany-rodzaj-promieniotworczosci-rozpad",
-      "image_url": "https://konto.chip.pl/uploads/2025/05/fizyka.jpg",
+      "source_url": "https://www.chip.pl/2026/12/wiedzmin-4-lan-exeter",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/Wiedzmin-4_Ciri_mglaki.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Czy dwa różne rodzaje rozpadu promieniotwórczego mogą zachodzić jednocześnie, w ramach jednego zdarzenia kwantowego?",
-        "Fizycy z Chin i Szwecji sugerują, że tak.",
-        "Nawet bardziej niesamowity wydaje się fakt, iż ślady tego zjawiska mogły znajdować się w zbiorach danych sprzed kilkudziesięciu lat."
+        "Redzi celują z premierą Wiedźmina 4 w 2028 rok.",
+        "Taką deklarację złożył Sebastian Kalemba podczas świątecznego wywiadu dla RMF FM, ale akurat o zasadności tego terminu rozmawialiśmy już ostatnio przy okazji analizy produkcji Wiedźmina 3 i Cyberpunka 2077.",
+        "Znacznie bardziej zainteresowało mnie to, co reżyser czwórki powiedział o samym świecie gry."
       ],
       "extended_paragraphs": [
-        "Czy dwa różne rodzaje rozpadu promieniotwórczego mogą zachodzić jednocześnie, w ramach jednego zdarzenia kwantowego? Fizycy z Chin i Szwecji sugerują, że tak. Nawet bardziej niesamowity wydaje się fakt, iż ślady tego zjawiska mogły znajdować się w zbiorach danych sprzed kilkudziesięciu lat. Promieniotwórczość kojarzy się przede wszystkim z trzema podstawowymi mechanizmami: rozpadem alfa, rozpadem beta i […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Promieniotwórczość kojarzy się przede wszystkim z trzema podstawowymi mechanizmami: rozpadem alfa, rozpadem beta i emisją promieniowania gamma. A co jeśli natura ma w zanadrzu jeszcze jedną możliwość? Naukowcy Wenqiang Zhang z Chińskiej Akademii Nauk oraz Chong Qi z Królewskiego Instytutu Technologicznego KTH w Szwecji zaproponowali istnienie procesu, który nazwali jednoczesnym rozpadem alfa-beta. Ich koncepcja trafiła na łamy Physical Review Letters.",
-        "Czytaj też: Fizycy wykryli sygnał z detektora ciemnej materii. Nie potrafią wyjaśnić, co wydarzyło się głęboko pod ziemią",
-        "Zacznijmy od zera: ważne jest przypomnienie, czym różnią się podstawowe rodzaje promieniotwórczości. Podczas rozpadu alfa jądro atomowe emituje cząstkę alfa, składającą się z dwóch protonów i dwóch neutronów. Z kolei w rozpadzie beta dochodzi do przemiany neutronu w proton lub protonu w neutron, czemu towarzyszy emisja elektronu albo pozytonu oraz odpowiedniego neutrino lub antyneutrino.",
-        "Zdarza się, że oba procesy występują jeden po drugim. Przykładem jest rozpad alfa opóźniony rozpadem beta, w którym najpierw zachodzi przemiana beta, a powstałe w jej wyniku jądro emituje następnie cząstkę alfa. Dotychczas takie zdarzenia uznawano za dwa odrębne etapy. Zhang i Qi zastanowili się jednak, czy oba mechanizmy mogą zadziałać równocześnie, bez powstawania rzeczywistego, pośredniego jądra. W takim przypadku cząstka alfa oraz cząstki związane z rozpadem beta powstawałyby w ramach jednego przejścia kwantowego."
+        "Redzi celują z premierą Wiedźmina 4 w 2028 rok. Taką deklarację złożył Sebastian Kalemba podczas świątecznego wywiadu dla RMF FM, ale akurat o zasadności tego terminu rozmawialiśmy już ostatnio przy okazji analizy produkcji Wiedźmina 3 i Cyberpunka 2077. Znacznie bardziej zainteresowało mnie to, co reżyser czwórki powiedział o samym świecie gry. Okazuje się bowiem, że […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Wiedźmin 4 dostanie własne Night City. Redzi mają znacznie większe ambicje, niż sądziłem \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Nie będę wam streszczał całego, prawie 49-minutowego wywiadu, bo spora jego część dotyczy współpracy z aktorami, a część poruszanych w nim tematów omawialiśmy już wcześniej. Skupię się natomiast na nowych informacjach i tym, co mogą one oznaczać z perspektywy projektowania Wiedźmina 4.",
+        "Przez długi czas mogliśmy podejrzewać, że Wiedźmin 4 zabierze nas przede wszystkim do Koviru. Tymczasem Kalemba potwierdził, że do dyspozycji będziemy mieli również drugą, równie dużą mapę w postaci Cintry. Nie oznacza to oczywiście, że Redzi stworzą jeden ogromny świat, w którym będziemy mogli przejechać konno od Koviru aż po Cintrę, przemierzając po drodze Redanię oraz Temerię. Reżyser nawiązał bowiem do rozwiązania znanego nam z Wiedźmina 3, gdzie Velen, Skellige czy Biały Sad stanowiły osobne obszary.",
+        "Osobiście bardzo odpowiada mi taki podział. Tego typu rozwiązanie pozwala niezależnie projektować skalę poszczególnych regionów bez konieczności zachowania proporcji całego Kontynentu. Deweloperzy nie muszą sztucznie zmniejszać odległości między krainami ani poświęcać zasobów na wypełnianie przestrzeni, która służyłaby przede wszystkim do przemieszczania się z punktu A do punktu B.",
+        "Nie znaczy to jednak, że stworzenie dwóch osobnych map będzie automatycznie mniej wymagające od strony technicznej. Współczesne gry z otwartym światem i tak na bieżąco wczytują oraz usuwają z pamięci kolejne fragmenty otoczenia. Z perspektywy wydajności znacznie większe znaczenie ma więc to, co gra musi w danym momencie renderować i symulować, niż całkowita powierzchnia jej świata."
       ]
     },
     {
@@ -1618,35 +1510,35 @@
       ]
     },
     {
-      "id": "tech-7-38cdd1",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "id": "tech-7-63e8b3",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Masz saturator? Ten jeden dodatek sprawi, że woda będzie jeszcze lepsza",
+      "title": "Czekasz na zwykłego iPhone’a 18? Wyciekła data premiery i pierwsze szczegóły",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "19:00",
+      "time": "09:15",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/saturator-i-dzbanek-filtrujacy-duet-ktory-naprawde-ma-sens",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/07/saturator-i-dzbanek-filtrujacy-duet-ktory-naprawde-ma-sens-3.jpg",
+      "source_url": "https://antyweb.pl/czekasz-na-zwyklego-iphonea-18-wyciekla-data-premiery-i-pierwsze-szczegoly",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/iphone18.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Saturator i dzbanek filtrujący to duet, który może poprawić smak kranówki, ograniczyć zużycie plastikowych butelek i zapewnić stały dostęp do świeżej gazowanej wody.",
-        "Sprawdzamy, dlaczego warto połączyć oba urządzenia, na co zwrócić uwagę przy zakupie oraz które modele saturatorów i dzbanków filtrujących mogą sprawdzić się w Twojej kuchni.",
-        "Domowy saturator pozwala przygotować gazowany napój w kilkanaście sekund, ale na jego smak wpływa nie tylko samo urządzenie."
+        "Znamy prawdopodobną datę premiery iPhone'a 18, 18e i Air 2.",
+        "Apple po raz pierwszy dzieli serię na dwa terminy.",
+        "Wszystko wskazuje na to, że poznaliśmy datę kolejnej konferencji Apple, na które zaprezentowane zostaną nowe modele telefonów z serii iPhone."
       ],
       "extended_paragraphs": [
-        "Saturator i dzbanek filtrujący to duet, który może poprawić smak kranówki, ograniczyć zużycie plastikowych butelek i zapewnić stały dostęp do świeżej gazowanej wody. Sprawdzamy, dlaczego warto połączyć oba urządzenia, na co zwrócić uwagę przy zakupie oraz które modele saturatorów i dzbanków filtrujących mogą sprawdzić się w Twojej kuchni.",
-        "Domowy saturator pozwala przygotować gazowany napój w kilkanaście sekund, ale na jego smak wpływa nie tylko samo urządzenie. Równie ważna jest jakość wody, którą wlewamy do butelki. Właśnie dlatego saturator warto połączyć z dzbankiem filtrującym. Taki zestaw może poprawić smak kranówki i ograniczyć kupowanie wody butelkowanej. A to dopiero początek pozytywów.",
-        "Saturator nie oczyszcza wody. Jego zadaniem jest wyłącznie nasycenie jej dwutlenkiem węgla. Jeżeli kranówka ma wyczuwalny zapach chloru lub charakterystyczny posmak, po nagazowaniu te mankamenty magicznie nie znikną.",
-        "Właśnie dlatego przed użyciem saturatora warto przefiltrować wodę. W zależności od zastosowanego wkładu filtr może ograniczać zawartość chloru oraz substancji wpływających na smak i zapach. Niektóre modele pomagają również zmniejszyć twardość wody, co ma szczególne znaczenie w miejscach, gdzie szybko odkłada się kamień.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Mniej plastiku i mniej dźwigania Połączenie dzbanka filtrującego z saturatorem może sprawić, że zapomnisz o dźwiganiu zgrzewek z wodą i staniu w kolejkach do butelkomatów. Dwa urządzenia niewymagające zasilania wystarczą, aby przefiltrować kranówkę, schłodzić ją i nagazować bezpośrednio przed wypiciem. Dodatkową zaletą jest możliwość samodzielnego regulowania poziomu nagazowania i przygotowania dokładnie takiej ilości napoju, jaka jest w danym momencie potrzebna."
+        "Znamy prawdopodobną datę premiery iPhone'a 18, 18e i Air 2. Apple po raz pierwszy dzieli serię na dwa terminy.",
+        "Wszystko wskazuje na to, że poznaliśmy datę kolejnej konferencji Apple, na które zaprezentowane zostaną nowe modele telefonów z serii iPhone. Tym razem ucieszą się fani podstawowych wariantów urządzeń, jak i miłośnicy tych najsmuklejszych smartfonów, które gigant z Cupertino ma w swojej ofercie.",
+        "O wrześniowej konferencji Apple z tego roku było bardzo głośno i to nie tylko za sprawą zaprezentowania wyczekiwanego iPhone'a Duo - pierwszy składak w historii Apple został pokazany w towarzystwie iPhone 18 Pro i Pro Max, a na wydarzeniu zabrakło miejsca dla jakichkolwiek \"podstawowych\" modeli 18-stki, na które fani wciąż muszą jeszcze czekać. Firma z USA zdecydowała się na zmiany w swoim kalendarzu wydawniczym, których celem jest rozszerzenie premier i rozpoczęło się kolejne oczekiwanie, tym razem na pozostałe urządzenia z gamy oznaczonej numerem 18 - i nie tylko, bo również i miłośnicy smukłego iPhone Air zaczęli wypatrywać następcy tego cienkiego i lekkiego smartfona. Wszystko wskazuje na to, że już niedługo będzie nam dane zobaczyć je na żywo - według najnowszych doniesień Apple ma szykować specjalny pokaz już na środę 10 marca 2027 roku. Skąd pomysł, że właśnie wtedy światło dzienne (oficjalnie) ujrzą nowe urządzenia firmy?",
+        "Termin ujawnił na łamach platformy X użytkownik @earlyappleleaks, który ma na koncie choćby jeden naprawdę spory przeciek - opublikował on bowiem przedpremierowo rendery CAD, które trafnie pokazały nam mniejszą wyspę Dynamic Island z modelu iPhone 18 Pro. Sama środa 10 marca idealnie wpisuje się w harmonogram Apple, które od lat swoje konferencje właśnie w środy lub ewentualnie wtorki i zdecydowanie unika weekendów. Zdają się to potwierdzać również branżowe zapowiedzi, które otwarcie wskazywały na pierwszy kwartał 2027 roku.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → A co będzie nam dane zobaczyć na nadchodzącym wydarzeniu? Według udostępnionych w sieci zdjęć makiet, naszym oczom mają ukazać się 3 nowe modele ze stajni Apple, z których każdy pójdzie we własnym kierunku jeżeli chodzi o wielkość, ekran czy konfigurację aparatów:"
       ]
     },
     {
@@ -1686,43 +1578,7 @@
   ],
   "swiat": [
     {
-      "id": "swiat-4-19a795",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 83,7 proc., 9,2 proc., 4,1 proc.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "83,7 proc.",
-        "9,2 proc.",
-        "4,1 proc."
-      ],
-      "title": "Serbia wybiera nowego prezydenta. Są pierwsze wyniki głosowania",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:16",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/serbia-wybiera-nowego-prezydenta-sa-pierwsze-wyniki-glosowania/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/m3/m3mb3mwtitkf4hytrdm77sj6mgvmask5.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": true,
-      "summary_points": [
-        "Radomir Saiczić, 65-letni profesor chemii wspierany przez Listę Studencką, zdobył 83,7 proc. głosów w przedterminowych wyborach prezydenckich w Serbii - wynika z danych organizacji CRTA, na które powołuje się Reuters.",
-        "Głosowanie zarządzono po rezygnacji dotychczasowego przywódcy kraju Aleksandara Vuczicia.",
-        "Według pierwszych danych przedstawionych przez organizację badawczą CRTA Radomir Saiczić uzyskał 83,7 proc. głosów w pierwszej turze przedterminowych wyborów prezydenckich w Serbii ."
-      ],
-      "extended_paragraphs": [
-        "Radomir Saiczić, 65-letni profesor chemii wspierany przez Listę Studencką, zdobył 83,7 proc. głosów w przedterminowych wyborach prezydenckich w Serbii - wynika z danych organizacji CRTA, na które powołuje się Reuters. Głosowanie zarządzono po rezygnacji dotychczasowego przywódcy kraju Aleksandara Vuczicia.",
-        "Według pierwszych danych przedstawionych przez organizację badawczą CRTA Radomir Saiczić uzyskał 83,7 proc. głosów w pierwszej turze przedterminowych wyborów prezydenckich w Serbii .",
-        "Według danych CRTA ustępujący minister spraw wewnętrznych Ivica Daczić uzyskał 9,2 proc. głosów , natomiast przedsiębiorcę Bogoljuba Karicia poparło 4,1 proc. głosujących .",
-        "Agencja Reutera wskazuje na zdecydowaną przewagę kandydata wspieranego przez ruch studencki. Jednocześnie zaznacza, że kompetencje serbskiego prezydenta są ograniczone, a władza wykonawcza spoczywa przede wszystkim w rękach rządu i premiera.",
-        "Głosowanie zostało zbojkotowane przez Serbską Partię Postępową (SNS) byłego prezydenta Aleksandara Vuczicia , która przegrała październikowe wybory parlamentarne."
-      ]
-    },
-    {
-      "id": "swiat-5-90f095",
+      "id": "swiat-2-90f095",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "HIGH",
@@ -1738,91 +1594,27 @@
       "original_title": "Serbia's student-led movement declares victory in presidential election",
       "is_foreign": true,
       "lang": "EN",
-      "time": "21:08",
+      "time": "03:10",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Według wstępnych danych ankietera CRTA kandydat Listy Studentów Radomir Saičić zdobył 83,7% głosów.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Wstępne wyniki pokazują, że wybory wygrał Radomir Saičić, 65-letni profesor chemii Serbski ruch studencki ogłosił zwycięstwo w wyborach prezydenckich w kraju, a wstępne wyniki wskazują, że jego kandydat, Radomir Saičić, zdobył ponad 80% głosów.",
+        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Wstępne wyniki pokazują, że wybory wygrał Radomir Saičić, 65-letni profesor chemii Serbski ruch studencki ogłosił zwycięstwo w wyborach prezydenckich w kraju w niedzielny wieczór, a wstępne wyniki wskazują, że ich kandydat, Radomir Saičić, zdobył ponad 80% głosów.",
         "Organizacja Student List podała, że ​​według danych Saičić zdobył 86,6% głosów, podczas gdy ankieter CRTA podał, że jego udział wyniósł 83,7%."
       ],
       "extended_paragraphs": [
         "Według wstępnych danych ankietera CRTA kandydat Listy Studentów Radomir Saičić zdobył 83,7% głosów.",
         "Źródło zdjęcia, Reuters Tytuł zdjęcia, Wstępne wyniki pokazują, że wybory wygrał Radomir Saičić, 65-letni profesor chemii",
-        "Serbski ruch studencki ogłosił zwycięstwo w wyborach prezydenckich w kraju, a wstępne wyniki wskazują, że jego kandydat, Radomir Saičić, zdobył ponad 80% głosów.",
+        "Serbski ruch studencki ogłosił zwycięstwo w wyborach prezydenckich w kraju w niedzielny wieczór, a wstępne wyniki wskazują, że ich kandydat, Radomir Saičić, zdobył ponad 80% głosów.",
         "Organizacja Student List podała, że ​​według danych Saičić zdobył 86,6% głosów, podczas gdy ankieter CRTA podał, że jego udział wyniósł 83,7%.",
         "W niedzielne głosowanie zadecydowano, kto zastąpi wieloletniego przywódcę nacjonalistów Aleksandara Vučicia, który zrezygnował ze stanowiska, aby kandydować w październikowym głosowaniu parlamentarnym, w którym został usunięty przez Student List."
       ]
     },
     {
-      "id": "swiat-1-146a14",
-      "entity_tag": "USA & Bezpieczeństwo",
-      "sector": "Geopolityka",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Waszyngton chce przełamać impas w negocjacjach z Iranem. Padła propozycja",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:56",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/waszyngton-chce-przelamac-impas-w-negocjacjach-z-iranem-padla-propozycja/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/jh/jhmrweh9gikjzuirziv55j753ui67ad2.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Vance zaproponował Teheranowi rozpoczęcie bezpośrednich negocjacji - poinformował agencję Reutera wysokiej rangi irański urzędnik.",
-        "Inicjatywa ma służyć przełamaniu impasu dyplomatycznego i zapobiec wznowieniu działań wojennych.",
-        "Irańskie władze miały dotychczas nie odpowiedzieć na propozycję Waszyngtonu."
-      ],
-      "extended_paragraphs": [
-        "Wiceprezydent USA J.D. Vance zaproponował Teheranowi rozpoczęcie bezpośrednich negocjacji - poinformował agencję Reutera wysokiej rangi irański urzędnik. Inicjatywa ma służyć przełamaniu impasu dyplomatycznego i zapobiec wznowieniu działań wojennych. Irańskie władze miały dotychczas nie odpowiedzieć na propozycję Waszyngtonu.",
-        "Administracja Donalda Trumpa podejmuje kolejne próby przełamania impasu dyplomatycznego w relacjach z Iranem . Dotychczasowe wysiłki nie przyniosły oczekiwanych rezultatów, a nad cieśniną Ormuz, jednym z kluczowych szlaków transportu ropy naftowej, wciąż wisi groźba wznowienia walk.",
-        "Jak przekazał agencji Reutera wysokiej rangi irański urzędnik, na początku grudnia wiceprezydent USA J.D. Vance wystąpił z propozycją bezpośrednich rozmów z Teheranem .",
-        "Wiadomość wysłana około trzech tygodni temu zawierała numer telefonu umożliwiający nawiązanie kontaktu za pośrednictwem komunikatora WhatsApp.",
-        "Według serwisu Axios pod wiadomością skierowaną do irańskich władz podpisał się również amerykański sekretarz skarbu Scott Bessent ."
-      ]
-    },
-    {
-      "id": "swiat-2-334e70",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Władimir Putin o relacjach z Donaldem Trumpem. \"Łączy nas pewna chemia\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:22",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/wladimir-putin-o-relacjach-z-donalem-trumpem-laczy-nas-pewna-chemia/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/uz/uz2591h7i2dfay7dwp9ktaekigxy8wkb.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Władimir Putin w rozmowie z rosyjskimi mediami propagandowymi zadeklarował, że między nim a Donaldem Trumpem istnieje pewna chemia.",
-        "Rosyjski przywódca stwierdził jednak, że negocjacje w wielu kwestiach nie idą tak szybko, jakby chcieli tego obaj przywódcy.",
-        "Wyraził też nadzieję, że szybko uda się zakończyć wojnę w Ukrainie."
-      ],
-      "extended_paragraphs": [
-        "Władimir Putin w rozmowie z rosyjskimi mediami propagandowymi zadeklarował, że między nim a Donaldem Trumpem istnieje pewna chemia. Rosyjski przywódca stwierdził jednak, że negocjacje w wielu kwestiach nie idą tak szybko, jakby chcieli tego obaj przywódcy. Wyraził też nadzieję, że szybko uda się zakończyć wojnę w Ukrainie. - Im szybciej, tym lepiej - dodał.",
-        "W niedzielę \"The Moscow Times\" opisał rozmowę Władimira Putina z propagandowym dziennikarzem Pawłem Zarubinem. Rosyjski przywódca nawiązał w niej do szczególnej więzi, jaka jest między nim i Donaldem Trumpem . - Łączy nas pewna chemia w relacjach . Ufam prezydentowi Trumpowi i mam nadzieję, że on również mi ufa - mówił Putin.",
-        "Przyznał również, że próbują wspólnie z głową USA osiągnąć porozumienie w \"wielu kwestiach\", jednak negocjacje nie idą tak szybko, jakby tego chcieli. Wyraził jednak nadzieję, że ich współpraca przyniesie pozytywne rezultaty.",
-        "Zarubin zapytał Putina, co prezydent USA szepnął mu do ucha podczas szczytu Wspólnoty Gospodarczej Azji i Pacyfiku (APEC) w Shenzhen, który odbył się w drugiej połowie listopada. Rosyjski przywódca podkreślił, że pozostanie to między nimi.",
-        "Putin zapewnił też o gotowości do przywrócenia \"pełnych stosunków\" z krajami europejskimi, \"w takim zakresie i w takim czasie, w jakim i kiedy one tego zechcą\" - podał \"The Moscow Times\". Pod koniec wywiadu rosyjski prezydent wyraził nadzieję, że szybko uda się zakończyć wojnę w Ukrainie. - Im szybciej, tym lepiej - dodał."
-      ]
-    },
-    {
-      "id": "swiat-3-bd117c",
+      "id": "swiat-1-bd117c",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1842,119 +1634,149 @@
       "lead_story": false,
       "summary_points": [
         "Przywódca Ukrainy twierdzi, że kraj osiągnął swój cel, jakim jest wprowadzenie do użytku operacyjnego własnych rakiet balistycznych przed końcem roku.",
-        "Źródło zdjęcia, Reuters Autor: Tinshui Yeung Opublikowano 3 godziny temu Prezydent Ukrainy Wołodymyr Zełenski powiedział, że kraj przeprowadził swój pierwszy atak w Rosji, używając wyłącznie rakiet manewrujących i balistycznych wyprodukowanych w kraju.",
+        "Źródło zdjęcia, Reuters Autor: Tinshui Yeung Opublikowano 27 grudnia 2026 r. Prezydent Ukrainy Wołodymyr Zełenski powiedział, że kraj przeprowadził swój pierwszy atak w Rosji, używając wyłącznie rakiet manewrujących i balistycznych wyprodukowanych w kraju.",
         "Dodał, że „ważna” operacja wycelowana była w zakłady Elektrodetal, które dostarczają elektronikę do rosyjskich rakiet w Karaczowie w Briańsku, około 120 km od granicy z Ukrainą."
       ],
       "extended_paragraphs": [
         "Przywódca Ukrainy twierdzi, że kraj osiągnął swój cel, jakim jest wprowadzenie do użytku operacyjnego własnych rakiet balistycznych przed końcem roku.",
-        "Źródło zdjęcia, Reuters Autor: Tinshui Yeung Opublikowano 3 godziny temu Prezydent Ukrainy Wołodymyr Zełenski powiedział, że kraj przeprowadził swój pierwszy atak w Rosji, używając wyłącznie rakiet manewrujących i balistycznych wyprodukowanych w kraju.",
+        "Źródło zdjęcia, Reuters Autor: Tinshui Yeung Opublikowano 27 grudnia 2026 r. Prezydent Ukrainy Wołodymyr Zełenski powiedział, że kraj przeprowadził swój pierwszy atak w Rosji, używając wyłącznie rakiet manewrujących i balistycznych wyprodukowanych w kraju.",
         "Dodał, że „ważna” operacja wycelowana była w zakłady Elektrodetal, które dostarczają elektronikę do rosyjskich rakiet w Karaczowie w Briańsku, około 120 km od granicy z Ukrainą.",
         "Orzeczenie to nadeszło po wznowieniu walk między obydwoma krajami po pierwszym z trzech krótkich rozejmów zakończonych w piątek. W niedzielę na całej Ukrainie doszło do kolejnych śmiertelnych ataków.",
         "Zełenski ostrzegł przed możliwymi „masowymi” atakami Rosji przed sylwestrem, kiedy ma się rozpocząć drugie zawieszenie broni."
-      ]
-    },
-    {
-      "id": "swiat-6-bfb625",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Organizatorzy zatrzymani po śmierci 21 osób na koncercie Tiakola w Kamerunie",
-      "original_title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:13",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Minister rządu twierdzi, że na stadion wojskowy w Ngoa-Ekelle przybyło znacznie więcej widzów, niż obiekt był w stanie pomieścić.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Służby ratunkowe reagują na zator w sobotni wieczór Władze twierdzą, że organizatorzy koncertu w stolicy Kamerunu, podczas którego w wyniku zmiażdżenia tłumu zginęło 21 osób, zostali zatrzymani.",
-        "Widzowie przygotowywali się do występu francuskiego rapera Tiakoli na stadionie wojskowym Ngoa-Ekelle w stolicy Yaoundé w sobotni wieczór, kiedy świadkowie twierdzą, że do tłoku doszło przed wejściem do obiektu."
-      ],
-      "extended_paragraphs": [
-        "Minister rządu twierdzi, że na stadion wojskowy w Ngoa-Ekelle przybyło znacznie więcej widzów, niż obiekt był w stanie pomieścić.",
-        "Źródło zdjęcia, Reuters Tytuł zdjęcia, Służby ratunkowe reagują na zator w sobotni wieczór",
-        "Władze twierdzą, że organizatorzy koncertu w stolicy Kamerunu, podczas którego w wyniku zmiażdżenia tłumu zginęło 21 osób, zostali zatrzymani.",
-        "Widzowie przygotowywali się do występu francuskiego rapera Tiakoli na stadionie wojskowym Ngoa-Ekelle w stolicy Yaoundé w sobotni wieczór, kiedy świadkowie twierdzą, że do tłoku doszło przed wejściem do obiektu.",
-        "„Sytuacja ta była spowodowana napięciami między, z jednej strony, zastosowanymi rozwiązaniami bezpieczeństwa, a licznymi widzami, którzy posiadali bilety wstępu i chcieli uzyskać dostęp na stadion, z drugiej strony” – powiedział dziennikarzom minister komunikacji Rene Emmanuel Sadi."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-5-a25b52",
+      "id": "sport-2-85499a",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Nie z Dzikami takie numery. Co za metamorfoza!",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:51",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/koszykowka/1291203/nie-z-dzikami-takie-numery-co-za-metamorfoza",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b318742c80403_42342059.jpeg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Greaves tworzy historię dzięki zwycięstwu i dotarciu do ostatniej 16-stki",
+      "original_title": "Greaves makes history with win to reach last 16",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:45",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": true,
       "summary_points": [
-        "Dziki Warszawa pokazały swoją moc.",
-        "W starciu z beniaminkiem PGE Basket Ligi Enea Łaciate Astorią Bydgoszcz faworyt przegrywał różnicą nawet 16 punktów, a pomimo tego sięgnął po dziewiątą wygraną w sezonie.",
-        "Skomentuj Dziki Warszawa pokazały swoją moc."
+        "Beau Greaves przechodzi do historii jako pierwsza kobieta, która osiągnęła mistrzostwo świata PDC w ostatnich 16 meczach po imponującym zwycięstwie 4:2 nad Jackiem Draytonem.",
+        "Źródło zdjęcia, Stowarzyszenie Prasowe Tytuł zdjęcia Beau Greaves dzięki zwycięstwu w trzeciej rundzie zapewniła sobie miejsce w czołowej 64.",
+        "Beau Greaves przeszła do historii jako pierwsza kobieta, która dotarła do 1/8 finału Mistrzostw Świata PDC, pokonując debiutanta turniejowego Jacka Draytona."
       ],
       "extended_paragraphs": [
-        "Dziki Warszawa pokazały swoją moc. W starciu z beniaminkiem PGE Basket Ligi Enea Łaciate Astorią Bydgoszcz faworyt przegrywał różnicą nawet 16 punktów, a pomimo tego sięgnął po dziewiątą wygraną w sezonie.",
-        "Skomentuj Dziki Warszawa pokazały swoją moc. W starciu z beniaminkiem PGE Basket Ligi Enea Łaciate Astorią Bydgoszcz faworyt przegrywał różnicą nawet 16 punktów, a pomimo tego sięgnął po dziewiątą wygraną w sezonie.",
-        "Rozdrażnione Dziki, to bardzo niebezpieczne Dziki. Gracze Enea Łaciate Astorii Bydgoszcz szaleli, ale tylko w pierwszej połowie. Po zmianie stron zespół ze stolicy przeszedł niesamowitą metamorfozę i zabawa beniaminka się skończyła. I to w trybie natychmiastowym.",
-        "Przed przerwą szalał Martyce Kimbrough, który w tej części zdobył wszystkie swoje 17 punktów. Trafił pięć trójek - po tej ostatniej gospodarze prowadzili rekordowo 46:30. Na trybunach fiesta, ale Dzików lekceważyć nie można.",
-        "Drugą połowę podopieczni Marco Legovicha rozpoczęli od serii 11:0. Pogoni za dziewiątą wygraną nie wyhamowała nawet strata ważnego gracza, jakim jest rozgrywający Austin Luke. Ten w konsekwencji dwóch przewinień technicznych musiał w 25 minucie udać się do szatni."
+        "Beau Greaves przechodzi do historii jako pierwsza kobieta, która osiągnęła mistrzostwo świata PDC w ostatnich 16 meczach po imponującym zwycięstwie 4:2 nad Jackiem Draytonem.",
+        "Źródło zdjęcia, Stowarzyszenie Prasowe Tytuł zdjęcia Beau Greaves dzięki zwycięstwu w trzeciej rundzie zapewniła sobie miejsce w czołowej 64.",
+        "Beau Greaves przeszła do historii jako pierwsza kobieta, która dotarła do 1/8 finału Mistrzostw Świata PDC, pokonując debiutanta turniejowego Jacka Draytona.",
+        "Imponujące zwycięstwo Greaves 4:2 w niedzielę – jej trzecie zwycięstwo z rzędu w mistrzostwach – oznacza, że ​​zaszła dalej w zawodach niż jakakolwiek inna kobieta.",
+        "Wyrównała rekord Fallon Sherrock po oszałamiającym zwycięstwie nad Niemcem Gabrielem Clemensem w poprzedniej rundzie."
       ]
     },
     {
-      "id": "sport-1-31069a",
-      "entity_tag": "Sport Światowy",
+      "id": "sport-6-2b8b17",
+      "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy (kluczowe liczby: 100 tys.) o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [
-        "100 tys."
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Anglia powołuje spinnera Leacha na trzeci test",
+      "original_title": "England call up spinner Leach for third Test",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "09:00",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/69eb/live/4f5e4790-0298-11f2-8bae-f330ea4b322a.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Anglia dodała Jacka Leacha do swojego składu na trzeci test przeciwko Republice Południowej Afryki, niecały tydzień po tym, jak spinner wrócił do domu z England Lions.",
+        "Korespondent krykieta w Centurion Park Opublikowano 1 godzinę temu Anglia dodała Jacka Leacha do swojego składu na trzeci test przeciwko Republice Południowej Afryki, niecały tydzień po tym, jak spinner wrócił do domu z England Lions.",
+        "Ponieważ boisko na ostatni test w Cape Town ma zapewniać pomoc spinnerom, Leach dołączył do nie grającego na pozycji napastnika Liama ​​Pattersona-White'a jako drugi lewy skrzydłowy w reprezentacji Anglii."
       ],
-      "title": "Lewandowscy szaleją za kołem podbiegunowym",
+      "extended_paragraphs": [
+        "Anglia dodała Jacka Leacha do swojego składu na trzeci test przeciwko Republice Południowej Afryki, niecały tydzień po tym, jak spinner wrócił do domu z England Lions.",
+        "Korespondent krykieta w Centurion Park Opublikowano 1 godzinę temu Anglia dodała Jacka Leacha do swojego składu na trzeci test przeciwko Republice Południowej Afryki, niecały tydzień po tym, jak spinner wrócił do domu z England Lions.",
+        "Ponieważ boisko na ostatni test w Cape Town ma zapewniać pomoc spinnerom, Leach dołączył do nie grającego na pozycji napastnika Liama ​​Pattersona-White'a jako drugi lewy skrzydłowy w reprezentacji Anglii.",
+        "To pierwszy raz, kiedy Leach znalazł się w składzie testowym od czasu tournee po Nowej Zelandii pod koniec 2024 roku. 35-latek nie brał udziału w testach od czasu serii testów w Pakistanie w październiku tego samego roku.",
+        "Zawodnik z Somerset rozegrał 39 testów, zdobywając 142 bramki. Zasłynął z tego, że nie wspierał Bena Stokesa podczas zwycięskich rund wszechstronnego zawodnika w teście Headingley Ashes Test 2019."
+      ]
+    },
+    {
+      "id": "sport-7-f2636f",
+      "entity_tag": "Formuła 1",
+      "sector": "Motorsport",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Nowy kandydat na szefa Ferrari. Awans wewnątrz ekipy?",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:59",
+      "time": "10:21",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/sportowybar/wideo/52393/lewandowscy-szaleja-za-kolem-podbiegunowym",
-      "image_url": "https://i.wpimg.pl/1280x/sportowefakty.wp.pl/images/sportowefakty1200.png",
+      "source_url": "https://sportowefakty.wp.pl/formula-1/1291260/nowy-kandydat-na-szefa-ferrari-awans-wewnatrz-ekipy",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b323663723149_78543484.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Jazda psim zaprzęgiem i skuterami śnieżnymi za kołem podbiegunowym, wizyta w znanej lodowej restauracji w Rovaniemi - tak Robert i Anna Lewandowscy spędzali z córkami poświąteczny czas.",
-        "Media społecznościowe najlepszego polskiego piłkarza i jego żony pełne są teraz relacji z Laponii.",
-        "To wyprawa na północ Finlandii okazała się być niespodzianką dla córek, którą Robert Lewandowski zapowiadał w rozmowach po niedawnym odsłonięciu muralu na jego cześć na warszawskim Wrzecionie."
+        "Christian Horner i Massimo Rivola mają poważnego konkurenta w walce o stanowisko szefa Ferrari w F1.",
+        "Według włoskich mediów coraz większe szanse na przejęcie sterów w ekipie z Maranello ma Jerome d'Ambrosio.",
+        "Belg zyskał ważnego sojusznika."
       ],
       "extended_paragraphs": [
-        "Jazda psim zaprzęgiem i skuterami śnieżnymi za kołem podbiegunowym, wizyta w znanej lodowej restauracji w Rovaniemi - tak Robert i Anna Lewandowscy spędzali z córkami poświąteczny czas.",
-        "Media społecznościowe najlepszego polskiego piłkarza i jego żony pełne są teraz relacji z Laponii. To wyprawa na północ Finlandii okazała się być niespodzianką dla córek, którą Robert Lewandowski zapowiadał w rozmowach po niedawnym odsłonięciu muralu na jego cześć na warszawskim Wrzecionie.",
-        "Przedświąteczny czas Lewandowscy dzielili między Hiszpanię a Polskę, Wigilię spędzili z rodzinami w Warszawie, wcześniej spotkali się z przyjaciółmi na kolędowanie, a w same święta wyruszyli do Laponii, na północ Finlandii, tam gdzie znajduje się słyna wioska Świętego Mikołaja. Już w drugi dzień Bożego Narodzenia napastnik Chicago Fire pochwalił się w sieci pierwszym zdjęciem z koła podbiegunowego.",
-        "\"Gdzieś w okolicach koła podbiegunowego\" - napisał Robert Lewandowski na Instagramie. Uśmiechnięty od ucha do ucha piłkarz zapozował w otoczeniu ośnieżonych drzew i charakterystycznych drewnianych zabudowań. W ciągu zaledwie godziny jego publikacja zebrała ponad 100 tys. polubień.",
-        "Tegoroczne święta Bożego Narodzenia są dla Lewandowskich inne niż przez wiele poprzednich lat. Sezon w MLS skończył się dla Roberta szybko, tak długiej przerwy w rozgrywkach nie miał od czasu gry w Zniczu Pruszków, czyli jeszcze przed debiutem w Ekstraklasie."
+        "Christian Horner i Massimo Rivola mają poważnego konkurenta w walce o stanowisko szefa Ferrari w F1. Według włoskich mediów coraz większe szanse na przejęcie sterów w ekipie z Maranello ma Jerome d'Ambrosio. Belg zyskał ważnego sojusznika.",
+        "Skomentuj Christian Horner i Massimo Rivola mają poważnego konkurenta w walce o stanowisko szefa Ferrari w F1. Według włoskich mediów coraz większe szanse na przejęcie sterów w ekipie z Maranello ma Jerome d'Ambrosio. Belg zyskał ważnego sojusznika.",
+        "Minęły już dwa tygodnie od rezygnacji Frederica Vasseura ze stanowiska szefa Ferrari w Formule 1 . Włosi nadal nie ogłosili nazwiska następcy Francuza, a jego obowiązki tymczasowo przejął dyrektor generalny firmy Benedetto Vigna .",
+        "W ostatnich dniach włoskie media najwięcej miejsca poświęcały kandydaturze Christiana Hornera . Były szef Red Bull Racing miał zyskać poparcie zarówno prezydenta Ferrari Johna Elkanna , jak i Piero Ferrariego , syna założyciela legendarnej marki. Okazuje się jednak, że w kierownictwie włoskiego giganta brakuje jednomyślności w kwestii wyboru następcy Vasseura.",
+        "Jak informuje \"Corriere della Sera\", Benedetto Vigna coraz poważniej rozważa powierzenie zespołu w ręce Jerome d'Ambrosio . Belg był dotąd zastępcą Frederica Vasseura i doskonale zna realia pracy w Maranello."
       ]
     },
     {
-      "id": "sport-2-eb27b5",
+      "id": "sport-8-aaeb75",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Chiefs odbijają się od 49ers, a Jags pokonują Cowboys – tydzień 16 NFL",
+      "original_title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "07:15",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5417/live/8cecac90-028a-11f2-8600-cf8e94688b59.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Kansas City Chiefs w porę przypominają reszcie ligi NFL, że rekordowa liczba meczów trwa.",
+        "Zespół Kansas City Chiefs w odpowiednim czasie przypomniał reszcie ligi NFL o swoim rodowodzie, po tym jak w niedzielę kontynuowano rekordową liczbę meczów.",
+        "Po raz pierwszy w historii ligi NFL mecze rozgrywane są przez pięć dni z rzędu, od Wigilii Bożego Narodzenia do poniedziałkowego meczu pomiędzy New York Giants i Detroit Lions."
+      ],
+      "extended_paragraphs": [
+        "Kansas City Chiefs w porę przypominają reszcie ligi NFL, że rekordowa liczba meczów trwa.",
+        "Zespół Kansas City Chiefs w odpowiednim czasie przypomniał reszcie ligi NFL o swoim rodowodzie, po tym jak w niedzielę kontynuowano rekordową liczbę meczów.",
+        "Po raz pierwszy w historii ligi NFL mecze rozgrywane są przez pięć dni z rzędu, od Wigilii Bożego Narodzenia do poniedziałkowego meczu pomiędzy New York Giants i Detroit Lions.",
+        "W wybranych spośród dziewięciu niedzielnych meczów Chiefs gościli drużynę San Francisco 49ers, która przegrała tylko jeden mecz w całym sezonie.",
+        "Kansas City pokazało, że faworytów Super Bowl można pokonać i że sami pozostają pretendentami po dotarciu do pięciu z ostatnich siedmiu Super Bowl."
+      ]
+    },
+    {
+      "id": "sport-1-da945c",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
@@ -1962,154 +1784,65 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Główka Disasiego zapewniła Palace zasłużony remis z Arsenalem",
-      "original_title": "Disasi header earns Palace deserved draw against Arsenal",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:32",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "Fabiański wprost o swoich następcach w kadrze. Mówi też o swojej przyszłości",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:30",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291262/fabianski-wprost-o-swoich-nastepcach-w-kadrze-mowi-tez-o-swojej-przyszlosci",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b323a229fd727_82442368.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Arsenal ma frustrujący remis z Crystal Palace na Selhurst Park, co oznacza, że jego przewaga na szczycie Premier League wynosi cztery punkty.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną.",
-        "Wydarzenie sklasyfikowano w sektorze: Sport Międzynarodowy (wpływ: LOW)."
+        "Były bramkarz reprezentacji Polski Łukasz Fabiański był gościem charytatywnej imprezy Jakuba Błaszczykowskiego.",
+        "Przy tej okazji zabrał głos w sprawie swojej najbliższej przyszłości.",
+        "Skomentuj Były bramkarz reprezentacji Polski Łukasz Fabiański był gościem charytatywnej imprezy Jakuba Błaszczykowskiego."
       ],
       "extended_paragraphs": [
-        "Arsenal ma frustrujący remis z Crystal Palace na Selhurst Park, co oznacza, że jego przewaga na szczycie Premier League wynosi cztery punkty.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną"
+        "Były bramkarz reprezentacji Polski Łukasz Fabiański był gościem charytatywnej imprezy Jakuba Błaszczykowskiego. Przy tej okazji zabrał głos w sprawie swojej najbliższej przyszłości.",
+        "Skomentuj Były bramkarz reprezentacji Polski Łukasz Fabiański był gościem charytatywnej imprezy Jakuba Błaszczykowskiego. Przy tej okazji zabrał głos w sprawie swojej najbliższej przyszłości.",
+        "W krakowskiej Tauron Arenie odbyło się w ostatnią niedzielę 27 grudnia efektowne wydarzenie. Eksreprezentant Polski Jakub Błaszczykowski zebrał na jednym boisku byłych kolegów z murawy, a także sportowców z innych dyscyplin, aktorów i celebrytów. Nie zabrakło m.in. Agnieszki Radwańskiej, Klaudii Zwolińskiej czy Łukasza Piszczka. Wszystko to w ramach imprezy charytatywnej \"Świąteczne granie z Kubą\".",
+        "Jednym z kluczowych zaproszonych gości był wieloletni przyjaciel Kuby Błaszczykowskiego i były kolega z reprezentacji Polski - Łukasz Fabiański . 41-latek, który niedawno zakończył bramkarską karierę, ma teraz nieco większą możliwość uczestnictwa w takich wydarzeniach, niż w czasach, gdy był aktywnym zawodnikiem.",
+        "- Jestem pod ogromnym wrażeniem tego, jakie postaci się w Tauron Arenie pojawiły. Zwłaszcza w takim momencie roku, gdy kończą się święta, a zbliża się Nowy Rok. To przecież okres taki bardziej rodzinny, wypoczynkowy. Fakt, że tak wiele znanych osób zjechało się, by wziąć udział w tym przedsięwzięciu, jest czymś naprawdę wyjątkowym. To - jak sądzę - świadczy też o tym, jak ważną postacią jest Kuba Błaszczykowski. Jego osoba, historia, charakter - to ma wpływ na to, że wiele osób z różnych środowisk chce brać w tym udział - podkreślał \"Fabian\" w rozmowie z nami."
       ]
     },
     {
-      "id": "sport-3-ef50bc",
+      "id": "sport-3-27399a",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 35 tys. funtów, 185 tys., 60 tys. funtów) o wpływie sklasyfikowanym jako LOW.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 30 mln euro) o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [
-        "35 tys. funtów",
-        "185 tys.",
-        "60 tys. funtów"
+        "30 mln euro"
       ],
-      "title": "Koniec występu Ratajskiego w Londynie. Tyle zarobił w MŚ",
+      "title": "Sensacyjny transfer słynnego bramkarza? Część kibiców byłaby wściekła",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:55",
+      "time": "10:25",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/dart/1291200/koniec-wystepu-ratajskiego-w-londynie-tyle-zarobil-w-ms",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3188fe74e530_96834275.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291259/sensacyjny-transfer-slynnego-bramkarza-czesc-kibicow-bylaby-wsciekla",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3238e9e7a820_87353893.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Po interesującym boju Krzysztof Ratajski zakończył występ w mistrzostwach świata w darcie.",
-        "Za dotarcie do III rundy Polak zarobił pokaźne pieniądze, ale nie liczy się już w walce o milion funtów.",
-        "Skomentuj Po interesującym boju Krzysztof Ratajski zakończył występ w mistrzostwach świata w darcie."
+        "Inter rozważa letnie sprowadzenie Gianluigiego Donnarummy z Manchesteru City.",
+        "Włoski bramkarz jest otwarty na powrót do Mediolanu, ale transfer w styczniu pozostaje niemal wykluczony.",
+        "Skomentuj Inter rozważa letnie sprowadzenie Gianluigiego Donnarummy z Manchesteru City."
       ],
       "extended_paragraphs": [
-        "Po interesującym boju Krzysztof Ratajski zakończył występ w mistrzostwach świata w darcie. Za dotarcie do III rundy Polak zarobił pokaźne pieniądze, ale nie liczy się już w walce o milion funtów.",
-        "Skomentuj Po interesującym boju Krzysztof Ratajski zakończył występ w mistrzostwach świata w darcie. Za dotarcie do III rundy Polak zarobił pokaźne pieniądze, ale nie liczy się już w walce o milion funtów.",
-        "Takie porażki zawsze bolą. Krzysztof Ratajski i Martin Schindler grali na wysokim poziomie, ale tylko jeden z nich mógł awansować do 1/8 finału. Ostatecznie Niemiec pokonał Polaka 4-2 w setach ( więcej tutaj ).",
-        "Ratajski osiągnął zatem III rundę podczas MŚ w darcie. Polak otrzyma za występ w Alexandra Palace w Londynie premię w wysokości 35 tys. funtów. To około 185 tys. złotych .",
-        "Natomiast Schindler wystąpi w 1/8 finału MŚ. Niemiec zarobił już 60 tys. funtów, co w przeliczeniu na złotówki daje około 318 tys. złotych . Jeśli osiągnie ćwierćfinał, to zgarnie 100 tys. funtów (około 530 tys. złotych)."
+        "Inter rozważa letnie sprowadzenie Gianluigiego Donnarummy z Manchesteru City. Włoski bramkarz jest otwarty na powrót do Mediolanu, ale transfer w styczniu pozostaje niemal wykluczony.",
+        "Skomentuj Inter rozważa letnie sprowadzenie Gianluigiego Donnarummy z Manchesteru City. Włoski bramkarz jest otwarty na powrót do Mediolanu, ale transfer w styczniu pozostaje niemal wykluczony.",
+        "Według \"La Gazzetty dello Sport\" działacze Interu Mediolan analizują możliwość pozyskania kapitana reprezentacji Włoch. Klub szuka trwałego rozwiązania między słupkami, a trener Cristian Chivu nie jest w pełni zadowolony z obecnej sytuacji.",
+        "W ostatnich spotkaniach Ivan Provedel zaczął wypierać Josepa Martineza, który miał być podstawowym bramkarzem. Inter uważa jednak, że Gianluigi Donnarumma może zapewnić zespołowi większą stabilność i doświadczenie na najwyższym poziomie.",
+        "Golkiper przeszedł do Manchesteru City z Paris Saint-Germain za 30 mln euro. Jego umowa obowiązuje do 2030 r. i zawiera opcję przedłużenia o kolejny sezon."
       ]
     },
     {
-      "id": "sport-4-311d2e",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Rashford strzela oszałamiającego gola, gdy Man Utd pokonał Forest",
-      "original_title": "Rashford scores stunner as Man Utd beat Forest",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:32",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Manchester United wydostał się ze strefy spadkowej po trzecim zwycięstwie w sezonie kosztem Nottingham Forest na Old Trafford.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną.",
-        "Wydarzenie sklasyfikowano w sektorze: Wydarzenia Sportowe (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Manchester United wydostał się ze strefy spadkowej po trzecim zwycięstwie w sezonie kosztem Nottingham Forest na Old Trafford.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną"
-      ]
-    },
-    {
-      "id": "sport-6-d0edcc",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Joao Pedro zdobywa hat-tricka, a Chelsea wygrywa z Coventry",
-      "original_title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:32",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Hat-trick Joao Pedro zapewnia Chelsea zasłużone zwycięstwo nad Coventry i zmniejszenie straty do czołowej czwórki Premier League.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną.",
-        "Wydarzenie sklasyfikowano w sektorze: Sport Międzynarodowy (wpływ: LOW)."
-      ],
-      "extended_paragraphs": [
-        "Hat-trick Joao Pedro zapewnia Chelsea zasłużone zwycięstwo nad Coventry i zmniejszenie straty do czołowej czwórki Premier League.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Piłka nożna Śledź piłkę nożną"
-      ]
-    },
-    {
-      "id": "sport-7-a978c0",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Faul na Lewandowskim był początkiem nieszczęść. Okrzyknęli go najgorszym w Serie A",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:26",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291201/faul-na-lewandowskim-byl-poczatkiem-nieszczesc-okrzykneli-go-najgorszym-w-serie-",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b317f51b50088_90594115.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Radu Dragușin nie ma powodów do zadowolenia.",
-        "Rumuński obrońca, który dał się zapamiętać polskim kibicom z czerwonej kartki w meczu z reprezentacją Polski, znalazł się na samym dole niechlubnego zestawienia.",
-        "Skomentuj Radu Dragușin nie ma powodów do zadowolenia."
-      ],
-      "extended_paragraphs": [
-        "Radu Dragușin nie ma powodów do zadowolenia. Rumuński obrońca, który dał się zapamiętać polskim kibicom z czerwonej kartki w meczu z reprezentacją Polski, znalazł się na samym dole niechlubnego zestawienia.",
-        "Skomentuj Radu Dragușin nie ma powodów do zadowolenia. Rumuński obrońca, który dał się zapamiętać polskim kibicom z czerwonej kartki w meczu z reprezentacją Polski, znalazł się na samym dole niechlubnego zestawienia.",
-        "Według TuttoMercatoWeb obrońca jest najgorzej ocenianym piłkarzem Serie A po 16 kolejkach obecnego sezonu.",
-        "Polscy kibice mogą kojarzyć Radu Dragusina z meczu Polska - Rumunia rozegranym tej jesieni w Lidze Narodów UEFA . Obrońca zapisał się w pamięci nieodpowiedzialnym zachowaniem w pojedynku z Robertem Lewandowskim . W polu karnym powstrzymał kapitana naszej reprezentacji, dopuszczając się faulu, za który sędzia podyktował rzut karny. Na tym jednak nie koniec konsekwencji. Defensor obejrzał czerwoną kartkę, osłabiając swój zespół. Lewandowski wykorzystał jedenastkę, a Polska ostatecznie rozbiła rywali 6:0.",
-        "Tamten incydent nie jest jednak jedynym powodem, dla którego nazwisko Rumuna pojawia się w negatywnym kontekście. Tym razem uwagę zwrócił na niego włoski portal TuttoMercatoWeb, który przygotował zestawienie 20 najgorzej ocenianych zawodników Serie A od początku sezonu. Dragusin znalazł się w nim na pierwszym miejscu."
-      ]
-    },
-    {
-      "id": "sport-8-61f954",
+      "id": "sport-4-6f50ad",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2117,30 +1850,134 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Czy gol Arsenalu powinien zostać wykluczony z gry w piłkę ręczną?",
-      "original_title": "Should Arsenal's goal have been ruled out for handball?",
+      "title": "Blundell osiąga stulecie, gdy Nowa Zelandia karze Australię – trzecia karta wyników testu",
+      "original_title": "Blundell hits century as New Zealand punish Australia - third Test scorecard",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:01",
+      "time": "00:00",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://static.files.bbci.co.uk/core/website/assets/static/sport/bbc-sport-logo.ebbfcde41a.webp",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Eksperci meczu dnia Dion Dublin i Martin Keown analizują kontrowersje wokół gola Kyle'a Havertza dla Arsenalu w Crystal Palace.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Arsenal Śledź Arsenal.",
+        "Najnowsza karta wyników Australii zmierzy się z Nową Zelandią w trzecim teście na Melbourne Cricket Ground.",
+        "Obszar tematyczny: Wydarzenia Sportowe (Sport & Biznes).",
         "Wydarzenie sklasyfikowano w sektorze: Wydarzenia Sportowe (wpływ: LOW)."
       ],
       "extended_paragraphs": [
-        "Eksperci meczu dnia Dion Dublin i Martin Keown analizują kontrowersje wokół gola Kyle'a Havertza dla Arsenalu w Crystal Palace.",
-        "Udostępnij zamknij panel Udostępnij stronę Skopiuj link O udostępnianiu Tematy pokrewne Arsenal Śledź Arsenal"
+        "Najnowsza karta wyników Australii zmierzy się z Nową Zelandią w trzecim teście na Melbourne Cricket Ground.",
+        "Kontekst sektorowy (Wydarzenia Sportowe — Sport & Biznes): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "sport-5-0d5bf8",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Byli przyjaciółmi. Wszystko zmienił skandal",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:24",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1291261/byli-przyjaciolmi-wszystko-zmienil-skandal",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b32387576b171_19043235.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Jeszcze niedawno spędzali ze sobą czas również poza skocznią.",
+        "Dziś niewiele zostało z ich przyjaźni.",
+        "Tuż przed inauguracją Turnieju Czterech Skoczni Philipp Raimund opowiedział o swoich relacjach z Mariusem Lindvikiem."
+      ],
+      "extended_paragraphs": [
+        "Jeszcze niedawno spędzali ze sobą czas również poza skocznią. Dziś niewiele zostało z ich przyjaźni. Tuż przed inauguracją Turnieju Czterech Skoczni Philipp Raimund opowiedział o swoich relacjach z Mariusem Lindvikiem.",
+        "Skomentuj Jeszcze niedawno spędzali ze sobą czas również poza skocznią. Dziś niewiele zostało z ich przyjaźni. Tuż przed inauguracją Turnieju Czterech Skoczni Philipp Raimund opowiedział o swoich relacjach z Mariusem Lindvikiem.",
+        "Afera kombinezonowa, która wstrząsnęła światem skoków narciarskich podczas mistrzostw świata w Trondheim w 2025 roku, miała konsekwencje wykraczające daleko poza sportową rywalizację. Doprowadziła m.in. do rozpadu przyjaźni dwóch znakomitych zawodników.",
+        "Philipp Raimund i Marius Lindvik jeszcze przed skandalem utrzymywali bliskie kontakty. Niemiec i Norweg wspólnie grali w gry komputerowe, a nawet prowadzili internetowe transmisje. Wszystko zmieniło się po ujawnieniu manipulacji przy kombinezonach norweskich skoczków.",
+        "Raimund wrócił do tego tematu w lutym, tuż po zdobyciu złotego medalu olimpijskiego w Predazzo. Przyznał wówczas, że poczuł się zdradzony przez swojego przyjaciela i zabrakło mu z jego strony przeprosin. Lindvik, który utrzymywał, że nie wiedział o niedozwolonych przeróbkach sprzętu, miał z kolei pretensje do Niemca o jego wypowiedzi w mediach."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-b07022",
+      "id": "rynki-1-3f2524",
+      "entity_tag": "Rynek Nieruchomości",
+      "sector": "Nieruchomości",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Nieruchomości (Nieruchomości) (kluczowe liczby: 900 mln zł, 2,8 tys., 3 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "900 mln zł",
+        "2,8 tys.",
+        "3 proc."
+      ],
+      "title": "Robyg wyda do 900 mln zł na nowe grunty. Deweloper stawia na duże miasta",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:35",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/robyg-w-27-chce-przebic-sprzedaz-z-26-rozbudowe-oferty-planuje-przede-wszystkim-w-warszawie-wywiad-9244169.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/c/9/14e642cd65245a-948-567-0-49-1920-1149.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": true,
+      "summary_points": [
+        "Robyg zakłada w 2026 r. sprzedaż ok. 2,8 tys. mieszkań, a w 2027 r. chce ten poziom przebić.",
+        "Rozbudowę oferty planuje przede wszystkim w Warszawie, a na nowym rynku – w Krakowie – ma zakupiony grunt i przygotowuje inwestycje – poinformowali PAP Biznes przedstawiciele spółki.",
+        "Robyg podchodzi selektywnie do zakupu nowych gruntów i nie wyklucza przejęć."
+      ],
+      "extended_paragraphs": [
+        "Robyg zakłada w 2026 r. sprzedaż ok. 2,8 tys. mieszkań, a w 2027 r. chce ten poziom przebić. Rozbudowę oferty planuje przede wszystkim w Warszawie, a na nowym rynku – w Krakowie – ma zakupiony grunt i przygotowuje inwestycje – poinformowali PAP Biznes przedstawiciele spółki. Robyg podchodzi selektywnie do zakupu nowych gruntów i nie wyklucza przejęć.",
+        "fot. Robyg / / materiały dla mediów \"Zwykle trzeci i czwarty kwartał są mocne sprzedażowo i oczekujemy, że zwłaszcza grudzień będzie bardzo dobry. Sprzedaż w Warszawie w tym roku będzie wysoka w czwartym kwartale. Spodziewamy się, że będziemy blisko naszego celu sprzedażowego” – powiedział Eyal Keltsh, prezes zarządu Robyg.",
+        "W 2026 r. Robyg planuje osiągnąć sprzedaż około 2.800 lokali. W okresie trzech kwartałów 2026 r. zakontraktował blisko 2.050 lokali. W perspektywie średnioterminowej deweloper dąży do sprzedaży 4.500–5.000 lokali rocznie.",
+        "\"Dokładnego celu sprzedażowego na przyszły rok jeszcze nie podajemy, ale będzie to poziom wyższy niż oczekiwany na 2026 r. Będziemy mieć mocną ofertę zarówno w Warszawie, jak i w Trójmieście\" – powiedział przewodniczący rady nadzorczej Oscar Kazanelson.",
+        "\"Wszystkie mieszkania, które miały być uznane w przychodach w 2026 roku, zostały sprzedane na koniec trzeciego kwartału, a większość sprzedaży w czwartym kwartale dotyczy projektów, które zostaną uznane w 2027 roku\" – powiedział Kazanelson."
+      ]
+    },
+    {
+      "id": "rynki-2-bc4057",
+      "entity_tag": "Fed (USA)",
+      "sector": "Banki Centralne",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 1,25%, 1,5%, 2,5%).",
+      "key_metrics": [
+        "1,25%",
+        "1,5%",
+        "2,5%"
+      ],
+      "title": "Rezerwa Federalna jest „najniebezpieczniejszym wrogiem” Stanów Zjednoczonych, mówi Trump, wzywając do obniżenia stóp procentowych",
+      "original_title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "02:29",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108577075-1798065667536-gettyimages-2310650504-TRUMP_FARM_BILL.jpeg?v=1798065702&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": false,
+      "summary_points": [
+        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje wezwania do obniżenia stóp procentowych.",
+        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
+        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”."
+      ],
+      "extended_paragraphs": [
+        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump",
+        "Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje wezwania do obniżenia stóp procentowych.",
+        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
+        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”.",
+        "Prezydent USA podkreślił stopy procentowe stosowane przez gospodarki, w tym Szwajcarię, Japonię i strefę euro, i powtórzył, że Stany Zjednoczone powinny „płacić najniższe stopy procentowe na świecie”. Część danych była nieaktualna i wskazywała, że ​​stopy Banku Japonii wynoszą 1,25% zamiast 1,5%, a Europejski Bank Centralny – 2,5% zamiast 2,75%. „Prawie wszystkie kraje, które płacą niższą stopę procentową niż my, są w znacznym stopniu subsydiowane przez Stany Zjednoczone i mają znacznie mniejszą zdolność kredytową” – stwierdził."
+      ]
+    },
+    {
+      "id": "rynki-4-b07022",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "HIGH",
@@ -2159,22 +1996,22 @@
       "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców."
       ],
       "extended_paragraphs": [
         "Założyciel i partner FirstMark Capital, Rick Heitzmann, twierdzi, że agresywnie inwestuje w firmy zajmujące się cyberbezpieczeństwem ze względu na gwałtowny wzrost liczby ataków opartych na sztucznej inteligencji.",
-        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako najważniejszą zabawę w nowym roku.",
+        "Inwestor technologiczny znany ze swoich początkowych udziałów w Airbnb i Shopify wymienia cyberbezpieczeństwo jako swoją najważniejszą zabawę w nowym roku.",
         "„Sztuczna inteligencja nie tylko wzmocni pozycję ludzi, ale wzmocni także złoczyńców. Zatem będzie to walka szpieg kontra szpieg, zwłaszcza jeśli masz stare systemy” – powiedział we wtorek w programie „Fast Money” CNBC. „Stare systemy rejestracji będą stale atakowane, a nawet nasze nowsze firmy odnotowują wzrost liczby ataków”.",
         "Fundusz giełdowy Global X Cybersecurity osiągnął w czwartek najwyższy poziom w historii i jak dotąd w tym roku zwrócił ponad 100%, przy czym ponad jedna trzecia tych zysków miała miejsce w tym kwartale. Ta zaleta zbiega się z rosnącym zapotrzebowaniem na rozwiązania z zakresu cyberbezpieczeństwa w miarę przyspieszania rozwoju sztucznej inteligencji.",
         "Ponieważ firmy pracują nad eliminowaniem luk w swoich sieciach, a firmy zajmujące się bezpieczeństwem cybernetycznym starają się wzmocnić swoje zabezpieczenia przed sztuczną inteligencją, Heitzmann spodziewa się dalszych fuzji i przejęć w całym sektorze."
       ]
     },
     {
-      "id": "rynki-4-8a0f50",
+      "id": "rynki-6-8a0f50",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
@@ -2210,113 +2047,77 @@
       ]
     },
     {
-      "id": "rynki-6-b1d1fd",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 6,4 miliarda dolarów, 3,8%, 73%) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [
-        "6,4 miliarda dolarów",
-        "3,8%",
-        "73%"
-      ],
-      "title": "Wskaźnik choinki wskazuje na ostrożne wydatki konsumenckie",
-      "original_title": "Christmas tree indicator points to cautious consumer spending",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:27",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108573321-1797952941566-108573321-1797522811966-gettyimages-2308329996-2308329996.jpg?v=1797952957&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
-        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
-        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji."
-      ],
-      "extended_paragraphs": [
-        "Późny wzrost skupu drzewek pomógł uratować powolny początek, ale wraz z końcem roku pojawiają się oznaki ostrożnego kupującego.",
-        "Powolny początek wyprzedaży choinek w USA jest wczesnym sygnałem ostrzegawczym dla analityków z Wall Street.",
-        "Niedawne badanie przeprowadzone przez Wolfe Research wykazało, że kupujący czekają z zakupem choinki do następnej wypłaty, a badania branżowe pokazują, że konsumenci ograniczają się do świątecznych dekoracji. Analitycy z Wall Street od dawna śledzą sprzedaż drzew, która jest wczesnym barometrem zdrowia gospodarstw domowych.",
-        "Biorąc pod uwagę październikowy wskaźnik cen osobistych wydatków konsumpcyjnych, który wzrósł o 3,8% w porównaniu z rokiem poprzednim, szacuje się, że około 6,4 miliarda dolarów, które Amerykanie wydadzą w tym roku na drzewa, daje wgląd w finanse gospodarstw domowych.",
-        "Spencer Hanus, dyrektor i starszy analityk ds. badań w Wolfe Research, uważa sprzedaż choinek za jeden z kluczowych czynników wpływających na to, jak konsumenci radzą sobie w okresie świątecznym. „Uważamy, że wskazuje to na presję, z jaką borykają się konsumenci, którzy wciąż żyją od wypłaty do wypłaty”."
-      ]
-    },
-    {
-      "id": "rynki-7-54654d",
+      "id": "rynki-5-191a04",
       "entity_tag": "Miedź (LME)",
       "sector": "Surowce Przemysłowe",
-      "market_impact": "HIGH",
+      "market_impact": "MEDIUM",
       "sentiment": "negative",
       "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 23 proc.) — wymaga obserwacji marż i wsparć cenowych.",
+      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Miedź (LME) (Surowce Przemysłowe) (kluczowe liczby: 0,40 proc., 4 proc., 1,17 proc.) — wymaga obserwacji marż i wsparć cenowych.",
       "key_metrics": [
-        "23 proc."
+        "0,40 proc.",
+        "4 proc.",
+        "1,17 proc."
       ],
-      "title": "Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum",
+      "title": "Ceny miedzi pod presją po decyzji władz Chile. Wydobycie wstrzymane",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "08:04",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/5/a7389d60515163-800-569-110-0-3321-2362.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/ceny-miedzi-pod-presja-po-decyzji-wladz-chile-wydobycie-wstrzymane-9244148.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/8/3f1457f4fed800-thumb-1000.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
-        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
-        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu."
+        "Notowania miedzi na giełdach w poniedziałek się wahają - informują maklerzy.",
+        "Na Comex w Nowym Jorku miedź kosztuje 5,4915 USD za funt, niżej o 0,40 proc. Metal stracił w tym roku na Comex 4 proc. Na giełdzie metali SFE w Szanghaju miedź jest wyceniana po 93 120 juanów za tonę, po zwyżce o 1,17 proc. i spadku od początku roku o 1,9 proc. Zamknięcie kopalni miedzi Los Bronces w Chile, która należy do koncernu Anglo American, spotęgowało na rynkach obawy dotyczące globalnej podaży metalu.",
+        "weekend zamknięto Los Bronces - po problemach z wyciekami do ujęć wody pitnej w stolicy Chile - Santiago."
       ],
       "extended_paragraphs": [
-        "Ceny miedzi spadły w grudniu do najniższego poziomu od roku, na co wpłynęły silniejszy dolar, słabszy popyt ze strony Chin i wątpliwości co do tempa rozwoju sztucznej inteligencji - oceniają eksperci pytani przez CNBC.",
-        "fot. Damian Lemanski / / FORUM Jednak szacuje się, że w nadchodzących latach świat będzie potrzebował więcej miedzi, niż jego kopalnie są obecnie w stanie dostarczyć, a uruchomienie produkcji w nowych projektach może zająć ponad dekadę.",
-        "Trzymiesięczna cena miedzi na London Metal Exchange spadła 15 grudnia do najniższego poziomu od roku, wynoszącego ok. 11.500 USD za tonę metryczną, czyli o ok. 23 proc. poniżej wrześniowego rekordu.",
-        "Szybkość wyprzedaży bardziej przypomina gwałtowną zmianę wyceny zaangażowania inwestorów niż ogólne osłabienie na rynkach fizycznych – napisała Ewa Manthey, strateg ds. surowców w ING.",
-        "Perspektywa amerykańskich ceł na rafinowaną miedź przyczyniła się do wzrostu cen na początku roku. Traderzy wysyłali metal do USA przed potencjalną decyzją, co zmniejszyło jego dostępność w innych krajach. Handel ten traci obecnie na dynamice, a wynikające z tego zapasy w USA mogą wpłynąć na ceny w Londynie, jeśli większa ilość miedzi powróci na rynek globalny - uważają eksperci ING."
+        "Notowania miedzi na giełdach w poniedziałek się wahają - informują maklerzy.",
+        "Na Comex w Nowym Jorku miedź kosztuje 5,4915 USD za funt, niżej o 0,40 proc. Metal stracił w tym roku na Comex 4 proc.",
+        "Na giełdzie metali SFE w Szanghaju miedź jest wyceniana po 93 120 juanów za tonę, po zwyżce o 1,17 proc. i spadku od początku roku o 1,9 proc.",
+        "Zamknięcie kopalni miedzi Los Bronces w Chile, która należy do koncernu Anglo American, spotęgowało na rynkach obawy dotyczące globalnej podaży metalu.",
+        "W ub. weekend zamknięto Los Bronces - po problemach z wyciekami do ujęć wody pitnej w stolicy Chile - Santiago."
       ]
     },
     {
-      "id": "rynki-1-f8b84e",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "rynki-7-e19213",
+      "entity_tag": "Ropa Naftowa",
+      "sector": "Surowce Energetyczne",
       "market_impact": "MEDIUM",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 40 proc., 25 proc., 8 proc.) — wspiera sentyment popytowy w sektorze.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Ropa Naftowa (Surowce Energetyczne) (kluczowe liczby: 0,32 proc.) — wspiera sentyment popytowy w sektorze.",
       "key_metrics": [
-        "40 proc.",
-        "25 proc.",
-        "8 proc."
+        "0,32 proc."
       ],
-      "title": "Sztuczna inteligencja skróci awarie prądu o 40 proc. Raport EY pokazuje potencjał",
+      "title": "Kolejny tankowiec trafiony pociskiem. Ceny ropy nieznacznie rosną",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "10:00",
+      "time": "07:45",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/sztuczna-inteligencja-skroci-awarie-pradu-o-40-proc-raport-ey-pokazuje-potencjal-9244078.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/7/f/6f04308871d74a-948-566-0-34-1000-598.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/kolejny-tankowiec-trafiony-pociskiem-ceny-ropy-nieznacznie-rosna-9244145.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/8/6/c4b84679734755-948-567-0-34-1000-599.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Pierwsze analizowane wdrożenia AI w sektorze energetycznym wskazują na możliwość obniżenia kosztów operacyjnych o 10–25 proc., zwiększenia wydajności o 3–8 proc. oraz poprawy efektywności energetycznej o 5–8 proc. - wynika z raportu EY \"Sztuczna inteligencja a energetyka: wzajemna zależność\".",
-        "fot. Magdalena Teterdynko / / Shutterstock Podano, że najbardziej bezpośrednie zastosowania AI w elektroenergetyce dotyczą prognozowania i niezawodności.",
-        "Rozwiązania mogą poprawić dokładność prognozowania obciążenia nawet o 35 proc., ograniczyć nieplanowane przerwy w dostawach energii o 20–30 proc. i skrócić czas trwania awarii do 40 proc. Modele analizujące dane pomiarowe pomagają wcześniej identyfikować nieprawidłowości, planować prace utrzymaniowe i lepiej wykorzystywać istniejącą infrastrukturę ."
+        "Ceny ropy na świecie rosną nieznacznie, po wcześniejszym spadku.",
+        "Inwestorzy oceniają sytuację w cieśninie Ormuz i ataki na tankowce - podają maklerzy.",
+        "fot. QiuJu Song / / Shutterstock Baryłka ropy West Texas Intermediate w dostawach na II jest na NYMEX w Nowym Jorku po 81,19 USD - wyżej o 0,32 proc. Tankowiec został trafiony niezidentyfikowanym pociskiem u wybrzeży Omanu – poinformowała w niedzielę brytyjska agencja monitorująca bezpieczeństwo żeglugi (UKMTO)."
       ],
       "extended_paragraphs": [
-        "Pierwsze analizowane wdrożenia AI w sektorze energetycznym wskazują na możliwość obniżenia kosztów operacyjnych o 10–25 proc., zwiększenia wydajności o 3–8 proc. oraz poprawy efektywności energetycznej o 5–8 proc. - wynika z raportu EY \"Sztuczna inteligencja a energetyka: wzajemna zależność\".",
-        "fot. Magdalena Teterdynko / / Shutterstock Podano, że najbardziej bezpośrednie zastosowania AI w elektroenergetyce dotyczą prognozowania i niezawodności. Rozwiązania mogą poprawić dokładność prognozowania obciążenia nawet o 35 proc., ograniczyć nieplanowane przerwy w dostawach energii o 20–30 proc. i skrócić czas trwania awarii do 40 proc.",
-        "Modele analizujące dane pomiarowe pomagają wcześniej identyfikować nieprawidłowości, planować prace utrzymaniowe i lepiej wykorzystywać istniejącą infrastrukturę .",
-        "Wskazano, że znaczenie tych rozwiązań rośnie wraz z rozwojem rozproszonych zasobów energetycznych. Dachowa fotowoltaika, magazyny energii i ładowarki samochodów elektrycznych zwiększają liczbę zasobów, których pracę trzeba prognozować i koordynować w czasie rzeczywistym.",
-        "W przypadku koordynacji rozproszonych zasobów energetycznych, takich jak dachowa fotowoltaika, magazyny energii i pojazdy elektryczne, analizy wskazują na możliwość poprawy wykorzystania DER o 20–40 proc."
+        "Ceny ropy na świecie rosną nieznacznie, po wcześniejszym spadku. Inwestorzy oceniają sytuację w cieśninie Ormuz i ataki na tankowce - podają maklerzy.",
+        "fot. QiuJu Song / / Shutterstock Baryłka ropy West Texas Intermediate w dostawach na II jest na NYMEX w Nowym Jorku po 81,19 USD - wyżej o 0,32 proc.",
+        "Tankowiec został trafiony niezidentyfikowanym pociskiem u wybrzeży Omanu – poinformowała w niedzielę brytyjska agencja monitorująca bezpieczeństwo żeglugi (UKMTO).",
+        "Do ataku doszło w odległości 18 mil morskich (ok. 33 km) na północny wschód od miasta Chasab, położonego na omańskim półwyspie Musandam, u wejścia do cieśniny Ormuz.",
+        "Według najnowszego raportu międzynarodowego centrum informacji morskiej (JMIC) od 1 marca w Zatoce Perskiej, cieśninie Ormuz i Zatoce Omańskiej potwierdzono 251 ataków na statki, a od początku grudnia w samej cieśninie Ormuz trafionych zostało 16 jednostek."
       ]
     },
     {
-      "id": "rynki-3-408762",
+      "id": "rynki-3-ea715b",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
@@ -2324,59 +2125,25 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [],
-      "title": "Strażacy dogaszają pożar hali produkcyjno-magazynowej firmy Contimax w Bochni",
+      "title": "WIBOR znika z nowych umów. Bank Pocztowy przechodzi na POLSTR 1M",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "09:35",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/strazacy-dogaszaja-pozar-hali-produkcyjno-magazynowej-firmy-contimax-w-bochni-9244067.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/4/d/cb57611b11a118-800-569-125-0-3750-2666.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/wibor-znika-z-nowych-umow-bank-pocztowy-przechodzi-na-polstr-1m-9244163.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/4/3/3a27fa97ec2c6d-948-568-0-303-4032-2416.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Akcja gaśnicza po pożarze, który wybuchł w nocy z czwartku na piątek w zakładzie firmy przetwórstwa rybnego w Bochni, jest „na ostatniej prostej”, ale potrwa na pewno jeszcze co najmniej najbliższą noc – wynika z informacji przekazanych PAP przez Pawła Opacha z bocheńskiej PSP.",
-        "fot. fotoreporter_112 / / Shutterstock - Jesteśmy na ostatniej prostej.",
-        "Nie przewidujemy nieoczekiwanych zdarzeń."
+        "Bank Pocztowy rozpoczął sprzedaż kredytów gotówkowych opartych na nowym wskaźniku referencyjnym POLSTR 1M Stopa Składana, podał bank.",
+        "Zastąpi on dotychczas stosowany WIBOR 6M we wszystkich nowo zawieranych umowach o kredyt gotówkowy banku ze zmiennym oprocentowaniem.",
+        "Bank wdraża nowe rozwiązania jeszcze przed terminem przewidzianym w harmonogramie ogólnorynkowej reformy wskaźników referencyjnych, podkreślono."
       ],
       "extended_paragraphs": [
-        "Akcja gaśnicza po pożarze, który wybuchł w nocy z czwartku na piątek w zakładzie firmy przetwórstwa rybnego w Bochni, jest „na ostatniej prostej”, ale potrwa na pewno jeszcze co najmniej najbliższą noc – wynika z informacji przekazanych PAP przez Pawła Opacha z bocheńskiej PSP.",
-        "fot. fotoreporter_112 / / Shutterstock - Jesteśmy na ostatniej prostej. Nie przewidujemy nieoczekiwanych zdarzeń. Najgorsze mamy za sobą – powiedział w sobotę wieczorem PAP starszy ogniomistrz Paweł Opach.",
-        "Jak wyjaśnił, płomieni ognia nigdzie nie ma. Trwające dogaszanie polega na żmudnym przelewaniu wody do środka hali, by schłodzić to miejsce i nie dopuścić do powstania nowego zarzewia ognia. Woda do wnętrza obiektu podawana jest przez otwory w poszyciu hali. Wcześniej w sobotę zakończyło się wydobywanie materiałów z wnętrza hali - głównie tworzyw sztucznych wykorzystywanych do pakowania produktów.",
-        "Na miejscu jest ok. 180 strażaków oraz ok. 45 samochodów . Dogaszanie, choć zmierza ku końcowi, to – według starszego ogniomistrza – potrwa jeszcze przez co najmniej całą najbliższą noc.",
-        "Policja, wraz z prokuraturą i biegłym z zakresu pożarnictwa, będą ustalać przyczyny i okoliczności zdarzenia, gdy powoli na to temperatura. – Oględziny będą możliwe po zakończeniu akcji gaśniczej – powiedziała w sobotę PAP rzecznik prasowy Komendy Wojewódzkiej Policji w Krakowie podinsp. Katarzyna Cisło."
-      ]
-    },
-    {
-      "id": "rynki-5-c9fab7",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Czynnik ryzyka podażowego wokół Rynek Kapitałowy (Giełda & Inwestycje) — wymaga obserwacji marż i wsparć cenowych.",
-      "key_metrics": [],
-      "title": "Tajemnicze odkrycie AI zaniepokoiło wywiad USA. „Żyjemy w pożyczonym czasie”",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "18:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/tajemnicze-odkrycie-ai-zaniepokoilo-wywiad-usa-zyjemy-w-pozyczonym-czasie-9244065.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/8/3/11d16f4a2b126d-948-568-0-0-1002-601.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk.",
-        "Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r. fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych.",
-        "Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI."
-      ],
-      "extended_paragraphs": [
-        "Globalnie banki przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
-        "fot. Igor Link / / Shutterstock Na początku grudnia szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych. Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI.",
-        "Partner firmy doradczej EY ds. doradztwa w zakresie cyberbezpieczeństwa Andrzej Kaczmarczyk w rozmowie z PAP wyjaśnił, że modele sztucznej inteligencji pomagają zarówno rozwijać technologie i komputery kwantowe, jak i łamać standardowe algorytmy cyberbezpieczeństwa.",
-        "Pytaniem jest co będzie pierwsze - łamanie klasycznych algorytmów, czy rozwój technologii kwantowej. Z tego powodu konieczne jest prewencyjne przechodzenie na technologię postkwantową, która zabezpieczy nasze dane przed potencjalnym ryzykiem - powiedział ekspert.",
-        "\"W rekomendacjach rozpisano etapy tej migracji. Po pierwsze należy przygotować informacje na temat tego, co mamy, naszych algorytmów, danych i sposobu ich zabezpieczania. Później potrzebny jest tzw. road map, czyli plan działań, w tym rozpisanie jakie systemy podnosimy do algorytmów postkwantowych, a jakie zabezpieczamy w inny sposób. Na końcu wreszcie wykonujemy egzekucję tego planu, czyli przenosimy nasze systemy do tych bezpieczniejszych mechanizmów\" - poinformował Kaczmarczyk."
+        "Bank Pocztowy rozpoczął sprzedaż kredytów gotówkowych opartych na nowym wskaźniku referencyjnym POLSTR 1M Stopa Składana, podał bank. Zastąpi on dotychczas stosowany WIBOR 6M we wszystkich nowo zawieranych umowach o kredyt gotówkowy banku ze zmiennym oprocentowaniem. Bank wdraża nowe rozwiązania jeszcze przed terminem przewidzianym w harmonogramie ogólnorynkowej reformy wskaźników referencyjnych, podkreślono.",
+        "fot. Monika Dekrewicz / / Bankier.pl \"Od 18 grudnia wszystkie nowo zawierane umowy o kredyt gotówkowy Banku Pocztowego ze zmiennym oprocentowaniem, w których dotychczas wykorzystywany był WIBOR 6M, będą oparte na nowym wskaźniku POLSTR 1M Stopa Składana. Zmiana obejmie ofertę dostępną zarówno w placówkach, jak i w kanałach zdalnych. Sam proces ubiegania się o kredyt pozostanie dla klientów bez zmian\" - czytamy w komunikacie.",
+        "Bank Pocztowy z Grupy Poczta Polska prowadzi obsługę bankową klientów indywidualnych oraz korporacyjnych na terenie całego kraju, oferując usługi finansowe w placówkach sieci własnej, w sieci Poczty Polskiej oraz przez bankowość internetową i mobilną."
       ]
     },
     {

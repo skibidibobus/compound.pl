@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2026.364",
-    "last_updated": "2026-12-30 15:25",
+    "last_updated": "2026-12-30 21:30",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 19,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$48,900",
-      "change": "+1.76%",
+      "price": "$48,566",
+      "change": "+1.23%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,583",
-      "change": "+2.85%",
+      "price": "$1,560",
+      "change": "+1.56%",
       "is_positive": true
     },
     {
@@ -201,9 +201,9 @@
       "symbol": "NVIDIA",
       "name": "NVIDIA Corp.",
       "group": "indices",
-      "price": "141.83 $",
-      "change": "+5.11%",
-      "is_positive": true
+      "price": "136.67 $",
+      "change": "-3.65%",
+      "is_positive": false
     },
     {
       "symbol": "MICROSOFT",
@@ -774,9 +774,9 @@
         "Wysoka wycena wskaźnikowa oraz ryzyko cyklicznego spowolnienia wydatków kapitałowych (CAPEX) przez gigantów chmurowych.",
         "Ograniczenia eksportowe i napięcia geopolityczne wokół Tajwanu (TSMC)."
       ],
-      "price": "141.83 $",
-      "change": "+5.11%",
-      "is_positive": true
+      "price": "136.67 $",
+      "change": "-3.65%",
+      "is_positive": false
     },
     {
       "id": "analiza-microsoft",
@@ -910,38 +910,75 @@
   ],
   "rynki": [
     {
-      "id": "rynki-1-da594d",
-      "entity_tag": "Orlen (GPW: PKN)",
-      "sector": "Energetyka & Paliwa",
+      "id": "rynki-2-3c0780",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) (kluczowe liczby: 1,35 mld zł) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 26%, 21%, 45%).",
       "key_metrics": [
-        "1,35 mld zł"
+        "26%",
+        "21%",
+        "45%"
       ],
-      "title": "Orlen sfinalizował nabycie akcji Grupy Azoty Polyolefins (opis)",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:20",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-opis-9244680.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "title": "Inwestorzy na rynku prognostycznym są podzieleni co do perspektyw stóp procentowych na rok 2027",
+      "original_title": "Prediction market traders are split on rate outlook for 2027",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:47",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
       "lead_story": true,
       "summary_points": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki.",
-        "Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,35 mld zł."
+        "Traderzy widzą podobne prawdopodobieństwo, że w przyszłym roku bank podniesie stopy dokładnie o 25, 50 lub 75 punktów bazowych.",
+        "Traderzy na rynkach prognostycznych nie są zdecydowani, jaka jest najbardziej prawdopodobna ścieżka, według której Rezerwa Federalna przyjmie stopy procentowe w przyszłym roku.",
+        "Na platformie Kalshi spekulanci wystawiają prawdopodobieństwo jak jeden do trzech, że bank centralny w 2027 r. podniesie stopy procentowe dokładnie dwukrotnie."
       ],
       "extended_paragraphs": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,35 mld zł."
+        "Traderzy widzą podobne prawdopodobieństwo, że w przyszłym roku bank podniesie stopy dokładnie o 25, 50 lub 75 punktów bazowych.",
+        "Traderzy na rynkach prognostycznych nie są zdecydowani, jaka jest najbardziej prawdopodobna ścieżka, według której Rezerwa Federalna przyjmie stopy procentowe w przyszłym roku.",
+        "Na platformie Kalshi spekulanci wystawiają prawdopodobieństwo jak jeden do trzech, że bank centralny w 2027 r. podniesie stopy procentowe dokładnie dwukrotnie. Zgodnie z tą umową jedną podwyżkę stóp definiuje się jako podwyżkę o 25 punktów bazowych, co oznacza, że ​​podwyżka o 50 punktów bazowych na jednym posiedzeniu będzie traktowana jako dwie podwyżki.",
+        "Jednak Kalshi wskazuje również na 26% prawdopodobieństwo, że Fed podniesie stopy procentowe zaledwie o 25 punktów bazowych w przyszłym roku. Prawdopodobieństwo, że bank centralny podniesie stopy procentowe trzykrotnie, łącznie o 75 punktów bazowych, wynosi 21%.",
+        "Kontrakty na Kalshi są rozstrzygane na podstawie oficjalnych komunikatów Rezerwy Federalnej."
       ]
     },
     {
-      "id": "rynki-2-bf56b0",
+      "id": "rynki-4-868a3e",
+      "entity_tag": "Fed (USA)",
+      "sector": "Banki Centralne",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe.",
+      "key_metrics": [],
+      "title": "Jak wynika z minut, przedstawiciele Fed przewidują dalsze podwyżki stóp procentowych, niektóre z nich są otwarte na większe ruchy",
+      "original_title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:43",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": false,
+      "summary_points": [
+        "Rezerwa Federalna opublikowała w środę protokół ze swojego posiedzenia, które odbyło się w dniach 8–9 grudnia.",
+        "Jak wynika ze środowego protokołu, urzędnicy Rezerwy Federalnej wyrazili na swoim ostatnim posiedzeniu zaniepokojenie utrzymywaniem się inflacji i wskazali, że konieczne będą dodatkowe podwyżki stóp procentowych, a niektórzy sugerują, że konieczne mogą być bardziej agresywne działania.",
+        "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia."
+      ],
+      "extended_paragraphs": [
+        "Rezerwa Federalna opublikowała w środę protokół ze swojego posiedzenia, które odbyło się w dniach 8–9 grudnia.",
+        "Jak wynika ze środowego protokołu, urzędnicy Rezerwy Federalnej wyrazili na swoim ostatnim posiedzeniu zaniepokojenie utrzymywaniem się inflacji i wskazali, że konieczne będą dodatkowe podwyżki stóp procentowych, a niektórzy sugerują, że konieczne mogą być bardziej agresywne działania.",
+        "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia.",
+        "Co więcej, w protokole wskazano, że niektórzy urzędnicy nawet sądzili, że Fed będzie musiał przekroczyć zwykłe tempo podwyżek o ćwierć punktu procentowego.",
+        "„Kilku uczestników wskazało, że dostrzega pewne zalety podwyższenia docelowego zakresu o 50 punktów bazowych na tym spotkaniu, ale zdecydowało, że podwyżka o 25 punktów bazowych na tym spotkaniu jest właściwa” – czytamy w dokumencie."
+      ]
+    },
+    {
+      "id": "rynki-6-bf56b0",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "HIGH",
@@ -973,136 +1010,34 @@
       ]
     },
     {
-      "id": "rynki-3-b7c672",
-      "entity_tag": "Orlen (GPW: PKN)",
-      "sector": "Energetyka & Paliwa",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) (kluczowe liczby: 1,35 mld zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,35 mld zł"
-      ],
-      "title": "Wielki ruch Orlenu. Koncern przeznaczy 1,35 mld zł na układ z Grupą Azoty",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-i-stanie-sie-jedynym-wlascicielem-spolki-9244672.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/7/2997cca2d678d0-802-569-125-0-3750-2660.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki.",
-        "Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,35 mld zł."
-      ],
-      "extended_paragraphs": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,35 mld zł."
-      ]
-    },
-    {
-      "id": "rynki-4-7d4285",
-      "entity_tag": "Fed (USA)",
-      "sector": "Banki Centralne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN (kluczowe liczby: 20%); stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [
-        "20%"
-      ],
-      "title": "Od zakładów AI po szoki naftowe: burzliwy rok 2026 na sześciu wykresach",
-      "original_title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:31",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/107173133-1672756548639-gettyimages-1245889002-AFP_336B2XQ.jpeg?v=1701362786&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Rekordowy wzrost cen akcji, burzliwy handel sztuczną inteligencją, zakłócenia na rynku ropy i odwrócenie polityki pieniężnej ukształtowały rok, który w 2026 r. wystawił na próbę apetyt inwestorów na ryzyko.",
-        "Wall Street spędziła większą część 2026 roku na testowaniu granic swojego przekonania o sztucznej inteligencji.",
-        "Akcje wzrosły do ​​rekordowych poziomów, by później nastąpić korekta, gdy Nvidia, dziecko z plakatu boomu na sztuczną inteligencję, znalazła się w kryzysie przywództwa w drugiej połowie roku."
-      ],
-      "extended_paragraphs": [
-        "Rekordowy wzrost cen akcji, burzliwy handel sztuczną inteligencją, zakłócenia na rynku ropy i odwrócenie polityki pieniężnej ukształtowały rok, który w 2026 r. wystawił na próbę apetyt inwestorów na ryzyko.",
-        "Wall Street spędziła większą część 2026 roku na testowaniu granic swojego przekonania o sztucznej inteligencji.",
-        "Akcje wzrosły do ​​rekordowych poziomów, by później nastąpić korekta, gdy Nvidia, dziecko z plakatu boomu na sztuczną inteligencję, znalazła się w kryzysie przywództwa w drugiej połowie roku. W tym roku wartość niektórych producentów chipów Nvidii wzrosła ponad dwukrotnie. Oznaki apetytu inwestorów na ryzyko były również widoczne na rynku IPO – SpaceX ustanowiło rekord w pierwszej ofercie w czerwcu, zanim zostało pobite przez publiczny debiut Anthropic w listopadzie.",
-        "Wstrząsy nie dotyczyły także spółek technologicznych. Wojna w Iranie, która rozpoczęła się pod koniec lutego, przerwała ważne szlaki światowych dostaw energii, Rezerwa Federalna zmieniła kurs w sprawie stóp procentowych we wrześniu, a atrakcyjność bitcoina jako alternatywy dla złota znalazła się pod presją.",
-        "Indeks S&P 500 miał za sobą burzliwy rok 2026, kiedy inwestorzy musieli stawić czoła niepewności taryfowej, wojnie w Iranie, rosnącym stopom procentowym i zmieniającemu się entuzjazmowi dla wszystkiego, co związane ze sztuczną inteligencją. Benchmark wzrósł o ponad 20% od swoich marcowych minimów do rekordowego maksimum na zamknięciu wynoszącego 7818,93 w dniu 6 października."
-      ]
-    },
-    {
-      "id": "rynki-6-bc4057",
-      "entity_tag": "Fed (USA)",
-      "sector": "Banki Centralne",
-      "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 1,25%, 1,5%, 2,5%).",
-      "key_metrics": [
-        "1,25%",
-        "1,5%",
-        "2,5%"
-      ],
-      "title": "Rezerwa Federalna jest „najniebezpieczniejszym wrogiem” Stanów Zjednoczonych, mówi Trump, wzywając do obniżenia stóp procentowych",
-      "original_title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:33",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108311266-1779465141876-gettyimages-2277685152-0d6a1010_fsrb7ykf.jpeg?v=1779465172&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje żądania obniżenia stóp procentowych.",
-        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
-        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”."
-      ],
-      "extended_paragraphs": [
-        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump",
-        "Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje żądania obniżenia stóp procentowych.",
-        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
-        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”.",
-        "Prezydent USA podkreślił stopy procentowe innych gospodarek, w tym Szwajcarii, Japonii i strefy euro, i powtórzył, że Stany Zjednoczone powinny „płacić najniższe stopy procentowe na świecie”. Część danych była nieaktualna i wskazywała, że ​​stopy Banku Japonii wynoszą 1,25% zamiast 1,5%, a Europejski Bank Centralny – 2,5% zamiast 2,75%. „Prawie wszystkie kraje, które płacą niższą stopę procentową niż my, są w znacznym stopniu subsydiowane przez Stany Zjednoczone i mają znacznie mniejszą zdolność kredytową” – stwierdził."
-      ]
-    },
-    {
-      "id": "rynki-7-495f44",
+      "id": "rynki-7-44cbb3",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 33 mln euro, 33,35 mln euro) — wspiera sentyment popytowy w sektorze.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 133,96 mln zł) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [
-        "33 mln euro",
-        "33,35 mln euro"
+        "133,96 mln zł"
       ],
-      "title": "Oferta Mirbudu została najkorzystniejsza. Polska firma zdobywa na Ukrainie kontrakt wart ponad 33 mln euro",
+      "title": "Diagnostyka zawiąże na koniec '26 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "18:20",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe-infrastruktury-drogowej-w-ukrainie-9244660.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/a/a/c88abe4347d125-712-569-64-0-1920-1534.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/diagnostyka-zawiaze-na-koniec-26-rezerwe-w-wys-ok-13396-mln-zl-na-poczet-zobowiazan-podatkowych-9244715.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/6/c/cca3011d770cf6-948-455-93-0-2812-1350.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej.",
-        "Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 33 mln euro, 33,35 mln euro."
+        "Diagnostyka zawiąże na koniec roku 2026 rezerwę w wys.",
+        "ok. 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem kontroli celno-skarbowej - podała spółka w komunikacie.",
+        "Organ uznał, że spółka nie wywiązała się z ciążących na niej obowiązków płatnika, jednak Diagnostyka nie zgadza się z wynikiem kontroli."
       ],
       "extended_paragraphs": [
-        "Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej. Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 33 mln euro, 33,35 mln euro."
+        "Diagnostyka zawiąże na koniec roku 2026 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem kontroli celno-skarbowej - podała spółka w komunikacie. Organ uznał, że spółka nie wywiązała się z ciążących na niej obowiązków płatnika, jednak Diagnostyka nie zgadza się z wynikiem kontroli.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 133,96 mln zł."
       ]
     },
     {
@@ -1120,10 +1055,10 @@
       "original_title": "Restaurant bankruptcies hit record high in 2026",
       "is_foreign": true,
       "lang": "EN",
-      "time": "14:42",
+      "time": "17:39",
       "source": "CNBC Finance",
       "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108578868-1798577011766-gettyimages-1085852000-montana-greatfalls8415.jpeg?v=1798577041&amp;w=1920&amp;h=1080",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108579193-1798646794990-108579193-1798646599748-gettyimages-1401412908-285561final.jpeg?v=1798646814&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
@@ -1140,72 +1075,99 @@
       ]
     },
     {
-      "id": "rynki-5-002b9f",
+      "id": "rynki-1-87b5d7",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 2,5 mln euro, 2,52 mln euro, 15 mln euro) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 51,3 mln zł) — wspiera sentyment popytowy w sektorze.",
       "key_metrics": [
-        "2,5 mln euro",
-        "2,52 mln euro",
-        "15 mln euro"
+        "51,3 mln zł"
       ],
-      "title": "Rainbow Tours chce dokapitalizować spółkę zależną White Olive kwotą do 2,5 mln euro",
+      "title": "Diagnostyka pozyskała 51,3 mln zł dofinansowania na proj. platformy danych medycznych i AI",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:45",
+      "time": "19:05",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/rainbow-tours-chce-dokapitalizowac-spolke-zalezna-white-olive-kwota-do-25-mln-euro-9244661.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/0/6d405412d14269-902-569-49-0-1487-937.png",
+      "source_url": "https://www.bankier.pl/wiadomosc/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych-medycznych-i-ai-9244724.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/3/6/9cb86ddaa521c2-948-455-125-0-3750-1800.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie.",
-        "Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.",
-        "Kluczowe wartości wskazane w publikacji: 2,5 mln euro, 2,52 mln euro, 15 mln euro."
+        "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn.",
+        "\"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie.",
+        "Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł."
       ],
       "extended_paragraphs": [
-        "Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie. Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 2,5 mln euro, 2,52 mln euro, 15 mln euro."
+        "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn. \"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie. Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 51,3 mln zł."
+      ]
+    },
+    {
+      "id": "rynki-3-2c76f9",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 5 proc., 6,85 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "5 proc.",
+        "6,85 proc."
+      ],
+      "title": "Jurasz Fundacja Rodzinna zwiększyła udział w Mangata Holding powyżej 5 proc.",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:55",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5-proc-9244721.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/0/0dfee5a70d71dd-800-569-187-0-5625-4000.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Jurasz Fundacja Rodzinna w wyniku zawarcia w dniu 28 grudnia 2026 r. umowy cywilnoprawnej nabycia akcji Mangata Holding poza systemem obrotu nabył 457.143 akcje spółki stanowiące 6,85 proc. ogólnej liczby głosów na Walnym Zgromadzeniu - podała spółka w komunikacie.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Kluczowe wartości wskazane w publikacji: 5 proc., 6,85 proc.."
+      ],
+      "extended_paragraphs": [
+        "Jurasz Fundacja Rodzinna w wyniku zawarcia w dniu 28 grudnia 2026 r. umowy cywilnoprawnej nabycia akcji Mangata Holding poza systemem obrotu nabył 457.143 akcje spółki stanowiące 6,85 proc. ogólnej liczby głosów na Walnym Zgromadzeniu - podała spółka w komunikacie.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 5 proc., 6,85 proc.."
+      ]
+    },
+    {
+      "id": "rynki-5-89157c",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "PolTREG planuje emisję nowych akcji i program motywacyjny na lata 2027-2029",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:35",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/poltreg-planuje-emisje-nowych-akcji-i-program-motywacyjny-na-lata-2027-2029-9244718.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/2/a/e0b5a647b75554-800-569-164-0-4949-3519.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "PolTREG zamierza pozyskać finansowanie w drodze emisji nowych akcji w kapitale zakładowym spółki oraz ustanowić program motywacyjny na lata 2027 - 2029 dla kluczowego personelu spółki - podał PolTREG w komunikacie.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
+      ],
+      "extended_paragraphs": [
+        "PolTREG zamierza pozyskać finansowanie w drodze emisji nowych akcji w kapitale zakładowym spółki oraz ustanowić program motywacyjny na lata 2027 - 2029 dla kluczowego personelu spółki - podał PolTREG w komunikacie.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
       ]
     }
   ],
   "makro": [
-    {
-      "id": "makro-4-a684d3",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Big Tech” wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [],
-      "title": "Google twierdzi, że podczas świątecznego hackowania skradziono najnowocześniejszy kod AI",
-      "original_title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "10:47",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": true,
-      "summary_points": [
-        "Naruszenie to pogłębia falę cyberataków, które powiązano z rozwojem nowych, zaawansowanych systemów sztucznej inteligencji.",
-        "Gigant technologiczny twierdzi, że haker włamał się na platformę testową, aby uzyskać kody jednego z najnowszych systemów sztucznej inteligencji o nazwie Gemini 4 Hydrogen i jego najbardziej zaawansowanego modelu Gemini 4 Carbon.",
-        "Google twierdzi, że współpracuje z Federalnym Biurem Śledczym (FBI) nad „zbadaniem incydentu i zidentyfikowaniem napastnika”."
-      ],
-      "extended_paragraphs": [
-        "Naruszenie to pogłębia falę cyberataków, które powiązano z rozwojem nowych, zaawansowanych systemów sztucznej inteligencji.",
-        "Gigant technologiczny twierdzi, że haker włamał się na platformę testową, aby uzyskać kody jednego z najnowszych systemów sztucznej inteligencji o nazwie Gemini 4 Hydrogen i jego najbardziej zaawansowanego modelu Gemini 4 Carbon.",
-        "Google twierdzi, że współpracuje z Federalnym Biurem Śledczym (FBI) nad „zbadaniem incydentu i zidentyfikowaniem napastnika”. FBI odmówiło komentarza.",
-        "Najnowsze naruszenie stanowi uzupełnienie niedawnej fali cyberataków na całym świecie, które powiązano z pojawieniem się nowych, wyrafinowanych systemów sztucznej inteligencji, które mogą przeprowadzać ogromne kampanie hakerskie.",
-        "W dniach 24 i 25 grudnia firma doświadczyła „cyberwłamania” do cyfrowego środowiska testowego, w którym znajdują się jej modele Gemini – poinformowała w poście na blogu wiceprezes Google ds. inżynierii bezpieczeństwa Heather Adkins i szef bezpieczeństwa informacji Google Cloud Chris Betz."
-      ]
-    },
     {
       "id": "makro-5-ec48df",
       "entity_tag": "Unia Europejska",
@@ -1228,7 +1190,7 @@
       "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
       "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
         "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
@@ -1240,6 +1202,38 @@
         "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
         "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
         "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
+      ]
+    },
+    {
+      "id": "makro-6-a684d3",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Big Tech” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Google twierdzi, że podczas świątecznego hackowania skradziono najnowocześniejszy kod AI",
+      "original_title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "10:47",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Naruszenie to pogłębia falę cyberataków, które powiązano z rozwojem nowych, zaawansowanych systemów sztucznej inteligencji.",
+        "Gigant technologiczny twierdzi, że haker włamał się na platformę testową, aby uzyskać kody jednego z najnowszych systemów sztucznej inteligencji o nazwie Gemini 4 Hydrogen i jego najbardziej zaawansowanego modelu Gemini 4 Carbon.",
+        "Google twierdzi, że współpracuje z Federalnym Biurem Śledczym (FBI) nad „zbadaniem incydentu i zidentyfikowaniem napastnika”."
+      ],
+      "extended_paragraphs": [
+        "Naruszenie to pogłębia falę cyberataków, które powiązano z rozwojem nowych, zaawansowanych systemów sztucznej inteligencji.",
+        "Gigant technologiczny twierdzi, że haker włamał się na platformę testową, aby uzyskać kody jednego z najnowszych systemów sztucznej inteligencji o nazwie Gemini 4 Hydrogen i jego najbardziej zaawansowanego modelu Gemini 4 Carbon.",
+        "Google twierdzi, że współpracuje z Federalnym Biurem Śledczym (FBI) nad „zbadaniem incydentu i zidentyfikowaniem napastnika”. FBI odmówiło komentarza.",
+        "Najnowsze naruszenie stanowi uzupełnienie niedawnej fali cyberataków na całym świecie, które powiązano z pojawieniem się nowych, wyrafinowanych systemów sztucznej inteligencji, które mogą przeprowadzać ogromne kampanie hakerskie.",
+        "W dniach 24 i 25 grudnia firma doświadczyła „cyberwłamania” do cyfrowego środowiska testowego, w którym znajdują się jej modele Gemini – poinformowała w poście na blogu wiceprezes Google ds. inżynierii bezpieczeństwa Heather Adkins i szef bezpieczeństwa informacji Google Cloud Chris Betz."
       ]
     },
     {
@@ -1287,10 +1281,10 @@
       "original_title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "is_foreign": true,
       "lang": "EN",
-      "time": "15:10",
+      "time": "16:27",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
@@ -1343,7 +1337,39 @@
       ]
     },
     {
-      "id": "makro-6-3abe24",
+      "id": "makro-4-acfcff",
+      "entity_tag": "Meta Platforms (NASDAQ: META)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Big Tech” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Szef Meta AI przeprasza za używanie wulgaryzmów i nazywanie ludzi „głupiami” w nagraniach, które wyciekły",
+      "original_title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "15:32",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Alexandr Wang przeprosił za swój język i stwierdził, że jego komentarze zostały wyrwane „z kontekstu”.",
+        "sztucznej inteligencji w Meta, Alexandr Wang, przeprosił po tym, jak wyciekło nagranie, na którym uchwycono, jak nazywa ludzi „głupimi” i używa obraźliwych obelg na temat ludzkiej inteligencji podczas prywatnego wydarzenia.",
+        "Uwagi padły zeszłego lata podczas rekolekcji dla założycieli start-upów z Doliny Krzemowej."
+      ],
+      "extended_paragraphs": [
+        "Alexandr Wang przeprosił za swój język i stwierdził, że jego komentarze zostały wyrwane „z kontekstu”.",
+        "Dyrektor ds. sztucznej inteligencji w Meta, Alexandr Wang, przeprosił po tym, jak wyciekło nagranie, na którym uchwycono, jak nazywa ludzi „głupimi” i używa obraźliwych obelg na temat ludzkiej inteligencji podczas prywatnego wydarzenia.",
+        "Uwagi padły zeszłego lata podczas rekolekcji dla założycieli start-upów z Doliny Krzemowej. Dźwięk został uzyskany przez „The New York Times”, który opisał tę historię we wtorek, na zewnątrz.",
+        "Wang zasugerował również, że sztuczna inteligencja może przewyższać ludzi w biznesie, zmieniając sposób dystrybucji bogactwa.",
+        "Szef AI przeprosił za swój język, nazywając go „całkowicie głupim” i „błędnym” w X , external . W oświadczeniu przesłanym BBC przez Metę Wang powiedział, że poproszono go o „zbadanie prowokacyjnych scenariuszy” dotyczących przyszłości sztucznej inteligencji, a fragmenty zostały „wyraźnie wyrwane z kontekstu”."
+      ]
+    },
+    {
+      "id": "makro-7-3abe24",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "LOW",
@@ -1375,301 +1401,307 @@
         "We wrześniu badacz sztucznej inteligencji Jacob Coxon trafił na pierwsze strony gazet po odejściu z giganta AI Anthropic, twórcy chatbota Claude. Powiedział BBC: „Wierzę, że jeśli nie zwolnimy przy obecnym tempie postępu, istnieje duża szansa, że ​​w najbliższej przyszłości wszyscy możemy umrzeć”. To zdanie, które trzeba przeczytać dwa razy.",
         "Evan Hubinger, czołowy badacz bezpieczeństwa w firmie Anthropic, twierdzi, że istnieje ponad 10% szans, że sztuczna inteligencja „może zabić wszystkich ludzi” w ciągu następnej dekady."
       ]
-    },
-    {
-      "id": "makro-7-3e7fd7",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Dyskont Poundstretcher na krawędzi administracji",
-      "original_title": "Discount retailer Poundstretcher on brink of administration",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "16:18",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Firma ma teraz 10 dni roboczych na wytchnienie od wierzycieli, ponieważ nadal trwają poszukiwania nowego właściciela.",
-        "Firma zatrudniająca około 3000 pracowników twierdzi, że podjęła tę decyzję „przy pełnym wsparciu” swojego akcjonariusza, amerykańskiej firmy inwestycyjnej Fortress Investment Group.",
-        "Daje firmie 10 dni roboczych wytchnienia od wierzycieli, w miarę jak trwają wysiłki mające na celu znalezienie nowego właściciela."
-      ],
-      "extended_paragraphs": [
-        "Firma ma teraz 10 dni roboczych na wytchnienie od wierzycieli, ponieważ nadal trwają poszukiwania nowego właściciela.",
-        "Firma zatrudniająca około 3000 pracowników twierdzi, że podjęła tę decyzję „przy pełnym wsparciu” swojego akcjonariusza, amerykańskiej firmy inwestycyjnej Fortress Investment Group.",
-        "Daje firmie 10 dni roboczych wytchnienia od wierzycieli, w miarę jak trwają wysiłki mające na celu znalezienie nowego właściciela.",
-        "Opublikowano je kilka tygodni po tym, jak konkurencyjna sieć dyskontów Poundland została uratowana w ostatniej chwili przez inwestora z Blackburn, Salima Patela, w wyniku czego uratowano 10 500 miejsc pracy.",
-        "Poundstretcher ma około 300 sklepów i około 3000 pracowników w całej firmie, która obejmuje również centrum dystrybucyjne i siedzibę główną w Leicestershire."
-      ]
     }
   ],
   "tech": [
     {
-      "id": "tech-2-ffcd23",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "21 najlepszych start-upów z branży fintech, proptech i inteligentnych miast z Disrupt Startup Battlefield",
-      "original_title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:00",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": true,
-      "summary_points": [
-        "Co roku konkurs startupowy Battlefield TechCrunch przyciąga tysiące kandydatów.",
-        "Oto pełna lista 21 osób wybranych do Startup Battlefield 200 z branży fintech, proptech i inteligentnych miast wraz z informacją o tym, co czyni ich wyjątkowymi.",
-        "21 najlepszych startupów z branży fintech, proptech i inteligentnych miast z Disrupt Startup Battlefield Julie Bort 7:00 PST · 30 grudnia 2026 r. Każdego roku konkurs prezentacji Startup Battlefield TechCrunch przyciąga tysiące kandydatów."
-      ],
-      "extended_paragraphs": [
-        "Co roku konkurs startupowy Battlefield TechCrunch przyciąga tysiące kandydatów. Oto pełna lista 21 osób wybranych do Startup Battlefield 200 z branży fintech, proptech i inteligentnych miast wraz z informacją o tym, co czyni ich wyjątkowymi.",
-        "21 najlepszych startupów z branży fintech, proptech i inteligentnych miast z Disrupt Startup Battlefield Julie Bort 7:00 PST · 30 grudnia 2026 r. Każdego roku konkurs prezentacji Startup Battlefield TechCrunch przyciąga tysiące kandydatów. Rekrutujemy te zgłoszenia do 200 najlepszych uczestników, a spośród nich 20 najlepszych rywalizuje na dużej scenie o zwycięstwo, zabierając do domu Startup Battlefield Cup i nagrodę pieniężną w wysokości 100 000 dolarów.",
-        "Ale pozostałe 180 startupów również nas zachwyciło w swoich kategoriach. Każdy z nich rywalizował w swojej własnej konkurencji na boisku.",
-        "Oto pełna lista 21 osób wybranych do Startup Battlefield 200 z branży fintech, proptech i inteligentnych miast wraz z informacją o tym, co czyni ich wyjątkowymi.",
-        "Czym się zajmuje: Allin AI tworzy oprogramowanie dla zespołów ds. relacji inwestorskich, które pomaga spółkom publicznym zarządzać pozyskiwaniem funduszy, od identyfikacji inwestorów po śledzenie transakcji."
-      ]
-    },
-    {
-      "id": "tech-4-7ea9d5",
-      "entity_tag": "Meta Platforms (NASDAQ: META)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Meta Platforms (NASDAQ: META) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Meta przedstawia słoneczną historię o sztucznej inteligencji, ale prywatnie jej dyrektor ds. sztucznej inteligencji malował inny obraz",
-      "original_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:02",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Jeśli uważasz, że cokolwiek jest już prywatne, zapytaj Alexandra Wanga, jak mu mija dzień.",
-        "Meta sprzedaje słoneczną historię na temat sztucznej inteligencji, ale prywatnie jej dyrektor ds.",
-        "sztucznej inteligencji namalowała inny obraz Connie Loizos 16:02 czasu PST · 29 grudnia 2026 r. „The New York Times” doniósł we wtorek o prywatnych uwagach, jakie Alexandr Wang, 29-letni dyrektor ds."
-      ],
-      "extended_paragraphs": [
-        "Jeśli uważasz, że cokolwiek jest już prywatne, zapytaj Alexandra Wanga, jak mu mija dzień.",
-        "Meta sprzedaje słoneczną historię na temat sztucznej inteligencji, ale prywatnie jej dyrektor ds. sztucznej inteligencji namalowała inny obraz Connie Loizos 16:02 czasu PST · 29 grudnia 2026 r. „The New York Times” doniósł we wtorek o prywatnych uwagach, jakie Alexandr Wang, 29-letni dyrektor ds. sztucznej inteligencji w Meta, przedstawił założycielom startupów latem ubiegłego roku podczas wydarzenia zorganizowanego przez firmę inwestycyjną Greenoaks i różnią się one znacznie od tego, co mówił jego pracodawca.",
-        "Podczas gdy Mark Zuckerberg publicznie argumentował, że sztuczna inteligencja powinna raczej wzmacniać pracowników, a nie ich zastępować, Wang powiedział swoim słuchaczom, że sztuczna inteligencja będzie lepsza od ludzi w budowaniu przedsiębiorstw i że giganci technologiczni, tacy jak Meta, mogą wydrążyć gospodarkę. W prognozie, w którą Amerykanie mogą jeszcze trudniej uwierzyć, biorąc pod uwagę, jak rzadko Waszyngton się w czymkolwiek zgadza, powiedział, że rządy dokonają redystrybucji ogromnego bogactwa, które tworzy sztuczna inteligencja. „Może świat po prostu wygląda jak Norwegia czy coś” – powiedział, według nagrania, które uzyskał „Los Angeles Times”.",
-        "Dyskusja trwała około 45 minut i podczas niej Wang wyjaśnił, że dołączył do Meta częściowo ze strachu, że kilku gigantów AI osuszy resztę gospodarki i że woli być częścią tej zmiany, niż pozostać przez nią w tyle.",
-        "Wang przeprosił później w X za swój język, który obejmował między innymi nazywanie ludzi „głupimi” i „opóźnionymi”. Wang napisał: „To było całkowicie głupie i złe, i to moja wina”. Powiedział jednak, że „Los Angeles Times” użył fragmentów „wyraźnie wyrwanych z kontekstu” i chociaż poważnie podchodzi do ryzyka związanego ze sztuczną inteligencją, jest głęboko przekonany, że można je złagodzić."
-      ]
-    },
-    {
-      "id": "tech-7-686316",
+      "id": "tech-1-abf62c",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
-      "market_impact": "MEDIUM",
+      "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Dlaczego telefon grzeje się podczas ładowania? Na to uważaj",
+      "title": "1,5 roku wystarczyło, by zapoczątkować fuzję. Firma z Chin pokazuje, jak dostarczać energii na miarę XXI wieku",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:00",
+      "time": "20:03",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/pierwsza-plazma-novafusion-fuzja-energia",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/plazma-novax.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": true,
+      "summary_points": [
+        "Chińska firma NovaFusionX poinformowała o osiągnięciu kluczowego etapu w działaniach mających na celu rozwój kompaktowych reaktorów fuzyjnych.",
+        "Jej eksperymentalne urządzenie Nova-1 po raz pierwszy wygenerowało plazmę, przechodząc tym samym z fazy budowy i integracji podzespołów do właściwych badań fizycznych.",
+        "W przyszłości takie działania mają wyznaczać kierunek rozwoju energetyki jądrowej."
+      ],
+      "extended_paragraphs": [
+        "Chińska firma NovaFusionX poinformowała o osiągnięciu kluczowego etapu w działaniach mających na celu rozwój kompaktowych reaktorów fuzyjnych. Jej eksperymentalne urządzenie Nova-1 po raz pierwszy wygenerowało plazmę, przechodząc tym samym z fazy budowy i integracji podzespołów do właściwych badań fizycznych. W przyszłości takie działania mają wyznaczać kierunek rozwoju energetyki jądrowej. Konstrukcja urządzenia zajęła około 18 miesięcy. […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ 1,5 roku wystarczyło, by zapoczątkować fuzję. Firma z Chin pokazuje, jak dostarczać energii na miarę XXI wieku \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Konstrukcja urządzenia zajęła około 18 miesięcy. Cztery główne podsystemy reaktora obejmują układ próżniowy z komorą kwarcową, wysokowydajne zasilanie impulsowe, modułowy system magnesów wysokiego pola, a także precyzyjny system sterowania i akwizycji danych. Inżynierowie zintegrowali również układy dostarczania paliwa i diagnostyki plazmy.",
+        "Czytaj też: Pomysł sprzed 70 lat może zmienić energetykę. Oto fuzja jądrowa bez ekstremalnych temperatur",
+        "Nova-1 powstaje w oparciu o koncepcję FRC-SMR ( Field-Reversed Configuration Small Modular Reactor ), czyli kompaktowego reaktora modułowego wykorzystującego konfigurację z odwróconym polem magnetycznym. Takie podejście różni się od najbardziej rozpowszechnionej koncepcji tokamaków, w których plazma jest utrzymywana w charakterystycznej komorze o kształcie pierścienia. W rozwiązaniu FRC wykorzystuje się zamkniętą konfigurację pola magnetycznego, umożliwiającą uzyskanie wysokiego ciśnienia plazmy przy stosunkowo niewielkich rozmiarach urządzenia.",
+        "Według założeń NovaFusionX konstrukcja rdzenia może mieć rozmiary porównywalne z wagonem szybkiej kolei. Firma zakłada, iż pojedyncza jednostka będzie w stanie dostarczać energię elektryczną na poziomie kilkudziesięciu megawatów. Takie parametry mogłyby pozwolić na instalowanie reaktorów bezpośrednio w pobliżu odbiorców energii, zamiast budowania wielkich elektrowni przesyłających prąd na znaczne odległości."
+      ]
+    },
+    {
+      "id": "tech-2-5cfe78",
+      "entity_tag": "GPW w Warszawie",
+      "sector": "Rynek Kapitałowy",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół GPW w Warszawie (Rynek Kapitałowy) (kluczowe liczby: 1,5 miliarda dolarów, 20%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "1,5 miliarda dolarów",
+        "20%"
+      ],
+      "title": "Czy Kalshi jest przeciwny temu chłopcu?",
+      "original_title": "Is Kalshi stacked against the little guy?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:49",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Kalshi twierdzi, że wszyscy mają sprawiedliwy wpływ, ale dochodzenie „Wall Street Journal” sugeruje, że niektórzy gracze mają dużą przewagę.",
+        "Czy Kalshi jest przeciwny temu chłopcu?",
+        "Connie Loizos 10:49 PST · 30 grudnia 2026 Komunikat rynku prognostycznego Kalshi był od początku prosty."
+      ],
+      "extended_paragraphs": [
+        "Kalshi twierdzi, że wszyscy mają sprawiedliwy wpływ, ale dochodzenie „Wall Street Journal” sugeruje, że niektórzy gracze mają dużą przewagę.",
+        "Czy Kalshi jest przeciwny temu chłopcu? Connie Loizos 10:49 PST · 30 grudnia 2026 Komunikat rynku prognostycznego Kalshi był od początku prosty. To miejsce, w którym można handlować, a nie uprawiać hazard i w przeciwieństwie do bukmacherów nie blokuje zwycięzców.",
+        "Jednak nowe dochodzenie dziennika Wall Street Journal, z którego wynika, że ​​Kalshi jest obecnie wart więcej niż trzy największe amerykańskie firmy kasynowe notowane na giełdzie razem wzięte, komplikuje tę narrację. Duże firmy handlowe na platformie potrafią rozpoznać ludzi, którzy są dobrzy w wygrywaniu parlayów (zakłady długoterminowe, które łączą kilka przewidywań w jedno) i po prostu odmawiają stawiania zakładów przeciwko nim. Sześć z tych firm powiedziało dziennikowi „Journal”, że właśnie tak robią. Kalshi udostępnia także swoim największym traderom superszybkie dane sportowe za darmo, pomagając im zyskać przewagę nad wszystkimi innymi.",
+        "Tymczasem zwykli użytkownicy obstawiają głównie za pośrednictwem aplikacji lub strony internetowej Kalshi, gdzie nie mogą zobaczyć, kto jest po drugiej stronie ani czy ta strona ma lepsze dane od nich. W grę wchodzą duże pieniądze. Według zewnętrznego dostawcy danych, Predict Charts, zakłady Parlay wygenerowały w tym roku ponad 20% przychodów firmy z opłat za zakłady, a handlowcy detaliczni stracili na nich w zeszłym roku co najmniej 1,5 miliarda dolarów, jak podaje dziennik.",
+        "Kalshi stanowczo odrzuca pogląd, że jego najwięksi inwestorzy mają przewagę. „Żadny z kontrahentów nie zapewnia strukturalnej przewagi” – powiedziała dziennikowi „Journal” rzeczniczka Elisabeth Diana. Każdy może być animatorem rynku, powiedziała firmie outlet."
+      ]
+    },
+    {
+      "id": "tech-4-9dfcf0",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Najgorsze hacki, naruszenia i cyberataki 2026 roku",
+      "original_title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:05",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Od masowego naruszenia bezpieczeństwa danych DOGE i naruszenia infrastruktury krytycznej po włamania do agencji federalnych – oto najbardziej szkodliwe incydenty związane z bezpieczeństwem i naruszenia bezpieczeństwa danych w 2026 r. Najgorsze hacki, naruszenia i cyberataki w 2026 r. Zack Whittaker 9:05 PST · 30 grudnia 2026 r. Czy wszystko w porządku?",
+        "Po trudnym roku w cyberbezpieczeństwie nawet liderzy cyberbezpieczeństwa nie są w porządku.",
+        "Dzięki ogromnemu wzrostowi liczby cyberataków rok 2026 pokazał wyraźnie, że cyberataki nie stanowią już drugorzędnego problemu."
+      ],
+      "extended_paragraphs": [
+        "Od masowego naruszenia bezpieczeństwa danych DOGE i naruszenia infrastruktury krytycznej po włamania do agencji federalnych – oto najbardziej szkodliwe incydenty związane z bezpieczeństwem i naruszenia bezpieczeństwa danych w 2026 r.",
+        "Najgorsze hacki, naruszenia i cyberataki w 2026 r. Zack Whittaker 9:05 PST · 30 grudnia 2026 r. Czy wszystko w porządku? Czy ktoś ma się dobrze? Po trudnym roku w cyberbezpieczeństwie nawet liderzy cyberbezpieczeństwa nie są w porządku.",
+        "Dzięki ogromnemu wzrostowi liczby cyberataków rok 2026 pokazał wyraźnie, że cyberataki nie stanowią już drugorzędnego problemu. Obecnie bezpieczeństwo jest głównym tematem wielu rozmów i wplecionym w niemal każdy ważny temat roku.",
+        "Nierówności są nadal powszechne, klimat się pogarsza i wydaje się, że jesteśmy o jedno podejrzane kichnięcie od kolejnej globalnej pandemii.",
+        "Jednak pod tym wszystkim przepływa prąd cyfrowy, który dotyka wszystkiego: wojny toczą się zarówno na frontach cyfrowych, jak i fizycznych; rządy wykorzystują przeciwko sobie dane obywateli; botnety po cichu podważają instytucje demokratyczne; hakerzy z państw narodowych atakują infrastrukturę cywilną, od sieci energetycznych po systemy wodne; i gangi zajmujące się oprogramowaniem ransomware przetrzymują firmy i instytucje jako zakładników w celu uzyskania ogromnych wypłat. Dzięki pojawieniu się sztucznej inteligencji ataki stają się teraz odważniejsze, bardziej destrukcyjne i trudniejsze do powstrzymania."
+      ]
+    },
+    {
+      "id": "tech-6-9a2b68",
+      "entity_tag": "Ropa Naftowa",
+      "sector": "Surowce Energetyczne",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Ropa Naftowa (Surowce Energetyczne) (kluczowe liczby: 2 miliardy dolarów, 12 miliardów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "2 miliardy dolarów",
+        "12 miliardów dolarów"
+      ],
+      "title": "Energia geotermalna obiecuje rozpocząć przebudowę sieci w 2027 r",
+      "original_title": "Geothermal promises to start reshaping the grid in 2027",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:45",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Energia geotermalna poczyniła duże postępy w zeszłym roku, przygotowując ją na wielki rok 2027.",
+        "Energia geotermalna obiecuje rozpocząć przebudowę sieci w 2027 r. Tim De Chant 8:45 PST · 30 grudnia 2026 Energia geotermalna poczyniła ogromne postępy w ciągu ostatniego roku, a start-upy wwiercały się głębiej w ziemię i sięgały po coraz gorętsze skały w poszukiwaniu czystej energii dostępnej przez całą dobę.",
+        "Nadchodzący rok zapowiada się przełomowy dla energii geotermalnej."
+      ],
+      "extended_paragraphs": [
+        "Energia geotermalna poczyniła duże postępy w zeszłym roku, przygotowując ją na wielki rok 2027.",
+        "Energia geotermalna obiecuje rozpocząć przebudowę sieci w 2027 r. Tim De Chant 8:45 PST · 30 grudnia 2026 Energia geotermalna poczyniła ogromne postępy w ciągu ostatniego roku, a start-upy wwiercały się głębiej w ziemię i sięgały po coraz gorętsze skały w poszukiwaniu czystej energii dostępnej przez całą dobę. Nadchodzący rok zapowiada się przełomowy dla energii geotermalnej.",
+        "Nie będzie przesadą stwierdzenie, że potencjał tej technologii jest ogromny. Według National Laboratory of the Rockies w samych Stanach Zjednoczonych energia geotermalna może wygenerować od 26 do 57 terawatów energii elektrycznej. To od 20 do 45 razy więcej niż obecna moc wytwórcza całego kraju.",
+        "Nic dziwnego, że branża technologiczna, obecnie walcząca o znalezienie zasilania dla swoich centrów danych AI, stanęła za nim.",
+        "Niewiele firm opowiada historię powstania geotermii lepiej niż Fervo Energy. Startup powstał w 2017 roku w oparciu o założenie, że techniki wierceń zapożyczone z ropy i gazu odblokują nowe, ogromne źródła energii, zaczynając od zachodnich Stanów Zjednoczonych."
+      ]
+    },
+    {
+      "id": "tech-3-c31134",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "sector": "Big Tech",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Galaxy S27 Ultra pojawi się w odważnym kolorze. Wiemy nawet kiedy",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/galaxy-s27-data-premiery-kolory",
+      "image_url": "https://konto.chip.pl/uploads/2026/02/samsung-galaxy-s26-premiera-11.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Końcówka roku to już tradycyjnie czas największych przecieków na temat kolejnych flagowców Samsunga.",
+        "Do tej pory doniesienia zdradziły nam całkiem sporo, ale jak widać nadal nie wszystko, bo najnowsze plotki dostarczyły nam nieznanych dotąd szczegółów.",
+        "Zwłaszcza jeśli chodzi datę premiery, a także warianty kolorystyczne."
+      ],
+      "extended_paragraphs": [
+        "Końcówka roku to już tradycyjnie czas największych przecieków na temat kolejnych flagowców Samsunga. Do tej pory doniesienia zdradziły nam całkiem sporo, ale jak widać nadal nie wszystko, bo najnowsze plotki dostarczyły nam nieznanych dotąd szczegółów. Zwłaszcza jeśli chodzi datę premiery, a także warianty kolorystyczne. Przyjrzyjmy się więc bliżej, co na nowy rok przygotuje dla nas […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Galaxy S27 Ultra pojawi się w odważnym kolorze. Wiemy nawet kiedy \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Czas już zapisywać datę w kalendarzu? Według informacji, do których dotarł serwis SamMobile , kolejna konferencja Galaxy Unpacked odbędzie się 17 lutego 2027 roku. Termin ten potwierdza również Evan Blass, choć sam ogranicza się do wskazania lutego jako miesiąca premiery, więc wspomniana data niekoniecznie musi być prawdziwa. Jednak na pewno jest prawdopodobna, bo pasuje do dotychczasowego harmonogramu producenta – Galaxy S24 zadebiutował 17 stycznia 2024 roku, Galaxy S25 pojawił się 22 stycznia 2025 roku, a tegoroczna seria Galaxy S26 została przesunięta na 25 lutego. Powrót do połowy lutego oznacza więc lekkie przyspieszenie względem poprzedniej generacji.",
+        "Podczas lutowego wydarzenia zobaczymy nie trzy, a cztery flagowe smartfony: bazowego Galaxy S27, większego Galaxy S27+, topowego Galaxy S27 Ultra oraz zupełnie nową pozycję – Galaxy S27 Pro. Jeśli śledzicie na bieżąco plotki związane z tą serią, to nie jest dla was żadna nowość. O modelu Pro mówi się już od miesięcy. Wiemy więc, że Samsung nieco nas nim rozczaruje. Wcześniej spodziewaliśmy się, że wzorem Apple’a, południowokoreański gigant zaoferuje nam mniejszą alternatywę dla ultraflagowca. Tymczasem S27 Pro będzie raczej czymś pośrednim, choć jego plotkowana cena będzie niewiele mniejsza od tego, co przyjdzie zapłacić za najdroższego smartfona z serii.",
+        "Czytaj też: Zapłacimy więcej za Galaxy S27, a dostaniemy mniej? Samsung może mocno rozczarować fanów",
+        "Te doniesienia pokrywają się z wcześniejszym przeciekiem od Ice Universe, który wspominał o czerni, błękicie, jasnym różu oraz bieli. Najnowsze informacje po prostu podają oficjalne nazwy i dorzucają piątą opcję – wspomnianą malinę – która według przewidywań ma być wariantem limitowanym, dostępnym wyłącznie w oficjalnym sklepie internetowym Samsung.com. To już sprawdzona strategia producenta, który od kilku generacji zachowuje najbardziej odważne kolory dla własnej dystrybucji bezpośredniej."
+      ]
+    },
+    {
+      "id": "tech-5-88ed30",
+      "entity_tag": "NVIDIA (NASDAQ: NVDA)",
+      "sector": "Półprzewodniki & AI",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół NVIDIA (NASDAQ: NVDA) (Półprzewodniki & AI) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Zaufasz chińskiej karcie graficznej? Moore Threads da ci 96 GB VRAM-u",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:30",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2026/12/moore-threads-mtt-s180-z-96-gb-vram-pokazana",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/moore-threads-karta-z-chin.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Na rynku kart graficznych sytuacja jest prosta, nawet jeśli NVIDIA przechodzi teraz najgorszy moment pod względem wizerunkowym ze względu na polityczne zawirowania.",
+        "Gracze, jeśli stać ich na kupienie nieznośnie drogich kart, częściej wybierają kartę graficzną NVIDII niż AMD czy Intela.",
+        "Moore Threads S180 może być powiewem świeżości."
+      ],
+      "extended_paragraphs": [
+        "Na rynku kart graficznych sytuacja jest prosta, nawet jeśli NVIDIA przechodzi teraz najgorszy moment pod względem wizerunkowym ze względu na polityczne zawirowania. Gracze, jeśli stać ich na kupienie nieznośnie drogich kart, częściej wybierają kartę graficzną NVIDII niż AMD czy Intela. Moore Threads S180 może być powiewem świeżości. O chińskich kartach graficznych piszemy co najmniej kilka […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Zaufasz chińskiej karcie graficznej? Moore Threads da ci 96 GB VRAM-u \" ? Dodaj CHIP.pl do preferowanych źródeł w Google O chińskich kartach graficznych piszemy co najmniej kilka razy w roku. Przed laty obiektem zastanowienia był projekt Fenghua 1 , a w jego ramach powstały układy zastosowane w serwerach. Potem projektem, który miał powalczyć z globalną konkurencją, były rozwiązania Muxi . Producent produkuje teraz akceleratory GPU nastawione na pracę z AI.",
+        "W 2023 roku pisaliśmy o tym, że Chińczycy masowo rozmontowują karty RTX 4090 , a kontrowersją ostatnich miesięcy jest sytuacja z Megaspeed, które miało importować do Chin najnowsze karty NVIDII, by te najpewniej pomagały w trenowaniu modeli AI. Wydaje się, że obecnie celem budowania chińskich kart graficznych jest wdrażanie ich do rozwoju sztucznej inteligencji. Moore Threads S180 może jednak być nadzieją dla graczy i to nie tylko tych z Chin.",
+        "Dotychczas w karcie przeznaczonej dla konsumentów mogliśmy otrzymać maksymalnie 32 GB VRAM-u. NVIDIA GeForce RTX 5090 z taką ilością pamięci zdążył jednak odjechać od cen dostępnych dla większości konsumentów, gdyż obecnie te karty kosztują około 40 tysięcy złotych i nic nie zapowiada tego, by te ceny miały spaść. Układ Lushan GPU w formie karty graficznej Moore Threads MTT S180 może zmienić tę sytuację, o ile wyjdzie poza Chiny.",
+        "W środku zastosowano komorę parową o powierzchni 938 520 mm². Wspomagają ją trzy wentylatory oraz system ciepłowodów. Do zasilania wykorzystywana jest najpewniej jedna, 16-pinowa wtyczka. To wszystko przy zajmowaniu 2,5 slotu w gnieździe PCIe."
+      ]
+    },
+    {
+      "id": "tech-7-710caf",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Nie podawaj gościom hasła do Wi-Fi. Jest lepsze rozwiązanie",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:00",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/dlaczego-telefon-grzeje-sie-podczas-ladowania-na-to-uwazaj",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/09/Depositphotos_883872636_L.jpg",
+      "source_url": "https://antyweb.pl/nie-podawaj-gosciom-hasla-do-wi-fi-jest-lepsze-rozwiazanie",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/10/siec-iot-w-routerze-jak-oddzielic-urzadzenia-smart-home-3.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Ciepły telefon to norma, gorący to już problem.",
-        "Te 5 nawyków najszybciej przegrzewa baterię.",
-        "Kiedy wzrost temperatury smartfona podczas ładowania powinien zacząć nas martwić?"
+        "Goście bardzo często pytają o hasło do sieci, ale udostępnienie im takowego niesie sporo zagrożeń.",
+        "Jakie są inne rozwiązania?",
+        "Najprostsza metoda to oddzielna sieć dla gości, czyli własna nazwa i własne hasło."
       ],
       "extended_paragraphs": [
-        "Ciepły telefon to norma, gorący to już problem. Te 5 nawyków najszybciej przegrzewa baterię.",
-        "Kiedy wzrost temperatury smartfona podczas ładowania powinien zacząć nas martwić? Jest kilka sytuacji, gdy należy natychmiast odłączyć urządzenie z gniazdka, a także czynniki, które mogą sprawić, że nasz telefon stanie się niebezpiecznie gorący.",
-        "Jeżeli wasz telefon wspiera technologię szybkiego ładowania , to na pewno kojarzycie taką sytuację - podłączacie urządzenie do ładowarki, a po kilku minutach jego obudowa jest wyraźnie ciepła. W zdecydowanej większości przypadków nie jest to powód do niepokoju, a jedynie konsekwencja praw fizyki, w których nadmiar energii zamieniany jest w ciepło. Nasze urządzenia są przystosowane do takich sytuacji, ale istnieje wyraźna granica między \"ciepłym\", a \"niebezpiecznie gorącym\" - w tej drugiej sytuacji są już powody do obaw i konieczność działania.",
-        "Zacznijmy jednak od podstaw, czyli od tego skąd bierze się ciepło podczas ładowania. Gdy podłączamy ładowarkę do gniazdka i do telefonu, rozpoczyna się proces dostarczania energii do akumulatora w naszym smartfonie. Ta część energii, która nie zamienia się w energię przechowywaną w ogniwie ucieka w postaci ciepła. Wraz z postępem ładowania rośnie opór stawiany przez baterię, dlatego też systemy zarządzania energią stopniowo modyfikują i spowalniają proces ładowania. Choć dedykowane układy dbają o bezpieczeństwo, to do pewnego stopnia nagrzewanie się obudowy jest normalnym zjawiskiem.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Problem zaczyna się w momencie, gdy smartfon robi się na tyle gorący, że nie da się go chwycić w rękę lub sprawia to mocny dyskomfort. Zbyt wysoka temperatura znacząco przyspiesza degradację elektroniki i samej baterii, przez co systemy bezpieczeństwa uruchamiają wtenczas specjalne procedury. Ograniczana jest wydajność procesora, ekran robi się ciemniejszy, ładowanie jest spowalniane a nawet całkowicie przerywane - może nawet dojść do wyłączenia telefonu. W takiej sytuacji trzeba natychmiast odłączyć telefon od ładowarki, a jeżeli zaczyna wydobywać się z niego dziwny zapach lub pojawia się dym lub syczenie - najlepiej wynieść go np. na zewnątrz za pomocą niereaktywnego narzędzia. Niewielkie pożary z kolei można ugasić za pomocą wody lub gaśnicą klasy ABC."
+        "Goście bardzo często pytają o hasło do sieci, ale udostępnienie im takowego niesie sporo zagrożeń. Jakie są inne rozwiązania?",
+        "Najprostsza metoda to oddzielna sieć dla gości, czyli własna nazwa i własne hasło. Dzięki niej odwiedzający łączą się z internetem, a domowa sieć zostaje zamknięta. Jest jeden haczyk: nie każde rozwiązanie izoluje gości od reszty domowych urządzeń.",
+        "Kiedy w domu pojawiają się znajomi albo rodzina, pytanie o Wi-Fi pada zwykle w pierwszych minutach. Wielu osobom nie jest nawet wygodnie, nie mówiąc, że to niewskazane podawać hasło do sieci, w której działają telefony, komputery, telewizory smart i kamery monitoringu. Wpisanie go w cudzym telefonie oznacza, że kolejne urządzenie dołącza do tej samej sieci co cała domowa elektronika. Odizolowanie gości ogranicza też ryzyko związane ze starszymi urządzeniami podłączonymi do domowej sieci.",
+        "Rozwiązaniem jest oddzielna sieć gościnna. Większość nowoczesnych routerów ma taką funkcję wbudowaną. Można w niej ustawić własną nazwę i hasło. Niektóre modele generują też kod QR, który wystarczy zeskanować telefonem, by się połączyć bez przepisywania znaków lub udostępnić zapamiętane hasło z telefonu na telefon.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Wbudowana w router sieć gościnna - plusy To najlepsza opcja, jeśli router ją oferuje. Taka sieć działa jako wirtualnie odseparowana od głównej. W zależności od możliwości routera i dostępnych ustawień izolacji goście nie widzą urządzeń domowników i nie mogą się z nimi łączyć. Różnica jest zasadnicza: nie chodzi tylko o inne hasło, ale o faktyczne odcięcie od reszty sprzętu."
       ]
     },
     {
-      "id": "tech-8-a9066c",
+      "id": "tech-8-93733d",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Klienci zapłacili cenę za rosnące problemy firm zajmujących się inteligentnymi gadżetami w 2026 r",
-      "original_title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "title": "Czy perkusistom grozi większe ryzyko śmierci? Analiza klątwy Spinal Tap",
+      "original_title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:00",
+      "time": "21:07",
       "source": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "source_url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
       "image_source": "Fot. / Źródło: Ars Technica",
       "lead_story": false,
       "summary_points": [
-        "Op-ed: Lodówka powinna utrzymywać niską temperaturę żywności, nawet bez najnowszego oprogramowania.",
-        "Częścią wyzwania jest to, że urządzenia takie jak podłączone do sieci lodówki i szklanki wciąż dopiero raczkują w porównaniu z niektórymi innymi technologiami konsumenckimi.",
-        "Sprzedawcy nieustannie zastanawiają się, jak utrzymać te produkty i swoją działalność."
+        "„Każdego roku dziesiątki osób ulega samozapłonowi, po prostu nie jest to powszechnie zgłaszane”.",
+        "Ale czy Grim Reaper naprawdę wyróżnia heavymetalowych perkusistów bardziej niż pozostałych członków zespołu?",
+        "Dociekliwe umysły muszą wiedzieć – jak dociekliwe umysły Keitha Penningtona (Metropolitan State University) i Leo Schmallenbacha (Uniwersytet w Mannheim), autorów nowego badania opublikowanego w bożonarodzeniowym numerze British Medical Journal."
       ],
       "extended_paragraphs": [
-        "Op-ed: Lodówka powinna utrzymywać niską temperaturę żywności, nawet bez najnowszego oprogramowania.",
-        "Częścią wyzwania jest to, że urządzenia takie jak podłączone do sieci lodówki i szklanki wciąż dopiero raczkują w porównaniu z niektórymi innymi technologiami konsumenckimi. Sprzedawcy nieustannie zastanawiają się, jak utrzymać te produkty i swoją działalność. Stawiając czoła przeszkodom występującym w całej branży, takim jak zarządzanie i skalowanie infrastruktury, aktualizowanie własnego oprogramowania i generowanie przychodów, niektóre z tych firm zmusiły klientów do wzięcia na siebie ciężaru własnych problemów związanych z rozwojem.",
-        "Czasami aktualizacje oprogramowania udostępniają właścicielom inteligentnych gadżetów nowe, ekscytujące funkcje lub poprawiają funkcjonalność. Zrozumiałe jest, że aktualizacje mogą czasami wprowadzać błędy lub wady. Można je z pewnością wybaczyć, jeśli producent zajmie się nimi szybko i skutecznie, z jasnym wyjaśnieniem dla klientów. Ale kiedy aktualizacja blokuje urządzenia, zastanawiamy się, czy wybór głupiej wersji nie byłby mądrzejszy.",
-        "Inteligentne gadżety powinny nadal spełniać swoje podstawowe zadanie, gdy aktualizacje się nie powiodą. Inaczej było we wrześniu, kiedy zła aktualizacja oprogramowania sprzętowego spowodowała brak zasilania niektórych lodówek Samsung Bespoke AI w Korei. Leki były zagrożone, a żywność zepsuta tuż przed Chuseok, koreańskim świętem żniw. Niektóre lodówki miały mniej niż rok. Firma Samsung poinformowała mnie wówczas, że przyczyną problemu był „błąd podczas wewnętrznych testów firmy Samsung związany z aktualizacją oprogramowania lodówki”.",
-        "Samsung nie wyjaśnił jednak, w jaki sposób zapobiegnie występowaniu podobnych problemów w przyszłości. Jednym ze sposobów byłoby zapewnienie, że lodówka podłączona do prądu zawsze pozostanie zimna, nawet jeśli za kulisami występuje problem z technologią Samsunga."
-      ]
-    },
-    {
-      "id": "tech-1-d5c9f9",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Testuję Teufel Musicstation. Radio nie tylko FM, odtwarzacz nie tylko płyt CD",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/testuje-teufel-musicstation-opinia-cena",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/teufel-musicstation-test-34.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "W świecie odtwarzaczy multimedialnych nie brakuje ciekawych sprzętów.",
-        "Teufel Musicstation jest jednym z tych, który ma pomóc odtworzyć niemal wszystko z niemal każdego źródła.",
-        "Jeśli z muzyką spędzacie chwile w domu, a jednocześnie nie chcecie lub nie możecie postawić na duży, przestrzenny system, to jest to sprzęt warty waszej uwagi."
-      ],
-      "extended_paragraphs": [
-        "W świecie odtwarzaczy multimedialnych nie brakuje ciekawych sprzętów. Teufel Musicstation jest jednym z tych, który ma pomóc odtworzyć niemal wszystko z niemal każdego źródła. Jeśli z muzyką spędzacie chwile w domu, a jednocześnie nie chcecie lub nie możecie postawić na duży, przestrzenny system, to jest to sprzęt warty waszej uwagi. Nie jest przy tym pozbawiony […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Testuję Teufel Musicstation. Radio nie tylko FM, odtwarzacz nie tylko płyt CD \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Nie jestem melomanem i moje wieczory po pracy spędzam raczej w towarzystwie YouTube, a nie z muzyką z płyt CD. Rozumiem jednak osoby, które mają większy niż ja sentyment do swojej muzyki, nie tylko tej w formie fizycznej, ale i odtwarzanej za pośrednictwem serwisów streamingowych.",
-        "Dla takich osób powstało coś, co w sklepach najczęściej określa się mianem radia internetowego. Choć takie urządzenia mają funkcję radia (zarówno FM, jak i DAB+), tak przede wszystkim są sposobem na odtworzenie muzyki ze źródeł cyfrowych poprzez połączenie Bluetooth, USB czy z pomocą aplikacji towarzyszących smartfonom.",
-        "Teufel Musicstation jest teraz w szczególnym położeniu. W obliczu nawracającej mody na kupno płyt CD, jego cena spadła i bez problemu da się go kupić za około 1500 złotych. W tej cenie nie ma licznej konkurencji – można pod nią podpiąć Pure Evoke Home II czy Imperial DABMAN i560 CD. Sprzęt marki Teufel ma przy nich swoje lata, ale w tej kategorii nie ma to aż tak dużego znaczenia. Czy będąc tańszy o połowę od swojej ceny wyjściowej jest dobrym wyborem? Przekonajmy się!",
-        "Teufel Musicstation rozmiarem przypomina mały soundbar, tylko jest od niego o połowę wyższy. Przy długości 53,4 cm ma 18,4 cm wysokości i nieco ponad 10 cm szerokości. Powinien bez problemu odnaleźć się na dowolnej półce w domu. A jeśli nie na półce, to zawieszony na ścianie. Przy masie 4,9 kilograma producent pomyślał o dodaniu plastikowego elementu obudowy, który może posłużyć za wieszak dla konstrukcji."
-      ]
-    },
-    {
-      "id": "tech-3-2a69cc",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Ducati sprzeda ci motocykl ze skrzynią pełną nielegalnych części",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "13:56",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/ducati-panigale-v4-r-replica",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/ducati-panigale-v4-r-replica-9.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "W zestawie z fabrycznie nowym motocyklem raczej nie spodziewałbym się zaślepek na miejsca montażu lusterek czy uchwytu tablicy rejestracyjnej.",
-        "Trudno jednak o bardziej wymowny sposób zakomunikowania klientowi, że droga publiczna jest tylko jednym z miejsc, w których producent widzi swoją maszynę.",
-        "Na taki pomysł wpadło właśnie Ducati."
-      ],
-      "extended_paragraphs": [
-        "W zestawie z fabrycznie nowym motocyklem raczej nie spodziewałbym się zaślepek na miejsca montażu lusterek czy uchwytu tablicy rejestracyjnej. Trudno jednak o bardziej wymowny sposób zakomunikowania klientowi, że droga publiczna jest tylko jednym z miejsc, w których producent widzi swoją maszynę. Na taki pomysł wpadło właśnie Ducati. Włoska firma pokazała 15 grudnia w Bolonii dwie […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Ducati sprzeda ci motocykl ze skrzynią pełną nielegalnych części \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Włoska firma pokazała 15 grudnia w Bolonii dwie kolekcjonerskie odmiany Panigale V4 R, upamiętniające tytuły mistrzowskie Marca Márqueza w MotoGP oraz Nicolò Bulegi w WorldSBK. Chociaż obie wyróżniają się specjalnym malowaniem i autografami zawodników, to znacznie ciekawsze rzeczy kryją się w wyposażeniu, które otrzymają ich przyszli właściciele.",
-        "Ducati dostarczy motocykle w specjalnych drewnianych skrzyniach wraz z dodatkowym zestawem wyposażenia. Wśród akcesoriów znajdziemy kompletny tytanowy układ wydechowy Akrapovič, pasującą do niego karbonową owiewkę, wyścigowy korek wlewu paliwa, pokrywę sprzęgła, kanały chłodzące przednie hamulce oraz wspomniane zaślepki. Wszystkie te części producent przeznaczył wyłącznie do użytku na zamkniętym torze, a nie drogach publicznych.",
-        "Czytaj też: Przeliczyłem osiągi chińskiego supermotocykla. Ducati nie ma już nad nim wyraźnej przewagi",
-        "W konfiguracji drogowej czterocylindrowy silnik Desmosedici Stradale R o pojemności 998 cm³ generuje 218 KM przy 15750 obr./min oraz 114,5 Nm przy 12000 obr./min. Wyścigowy układ wydechowy pozwala jednak według Ducati osiągnąć 235 KM, a zastosowanie specjalnego oleju opracowanego we współpracy z Shellem podnosi tę wartość do około 239 KM."
-      ]
-    },
-    {
-      "id": "tech-5-9b0069",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Niby zwykła kula, ale w środku pracuje kamera. Ta specjalnie nagrywa wszystko niewyraźnie. Po co?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "11:30",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/ta-zwykla-kula-to-tak-naprawde-kamera-fluxcam",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/FluxCam-chip.pl-1.jpeg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "W naszych czasach mamy poważny problem z kamerami, bo nie są to już tylko obiekty służące ochronie mienia, tylko znajdują się na każdym kroku i wszystkie są podłączone do internetu.",
-        "Smartfony, lodówki, okulary, a zaraz nawet AirPodsy, wszędzie są wciskane obiektywy, zbliżając nas do zrównania się z fabułą Black Mirror.",
-        "I nie tylko w tym się różni od innych, ona nie potrzebuje zewnętrznego zasilania, poradzi sobie sama."
-      ],
-      "extended_paragraphs": [
-        "W naszych czasach mamy poważny problem z kamerami, bo nie są to już tylko obiekty służące ochronie mienia, tylko znajdują się na każdym kroku i wszystkie są podłączone do internetu. Smartfony, lodówki, okulary, a zaraz nawet AirPodsy, wszędzie są wciskane obiektywy, zbliżając nas do zrównania się z fabułą Black Mirror. Zespół naukowców z Columbia University, […]",
-        "powrót Tech Testy Moto Nauka Publicystyka cave via YouTube",
-        "Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Specjaliści z amerykańskiej uczelni zaprezentowali kamerę, która nie przypomina żadnej jaką do tej pory widzieliście. I nie tylko w tym się różni od innych, ona nie potrzebuje zewnętrznego zasilania, poradzi sobie sama. Co więcej, z jej obrazu nie odczytamy także ludzkiej twarzy, lecz tak właśnie ma być.",
-        "Uczucie ciągłego monitorowania nie jest niestety wymysłem waszej wyobraźni, nie trzeba się obawiać, że coś się zaczyna mieszać w waszych głowach. Te ustrojstwa są już na każdym kroku, a w Stanach Zjednoczonych dzieje się już tak źle , że ludzie dosłownie zaczęli te urządzenia niszczyć . Niestety one i tak znajdują sposób, żeby jakoś się do nas dobrać i teraz pojawiają nawet w okularach.",
-        "Czytaj też: Polski twórca stworzył aplikację, która ochroni przed kamerami smart okularów"
-      ]
-    },
-    {
-      "id": "tech-6-c533c1",
-      "entity_tag": "Meta Platforms (NASDAQ: META)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Meta Platforms (NASDAQ: META) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Kopaliśmy, dręczyliśmy, publikowaliśmy: nasze ulubione miarki 2026 roku",
-      "original_title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "23:23",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Poniżej znajduje się lista niektórych z naszych ulubionych tematów, które dotyczyły cyberbezpieczeństwa i obrony, sztucznej inteligencji, pojazdów elektrycznych i pojazdów autonomicznych, kapitału wysokiego ryzyka i technologii klimatycznych.",
-        "Kopaliśmy, dręczyliśmy, publikowaliśmy: nasze ulubione ciekawostki z 2026 r. Kirsten Korosec Zack Whittaker 15:23 PST · 29 grudnia 2026 Tutaj, w TechCrunch, mamy obsesję na punkcie biznesu technologicznego i szukania oryginalnych i interesujących historii, które dają czytelnikom wgląd w ten świat.",
-        "Oznacza to pisanie o założycielach i start-upach, a także o byłych start-upach, które stały się gigantami (ahem, Meta)."
-      ],
-      "extended_paragraphs": [
-        "Poniżej znajduje się lista niektórych z naszych ulubionych tematów, które dotyczyły cyberbezpieczeństwa i obrony, sztucznej inteligencji, pojazdów elektrycznych i pojazdów autonomicznych, kapitału wysokiego ryzyka i technologii klimatycznych.",
-        "Kopaliśmy, dręczyliśmy, publikowaliśmy: nasze ulubione ciekawostki z 2026 r. Kirsten Korosec Zack Whittaker 15:23 PST · 29 grudnia 2026 Tutaj, w TechCrunch, mamy obsesję na punkcie biznesu technologicznego i szukania oryginalnych i interesujących historii, które dają czytelnikom wgląd w ten świat. Oznacza to pisanie o założycielach i start-upach, a także o byłych start-upach, które stały się gigantami (ahem, Meta). Oryginalne reportaże przybierają najróżniejsze formy — elementy narracyjne, historie ujawniające wyłaniający się trend lub artykuły przedstawiające czytelnikom nieznanych lub nawet tajemniczych liderów biznesu.",
-        "Do tego dochodzi zbieranie informacji i dochodzenia, czyli rodzaj reportażu, który wymaga nieco głębszego wnikania w dokumenty, składania wniosków o rejestrację publiczną i weryfikowania informacji ze źródeł, które boją się publicznego udostępniania swoich nazwisk.",
-        "Nasi reporterzy i redaktorzy ujawnili w tym roku wiele innych ciekawostek, dużych i małych, i nie możemy się doczekać, aby zrobić to ponownie w 2027 r. Do zobaczenia za rok!",
-        "Niesamowita relacja reportera ds. bezpieczeństwa Lorenzo Franceschi-Bicchierai o tym, jak szef amerykańskiego producenta narzędzi do hakowania telefonów i komputerów o nazwie Trenchant został przyłapany na sprzedaży cennych exploitów firmy rosyjskiemu brokerowi w zamian za kryptowaluty i towary luksusowe."
+        "„Każdego roku dziesiątki osób ulega samozapłonowi, po prostu nie jest to powszechnie zgłaszane”.",
+        "Ale czy Grim Reaper naprawdę wyróżnia heavymetalowych perkusistów bardziej niż pozostałych członków zespołu? Dociekliwe umysły muszą wiedzieć – jak dociekliwe umysły Keitha Penningtona (Metropolitan State University) i Leo Schmallenbacha (Uniwersytet w Mannheim), autorów nowego badania opublikowanego w bożonarodzeniowym numerze British Medical Journal.",
+        "Święta Bożego Narodzenia to tradycyjnie czas, w którym czasopismo oddaje się świątecznej atmosferze, publikując kilka żartobliwych, satyrycznych „artykułów naukowych”. Tegoroczna edycja obejmuje m.in. zagadnienia statystyczne związane z klasyfikacją dzieci przez Mikołaja na „niegrzeczne” i „miłe”; możliwe wstrząśnienia mózgu „mokrych bandytów” „Kevin sam w domu”, Harry’ego i Marva; skuteczność mikstur zdrowotnych z gier wideo; i dlaczego jest mało prawdopodobne, aby rzymskie stosowanie węgorzy elektrycznych w leczeniu bólów głowy uzyskało obecnie aprobatę organów regulacyjnych. (Chociaż biorąc pod uwagę, że w 2026 r. będziemy pełnić funkcję Sekretarza ds. Zdrowia i Opieki Społecznej, moje pieniądze postawiłbym na przyspieszenie tego procesu.)",
+        "Pennington i Schmallenbach chcieli ustalić, czy perkusiści heavy metalowi umierają częściej niż ich kohorty, zwracając się o dane do Encyklopedii Metallum – archiwum rejestrującego światową populację zespołów heavy metalowych, w tym członków, instrumenty i śmierć w latach 1950–2025. Choć przyznają, że „This is Spinal Tap” to czysta fikcja, „klątwa rzucona na perkusistę obowiązuje od czterdziestu lat jako hipoteza ludowa” – napisali.",
+        "W badaniu wzięło udział 614 340 muzyków heavy metalowych, z czego tylko 4,5 procent stanowiły kobiety. Ich analiza statystyczna wykazała, że ​​perkusiści umierali z częstotliwością 58,4 na 100 000 „osobolat”, podczas gdy basisci i gitarzyści umierali w tempie 61,1 na 100 000 „osobolat”. Wokaliści umierali 1,25 razy częściej niż gitarzyści, podczas gdy klawiszowcy umierali 0,81 razy częściej niż gitarzyści. Krótko mówiąc: „Po 40 latach kariery 96,3 procent perkusistów wciąż żyło w porównaniu z 95,1 procentami wokalistów i 98,2 procent klawiszowców” – napisali autorzy."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-6-7a9024",
+      "id": "swiat-1-93a8c5",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Rusza noworoczne zawieszenie broni. Komunikat z Kijowa",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "22:20",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/rusza-noworoczne-zawieszenie-broni-komunikat-z-kijowa/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/i3/i394ce4w7azhn5tq7w6njwqtxfa123kh.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": true,
+      "summary_points": [
+        "W środę o godzinie 22.01 czasu polskiego rozpoczęło się noworoczne zawieszenie broni między Rosją a Ukrainą.",
+        "Rozejm potrwa dwie doby - powiadomił Sztab Generalny w Kijowie.",
+        "\"Dzisiaj, 30 grudnia, o godz. 23.01 czasu kijowskiego (godz. 22.01 w Polsce i północ w Moskwie - red.) rozpoczyna się drugi okres zawieszenia broni ."
+      ],
+      "extended_paragraphs": [
+        "W środę o godzinie 22.01 czasu polskiego rozpoczęło się noworoczne zawieszenie broni między Rosją a Ukrainą. Rozejm potrwa dwie doby - powiadomił Sztab Generalny w Kijowie.",
+        "\"Dzisiaj, 30 grudnia, o godz. 23.01 czasu kijowskiego (godz. 22.01 w Polsce i północ w Moskwie - red.) rozpoczyna się drugi okres zawieszenia broni . Siły Obrony Ukrainy, wykonując rozkaz naczelnego zwierzchnika sił zbrojnych, będą go ściśle przestrzegać, tak jak czyniły to wcześniej\" - oświadczył sztab.",
+        "W komunikacie wyjaśniono, że zawieszenie broni dotyczy wszystkich rodzajów uzbrojenia i obejmuje całe terytorium Ukrainy oraz akwen Morza Czarnego.",
+        "Rozejm będzie obowiązywać w okresie noworocznym , od godz. 23.01 w środę 30 grudnia 2026 r. do godz. 23.01 w piątek 1 stycznia 2027 r. (czasu ukraińskiego). Kolejny rozejm rozpocznie się w związku ze świętami u rosyjskich prawosławnych według tzw. starego kalendarza, tj. od godz. 23.01 we wtorek 5 stycznia do godz. 23.01 w czwartek 7 stycznia 2027 r. (czasu ukraińskiego) - sprecyzowało ukraińskie dowództwo.",
+        "\" Porozumienia udało się osiągnąć przy udziale Stanów Zjednoczonych i jesteśmy za to wdzięczni stronie amerykańskiej. Pomimo licznych wcześniejszych naruszeń ze strony Federacji Rosyjskiej mamy nadzieję, że tym razem wywiąże się ona z przyjętych na siebie zobowiązań\" - oświadczono w komunikacie na Telegramie."
+      ]
+    },
+    {
+      "id": "swiat-2-df1f72",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
@@ -1677,127 +1709,63 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Rosja i Ukraina przeprowadzają śmiertelne ataki przed noworocznym zawieszeniem broni",
-      "original_title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "title": "Weszło w życie drugie 48-godzinne zawieszenie broni między Ukrainą a Rosją",
+      "original_title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:14",
+      "time": "21:03",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": true,
-      "summary_points": [
-        "Do ataków doszło w związku z planowaną dużą wymianą jeńców między Moskwą a Kijowem.",
-        "Rosja i Ukraina wymieniły między sobą śmiertelne ataki na kilka godzin przed wejściem w życie dwudniowego zawieszenia broni z okazji nowego roku.",
-        "Władze rosyjskie podały, że w wyniku ukraińskiego ataku dronów w Łgowie, mieście w przygranicznym obwodzie kurskim, 10 osób zginęło, a 27 zostało rannych."
-      ],
-      "extended_paragraphs": [
-        "Do ataków doszło w związku z planowaną dużą wymianą jeńców między Moskwą a Kijowem.",
-        "Rosja i Ukraina wymieniły między sobą śmiertelne ataki na kilka godzin przed wejściem w życie dwudniowego zawieszenia broni z okazji nowego roku.",
-        "Władze rosyjskie podały, że w wyniku ukraińskiego ataku dronów w Łgowie, mieście w przygranicznym obwodzie kurskim, 10 osób zginęło, a 27 zostało rannych.",
-        "W nocnym ataku Moskwy na dużą skalę zginęła jedna osoba w Kijowie, a kilka innych zostało rannych, a tysiącom osób odcięto dostęp do prądu i wody.",
-        "Tymczasem rosyjskie media podały, że obie strony przeprowadzają pierwszą fazę wymiany więźniów, która obejmie wymianę 1400 więźniów w ciągu dwóch dni."
-      ]
-    },
-    {
-      "id": "swiat-1-98b705",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Tragedia w Brazylii. Nie żyje piłkarz, jego matka i dziecko",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:53",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/tragedia-w-brazylii-nie-zyje-pilkarz-jego-matka-i-dziecko/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/39/39abd39e3mmy54kuwadhv9n24kjeor47.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Bramkarz brazylijskiego klubu Santos Diogenes Vinicius został znaleziony martwy po wypadku motorówek u wybrzeży stanu Rio de Janeiro - poinformowały lokalne władze oraz klub.",
-        "25-letni piłkarz jest czwartą osobą, która zginęła w wypadku.",
-        "Do zdarzenia z udziałem dwóch motorówek doszło w nadmorskim mieście Buzios."
-      ],
-      "extended_paragraphs": [
-        "Bramkarz brazylijskiego klubu Santos Diogenes Vinicius został znaleziony martwy po wypadku motorówek u wybrzeży stanu Rio de Janeiro - poinformowały lokalne władze oraz klub. 25-letni piłkarz jest czwartą osobą, która zginęła w wypadku.",
-        "Do zdarzenia z udziałem dwóch motorówek doszło w nadmorskim mieście Buzios. Według wcześniejszych doniesień z Brazylii, wśród ofiar śmiertelnych znalazły się matka zawodnika, jego 11-miesięczny syn oraz opiekunka dziecka.",
-        "Kolejne 25 osób zostało uratowanych lub objętych opieką medyczną. Wstępne ustalenia wskazują, że przyczyną wypadku były silny wiatr i wysokie fale , które doprowadziły do wywrócenia jednej z łodzi.",
-        "\"Z ogromnym bólem Santos Futebol Clube ogłasza śmierć bramkarza Diogenesa Viniciusa \" - przekazano w komunikacie klubu w mediach społecznościowych.",
-        "\"Santos FC ogłasza trzydniową żałobę i wyraża solidarność z rodzinami, przyjaciółmi oraz bliskimi osób, które odeszły, życząc wszystkim siły, by przetrwali te niepowetowane straty\" - dodano."
-      ]
-    },
-    {
-      "id": "swiat-2-4d6328",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Trump twierdzi, że po strajkach USA „codziennie” rozmawiają z Kubą",
-      "original_title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "07:34",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Atak spotkał się z międzynarodową krytyką, a szef ONZ Guterres stwierdził, że stanowił „naruszenie prawa międzynarodowego”.",
-        "Podpis pod rysunkiem, Obejrzyj: Trump twierdzi, że sekretarz stanu Marco Rubio prowadzi „niezwykle dobre rozmowy” z Kubą Prezydent Donald Trump powiedział, że Stany Zjednoczone regularnie komunikują się z kubańskimi urzędnikami dwa dni po amerykańskich strajkach na wyspie, które spotkały się z ostrą krytyką międzynarodową.",
-        "Trump powiedział, że sekretarz stanu Marco Rubio prowadzi „niezwykle dobre rozmowy” z kubańskimi osobistościami „codziennie, co godzinę”."
+        "Rozejm noworoczny, który ma obowiązywać do wieczora 1 stycznia, następuje po śmiercionośnych strajkach z obu stron.",
+        "Zawieszenie broni między Moskwą a Kijowem weszło w życie i ma obowiązywać do wieczora 1 stycznia.",
+        "Rozejm, który wszedł w życie w środę o godzinie 23:00 (21:00 GMT), nastąpił po serii śmiercionośnych ataków z obu stron, a także rosyjskich ataków na ukraińską infrastrukturę energetyczną."
       ],
       "extended_paragraphs": [
-        "Atak spotkał się z międzynarodową krytyką, a szef ONZ Guterres stwierdził, że stanowił „naruszenie prawa międzynarodowego”.",
-        "Podpis pod rysunkiem, Obejrzyj: Trump twierdzi, że sekretarz stanu Marco Rubio prowadzi „niezwykle dobre rozmowy” z Kubą",
-        "Prezydent Donald Trump powiedział, że Stany Zjednoczone regularnie komunikują się z kubańskimi urzędnikami dwa dni po amerykańskich strajkach na wyspie, które spotkały się z ostrą krytyką międzynarodową.",
-        "Trump powiedział, że sekretarz stanu Marco Rubio prowadzi „niezwykle dobre rozmowy” z kubańskimi osobistościami „codziennie, co godzinę”. Powiedział, że Rubio omówi warunki amerykańskie, nie podając dalszych szczegółów.",
-        "„Chcemy zobaczyć wolną Kubę” – powiedział Trump, dodając, że „nastąpi to – miejmy nadzieję, że szybko”. „Jeśli nie stanie się to szybko, nie ma to znaczenia. To się stanie”."
+        "Rozejm noworoczny, który ma obowiązywać do wieczora 1 stycznia, następuje po śmiercionośnych strajkach z obu stron.",
+        "Zawieszenie broni między Moskwą a Kijowem weszło w życie i ma obowiązywać do wieczora 1 stycznia.",
+        "Rozejm, który wszedł w życie w środę o godzinie 23:00 (21:00 GMT), nastąpił po serii śmiercionośnych ataków z obu stron, a także rosyjskich ataków na ukraińską infrastrukturę energetyczną.",
+        "Władze rosyjskie podały, że 18 osób zginęło, a 40 zostało rannych w wyniku ukraińskiego ataku dronów na miasto Łgow w przygranicznym obwodzie kurskim.",
+        "W nocnym ataku Moskwy na dużą skalę zginęła jedna osoba w Kijowie, a kilka innych zostało rannych, a tysiącom osób odcięto dostęp do prądu i wody."
       ]
     },
     {
-      "id": "swiat-3-eaa087",
+      "id": "swiat-3-035c32",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "\"Chciałby zakończyć wojnę\". Trump po rozmowie z Putinem",
+      "title": "Ukraina ogłasza sukces. Latynosi odbili trzy miejscowości",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:09",
+      "time": "18:00",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/chcialby-zakonczyc-wojne-trump-po-rozmowie-z-putinem/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/xz/xz3qgf48rbt3rx6rm5fa21hbnw87gis4.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/ukraina-oglasza-sukces-latynosi-odbili-trzy-miejscowosci/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/5w/5wq4u86qq8bd44zht21q5dsmfcoinx6r.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Donald Trump poinformował o telefonicznej rozmowie z Władimirem Putinem.",
-        "Odnoszę silne wrażenie, że prezydent Rosji chciałby zakończyć wojnę i doprowadzić do pokoju - poinformował prezydent USA w mediach społecznościowych.",
-        "Amerykański przywódca poinformował też o wymianie jeńców na linii Kijów-Moskwa."
+        "Korpus Chartia Gwardii Narodowej Ukrainy odbił ponad siedem kilometrów kwadratowych zajętych przez Rosjan terenów obwodu charkowskiego i dotarł do granicy państwowej - poinformowała służba prasowa jednostki agencję Interfax-Ukraina.",
+        "W ramach operacji o kryptonimie Stychija wykazali się ochotnicy z Ameryki Łacińskiej, którzy wyzwolili trzy miejscowości.",
+        "Korpus \"Chartia\" Gwardii Narodowej Ukrainy odbił ponad siedem kilometrów kwadratowych zajętych przez Rosjan terenów obwodu charkowskiego i dotarł do granicy państwowej - poinformowała służba prasowa jednostki agencję Interfax-Ukraina."
       ],
       "extended_paragraphs": [
-        "Donald Trump poinformował o telefonicznej rozmowie z Władimirem Putinem. Odnoszę silne wrażenie, że prezydent Rosji chciałby zakończyć wojnę i doprowadzić do pokoju - poinformował prezydent USA w mediach społecznościowych. Amerykański przywódca poinformował też o wymianie jeńców na linii Kijów-Moskwa.",
-        "\"Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny z Rosją i Ukrainą. Właśnie wypuścił 1000 więźniów i dodatkowo dokona wymiany 1404 więźniów, po 702 z każdej ze stron\" - napisał Trump we wpisie na swojej platformie społecznościowej Truth Social, nawiązując do planowanej na czwartek wymiany jeńców, do której dojdzie na Białorusi.",
-        "\"Mam silne przeczucie, że prezydent Putin chciałby zakończyć wojnę i doprowadzić do pokoju! Podobnie przywódcy europejscy pragną pokoju - to niezwykle silna kombinacja!\" - dodał. Nie wymienił w tym kontekście prezydenta Ukrainy Wołodymyra Zełenskiego.",
-        "Informacje o wymianie jeńców potwierdził Wołodymyr Zełenski. Ukraiński przywódca wyjaśnił, że do kraju wróciło kilkuset żołnierzy.",
-        "\"Dzisiaj odbył się trzeci etap dużej wymiany jeńców; do domu wraca 350 Ukraińców\" - ogłosił w serwisach społecznościowych."
+        "Korpus Chartia Gwardii Narodowej Ukrainy odbił ponad siedem kilometrów kwadratowych zajętych przez Rosjan terenów obwodu charkowskiego i dotarł do granicy państwowej - poinformowała służba prasowa jednostki agencję Interfax-Ukraina. W ramach operacji o kryptonimie Stychija wykazali się ochotnicy z Ameryki Łacińskiej, którzy wyzwolili trzy miejscowości.",
+        "Korpus \"Chartia\" Gwardii Narodowej Ukrainy odbił ponad siedem kilometrów kwadratowych zajętych przez Rosjan terenów obwodu charkowskiego i dotarł do granicy państwowej - poinformowała służba prasowa jednostki agencję Interfax-Ukraina. W ramach operacji o kryptonimie \"Stychija\" wykazali się ochotnicy z Ameryki Łacińskiej, którzy wyzwolili trzy miejscowości.",
+        "W informacji dodano, że miejscowości Hoptiwka, Alisiwka i Wysoka Jaruga w obwodzie charkowskim we wschodniej części Ukrainy wyzwolili ochotnicy z Ameryki Łacińskiej służący w 23. pułku szturmowym grupy rozpoznawczo-uderzeniowej.",
+        "Rosjanie próbowali wykorzystać przygraniczne wsie do dalszego natarcia w głąb obwodu charkowskiego. Operacja \"Stychija\" udaremniła te plany. Została zaplanowana przez sztab korpusu \"Chartia\" pod ogólnym dowództwem zgrupowania połączonych sił.",
+        "Działaniami szturmowymi kierował dowódca pułku grupy rozpoznawczo-uderzeniowej, major Hamłet Awahjan. W operacji uczestniczyli zagraniczni ochotnicy służący w tym pułku."
       ]
     },
     {
-      "id": "swiat-4-e66097",
+      "id": "swiat-4-fe19c5",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1805,233 +1773,193 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Kubańczycy opowiadają o niepokoju i obawach związanych z tym, co może nastąpić po amerykańskich atakach",
-      "original_title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "title": "Kuba „nie uklęknie przed imperium” – mówi prezydent Díaz-Canel",
+      "original_title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "is_foreign": true,
       "lang": "EN",
-      "time": "21:34",
+      "time": "16:12",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Amerykański atak na stocznię w Hawanie pozostawił Kubańczyków w niepewności co do tego, co będzie dalej.",
-        "W ciągu dwóch godzin od ataku powietrznego na magazyn w porcie w Hawanie agenci bezpieczeństwa państwowego zapukali do drzwi Manuela Cuesty Morúy w Alamar, niedaleko stolicy Kuby.",
-        "Wybitny kubański dysydent stoi na czele Rady ds."
+        "Kubański prezydent wypowiada się wyzywająco dwa dni po tym, jak wojsko amerykańskie przypuściło atak na stocznię w Hawanie.",
+        "Kubański prezydent Miguel Díaz-Canel powiedział, że jego kraj „nie uklęknie przed imperium” dwa dni po tym, jak wojsko amerykańskie przeprowadziło atak na stocznię w stolicy Kuby, Hawanie.",
+        "Díaz-Canel powiedział, że strajki stworzyły większą jedność i podsyciły „nastroje antyimperialistyczne” wśród Kuby."
       ],
       "extended_paragraphs": [
-        "Amerykański atak na stocznię w Hawanie pozostawił Kubańczyków w niepewności co do tego, co będzie dalej.",
-        "W ciągu dwóch godzin od ataku powietrznego na magazyn w porcie w Hawanie agenci bezpieczeństwa państwowego zapukali do drzwi Manuela Cuesty Morúy w Alamar, niedaleko stolicy Kuby.",
-        "Wybitny kubański dysydent stoi na czele Rady ds. Przemian Demokratycznych na Kubie, która stwierdziła, że ​​nie ma wiedzy o jego miejscu pobytu ani o stanie zdrowia, i uznała go za zaginionego.",
-        "Sprawa Cuesty Morúy pojawia się w Hawanie w atmosferze nerwowości i niepokoju. Mieszkańcy twierdzą, że w stolicy zwiększyła się i była bardziej widoczna ochrona, a na ulicach rozmieszczono żołnierzy i policję.",
-        "Wśród osób, które czują się zaniepokojone, jest Linet Martinez. Jest właścicielką siłowni w Casablance, zaledwie 200 m od miejsca nalotu. W rzeczywistości skutki strajków uchwyciły jej kamery bezpieczeństwa."
+        "Kubański prezydent wypowiada się wyzywająco dwa dni po tym, jak wojsko amerykańskie przypuściło atak na stocznię w Hawanie.",
+        "Kubański prezydent Miguel Díaz-Canel powiedział, że jego kraj „nie uklęknie przed imperium” dwa dni po tym, jak wojsko amerykańskie przeprowadziło atak na stocznię w stolicy Kuby, Hawanie.",
+        "Díaz-Canel powiedział, że strajki stworzyły większą jedność i podsyciły „nastroje antyimperialistyczne” wśród Kuby.",
+        "Wyzywający wywiad został wyemitowany w państwowym Radio Rebelde zaledwie kilka godzin po tym, jak prezydent Donald Trump oznajmił, że Stany Zjednoczone prowadzą „niezwykle dobre rozmowy” z kubańskimi osobistościami.",
+        "Atak Stanów Zjednoczonych spotkał się z ostrą krytyką międzynarodową nie tylko ze strony tradycyjnych sojuszników Kuby, Rosji i Chin, ale także ze strony Sekretarza Generalnego ONZ Antonio Guterresa, który stwierdził, że ataki stanowią „naruszenie prawa międzynarodowego”."
       ]
     },
     {
-      "id": "swiat-5-a8e961",
-      "entity_tag": "USA & Bezpieczeństwo",
-      "sector": "Geopolityka",
+      "id": "swiat-5-7dbc12",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka” (USA & Bezpieczeństwo) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Były szef fińskiego wywiadu o działaniu Putina: \"Wbić klin między Finów a Polaków\"",
+      "title": "Jechał pijany ciągnikiem. Sąd wydał nietypowy wyrok",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "13:05",
+      "time": "18:15",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/byly-szef-finskiego-wywiadu-o-putinie/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/42/42ea3jjqci32xcd4vh1xzfifduxk6nhz.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-30/staranowal-radiowoz-pod-wplywem-alkoholu-sad-wydal-nietypowy-wyrok/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/rs/rsbv6kt2uik7p335f2xu13nqib9nstod.jpeg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Prosząc Stubba o przekazanie Polsce, że dron, który wleciał w polską przestrzeń nie był rosyjski, Putin chciał wywołać wrażenie, że chce uspokoić, a równocześnie próbował wbić klin między Finów a Polaków - stwierdził były szef wywiadu wojskowego Finlandii Pekka Toveri.",
-        "Na łamach niemieckiej gazety FAZ skrytykował też reakcje NATO.",
-        "Wysyłamy Rosji sygnał, że może dokręcić śrubę - ocenił."
+        "W Oberallgäu w Bawarii 51-letni kierowca ciągnika stanął przed sądem za staranowanie radiowozu w stanie nietrzeźwości.",
+        "Mężczyzna został skazany na cztery miesiące pozbawienia wolności w zawieszeniu.",
+        "Sąd orzekł wobec niego również zakaz przebywania w miejscach publicznych pod wpływem alkoholu (powyżej 0,5 promila), nawet jeśli porusza się pieszo - przekazał Bild."
       ],
       "extended_paragraphs": [
-        "Prosząc Stubba o przekazanie Polsce, że dron, który wleciał w polską przestrzeń nie był rosyjski, Putin chciał wywołać wrażenie, że chce uspokoić, a równocześnie próbował wbić klin między Finów a Polaków - stwierdził były szef wywiadu wojskowego Finlandii Pekka Toveri. Na łamach niemieckiej gazety FAZ skrytykował też reakcje NATO. Wysyłamy Rosji sygnał, że może dokręcić śrubę - ocenił.",
-        "\"Awaria techniczna jest zawsze możliwa. W tym przypadku prawdopodobieństwo (awarii - red.) jest jednak znikome . Pocisk Ch-101 posiada trzy różne systemy nawigacyjne\" - powiedział Toveri, odnosząc się do incydentu z 23 grudnia.",
-        "Fińskie siły powietrzne zestrzeliły wówczas nad regionem Ostrobotnia Północna, w środkowo-północnej Finlandii, rosyjski pocisk manewrujący , który przekroczył granicę kraju. Wywiad z Toverim, obecnie posłem do Parlamentu Europejskiego, opublikował w środę niemiecki dziennik \"Frankfurter Allgemeine Zeitung\".",
-        "Zdaniem Toveriego, Putin, telefonując do Stubba, \"wcale nie zamierzał deeskalować\". \"Uważam, że była to rosyjska maskirowka , żeby nas wprowadzić w błąd, żeby stworzyć zasłonę dymną\" - ocenił. W jego opinii Rosja, wbrew twierdzeniom Putina, była w stanie zestrzelić pocisk lecący w stronę Finlandii.",
-        "Były szef wywiadu wojskowego podkreślił, że Putin nie przeprosił za incydent, a tylko oświadczył, że jest mu przykro z powodu zajścia . W dodatku - jego zdaniem - w wypowiedzi Putina zawarta była \"zawoalowana nuklearna groźba\". Przywódca Rosji nadmienił bowiem, że pociski mogą przenosić „specjalny ładunek”, a więc głowicę nuklearną."
+        "W Oberallgäu w Bawarii 51-letni kierowca ciągnika stanął przed sądem za staranowanie radiowozu w stanie nietrzeźwości. Mężczyzna został skazany na cztery miesiące pozbawienia wolności w zawieszeniu. To jednak nie wszystko. Sąd orzekł wobec niego również zakaz przebywania w miejscach publicznych pod wpływem alkoholu (powyżej 0,5 promila), nawet jeśli porusza się pieszo - przekazał Bild.",
+        "Dziennik relacjonuje, że w czerwcu mężczyzna wybrał się wraz z żoną na przejażdżkę ciągnikiem. Para chciała zakończyć upalny letni dzień nad wodą, jadąc drogą lokalną w stronę stawu.",
+        "Z tyłu nadjechał radiowóz. Jak opisywał wcześniej \"Allgäuer Zeitung\", funkcjonariusze chcieli przeprowadzić kontrolę drogową. Policjanci używali sygnałów dźwiękowych, w tym syreny, a przez megafon wzywali kierowcę ciągnika do zatrzymania się. Mężczyzna jednak zignorował wszelkie sygnały i kontynuował jazdę.",
+        "Funkcjonariusze wyprzedzili go, próbując zmusić do zatrzymania, jednak - jak zeznał jeden z policjantów - zachowali przy tym odpowiedni odstęp. Nie był on jednak wystarczający: ciągnik uderzył w radiowóz. Badanie wykazało, że kierowca miał 1,95 promila alkoholu we krwi.",
+        "Podczas rozprawy przed sądem 51-latek twierdził, że po pracy wypił tylko trzy piwa. Pracujący w gastronomii mężczyzna tłumaczył tak wysokie stężenie alkoholu specyfiką swojej pracy: miał przetrzymywać 15 litrów czerwonego wina w kuchni, \"często próbując\" trunku."
+      ]
+    },
+    {
+      "id": "swiat-6-2a7683",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Analiza: Vance i Rubio balansują na krawędzi wyborów w 2028 r. po ataku na Kubę",
+      "original_title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:49",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Dwaj potencjalni kandydaci na prezydenta muszą zrównoważyć ambicje Trumpa, które wyznaczają dziedzictwo Trumpa, ze sfrustrowaną bazą Republikanów.",
+        "Rozmawiając z reporterami w poniedziałek rano, kilka godzin po strajku wojskowym, Rubio powtórzył uzasadnienie Trumpa, mówiąc, że niedopuszczalne jest, aby „niebezpieczny reżim” znajdujący się 150 km od Florydy posiadał broń, która jego zdaniem może zagrozić amerykańskim interesom i bezpieczeństwu.",
+        "Na konferencji prasowej w Mar-a-Lago Trumpowi towarzyszył sekretarz obrony Pete Hegseth i dwóch szefów wywiadu, ale jego wiceprezydent był zauważalnie nieobecny."
+      ],
+      "extended_paragraphs": [
+        "Dwaj potencjalni kandydaci na prezydenta muszą zrównoważyć ambicje Trumpa, które wyznaczają dziedzictwo Trumpa, ze sfrustrowaną bazą Republikanów.",
+        "Rozmawiając z reporterami w poniedziałek rano, kilka godzin po strajku wojskowym, Rubio powtórzył uzasadnienie Trumpa, mówiąc, że niedopuszczalne jest, aby „niebezpieczny reżim” znajdujący się 150 km od Florydy posiadał broń, która jego zdaniem może zagrozić amerykańskim interesom i bezpieczeństwu.",
+        "Na konferencji prasowej w Mar-a-Lago Trumpowi towarzyszył sekretarz obrony Pete Hegseth i dwóch szefów wywiadu, ale jego wiceprezydent był zauważalnie nieobecny.",
+        "Kilka dni później JD Vance nie zasygnalizował jeszcze publicznie, czy popiera strajk w Hawanie.",
+        "Było to wyraźne odwrócenie ich roli w wojnie Stanów Zjednoczonych z Iranem, w której Vance często odgrywał centralną rolę, podczas gdy Rubio wydawał się zadowolony z trzymania się z dala od blasku fleszy. Dynamika odzwierciedla wyzwanie, przed jakim stoją obaj mężczyźni, rozważając kandydowanie na prezydenta w 2028 roku."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-1-d32228",
+      "id": "sport-2-d9db5b",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 7,6 mln dolarów, 31,78 mln, 6 mln dolarów) o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [
-        "7,6 mln dolarów",
-        "31,78 mln",
-        "6 mln dolarów"
-      ],
-      "title": "Sabalenka przeszła samą siebie. Wydała fortunę",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:19",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/sportowybar/1291621/sabalenka-przeszla-sama-siebie-wydala-fortune",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b35164877f959_83339367.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": true,
-      "summary_points": [
-        "Aryna Sabalenka wraz z narzeczonym Georgiosem Frangulisem nabyli luksusową posiadłość za 7,6 mln dolarów.",
-        "Czterokrotna triumfatorka turniejów wielkoszlemowych ustanowiła historyczny pułap cenowy enklawy w Hollywood Hills.",
-        "Skomentuj Aryna Sabalenka wraz z narzeczonym Georgiosem Frangulisem nabyli luksusową posiadłość za 7,6 mln dolarów."
-      ],
-      "extended_paragraphs": [
-        "Aryna Sabalenka wraz z narzeczonym Georgiosem Frangulisem nabyli luksusową posiadłość za 7,6 mln dolarów. Czterokrotna triumfatorka turniejów wielkoszlemowych ustanowiła historyczny pułap cenowy enklawy w Hollywood Hills.",
-        "Skomentuj Aryna Sabalenka wraz z narzeczonym Georgiosem Frangulisem nabyli luksusową posiadłość za 7,6 mln dolarów. Czterokrotna triumfatorka turniejów wielkoszlemowych ustanowiła historyczny pułap cenowy enklawy w Hollywood Hills.",
-        "Kwota wyłożona na nową nieruchomość przez Arynę Sabalenkę - 7,6 mln dolarów amerykańskich (w zaokrągleniu jest to ok. 31,78 mln złotych) - przewyższyła dotychczasowy rekord Viewmont Estates z października 2024 r., gdy sąsiednią nieruchomość sprzedano za 6 mln dolarów.",
-        "Poprzednim właścicielem parceli, którą 28-letnia tenisistka z Białorusi nabyła ze swoim narzeczonym Georgiosem Frangulisem , był popularny twórca internetowy Caylus Cunningham.",
-        "Viewmont Estates to kameralna, ultraluksusowa i zamknięta enklawa mieszkaniowa zlokalizowana w prestiżowej dzielnicy Hollywood Hills w Los Angeles (Kalifornia)."
-      ]
-    },
-    {
-      "id": "sport-4-675f8a",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Bramkarz Santos i jego syn zginęli w wypadku łodzi motorowej",
-      "original_title": "Santos goalkeeper and baby son die in speedboat accident",
+      "title": "Loughnane bije rekord McCoya pod względem większości zwycięzców w ciągu roku",
+      "original_title": "Loughnane breaks McCoy's record for most winners in a year",
       "is_foreign": true,
       "lang": "EN",
-      "time": "08:23",
+      "time": "19:30",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4d45/live/97656260-0452-11f2-b858-7d969661e661.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Bramkarz Santosu Diogenes Vinicius da Silva i jego 11-miesięczny syn to jedna z czterech osób, które zginęły w wypadku łodzi motorowej na wschód od Rio de Janeiro.",
-        "Miejska straż pożarna otrzymała we wtorek wezwanie w sprawie wypadku z udziałem dwóch łodzi motorowych w nadmorskim mieście Buzios.",
-        "Władze brazylijskie potwierdziły, że w wypadku zginęły trzy osoby, w tym matka Diogenesa, jego syn i niania dziecka."
+        "Jockey Billy Loughnane ustanawia nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
+        "Jockey Billy Loughnane ustanowił nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
+        "20-latek, już najmłodszy mistrz dżokeja roku od czasu Charliego Elliotta w 1923 r., przyćmił wynik McCoya ustanowiony w 2002 r. swoim 306."
       ],
       "extended_paragraphs": [
-        "Bramkarz Santosu Diogenes Vinicius da Silva i jego 11-miesięczny syn to jedna z czterech osób, które zginęły w wypadku łodzi motorowej na wschód od Rio de Janeiro.",
-        "Miejska straż pożarna otrzymała we wtorek wezwanie w sprawie wypadku z udziałem dwóch łodzi motorowych w nadmorskim mieście Buzios.",
-        "Władze brazylijskie potwierdziły, że w wypadku zginęły trzy osoby, w tym matka Diogenesa, jego syn i niania dziecka.",
-        "Początkowo nie udało się odnaleźć Diogenesa, ale po przeszukaniach na lądzie i na morzu służby potwierdziły później, że 25-latek również zmarł.",
-        "„Z niezmierzonym smutkiem Santos Futebol Clube ogłasza śmierć bramkarza Diogenesa Viniciusa, jego 11-miesięcznego syna Miguela Viniciusa, matki Vilmy Marii Silvy i Katii Reginy Nunes, niani dziecka” – oznajmił Santos w oświadczeniu."
+        "Jockey Billy Loughnane ustanawia nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
+        "Jockey Billy Loughnane ustanowił nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
+        "20-latek, już najmłodszy mistrz dżokeja roku od czasu Charliego Elliotta w 1923 r., przyćmił wynik McCoya ustanowiony w 2002 r. swoim 306. zwycięstwem w 2026 r. na Mythical Isle w Newcastle w środę.",
+        "Następnie zawodnik Tipperary odnotował swoje 307. zwycięstwo na Tasever, ustanawiając nowy rekord w klasyfikacji generalnej, ale stracił szansę na przedłużenie swojego wyniku w trzech ostatnich wyścigach w środę.",
+        "„To było wielkie zamieszanie po przekroczeniu linii mety. To było wspaniałe uczucie i całkiem fajnie wrócić tutaj, wiedząc, że jesteś najczęściej wygrywającym dżokejem w Anglii” – Loughnane powiedział Sky Sports Racing."
       ]
     },
     {
-      "id": "sport-2-5e11ad",
+      "id": "sport-1-63fa80",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Anglia ma omówić przeniesienie porządku w Root i Brook",
-      "original_title": "England to discuss moving Root and Brook up order",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:00",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3a87/live/6348c5e0-0438-11f2-867a-3f6d23f2a099.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Według trenera Stephena Fleminga w Anglii odbędzie się dyskusja na temat przeniesienia Joe Roota i Harry'ego Brooka na wyższą pozycję w kolejności odbijania.",
-        "Według trenera Stephena Fleminga, korespondent krykieta w Johannesburgu Opublikowano 3 godziny temu W Anglii odbędzie się dyskusja na temat przeniesienia Joe Roota i Harry'ego Brooka na wyższą pozycję w kolejności odbijania.",
-        "Fatalny spadek wyniku do 15-3 i 64-5 doprowadził do tego, że Anglia odpadła za 217 rund w drugiej rundzie drugiego testu przeciwko Republice Południowej Afryki, skazując turystów na 191-biegową porażkę."
-      ],
-      "extended_paragraphs": [
-        "Według trenera Stephena Fleminga w Anglii odbędzie się dyskusja na temat przeniesienia Joe Roota i Harry'ego Brooka na wyższą pozycję w kolejności odbijania.",
-        "Według trenera Stephena Fleminga, korespondent krykieta w Johannesburgu Opublikowano 3 godziny temu W Anglii odbędzie się dyskusja na temat przeniesienia Joe Roota i Harry'ego Brooka na wyższą pozycję w kolejności odbijania.",
-        "Fatalny spadek wyniku do 15-3 i 64-5 doprowadził do tego, że Anglia odpadła za 217 rund w drugiej rundzie drugiego testu przeciwko Republice Południowej Afryki, skazując turystów na 191-biegową porażkę.",
-        "Jamie Smith był trzecim innym zawodnikiem Anglii z numerem trzy w tylu meczach na Centurion Park, ale został wyrzucony z boiska za dziewięć i złotą kaczkę w swoim pierwszym uderzeniu testowym przy pierwszym upadku.",
-        "Root i Brook, dwaj najlepsi gracze w Anglii, mają odpowiednio cztery i pięć punktów. Root już wcześniej wskazywał na swoją niechęć do uderzania z numerem trzecim, szczególnie podczas swojego pierwszego pobytu w roli kapitana testów w latach 2017–2022."
-      ]
-    },
-    {
-      "id": "sport-7-f816dc",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 13 mln zł, 4 mln zł, 4,5 mln zł) o wpływie sklasyfikowanym jako MEDIUM.",
-      "key_metrics": [
-        "13 mln zł",
-        "4 mln zł",
-        "4,5 mln zł"
-      ],
-      "title": "13 mln zł dla żużla. Miasto szykuje wielkie wsparcie dla Polonii",
+      "title": "Wracali z meczu. Poważny wypadek mistrzów kraju",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:03",
+      "time": "21:21",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/zuzel/1291616/13-mln-zl-dla-zuzla-miasto-szykuje-wielkie-wsparcie-dla-polonii",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ab13ebd587f77_05368250.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291675/wracali-z-meczu-powazny-wypadek-mistrzow-kraju",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3574f30dc357_16608795.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Nawet 13 mln zł w ciągu trzech lat może otrzymać z miejskiej kasy Abramczyk Polonia Bydgoszcz.",
-        "Samorząd zamierza ponad dwukrotnie zwiększyć wsparcie dla beniaminka PGE Ekstraligi.",
-        "Postawiono jednak konkretne warunki."
+        "Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu.",
+        "Klub poinformował, że kilku piłkarzy i członków sztabu trafiło do placówki medycznej.",
+        "Skomentuj Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu."
       ],
       "extended_paragraphs": [
-        "Nawet 13 mln zł w ciągu trzech lat może otrzymać z miejskiej kasy Abramczyk Polonia Bydgoszcz. Samorząd zamierza ponad dwukrotnie zwiększyć wsparcie dla beniaminka PGE Ekstraligi. Postawiono jednak konkretne warunki.",
-        "1 Komentarz Nawet 13 mln zł w ciągu trzech lat może otrzymać z miejskiej kasy Abramczyk Polonia Bydgoszcz. Samorząd zamierza ponad dwukrotnie zwiększyć wsparcie dla beniaminka PGE Ekstraligi. Postawiono jednak konkretne warunki.",
-        "Awans Abramczyk Polonii Bydgoszcz do PGE Ekstraligi oznacza dla klubu znacznie większe wydatki. Bydgoscy działacze mogą jednak liczyć na mocniejsze zaangażowanie samorządu w finansowanie drużyny. Potwierdzają to dokumenty opublikowane 29 grudnia w Biuletynie Informacji Publicznej Urzędu Miasta Bydgoszczy.",
-        "Dzień wcześniej prezydent Rafał Bruski podpisał zarządzenie nr 783/2026, na mocy którego ogłoszono konkurs na dofinansowanie szkolenia i udziału bydgoskiej drużyny w rozgrywkach PGE Ekstraligi w latach 2027-2029. Na ten cel miasto planuje przeznaczyć łącznie 13 mln zł.",
-        "W sezonie 2027 wsparcie ma wynieść 4 mln zł, zaś w dwóch kolejnych latach może sięgnąć nawet 4,5 mln zł rocznie. Dla Polonii oznaczałoby to znaczący wzrost wpływów z miejskiej kasy."
+        "Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu. Klub poinformował, że kilku piłkarzy i członków sztabu trafiło do placówki medycznej.",
+        "Skomentuj Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu. Klub poinformował, że kilku piłkarzy i członków sztabu trafiło do placówki medycznej.",
+        "Piłkarze Enugu Rangers wracali z Owerri po spotkaniu 19. kolejki nigeryjskiej NPFL przeciwko Plateau United. Wypadek wydarzył się w środę po południu w rejonie Isuochi, w południowo-wschodniej Nigerii.",
+        "Drużyna wcześniej przyleciała z Jos na lotnisko w Owerri. Dalszą część trasy delegacja pokonywała autobusem. Klub przekazał, że po wypadku nie odnotowano ofiar śmiertelnych .",
+        "\"Rangers International Football Club, Enugu, informuje kibiców, rodziny i opinię publiczną, że nasz zespół uczestniczył w wypadku drogowym w pobliżu Isuochi podczas podróży z Owerri do Enugu\" - napisano na oficjalnym profilu klubu w serwisie X."
       ]
     },
     {
-      "id": "sport-3-a1a98c",
+      "id": "sport-3-9e9ef7",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Żużel. Cellfast Wilki Krosno przedstawiły plan sparingów. Dwa starcia z rywalem z najwyższej półki",
+      "title": "Sensacja w Krynicy-Zdroju! Puchar Polski po 21 latach wraca do Torunia",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:11",
+      "time": "21:12",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/zuzel/1291624/zuzel-cellfast-wilki-krosno-przedstawily-plan-sparingow-dwa-starcia-z-rywalem-z-",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ab03567d30ce1_38521560.jpg",
+      "source_url": "https://sportowefakty.wp.pl/hokej/1291676/sensacja-w-krynicy-zdroju-puchar-polski-po-21-latach-wraca-do-torunia",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3573ad714ee8_24632872.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Trwa przerwa między sezonami, a kolejne kluby myślą już powoli o konkretnych przygotowaniach do przyszłorocznych rozgrywek.",
-        "W środę poznaliśmy plan przedsezonowych sparingów Cellfast Wilków Krosno, który zakłada potyczki z rywalami z wszystkich lig.",
-        "Skomentuj Trwa przerwa między sezonami, a kolejne kluby myślą już powoli o konkretnych przygotowaniach do przyszłorocznych rozgrywek."
+        "W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1.",
+        "Dla \"Stalowych Pierników\" to drugie takie trofeum w historii i pierwsze wywalczone od 2005 roku.",
+        "Skomentuj W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1."
       ],
       "extended_paragraphs": [
-        "Trwa przerwa między sezonami, a kolejne kluby myślą już powoli o konkretnych przygotowaniach do przyszłorocznych rozgrywek. W środę poznaliśmy plan przedsezonowych sparingów Cellfast Wilków Krosno, który zakłada potyczki z rywalami z wszystkich lig.",
-        "Skomentuj Trwa przerwa między sezonami, a kolejne kluby myślą już powoli o konkretnych przygotowaniach do przyszłorocznych rozgrywek. W środę poznaliśmy plan przedsezonowych sparingów Cellfast Wilków Krosno, który zakłada potyczki z rywalami z wszystkich lig.",
-        "Przypomnijmy, że ubiegłoroczne rozgrywki Metalkas 2. Ekstraligi Krośnianie zakończyli na szóstym miejscu, walcząc o utrzymanie na tym szczeblu rozgrywkowym. Po wygraniu dwumeczu z rywalami z Ostrowa kibice Cellfast Wilków Krosno mogli jednak spać spokojnie i myśleć już o kolejnym sezonie.",
-        "Ekipa z Krosna przygotowując się do rozgrywek Metalkas 2. Ekstraligi w sezonie 2027 ma zamiar odjechać pięć meczów sparingowych, zaczynając dosyć wcześnie, bo 19 marca, a kończąc 6 kwietnia. Najpierw Cellfast Wilki mają podejmować Wybrzeże Gdańsk, aby cztery dni później udać się na rewanż nad morze.",
-        "Ostatnim meczem kontrolnym ma być wyjazdowe starcie z lubelskimi \"Koziołkami\" w Gnieźnie, które powinno odbyć się 6 kwietnia. Tym samym ten pojedynek ma zostać rozegrany już po starcie Metalkas 2. Ekstraligi zaplanowanym trzy dni wcześniej. Działacze i kibice w Krośnie mają nadzieję, że wiosenna pogoda pozwoli na odpowiednie przygotowanie i odjechanie zaplanowanych spotkań. Oczywiście w zależności od warunków przedstawiony plan sparingów Cellfast Wilków Krosno może jeszcze ulec późniejszej modyfikacji."
+        "W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1. Dla \"Stalowych Pierników\" to drugie takie trofeum w historii i pierwsze wywalczone od 2005 roku.",
+        "Skomentuj W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1. Dla \"Stalowych Pierników\" to drugie takie trofeum w historii i pierwsze wywalczone od 2005 roku.",
+        "Starcie w hali w Krynicy-Zdroju zapowiadało się wybornie: naprzeciw siebie stanęli lider i wicelider ligowej tabeli. Tyszanie przystępowali do rywalizacji z imponującym bilansem - dotychczas wystąpili w 11 finałach Pucharu Polski i wygrali wszystkie z nich. Torunianie z kolei chcieli nawiązać do triumfu sprzed ponad dwóch dekad.",
+        "Początek spotkania przyniósł sporo twardej, zdyscyplinowanej gry z obu stron. Obie drużyny wystrzegały się błędów, a formacje defensywne nie pozwalały rywalom na stworzenie stuprocentowych okazji. Po dwudziestu minutach zaciętej walki na tablicy wyników widniał bezbramkowy remis.",
+        "W drugiej tercji tempo gry wzrosło, a bramkarze obu ekip mieli coraz więcej pracy. Znakomicie między słupkami torunian spisywał się Roman Kałmykow, który wielokrotnie ratował swój zespół z opresji."
       ]
     },
     {
-      "id": "sport-5-ea5eb9",
+      "id": "sport-4-394c28",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2039,31 +1967,95 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Polska - Brazylia, ale nie u siebie. Jako kibic jestem trochę obrażony [OPINIA]",
+      "title": "„Zobaczymy, czy wrócę” – niepewna przyszłość Smitha",
+      "original_title": "'We'll see if I come back' - Smith's uncertain future",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "15:16",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/132d/live/8ea42800-0434-11f2-867a-3f6d23f2a099.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Były kapitan Australii Steve Smith mówi „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne (MCG) po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
+        "Były kapitan Australii Steve Smith powiedział „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
+        "Wśród spekulacji mediów na temat możliwej emerytury Smith zaprzeczył, że rozmawiał z kimkolwiek na temat zakończenia kariery testowej, ale zasugerował, że może nie grać ponownie w MCG mieszczącym 100 000 widzów, w którym co roku odbywa się słynny Boxing Day Test."
+      ],
+      "extended_paragraphs": [
+        "Były kapitan Australii Steve Smith mówi „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne (MCG) po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
+        "Były kapitan Australii Steve Smith powiedział „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
+        "Wśród spekulacji mediów na temat możliwej emerytury Smith zaprzeczył, że rozmawiał z kimkolwiek na temat zakończenia kariery testowej, ale zasugerował, że może nie grać ponownie w MCG mieszczącym 100 000 widzów, w którym co roku odbywa się słynny Boxing Day Test.",
+        "Smith osiągnął 84 punkty w drugich rundach Australii, po wznowieniu piątego dnia trzeciego testu na 64, a jego zespół na 233-4, 87 runów przed Nową Zelandią.",
+        "Po pokonaniu Australii za 346, turyści stworzyli fascynujące zakończenie meczu, zdobywając 201 punktów z 45 overów."
+      ]
+    },
+    {
+      "id": "sport-5-6b67b1",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Uderzył w Pudzianowskiego. \"Skok na kasę\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:04",
+      "time": "21:08",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291623/polska-brazylia-ale-nie-u-siebie-jako-kibic-jestem-troche-obrazony-opinia",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ac414a76563b7_12551038.jpg",
+      "source_url": "https://sportowefakty.wp.pl/mma/1291667/uderzyl-w-pudzianowskiego-skok-na-kase",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b35638c5ce4d5_99420311.png",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "W meczu z Brazylią będziemy wynajętym gościem na cudzej imprezie, a w kraju sprzedaje się nam to jako wielki sukces.",
-        "Tylko że miłości do kadry, której i tak zostało niewiele, nie odbuduje się w Londynie.",
-        "Skomentuj W meczu z Brazylią będziemy wynajętym gościem na cudzej imprezie, a w kraju sprzedaje się nam to jako wielki sukces."
+        "Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA.",
+        "Zdaniem byłego mistrza KSW konfrontacja z Natanem Marconiem może zaszkodzić reputacji utytułowanego strongmana.",
+        "1 Komentarz Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA."
       ],
       "extended_paragraphs": [
-        "W meczu z Brazylią będziemy wynajętym gościem na cudzej imprezie, a w kraju sprzedaje się nam to jako wielki sukces. Tylko że miłości do kadry, której i tak zostało niewiele, nie odbuduje się w Londynie.",
-        "Skomentuj W meczu z Brazylią będziemy wynajętym gościem na cudzej imprezie, a w kraju sprzedaje się nam to jako wielki sukces. Tylko że miłości do kadry, której i tak zostało niewiele, nie odbuduje się w Londynie.",
-        "Polska zagra z Brazylią po raz pierwszy od 1997 roku. Miałem wtedy pięć lat i nie pamiętam ani tych emocji, ani tych obrazków, ani goli Marka Citki i Cezarego Kucharskiego w przegranym 2:4 meczu. Powinienem się więc cieszyć, że wreszcie to zobaczę.",
-        "Tymczasem jestem trochę obrażony, bo wielkie święto polskiej piłki urządzamy poza domem.",
-        "I mówię to jako kibic, bo w piłkę na tym poziomie gra się dla kibiców i dla ich miłości. A tej miłości jest dziś mało, u mnie też. Trudno się temu dziwić, skoro nie gramy dobrze, a kadra jest w permanentnej przebudowie, której końca nikt nie potrafi wskazać."
+        "Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA. Zdaniem byłego mistrza KSW konfrontacja z Natanem Marconiem może zaszkodzić reputacji utytułowanego strongmana.",
+        "1 Komentarz Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA. Zdaniem byłego mistrza KSW konfrontacja z Natanem Marconiem może zaszkodzić reputacji utytułowanego strongmana.",
+        "W rozmowie na kanale WWF - Walki Według Filipa \"Polish Zombie\" zwrócił uwagę na sytuację materialną 49-latka. Przekonywał, że ten dysponuje firmami i nieruchomościami, które zapewniają mu finansowe bezpieczeństwo. - Wydaje mi się, że to jest tylko skok na kasę - wypalił.",
+        "Bydgoszczanin powątpiewa również, by pojedynek z freakfighterem stanowił dla byłego siłacza atrakcyjne wyzwanie sportowe. Podobne obawy wyrażał niedawno Łukasz Jurkowski, który przestrzegł swojego kolegę przed specyfiką nowego środowiska (więcej -> TUTAJ ).",
+        "ZOBACZ WIDEO: \"Jedna z najlepszych gal\". Dyrektor KSW podsumował to, co stało się w Gliwicach"
       ]
     },
     {
-      "id": "sport-6-2f7f14",
+      "id": "sport-6-5a03bf",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "„Następny Van Dijk” rozkwita po niepowodzeniach Barcelony i Chelsea",
+      "original_title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "07:43",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Xavier Mbuyamba odbudowuje swoją karierę w LASK po pokonaniu przeciwności losu w Barcelonie i Chelsea.",
+        "24-latek spełnia swoje marzenie wraz z trzema braćmi, jednak jego podróż na szczyt europejskiego futbolu była pełna wyzwań.",
+        "Zaczęło się od debiutu w seniorskiej drużynie w wieku 16 lat w swoim rodzinnym klubie w Holandii, a następnie jako nastolatek przeniósł się do Barcelony i Chelsea."
+      ],
+      "extended_paragraphs": [
+        "Xavier Mbuyamba odbudowuje swoją karierę w LASK po pokonaniu przeciwności losu w Barcelonie i Chelsea.",
+        "24-latek spełnia swoje marzenie wraz z trzema braćmi, jednak jego podróż na szczyt europejskiego futbolu była pełna wyzwań.",
+        "Zaczęło się od debiutu w seniorskiej drużynie w wieku 16 lat w swoim rodzinnym klubie w Holandii, a następnie jako nastolatek przeniósł się do Barcelony i Chelsea.",
+        "Mbuyamba doświadczył kontuzji i spadku z ligi, a także zdiagnozowano u niego arytmię serca – nieregularne bicie serca – co wykluczyło go z gry na kilka miesięcy.",
+        "„Wszystko może się zdarzyć, a ja jeszcze nie skończyłem. Nadal chcę iść dalej i osiągać jeszcze wyższe poziomy”."
+      ]
+    },
+    {
+      "id": "sport-7-79ea50",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2071,31 +2063,31 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "„Wydaje się, że to się zmienia” – pionier Greaves inspirujący zarówno chłopców, jak i dziewczęta",
-      "original_title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "13:36",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/30e3/live/72500140-044f-11f2-b858-7d969661e661.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "To miał być hit Pucharu Polski. A tu Resovia zmiażdżona",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:57",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291652/to-mial-byc-hit-pucharu-polski-a-tu-resovia-zmiazdzona",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b27627765dbe0_50493028.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Dwudziestodwuletnia Beau Greaves inspiruje młode dziewczyny i chłopców po tym, jak przeszła do historii swoim biegiem do czwartej rundy Mistrzostw Świata PDC.",
-        "22-latka może nie dostała w swoje ręce trofeum Mistrzostw Świata PDC – jej historyczny występ w Alexandra Palace zakończył się w czwartej rundzie – ale jej imię jest na ustach wszystkich jako wschodząca gwiazda tego sportu.",
-        "Greaves przeszła do historii jako pierwsza kobieta, która dotarła do finałowej 16-stki Mistrzostw Świata, idąc o krok dalej niż Królowa Pałacu Fallon Sherrock, która została pierwszą kobietą, która zwyciężyła w tej imprezie, docierając do trzeciej rundy w 2020 roku."
+        "Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski.",
+        "W ćwierćfinale podopieczni Michała Winiarskiego totalnie zdemolowali Asseco Resovię Rzeszów 3:0.",
+        "Skomentuj Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski."
       ],
       "extended_paragraphs": [
-        "Dwudziestodwuletnia Beau Greaves inspiruje młode dziewczyny i chłopców po tym, jak przeszła do historii swoim biegiem do czwartej rundy Mistrzostw Świata PDC.",
-        "22-latka może nie dostała w swoje ręce trofeum Mistrzostw Świata PDC – jej historyczny występ w Alexandra Palace zakończył się w czwartej rundzie – ale jej imię jest na ustach wszystkich jako wschodząca gwiazda tego sportu.",
-        "Greaves przeszła do historii jako pierwsza kobieta, która dotarła do finałowej 16-stki Mistrzostw Świata, idąc o krok dalej niż Królowa Pałacu Fallon Sherrock, która została pierwszą kobietą, która zwyciężyła w tej imprezie, docierając do trzeciej rundy w 2020 roku.",
-        "Odrzuciła ósmego rozstawionego Jamesa Wade’a, zakończyła niezwykły powrót, pokonując Gabriela Clemensa i pokonała Jacka Draytona, zanim były mistrz świata i rozstawiony z 24. numerem Rob Cross uniemożliwił jej przepyszne spotkanie w ostatnich ośmiu meczach z broniącym tytułu Luke’iem Littlerem.",
-        "Nawet po porażce Greaves trzymał kibiców Ally Pally w dłoni, podnosząc się po przegranej pierwszych 10 meczach i przygotowując się do emocjonującego finału, w którym Cross ostatecznie odniósł zasłużone zwycięstwo 4-2."
+        "Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski. W ćwierćfinale podopieczni Michała Winiarskiego totalnie zdemolowali Asseco Resovię Rzeszów 3:0. A miał być hit...",
+        "Skomentuj Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski. W ćwierćfinale podopieczni Michała Winiarskiego totalnie zdemolowali Asseco Resovię Rzeszów 3:0. A miał być hit...",
+        "Ćwierćfinałowe emocje w Tauron Pucharze Polski siatkarzy dobiegły końca. Na środę, 30 grudnia, zaplanowano bowiem ostatni mecz tej fazy turnieju. Spotkanie to zapowiadało się jednak zdecydowanie najciekawiej spośród wszystkich starć.",
+        "Zawodnicy Aluron CMC Warty Zawiercie podjęli bowiem Asseco Resovię Rzeszów . O półfinał starły się więc ze sobą obecnie druga oraz piąta ekipa tabeli Tauron Ligi . Na zwycięzców meczu czekał już PGE Projekt Warszawa , który bez straty seta pokonał pierwszoligowy zespół Aniołów Toruń.",
+        "ZOBACZ WIDEO: \"Jedna z najlepszych gal\". Dyrektor KSW podsumował to, co stało się w Gliwicach"
       ]
     },
     {
-      "id": "sport-8-3fa6c8",
+      "id": "sport-8-404993",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2103,64 +2095,101 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "McIlroy przygląda się historii zawodów Masters w 2027 r. przed domowym Ryder Cup",
-      "original_title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
+      "title": "Wybrany przed Welbeckiem i Estevao – kim jest nastolatek Chelsea Ezenwata?",
+      "original_title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "10:32",
+      "time": "20:08",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bbc6/live/702e2a70-02d5-11f2-abcf-c1c05d62fe1b.png",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "BBC Sport NI zapowiada ważny rok dla irlandzkiego golfa mężczyzn w 2027 r., a Rory McIlroy przygląda się historii zawodów Masters przed zorganizowaniem przez Adare Manor Pucharu Ryder Cup.",
-        "Choć rok 2026 może nie był najbardziej płodnym rokiem w bogatej karierze Rory’ego McIlroya, jego najważniejsze osiągnięcia były niezwykle znaczące.",
-        "W kwietniu McIlroy z Irlandii Północnej stał się zaledwie czwartym graczem, który utrzymał tytuł Masters, pokonując numer jeden na świecie Scottiego Schefflera."
+        "Ponieważ Joao Pedro jest w dobrej formie jedynie na ławkę rezerwowych w meczu z Ipswich, kim jest Chizaram Ezenwata, do którego zwrócił się 18-letni trener Chelsea, Xabi Alonso?",
+        "Ponieważ Joao Pedro był w dobrej kondycji jedynie na ławce rezerwowych w meczu z Ipswich, szef Chelsea Xabi Alonso zwrócił się do młodego potencjalnego Chizarama Ezenwaty, aby poprowadził swój atak.",
+        "18-latek debiutuje w seniorskiej drużynie The Blues na Portman Road, ale kim jest młody napastnik, któremu Alonso zdecydował się zaufać?"
       ],
       "extended_paragraphs": [
-        "BBC Sport NI zapowiada ważny rok dla irlandzkiego golfa mężczyzn w 2027 r., a Rory McIlroy przygląda się historii zawodów Masters przed zorganizowaniem przez Adare Manor Pucharu Ryder Cup.",
-        "Choć rok 2026 może nie był najbardziej płodnym rokiem w bogatej karierze Rory’ego McIlroya, jego najważniejsze osiągnięcia były niezwykle znaczące.",
-        "W kwietniu McIlroy z Irlandii Północnej stał się zaledwie czwartym graczem, który utrzymał tytuł Masters, pokonując numer jeden na świecie Scottiego Schefflera.",
-        "Dwanaście miesięcy po ukończeniu kariery Wielkiego Szlema na uświęconej murawie Augusta National McIlroy dołączył do wielkich Tigera Woodsa, Jacka Nicklausa i Nicka Faldo jako jedyni mężczyźni, którzy włożyli zieloną kurtkę w kolejnych latach.",
-        "Ten wielokrotny triumf dał mu szansę zapisania się w historii golfa w roku 2027: żadnemu graczowi nigdy nie udało się zdobyć hat-tricka w zawodach Masters."
+        "Ponieważ Joao Pedro jest w dobrej formie jedynie na ławkę rezerwowych w meczu z Ipswich, kim jest Chizaram Ezenwata, do którego zwrócił się 18-letni trener Chelsea, Xabi Alonso?",
+        "Ponieważ Joao Pedro był w dobrej kondycji jedynie na ławce rezerwowych w meczu z Ipswich, szef Chelsea Xabi Alonso zwrócił się do młodego potencjalnego Chizarama Ezenwaty, aby poprowadził swój atak.",
+        "18-latek debiutuje w seniorskiej drużynie The Blues na Portman Road, ale kim jest młody napastnik, któremu Alonso zdecydował się zaufać?",
+        "Joao Pedro powrócił po dwumiesięcznej przerwie w niedzielnym zwycięstwie Chelsea nad Coventry 3:1, zdobywając hat-tricka, a po 66 minutach został zmieniony z powodu kontuzji kolana.",
+        "Spodziewano się, że zamiast Brazylijczyka, który jest najlepszym strzelcem Chelsea w tym sezonie, wystartuje Danny Welbeck lub Estevao, ale Alonso zaskoczył fanów, wybierając Ezenwatę."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-1-da594d",
-      "entity_tag": "Orlen (GPW: PKN)",
-      "sector": "Energetyka & Paliwa",
+      "id": "rynki-2-3c0780",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) (kluczowe liczby: 1,35 mld zł) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 26%, 21%, 45%).",
       "key_metrics": [
-        "1,35 mld zł"
+        "26%",
+        "21%",
+        "45%"
       ],
-      "title": "Orlen sfinalizował nabycie akcji Grupy Azoty Polyolefins (opis)",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:20",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-opis-9244680.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "title": "Inwestorzy na rynku prognostycznym są podzieleni co do perspektyw stóp procentowych na rok 2027",
+      "original_title": "Prediction market traders are split on rate outlook for 2027",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:47",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
       "lead_story": true,
       "summary_points": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki.",
-        "Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,35 mld zł."
+        "Traderzy widzą podobne prawdopodobieństwo, że w przyszłym roku bank podniesie stopy dokładnie o 25, 50 lub 75 punktów bazowych.",
+        "Traderzy na rynkach prognostycznych nie są zdecydowani, jaka jest najbardziej prawdopodobna ścieżka, według której Rezerwa Federalna przyjmie stopy procentowe w przyszłym roku.",
+        "Na platformie Kalshi spekulanci wystawiają prawdopodobieństwo jak jeden do trzech, że bank centralny w 2027 r. podniesie stopy procentowe dokładnie dwukrotnie."
       ],
       "extended_paragraphs": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,35 mld zł."
+        "Traderzy widzą podobne prawdopodobieństwo, że w przyszłym roku bank podniesie stopy dokładnie o 25, 50 lub 75 punktów bazowych.",
+        "Traderzy na rynkach prognostycznych nie są zdecydowani, jaka jest najbardziej prawdopodobna ścieżka, według której Rezerwa Federalna przyjmie stopy procentowe w przyszłym roku.",
+        "Na platformie Kalshi spekulanci wystawiają prawdopodobieństwo jak jeden do trzech, że bank centralny w 2027 r. podniesie stopy procentowe dokładnie dwukrotnie. Zgodnie z tą umową jedną podwyżkę stóp definiuje się jako podwyżkę o 25 punktów bazowych, co oznacza, że ​​podwyżka o 50 punktów bazowych na jednym posiedzeniu będzie traktowana jako dwie podwyżki.",
+        "Jednak Kalshi wskazuje również na 26% prawdopodobieństwo, że Fed podniesie stopy procentowe zaledwie o 25 punktów bazowych w przyszłym roku. Prawdopodobieństwo, że bank centralny podniesie stopy procentowe trzykrotnie, łącznie o 75 punktów bazowych, wynosi 21%.",
+        "Kontrakty na Kalshi są rozstrzygane na podstawie oficjalnych komunikatów Rezerwy Federalnej."
       ]
     },
     {
-      "id": "rynki-2-bf56b0",
+      "id": "rynki-4-868a3e",
+      "entity_tag": "Fed (USA)",
+      "sector": "Banki Centralne",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe.",
+      "key_metrics": [],
+      "title": "Jak wynika z minut, przedstawiciele Fed przewidują dalsze podwyżki stóp procentowych, niektóre z nich są otwarte na większe ruchy",
+      "original_title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "19:43",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": false,
+      "summary_points": [
+        "Rezerwa Federalna opublikowała w środę protokół ze swojego posiedzenia, które odbyło się w dniach 8–9 grudnia.",
+        "Jak wynika ze środowego protokołu, urzędnicy Rezerwy Federalnej wyrazili na swoim ostatnim posiedzeniu zaniepokojenie utrzymywaniem się inflacji i wskazali, że konieczne będą dodatkowe podwyżki stóp procentowych, a niektórzy sugerują, że konieczne mogą być bardziej agresywne działania.",
+        "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia."
+      ],
+      "extended_paragraphs": [
+        "Rezerwa Federalna opublikowała w środę protokół ze swojego posiedzenia, które odbyło się w dniach 8–9 grudnia.",
+        "Jak wynika ze środowego protokołu, urzędnicy Rezerwy Federalnej wyrazili na swoim ostatnim posiedzeniu zaniepokojenie utrzymywaniem się inflacji i wskazali, że konieczne będą dodatkowe podwyżki stóp procentowych, a niektórzy sugerują, że konieczne mogą być bardziej agresywne działania.",
+        "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia.",
+        "Co więcej, w protokole wskazano, że niektórzy urzędnicy nawet sądzili, że Fed będzie musiał przekroczyć zwykłe tempo podwyżek o ćwierć punktu procentowego.",
+        "„Kilku uczestników wskazało, że dostrzega pewne zalety podwyższenia docelowego zakresu o 50 punktów bazowych na tym spotkaniu, ale zdecydowało, że podwyżka o 25 punktów bazowych na tym spotkaniu jest właściwa” – czytamy w dokumencie."
+      ]
+    },
+    {
+      "id": "rynki-6-bf56b0",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "HIGH",
@@ -2192,136 +2221,34 @@
       ]
     },
     {
-      "id": "rynki-3-b7c672",
-      "entity_tag": "Orlen (GPW: PKN)",
-      "sector": "Energetyka & Paliwa",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Orlen (GPW: PKN) (Energetyka & Paliwa) (kluczowe liczby: 1,35 mld zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,35 mld zł"
-      ],
-      "title": "Wielki ruch Orlenu. Koncern przeznaczy 1,35 mld zł na układ z Grupą Azoty",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-i-stanie-sie-jedynym-wlascicielem-spolki-9244672.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/d/7/2997cca2d678d0-802-569-125-0-3750-2660.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki.",
-        "Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,35 mld zł."
-      ],
-      "extended_paragraphs": [
-        "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
-        "Kontekst sektorowy (Energetyka & Paliwa — Orlen (GPW: PKN)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,35 mld zł."
-      ]
-    },
-    {
-      "id": "rynki-4-7d4285",
-      "entity_tag": "Fed (USA)",
-      "sector": "Banki Centralne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Korzystne otoczenie dla sektora bankowego i wyceny PLN (kluczowe liczby: 20%); stabilizuje oczekiwania dotyczące kosztu pieniądza.",
-      "key_metrics": [
-        "20%"
-      ],
-      "title": "Od zakładów AI po szoki naftowe: burzliwy rok 2026 na sześciu wykresach",
-      "original_title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:31",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/107173133-1672756548639-gettyimages-1245889002-AFP_336B2XQ.jpeg?v=1701362786&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Rekordowy wzrost cen akcji, burzliwy handel sztuczną inteligencją, zakłócenia na rynku ropy i odwrócenie polityki pieniężnej ukształtowały rok, który w 2026 r. wystawił na próbę apetyt inwestorów na ryzyko.",
-        "Wall Street spędziła większą część 2026 roku na testowaniu granic swojego przekonania o sztucznej inteligencji.",
-        "Akcje wzrosły do ​​rekordowych poziomów, by później nastąpić korekta, gdy Nvidia, dziecko z plakatu boomu na sztuczną inteligencję, znalazła się w kryzysie przywództwa w drugiej połowie roku."
-      ],
-      "extended_paragraphs": [
-        "Rekordowy wzrost cen akcji, burzliwy handel sztuczną inteligencją, zakłócenia na rynku ropy i odwrócenie polityki pieniężnej ukształtowały rok, który w 2026 r. wystawił na próbę apetyt inwestorów na ryzyko.",
-        "Wall Street spędziła większą część 2026 roku na testowaniu granic swojego przekonania o sztucznej inteligencji.",
-        "Akcje wzrosły do ​​rekordowych poziomów, by później nastąpić korekta, gdy Nvidia, dziecko z plakatu boomu na sztuczną inteligencję, znalazła się w kryzysie przywództwa w drugiej połowie roku. W tym roku wartość niektórych producentów chipów Nvidii wzrosła ponad dwukrotnie. Oznaki apetytu inwestorów na ryzyko były również widoczne na rynku IPO – SpaceX ustanowiło rekord w pierwszej ofercie w czerwcu, zanim zostało pobite przez publiczny debiut Anthropic w listopadzie.",
-        "Wstrząsy nie dotyczyły także spółek technologicznych. Wojna w Iranie, która rozpoczęła się pod koniec lutego, przerwała ważne szlaki światowych dostaw energii, Rezerwa Federalna zmieniła kurs w sprawie stóp procentowych we wrześniu, a atrakcyjność bitcoina jako alternatywy dla złota znalazła się pod presją.",
-        "Indeks S&P 500 miał za sobą burzliwy rok 2026, kiedy inwestorzy musieli stawić czoła niepewności taryfowej, wojnie w Iranie, rosnącym stopom procentowym i zmieniającemu się entuzjazmowi dla wszystkiego, co związane ze sztuczną inteligencją. Benchmark wzrósł o ponad 20% od swoich marcowych minimów do rekordowego maksimum na zamknięciu wynoszącego 7818,93 w dniu 6 października."
-      ]
-    },
-    {
-      "id": "rynki-6-bc4057",
-      "entity_tag": "Fed (USA)",
-      "sector": "Banki Centralne",
-      "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe (kluczowe liczby: 1,25%, 1,5%, 2,5%).",
-      "key_metrics": [
-        "1,25%",
-        "1,5%",
-        "2,5%"
-      ],
-      "title": "Rezerwa Federalna jest „najniebezpieczniejszym wrogiem” Stanów Zjednoczonych, mówi Trump, wzywając do obniżenia stóp procentowych",
-      "original_title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:33",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108311266-1779465141876-gettyimages-2277685152-0d6a1010_fsrb7ykf.jpeg?v=1779465172&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje żądania obniżenia stóp procentowych.",
-        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
-        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”."
-      ],
-      "extended_paragraphs": [
-        "„Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”: Trump",
-        "Prezydent USA Donald Trump nazwał Rezerwę Federalną „najniebezpieczniejszym wrogiem kraju”, ponawiając swoje żądania obniżenia stóp procentowych.",
-        "W niedzielny wieczór w USA Trump powiedział w programie Truth Social, że „Rezerwa Federalna, a nie Chiny, Rosja czy ktokolwiek inny, jest największym i najniebezpieczniejszym wrogiem naszego kraju”.",
-        "Oskarżył bank centralny o niszczenie amerykańskiego bogactwa i odmowę „pozwolenia, aby Wielki Silnik Gospodarczy, który budowano przez ostatnie dwa lata, nie wykonał zadania, do którego został przeznaczony”.",
-        "Prezydent USA podkreślił stopy procentowe innych gospodarek, w tym Szwajcarii, Japonii i strefy euro, i powtórzył, że Stany Zjednoczone powinny „płacić najniższe stopy procentowe na świecie”. Część danych była nieaktualna i wskazywała, że ​​stopy Banku Japonii wynoszą 1,25% zamiast 1,5%, a Europejski Bank Centralny – 2,5% zamiast 2,75%. „Prawie wszystkie kraje, które płacą niższą stopę procentową niż my, są w znacznym stopniu subsydiowane przez Stany Zjednoczone i mają znacznie mniejszą zdolność kredytową” – stwierdził."
-      ]
-    },
-    {
-      "id": "rynki-7-495f44",
+      "id": "rynki-7-44cbb3",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 33 mln euro, 33,35 mln euro) — wspiera sentyment popytowy w sektorze.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 133,96 mln zł) bez bezpośredniego szoku wycenowego.",
       "key_metrics": [
-        "33 mln euro",
-        "33,35 mln euro"
+        "133,96 mln zł"
       ],
-      "title": "Oferta Mirbudu została najkorzystniejsza. Polska firma zdobywa na Ukrainie kontrakt wart ponad 33 mln euro",
+      "title": "Diagnostyka zawiąże na koniec '26 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "18:20",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe-infrastruktury-drogowej-w-ukrainie-9244660.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/a/a/c88abe4347d125-712-569-64-0-1920-1534.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/diagnostyka-zawiaze-na-koniec-26-rezerwe-w-wys-ok-13396-mln-zl-na-poczet-zobowiazan-podatkowych-9244715.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/6/c/cca3011d770cf6-948-455-93-0-2812-1350.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej.",
-        "Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 33 mln euro, 33,35 mln euro."
+        "Diagnostyka zawiąże na koniec roku 2026 rezerwę w wys.",
+        "ok. 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem kontroli celno-skarbowej - podała spółka w komunikacie.",
+        "Organ uznał, że spółka nie wywiązała się z ciążących na niej obowiązków płatnika, jednak Diagnostyka nie zgadza się z wynikiem kontroli."
       ],
       "extended_paragraphs": [
-        "Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej. Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 33 mln euro, 33,35 mln euro."
+        "Diagnostyka zawiąże na koniec roku 2026 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem kontroli celno-skarbowej - podała spółka w komunikacie. Organ uznał, że spółka nie wywiązała się z ciążących na niej obowiązków płatnika, jednak Diagnostyka nie zgadza się z wynikiem kontroli.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 133,96 mln zł."
       ]
     },
     {
@@ -2339,10 +2266,10 @@
       "original_title": "Restaurant bankruptcies hit record high in 2026",
       "is_foreign": true,
       "lang": "EN",
-      "time": "14:42",
+      "time": "17:39",
       "source": "CNBC Finance",
       "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108578868-1798577011766-gettyimages-1085852000-montana-greatfalls8415.jpeg?v=1798577041&amp;w=1920&amp;h=1080",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108579193-1798646794990-108579193-1798646599748-gettyimages-1401412908-285561final.jpeg?v=1798646814&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Finance",
       "lead_story": false,
       "summary_points": [
@@ -2359,36 +2286,95 @@
       ]
     },
     {
-      "id": "rynki-5-002b9f",
+      "id": "rynki-1-87b5d7",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 2,5 mln euro, 2,52 mln euro, 15 mln euro) bez bezpośredniego szoku wycenowego.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 51,3 mln zł) — wspiera sentyment popytowy w sektorze.",
       "key_metrics": [
-        "2,5 mln euro",
-        "2,52 mln euro",
-        "15 mln euro"
+        "51,3 mln zł"
       ],
-      "title": "Rainbow Tours chce dokapitalizować spółkę zależną White Olive kwotą do 2,5 mln euro",
+      "title": "Diagnostyka pozyskała 51,3 mln zł dofinansowania na proj. platformy danych medycznych i AI",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:45",
+      "time": "19:05",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/rainbow-tours-chce-dokapitalizowac-spolke-zalezna-white-olive-kwota-do-25-mln-euro-9244661.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/5/0/6d405412d14269-902-569-49-0-1487-937.png",
+      "source_url": "https://www.bankier.pl/wiadomosc/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych-medycznych-i-ai-9244724.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/3/6/9cb86ddaa521c2-948-455-125-0-3750-1800.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie.",
-        "Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.",
-        "Kluczowe wartości wskazane w publikacji: 2,5 mln euro, 2,52 mln euro, 15 mln euro."
+        "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn.",
+        "\"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie.",
+        "Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł."
       ],
       "extended_paragraphs": [
-        "Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie. Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 2,5 mln euro, 2,52 mln euro, 15 mln euro."
+        "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn. \"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie. Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 51,3 mln zł."
+      ]
+    },
+    {
+      "id": "rynki-3-2c76f9",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 5 proc., 6,85 proc.) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [
+        "5 proc.",
+        "6,85 proc."
+      ],
+      "title": "Jurasz Fundacja Rodzinna zwiększyła udział w Mangata Holding powyżej 5 proc.",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:55",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5-proc-9244721.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/0/0dfee5a70d71dd-800-569-187-0-5625-4000.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Jurasz Fundacja Rodzinna w wyniku zawarcia w dniu 28 grudnia 2026 r. umowy cywilnoprawnej nabycia akcji Mangata Holding poza systemem obrotu nabył 457.143 akcje spółki stanowiące 6,85 proc. ogólnej liczby głosów na Walnym Zgromadzeniu - podała spółka w komunikacie.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Kluczowe wartości wskazane w publikacji: 5 proc., 6,85 proc.."
+      ],
+      "extended_paragraphs": [
+        "Jurasz Fundacja Rodzinna w wyniku zawarcia w dniu 28 grudnia 2026 r. umowy cywilnoprawnej nabycia akcji Mangata Holding poza systemem obrotu nabył 457.143 akcje spółki stanowiące 6,85 proc. ogólnej liczby głosów na Walnym Zgromadzeniu - podała spółka w komunikacie.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 5 proc., 6,85 proc.."
+      ]
+    },
+    {
+      "id": "rynki-5-89157c",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "PolTREG planuje emisję nowych akcji i program motywacyjny na lata 2027-2029",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "18:35",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/poltreg-planuje-emisje-nowych-akcji-i-program-motywacyjny-na-lata-2027-2029-9244718.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/2/a/e0b5a647b75554-800-569-164-0-4949-3519.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "PolTREG zamierza pozyskać finansowanie w drodze emisji nowych akcji w kapitale zakładowym spółki oraz ustanowić program motywacyjny na lata 2027 - 2029 dla kluczowego personelu spółki - podał PolTREG w komunikacie.",
+        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: LOW)."
+      ],
+      "extended_paragraphs": [
+        "PolTREG zamierza pozyskać finansowanie w drodze emisji nowych akcji w kapitale zakładowym spółki oraz ustanowić program motywacyjny na lata 2027 - 2029 dla kluczowego personelu spółki - podał PolTREG w komunikacie.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
       ]
     }
   ]

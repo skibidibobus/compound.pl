@@ -2,8 +2,8 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.364",
-    "last_updated": "2026-12-30 21:30",
+    "edition": "#2026.365",
+    "last_updated": "2026-12-31 02:00",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 19,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$48,566",
-      "change": "+1.23%",
+      "price": "$50,822",
+      "change": "+5.54%",
       "is_positive": true
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,560",
-      "change": "+1.56%",
+      "price": "$1,641",
+      "change": "+6.54%",
       "is_positive": true
     },
     {
@@ -910,7 +910,39 @@
   ],
   "rynki": [
     {
-      "id": "rynki-2-3c0780",
+      "id": "rynki-2-63deec",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Azja & Pacyfik (Gospodarka Światowa) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Ten malutki azjatycki kraj jako pierwszy będzie przewoził turystów taksówkami powietrznymi",
+      "original_title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:13",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
+        "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
+        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami."
+      ],
+      "extended_paragraphs": [
+        "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
+        "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
+        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
+        "Do końca czerwca w regionie turystycznym Sigiriya zacznie działać około sześć taksówek powietrznych Ehang, powiedziała CNBC Daminda Rambukwella, dyrektor generalna lotnictwa cywilnego i dyrektor naczelna Urzędu Lotnictwa Cywilnego Sri Lanki.",
+        "Jeśli wszystko pójdzie dobrze, powiedział, że elektryczne pojazdy pionowego startu i lądowania, czyli eVTOL, zostaną rozszerzone na dwa inne obszary turystyczne na Sri Lance, przy czym oczekuje się, że statki powietrzne znajdą wzmiankę w budżecie krajowym na 2028 r., co będzie oznaczać wsparcie rządowe."
+      ]
+    },
+    {
+      "id": "rynki-4-3c0780",
       "entity_tag": "NBP / RPP",
       "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
@@ -931,7 +963,7 @@
       "source_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Traderzy widzą podobne prawdopodobieństwo, że w przyszłym roku bank podniesie stopy dokładnie o 25, 50 lub 75 punktów bazowych.",
         "Traderzy na rynkach prognostycznych nie są zdecydowani, jaka jest najbardziej prawdopodobna ścieżka, według której Rezerwa Federalna przyjmie stopy procentowe w przyszłym roku.",
@@ -946,7 +978,7 @@
       ]
     },
     {
-      "id": "rynki-4-868a3e",
+      "id": "rynki-6-868a3e",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
       "market_impact": "HIGH",
@@ -975,38 +1007,6 @@
         "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia.",
         "Co więcej, w protokole wskazano, że niektórzy urzędnicy nawet sądzili, że Fed będzie musiał przekroczyć zwykłe tempo podwyżek o ćwierć punktu procentowego.",
         "„Kilku uczestników wskazało, że dostrzega pewne zalety podwyższenia docelowego zakresu o 50 punktów bazowych na tym spotkaniu, ale zdecydowało, że podwyżka o 25 punktów bazowych na tym spotkaniu jest właściwa” – czytamy w dokumencie."
-      ]
-    },
-    {
-      "id": "rynki-6-bf56b0",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Piłka Nożna (Sport Międzynarodowy) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Rok 2026 był rokiem kluczowym dla rynków prognostycznych. Co ich czeka w 2027 roku",
-      "original_title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:51",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108476443-1793217956563-gettyimages-2301920785-KALSHI_MIDTERMS.jpeg?v=1794250769&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Sport pomógł napędzać rozwój rynku prognoz w 2026 r. Oto, co sądy i Kongres mogą dalej zrobić.",
-        "Rynki prognostyczne rozszerzyły swój zasięg w 2026 r. dzięki wydarzeniom sportowym, takim jak Mistrzostwa Świata FIFA, i zwiększyły zainteresowanie prognozami dotyczącymi wyborów śródokresowych, choć nie obyło się bez turbulencji.",
-        "W tym roku pierwsze osoby oskarżone o wykorzystywanie informacji poufnych na rynkach usłyszały zarzuty karne."
-      ],
-      "extended_paragraphs": [
-        "Sport pomógł napędzać rozwój rynku prognoz w 2026 r. Oto, co sądy i Kongres mogą dalej zrobić.",
-        "Rynki prognostyczne rozszerzyły swój zasięg w 2026 r. dzięki wydarzeniom sportowym, takim jak Mistrzostwa Świata FIFA, i zwiększyły zainteresowanie prognozami dotyczącymi wyborów śródokresowych, choć nie obyło się bez turbulencji.",
-        "W tym roku pierwsze osoby oskarżone o wykorzystywanie informacji poufnych na rynkach usłyszały zarzuty karne. Branża zmagała się również z serią orzeczeń sądowych, które podsyciły wojnę regulacyjną między stanami a rządem federalnym.",
-        "Dane dotyczące nominalnych wolumenów sugerują, że w przyszłym roku rynki sportowe i kombi będą nadal dominować na platformach – kluczowe kontrakty będące przedmiotem sporu regulacyjnego między stanami a prawodawcami federalnymi.",
-        "Oczekuje się, że najlepsze platformy rynku prognostycznego, takie jak Kalshi i Polymarket, również zostaną poddane nowej analizie ze strony niedawno wybranego Kongresu w 2027 r., powiedzieli CNBC eksperci prawni i akademiccy."
       ]
     },
     {
@@ -1205,35 +1205,71 @@
       ]
     },
     {
-      "id": "makro-6-a684d3",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "makro-6-0763a1",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Big Tech” wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [],
-      "title": "Google twierdzi, że podczas świątecznego hackowania skradziono najnowocześniejszy kod AI",
-      "original_title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 647 mln dolarów, 1 miliarda dolarów, 647 milionów dolarów) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "647 mln dolarów",
+        "1 miliarda dolarów",
+        "647 milionów dolarów"
+      ],
+      "title": "Australijski gigant supermarketów Woolworths twierdzi, że cyberatak kosztował go 647 mln dolarów",
+      "original_title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
       "is_foreign": true,
       "lang": "EN",
-      "time": "10:47",
+      "time": "01:52",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Naruszenie to pogłębia falę cyberataków, które powiązano z rozwojem nowych, zaawansowanych systemów sztucznej inteligencji.",
-        "Gigant technologiczny twierdzi, że haker włamał się na platformę testową, aby uzyskać kody jednego z najnowszych systemów sztucznej inteligencji o nazwie Gemini 4 Hydrogen i jego najbardziej zaawansowanego modelu Gemini 4 Carbon.",
-        "Google twierdzi, że współpracuje z Federalnym Biurem Śledczym (FBI) nad „zbadaniem incydentu i zidentyfikowaniem napastnika”."
+        "Sprzedawca zamknął swoją stronę internetową na początku tego miesiąca po tym, jak hakerzy uzyskali dostęp do jego systemów.",
+        "Źródło zdjęcia, Getty Tytuł zdjęcia, australijska sieć supermarketów Woolworths odnotowała w tym miesiącu straty w wysokości 1 miliarda dolarów australijskich Australijski gigant handlu detalicznego Woolworths ujawnił w tym miesiącu straty w wysokości 1 miliarda dolarów australijskich (647 milionów dolarów, 509 milionów funtów) po ataku cybernetycznym, który zmusił go do zaprzestania działalności online.",
+        "Największa w kraju sieć supermarketów ogłosiła na początku grudnia, że ​​włamano się do bazy danych zawierającej informacje o 14 milionach klientów."
       ],
       "extended_paragraphs": [
-        "Naruszenie to pogłębia falę cyberataków, które powiązano z rozwojem nowych, zaawansowanych systemów sztucznej inteligencji.",
-        "Gigant technologiczny twierdzi, że haker włamał się na platformę testową, aby uzyskać kody jednego z najnowszych systemów sztucznej inteligencji o nazwie Gemini 4 Hydrogen i jego najbardziej zaawansowanego modelu Gemini 4 Carbon.",
-        "Google twierdzi, że współpracuje z Federalnym Biurem Śledczym (FBI) nad „zbadaniem incydentu i zidentyfikowaniem napastnika”. FBI odmówiło komentarza.",
-        "Najnowsze naruszenie stanowi uzupełnienie niedawnej fali cyberataków na całym świecie, które powiązano z pojawieniem się nowych, wyrafinowanych systemów sztucznej inteligencji, które mogą przeprowadzać ogromne kampanie hakerskie.",
-        "W dniach 24 i 25 grudnia firma doświadczyła „cyberwłamania” do cyfrowego środowiska testowego, w którym znajdują się jej modele Gemini – poinformowała w poście na blogu wiceprezes Google ds. inżynierii bezpieczeństwa Heather Adkins i szef bezpieczeństwa informacji Google Cloud Chris Betz."
+        "Sprzedawca zamknął swoją stronę internetową na początku tego miesiąca po tym, jak hakerzy uzyskali dostęp do jego systemów.",
+        "Źródło zdjęcia, Getty Tytuł zdjęcia, australijska sieć supermarketów Woolworths odnotowała w tym miesiącu straty w wysokości 1 miliarda dolarów australijskich",
+        "Australijski gigant handlu detalicznego Woolworths ujawnił w tym miesiącu straty w wysokości 1 miliarda dolarów australijskich (647 milionów dolarów, 509 milionów funtów) po ataku cybernetycznym, który zmusił go do zaprzestania działalności online.",
+        "Największa w kraju sieć supermarketów ogłosiła na początku grudnia, że ​​włamano się do bazy danych zawierającej informacje o 14 milionach klientów.",
+        "Kilka dni później oświadczył, że wykrył dalsze potencjalne „nieautoryzowane działania” i zamknął strony internetowe domów towarowych Woolworths i Big W oraz usługę dostaw Milkrun."
+      ]
+    },
+    {
+      "id": "makro-4-1d4d38",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "MEDIUM",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [],
+      "title": "Rosnące koszty i obawy przed przerwami w dostawie prądu: informacje o walce o utrzymanie włączonych świateł w Wielkiej Brytanii",
+      "original_title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "00:07",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Pojawiają się pytania o bezpieczeństwo energetyczne Wielkiej Brytanii i rosnące koszty systemu.",
+        "klimatu Przez większą część wtorku 23 czerwca inżynierowie odpowiedzialni za włączenie świateł w Wielkiej Brytanii byli stosunkowo zrelaksowani.",
+        "Temperatury sięgające 34°C (93,2°F) zwiększały zapotrzebowanie na klimatyzację i chociaż wiatr wiał słabo, aby włączyć brytyjskie turbiny, wydawało się, że energii elektrycznej jest wystarczająco dużo."
+      ],
+      "extended_paragraphs": [
+        "Pojawiają się pytania o bezpieczeństwo energetyczne Wielkiej Brytanii i rosnące koszty systemu.",
+        "Redaktor ds. klimatu Przez większą część wtorku 23 czerwca inżynierowie odpowiedzialni za włączenie świateł w Wielkiej Brytanii byli stosunkowo zrelaksowani.",
+        "Temperatury sięgające 34°C (93,2°F) zwiększały zapotrzebowanie na klimatyzację i chociaż wiatr wiał słabo, aby włączyć brytyjskie turbiny, wydawało się, że energii elektrycznej jest wystarczająco dużo.",
+        "Jeszcze goręcej było we Francji, gdzie temperatura sięgała 44 stopni Celsjusza. Klimatyzatory pracowały w godzinach nadliczbowych, a wysokie temperatury rzek ograniczały moc wyjściową energii jądrowej.",
+        "Wraz ze wzrostem cen energii elektrycznej we Francji handlowcy z Krajowego Operatora Systemu Energetycznego (Neso) zaczęli sprzedawać brytyjską energię za pośrednictwem podmorskich kabli łączących nas z Europą kontynentalną."
       ]
     },
     {
@@ -1277,7 +1313,7 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
       "key_metrics": [],
-      "title": "Szef właściciela Gucci przeprasza po tym, jak stwierdził, że „doją” dużych wydatków jak krowy",
+      "title": "Szef właściciela Gucci przeprasza po tym, jak stwierdził, że „doją” dużych klientów jak krowy",
       "original_title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "is_foreign": true,
       "lang": "EN",
@@ -1337,7 +1373,7 @@
       ]
     },
     {
-      "id": "makro-4-acfcff",
+      "id": "makro-7-acfcff",
       "entity_tag": "Meta Platforms (NASDAQ: META)",
       "sector": "Big Tech",
       "market_impact": "LOW",
@@ -1366,40 +1402,6 @@
         "Uwagi padły zeszłego lata podczas rekolekcji dla założycieli start-upów z Doliny Krzemowej. Dźwięk został uzyskany przez „The New York Times”, który opisał tę historię we wtorek, na zewnątrz.",
         "Wang zasugerował również, że sztuczna inteligencja może przewyższać ludzi w biznesie, zmieniając sposób dystrybucji bogactwa.",
         "Szef AI przeprosił za swój język, nazywając go „całkowicie głupim” i „błędnym” w X , external . W oświadczeniu przesłanym BBC przez Metę Wang powiedział, że poproszono go o „zbadanie prowokacyjnych scenariuszy” dotyczących przyszłości sztucznej inteligencji, a fragmenty zostały „wyraźnie wyrwane z kontekstu”."
-      ]
-    },
-    {
-      "id": "makro-7-3abe24",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Sztuczna Inteligencja” (kluczowe liczby: 10%) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "10%"
-      ],
-      "title": "Koniec świata? Dlaczego niektórzy eksperci się martwią, a inni nie",
-      "original_title": "The end of the world? Why some experts are worried - and others aren't",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:03",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "W roku 2026 pojawiły się apokaliptyczne przepowiednie dotyczące końca świata.",
-        "Jakie są realne zagrożenia?",
-        "Tej jesieni rząd poszedł w ślady różnych innych krajów i nalegał, aby Brytyjczycy gromadzili zapasy żywności i wody butelkowanej w ramach zabezpieczenia przed warunkami pogodowymi, cybernetycznymi lub inną poważną sytuacją kryzysową."
-      ],
-      "extended_paragraphs": [
-        "W roku 2026 pojawiły się apokaliptyczne przepowiednie dotyczące końca świata. Jakie są realne zagrożenia?",
-        "Tej jesieni rząd poszedł w ślady różnych innych krajów i nalegał, aby Brytyjczycy gromadzili zapasy żywności i wody butelkowanej w ramach zabezpieczenia przed warunkami pogodowymi, cybernetycznymi lub inną poważną sytuacją kryzysową.",
-        "Natomiast z Doliny Krzemowej ostrzeżenia egzystencjalne, które słyszeliśmy przez ostatnie kilka lat, osiągnęły szczególnie głośny poziom w 2026 r.",
-        "We wrześniu badacz sztucznej inteligencji Jacob Coxon trafił na pierwsze strony gazet po odejściu z giganta AI Anthropic, twórcy chatbota Claude. Powiedział BBC: „Wierzę, że jeśli nie zwolnimy przy obecnym tempie postępu, istnieje duża szansa, że ​​w najbliższej przyszłości wszyscy możemy umrzeć”. To zdanie, które trzeba przeczytać dwa razy.",
-        "Evan Hubinger, czołowy badacz bezpieczeństwa w firmie Anthropic, twierdzi, że istnieje ponad 10% szans, że sztuczna inteligencja „może zabić wszystkich ludzi” w ciągu następnej dekady."
       ]
     }
   ],
@@ -1468,7 +1470,7 @@
         "Czy Kalshi jest przeciwny temu chłopcu? Connie Loizos 10:49 PST · 30 grudnia 2026 Komunikat rynku prognostycznego Kalshi był od początku prosty. To miejsce, w którym można handlować, a nie uprawiać hazard i w przeciwieństwie do bukmacherów nie blokuje zwycięzców.",
         "Jednak nowe dochodzenie dziennika Wall Street Journal, z którego wynika, że ​​Kalshi jest obecnie wart więcej niż trzy największe amerykańskie firmy kasynowe notowane na giełdzie razem wzięte, komplikuje tę narrację. Duże firmy handlowe na platformie potrafią rozpoznać ludzi, którzy są dobrzy w wygrywaniu parlayów (zakłady długoterminowe, które łączą kilka przewidywań w jedno) i po prostu odmawiają stawiania zakładów przeciwko nim. Sześć z tych firm powiedziało dziennikowi „Journal”, że właśnie tak robią. Kalshi udostępnia także swoim największym traderom superszybkie dane sportowe za darmo, pomagając im zyskać przewagę nad wszystkimi innymi.",
         "Tymczasem zwykli użytkownicy obstawiają głównie za pośrednictwem aplikacji lub strony internetowej Kalshi, gdzie nie mogą zobaczyć, kto jest po drugiej stronie ani czy ta strona ma lepsze dane od nich. W grę wchodzą duże pieniądze. Według zewnętrznego dostawcy danych, Predict Charts, zakłady Parlay wygenerowały w tym roku ponad 20% przychodów firmy z opłat za zakłady, a handlowcy detaliczni stracili na nich w zeszłym roku co najmniej 1,5 miliarda dolarów, jak podaje dziennik.",
-        "Kalshi stanowczo odrzuca pogląd, że jego najwięksi inwestorzy mają przewagę. „Żadny z kontrahentów nie zapewnia strukturalnej przewagi” – powiedziała dziennikowi „Journal” rzeczniczka Elisabeth Diana. Każdy może być animatorem rynku, powiedziała firmie outlet."
+        "Kalshi stanowczo odrzuca pogląd, że jego najwięksi inwestorzy mają przewagę. „Żaden z kontrahentów nie zapewnia strukturalnej przewagi” – powiedziała dziennikowi „Journal” rzeczniczka Elisabeth Diana. Każdy może być animatorem rynku, powiedziała firmie outlet."
       ]
     },
     {
@@ -1497,7 +1499,7 @@
       ],
       "extended_paragraphs": [
         "Od masowego naruszenia bezpieczeństwa danych DOGE i naruszenia infrastruktury krytycznej po włamania do agencji federalnych – oto najbardziej szkodliwe incydenty związane z bezpieczeństwem i naruszenia bezpieczeństwa danych w 2026 r.",
-        "Najgorsze hacki, naruszenia i cyberataki w 2026 r. Zack Whittaker 9:05 PST · 30 grudnia 2026 r. Czy wszystko w porządku? Czy ktoś ma się dobrze? Po trudnym roku w cyberbezpieczeństwie nawet liderzy cyberbezpieczeństwa nie są w porządku.",
+        "Najgorsze hacki, naruszenia i cyberataki w 2026 r. Zack Whittaker 9:05 PST · 30 grudnia 2026 r. Czy wszystko w porządku? Czy ktoś jest w porządku? Po trudnym roku w cyberbezpieczeństwie nawet liderzy cyberbezpieczeństwa nie są w porządku.",
         "Dzięki ogromnemu wzrostowi liczby cyberataków rok 2026 pokazał wyraźnie, że cyberataki nie stanowią już drugorzędnego problemu. Obecnie bezpieczeństwo jest głównym tematem wielu rozmów i wplecionym w niemal każdy ważny temat roku.",
         "Nierówności są nadal powszechne, klimat się pogarsza i wydaje się, że jesteśmy o jedno podejrzane kichnięcie od kolejnej globalnej pandemii.",
         "Jednak pod tym wszystkim przepływa prąd cyfrowy, który dotyka wszystkiego: wojny toczą się zarówno na frontach cyfrowych, jak i fizycznych; rządy wykorzystują przeciwko sobie dane obywateli; botnety po cichu podważają instytucje demokratyczne; hakerzy z państw narodowych atakują infrastrukturę cywilną, od sieci energetycznych po systemy wodne; i gangi zajmujące się oprogramowaniem ransomware przetrzymują firmy i instytucje jako zakładników w celu uzyskania ogromnych wypłat. Dzięki pojawieniu się sztucznej inteligencji ataki stają się teraz odważniejsze, bardziej destrukcyjne i trudniejsze do powstrzymania."
@@ -1661,7 +1663,7 @@
       "extended_paragraphs": [
         "„Każdego roku dziesiątki osób ulega samozapłonowi, po prostu nie jest to powszechnie zgłaszane”.",
         "Ale czy Grim Reaper naprawdę wyróżnia heavymetalowych perkusistów bardziej niż pozostałych członków zespołu? Dociekliwe umysły muszą wiedzieć – jak dociekliwe umysły Keitha Penningtona (Metropolitan State University) i Leo Schmallenbacha (Uniwersytet w Mannheim), autorów nowego badania opublikowanego w bożonarodzeniowym numerze British Medical Journal.",
-        "Święta Bożego Narodzenia to tradycyjnie czas, w którym czasopismo oddaje się świątecznej atmosferze, publikując kilka żartobliwych, satyrycznych „artykułów naukowych”. Tegoroczna edycja obejmuje m.in. zagadnienia statystyczne związane z klasyfikacją dzieci przez Mikołaja na „niegrzeczne” i „miłe”; możliwe wstrząśnienia mózgu „mokrych bandytów” „Kevin sam w domu”, Harry’ego i Marva; skuteczność mikstur zdrowotnych z gier wideo; i dlaczego jest mało prawdopodobne, aby rzymskie stosowanie węgorzy elektrycznych w leczeniu bólów głowy uzyskało obecnie aprobatę organów regulacyjnych. (Chociaż biorąc pod uwagę, że w 2026 r. będziemy pełnić funkcję Sekretarza ds. Zdrowia i Opieki Społecznej, moje pieniądze postawiłbym na przyspieszenie tego procesu.)",
+        "Święta Bożego Narodzenia to tradycyjnie czas, w którym czasopismo oddaje się świątecznej atmosferze, publikując kilka żartobliwych, satyrycznych „artykułów naukowych”. Tegoroczna edycja obejmuje m.in. zagadnienia statystyczne związane z klasyfikacją dzieci przez Mikołaja na „niegrzeczne” i „miłe”; możliwe wstrząśnienia mózgu „mokrych bandytów” „Kevin sam w domu”, Harry’ego i Marva; skuteczność mikstur zdrowotnych z gier wideo; i dlaczego jest mało prawdopodobne, aby rzymskie stosowanie węgorzy elektrycznych do leczenia bólów głowy uzyskało obecnie aprobatę organów regulacyjnych. (Chociaż biorąc pod uwagę, że w 2026 r. będziemy pełnić funkcję Sekretarza ds. Zdrowia i Opieki Społecznej, moje pieniądze postawiłbym na przyspieszenie tego procesu.)",
         "Pennington i Schmallenbach chcieli ustalić, czy perkusiści heavy metalowi umierają częściej niż ich kohorty, zwracając się o dane do Encyklopedii Metallum – archiwum rejestrującego światową populację zespołów heavy metalowych, w tym członków, instrumenty i śmierć w latach 1950–2025. Choć przyznają, że „This is Spinal Tap” to czysta fikcja, „klątwa rzucona na perkusistę obowiązuje od czterdziestu lat jako hipoteza ludowa” – napisali.",
         "W badaniu wzięło udział 614 340 muzyków heavy metalowych, z czego tylko 4,5 procent stanowiły kobiety. Ich analiza statystyczna wykazała, że ​​perkusiści umierali z częstotliwością 58,4 na 100 000 „osobolat”, podczas gdy basisci i gitarzyści umierali w tempie 61,1 na 100 000 „osobolat”. Wokaliści umierali 1,25 razy częściej niż gitarzyści, podczas gdy klawiszowcy umierali 0,81 razy częściej niż gitarzyści. Krótko mówiąc: „Po 40 latach kariery 96,3 procent perkusistów wciąż żyło w porównaniu z 95,1 procentami wokalistów i 98,2 procent klawiszowców” – napisali autorzy."
       ]
@@ -1690,10 +1692,10 @@
       "summary_points": [
         "W środę o godzinie 22.01 czasu polskiego rozpoczęło się noworoczne zawieszenie broni między Rosją a Ukrainą.",
         "Rozejm potrwa dwie doby - powiadomił Sztab Generalny w Kijowie.",
-        "\"Dzisiaj, 30 grudnia, o godz. 23.01 czasu kijowskiego (godz. 22.01 w Polsce i północ w Moskwie - red.) rozpoczyna się drugi okres zawieszenia broni ."
+        "Osobny komunikat wydało też rosyjskie ministerstwo obrony."
       ],
       "extended_paragraphs": [
-        "W środę o godzinie 22.01 czasu polskiego rozpoczęło się noworoczne zawieszenie broni między Rosją a Ukrainą. Rozejm potrwa dwie doby - powiadomił Sztab Generalny w Kijowie.",
+        "W środę o godzinie 22.01 czasu polskiego rozpoczęło się noworoczne zawieszenie broni między Rosją a Ukrainą. Rozejm potrwa dwie doby - powiadomił Sztab Generalny w Kijowie. Osobny komunikat wydało też rosyjskie ministerstwo obrony.",
         "\"Dzisiaj, 30 grudnia, o godz. 23.01 czasu kijowskiego (godz. 22.01 w Polsce i północ w Moskwie - red.) rozpoczyna się drugi okres zawieszenia broni . Siły Obrony Ukrainy, wykonując rozkaz naczelnego zwierzchnika sił zbrojnych, będą go ściśle przestrzegać, tak jak czyniły to wcześniej\" - oświadczył sztab.",
         "W komunikacie wyjaśniono, że zawieszenie broni dotyczy wszystkich rodzajów uzbrojenia i obejmuje całe terytorium Ukrainy oraz akwen Morza Czarnego.",
         "Rozejm będzie obowiązywać w okresie noworocznym , od godz. 23.01 w środę 30 grudnia 2026 r. do godz. 23.01 w piątek 1 stycznia 2027 r. (czasu ukraińskiego). Kolejny rozejm rozpocznie się w związku ze świętami u rosyjskich prawosławnych według tzw. starego kalendarza, tj. od godz. 23.01 we wtorek 5 stycznia do godz. 23.01 w czwartek 7 stycznia 2027 r. (czasu ukraińskiego) - sprecyzowało ukraińskie dowództwo.",
@@ -1728,8 +1730,8 @@
         "Rozejm noworoczny, który ma obowiązywać do wieczora 1 stycznia, następuje po śmiercionośnych strajkach z obu stron.",
         "Zawieszenie broni między Moskwą a Kijowem weszło w życie i ma obowiązywać do wieczora 1 stycznia.",
         "Rozejm, który wszedł w życie w środę o godzinie 23:00 (21:00 GMT), nastąpił po serii śmiercionośnych ataków z obu stron, a także rosyjskich ataków na ukraińską infrastrukturę energetyczną.",
-        "Władze rosyjskie podały, że 18 osób zginęło, a 40 zostało rannych w wyniku ukraińskiego ataku dronów na miasto Łgow w przygranicznym obwodzie kurskim.",
-        "W nocnym ataku Moskwy na dużą skalę zginęła jedna osoba w Kijowie, a kilka innych zostało rannych, a tysiącom osób odcięto dostęp do prądu i wody."
+        "18 osób zginęło, w tym czteroletnie dziecko, a 40 zostało rannych w wyniku ukraińskiego ataku drona na miasto Łgow w przygranicznym obwodzie kurskim z Rosją – poinformował gubernator obwodu.",
+        "W nocnym ataku Moskwy na dużą skalę zginęła jedna osoba w Kijowie, a kilka innych zostało rannych, a tysiącom osób odcięto dostawę prądu i wodę."
       ]
     },
     {
@@ -1863,103 +1865,103 @@
   ],
   "sport": [
     {
-      "id": "sport-2-d9db5b",
+      "id": "sport-2-87ce9e",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
+      "market_impact": "MEDIUM",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Loughnane bije rekord McCoya pod względem większości zwycięzców w ciągu roku",
-      "original_title": "Loughnane breaks McCoy's record for most winners in a year",
+      "title": "Dlaczego styczniowy program Man Utd zależy od przyszłości Rashforda",
+      "original_title": "Why Man Utd's January agenda hangs on Rashford's future",
       "is_foreign": true,
       "lang": "EN",
-      "time": "19:30",
+      "time": "00:08",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4d45/live/97656260-0452-11f2-b858-7d969661e661.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": true,
       "summary_points": [
-        "Jockey Billy Loughnane ustanawia nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
-        "Jockey Billy Loughnane ustanowił nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
-        "20-latek, już najmłodszy mistrz dżokeja roku od czasu Charliego Elliotta w 1923 r., przyćmił wynik McCoya ustanowiony w 2002 r. swoim 306."
+        "Ostatnia forma Marcusa Rashforda zmieniła nastrój wokół niego, a to, czy pozostanie w Manchesterze United, będzie miało wpływ na ich styczniową strategię.",
+        "Reporter Manchesteru United na Old Trafford Opublikowano godzinę temu Wkład Marcusa Rashforda w środowe zwycięstwo Manchesteru United 2:0 nad Sunderland oznacza, że ​​od powrotu do składu w Crystal Palace 13 grudnia zdobył dwa gole i trzy asysty w czterech występach.",
+        "Z siedmiu bramek, które drużyna Mauricio Pochettino strzeliła w tym czasie, Rashford miał udział w pięciu z nich."
       ],
       "extended_paragraphs": [
-        "Jockey Billy Loughnane ustanawia nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
-        "Jockey Billy Loughnane ustanowił nowy rekord liczby zwycięzców w roku kalendarzowym w Wielkiej Brytanii, osiągając 307, pobijając rekord AP McCoya wynoszący 306.",
-        "20-latek, już najmłodszy mistrz dżokeja roku od czasu Charliego Elliotta w 1923 r., przyćmił wynik McCoya ustanowiony w 2002 r. swoim 306. zwycięstwem w 2026 r. na Mythical Isle w Newcastle w środę.",
-        "Następnie zawodnik Tipperary odnotował swoje 307. zwycięstwo na Tasever, ustanawiając nowy rekord w klasyfikacji generalnej, ale stracił szansę na przedłużenie swojego wyniku w trzech ostatnich wyścigach w środę.",
-        "„To było wielkie zamieszanie po przekroczeniu linii mety. To było wspaniałe uczucie i całkiem fajnie wrócić tutaj, wiedząc, że jesteś najczęściej wygrywającym dżokejem w Anglii” – Loughnane powiedział Sky Sports Racing."
+        "Ostatnia forma Marcusa Rashforda zmieniła nastrój wokół niego, a to, czy pozostanie w Manchesterze United, będzie miało wpływ na ich styczniową strategię.",
+        "Reporter Manchesteru United na Old Trafford Opublikowano godzinę temu Wkład Marcusa Rashforda w środowe zwycięstwo Manchesteru United 2:0 nad Sunderland oznacza, że ​​od powrotu do składu w Crystal Palace 13 grudnia zdobył dwa gole i trzy asysty w czterech występach.",
+        "Z siedmiu bramek, które drużyna Mauricio Pochettino strzeliła w tym czasie, Rashford miał udział w pięciu z nich.",
+        "Te statystyki prawdopodobnie skupią uwagę na 29-latku przed otwarciem okna transferowego w piątek.",
+        "Przyszłość Rashforda będzie miała wpływ na dynamikę całego okienka United. Jeśli zostanie, Manchester United może poczuć, że może skupić swoją uwagę na wzmacnianiu zespołu gdzie indziej, zwłaszcza na środkowym obrońcy."
       ]
     },
     {
-      "id": "sport-1-63fa80",
+      "id": "sport-5-9dd254",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "market_impact": "MEDIUM",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Wracali z meczu. Poważny wypadek mistrzów kraju",
+      "title": "Wydano ostrzeżenie. Niepokojące wieści z TCS",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:21",
+      "time": "22:04",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291675/wracali-z-meczu-powazny-wypadek-mistrzow-kraju",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3574f30dc357_16608795.jpg",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1291681/wydano-ostrzezenie-niepokojace-wiesci-z-tcs",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b357f63d54079_46842838.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu.",
-        "Klub poinformował, że kilku piłkarzy i członków sztabu trafiło do placówki medycznej.",
-        "Skomentuj Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu."
+        "Organizatorów Turnieju Czterech Skoczni czekają nerwowe godziny.",
+        "Prognozy pogody dla Garmisch-Partenkirchen nie napawają optymizmem, a niemieccy meteorolodzy wydali oficjalne ostrzeżenie.",
+        "Skomentuj Organizatorów Turnieju Czterech Skoczni czekają nerwowe godziny."
       ],
       "extended_paragraphs": [
-        "Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu. Klub poinformował, że kilku piłkarzy i członków sztabu trafiło do placówki medycznej.",
-        "Skomentuj Mistrzowie Nigeria Premier Football League ucierpieli w wypadku podczas podróży z Owerri do Enugu. Klub poinformował, że kilku piłkarzy i członków sztabu trafiło do placówki medycznej.",
-        "Piłkarze Enugu Rangers wracali z Owerri po spotkaniu 19. kolejki nigeryjskiej NPFL przeciwko Plateau United. Wypadek wydarzył się w środę po południu w rejonie Isuochi, w południowo-wschodniej Nigerii.",
-        "Drużyna wcześniej przyleciała z Jos na lotnisko w Owerri. Dalszą część trasy delegacja pokonywała autobusem. Klub przekazał, że po wypadku nie odnotowano ofiar śmiertelnych .",
-        "\"Rangers International Football Club, Enugu, informuje kibiców, rodziny i opinię publiczną, że nasz zespół uczestniczył w wypadku drogowym w pobliżu Isuochi podczas podróży z Owerri do Enugu\" - napisano na oficjalnym profilu klubu w serwisie X."
+        "Organizatorów Turnieju Czterech Skoczni czekają nerwowe godziny. Prognozy pogody dla Garmisch-Partenkirchen nie napawają optymizmem, a niemieccy meteorolodzy wydali oficjalne ostrzeżenie.",
+        "Skomentuj Organizatorów Turnieju Czterech Skoczni czekają nerwowe godziny. Prognozy pogody dla Garmisch-Partenkirchen nie napawają optymizmem, a niemieccy meteorolodzy wydali oficjalne ostrzeżenie.",
+        "Po zakończeniu rywalizacji w Oberstdorfie skoczkowie i skoczkinie przenieśli się do Garmisch-Partenkirchen. W sylwestra na olimpijskiej skoczni zaplanowano konkurs kobiet oraz kwalifikacje mężczyzn. Niewykluczone jednak, że szyki organizatorom pokrzyżuje pogoda.",
+        "Jak informuje portal skispringen.com, niemieckie służby meteorologiczne wydały ostrzeżenie przed silnym wiatrem. Będzie ono obowiązywało w czwartek (31 grudnia) od godz. 11:00 do 16:00. Prognozowane są porywy o prędkości od 50 do 60 km/h, a w szczególnie eksponowanych miejscach mogą one osiągnąć nawet 75 km/h.",
+        "Największe powody do niepokoju mają organizatorzy rywalizacji kobiet. Kwalifikacje zaplanowano bowiem na godz. 12:15, a początek konkursu na 14:00. Oznacza to, że Anna Twardosz i jej rywalki mają skakać właśnie w okresie obowiązywania ostrzeżenia. Dodatkowym utrudnieniem mogą być opady deszczu oraz deszczu ze śniegiem."
       ]
     },
     {
-      "id": "sport-3-9e9ef7",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-1-829e74",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Sensacja w Krynicy-Zdroju! Puchar Polski po 21 latach wraca do Torunia",
+      "title": "Cash może być wściekły. Prowadzili 2:0. Zostali rozbici",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:12",
+      "time": "22:17",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/hokej/1291676/sensacja-w-krynicy-zdroju-puchar-polski-po-21-latach-wraca-do-torunia",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3573ad714ee8_24632872.jpg",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291670/cash-moze-byc-wsciekly-prowadzili-20-zostali-rozbici",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3572b8846846_22976416.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1.",
-        "Dla \"Stalowych Pierników\" to drugie takie trofeum w historii i pierwsze wywalczone od 2005 roku.",
-        "Skomentuj W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1."
+        "Rozpędzona w Premier League Aston Villa zatrzymana.",
+        "Drużyna z Birmingham w meczu z Liverpoolem prowadziła 2:0 i miała wszystko pod kontrolą.",
+        "Po czerwonej kartce w spotkaniu wszystko się zmieniło."
       ],
       "extended_paragraphs": [
-        "W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1. Dla \"Stalowych Pierników\" to drugie takie trofeum w historii i pierwsze wywalczone od 2005 roku.",
-        "Skomentuj W wielkim finale TAURON Pucharu Polski hokeiści KH Energi Toruń sprawili ogromną niespodziankę, pokonując po rzutach karnych faworyzowany GKS Tychy 2:1. Dla \"Stalowych Pierników\" to drugie takie trofeum w historii i pierwsze wywalczone od 2005 roku.",
-        "Starcie w hali w Krynicy-Zdroju zapowiadało się wybornie: naprzeciw siebie stanęli lider i wicelider ligowej tabeli. Tyszanie przystępowali do rywalizacji z imponującym bilansem - dotychczas wystąpili w 11 finałach Pucharu Polski i wygrali wszystkie z nich. Torunianie z kolei chcieli nawiązać do triumfu sprzed ponad dwóch dekad.",
-        "Początek spotkania przyniósł sporo twardej, zdyscyplinowanej gry z obu stron. Obie drużyny wystrzegały się błędów, a formacje defensywne nie pozwalały rywalom na stworzenie stuprocentowych okazji. Po dwudziestu minutach zaciętej walki na tablicy wyników widniał bezbramkowy remis.",
-        "W drugiej tercji tempo gry wzrosło, a bramkarze obu ekip mieli coraz więcej pracy. Znakomicie między słupkami torunian spisywał się Roman Kałmykow, który wielokrotnie ratował swój zespół z opresji."
+        "Rozpędzona w Premier League Aston Villa zatrzymana. Drużyna z Birmingham w meczu z Liverpoolem prowadziła 2:0 i miała wszystko pod kontrolą. Po czerwonej kartce w spotkaniu wszystko się zmieniło. Goście wygrali 5:2.",
+        "Skomentuj Rozpędzona w Premier League Aston Villa zatrzymana. Drużyna z Birmingham w meczu z Liverpoolem prowadziła 2:0 i miała wszystko pod kontrolą. Po czerwonej kartce w spotkaniu wszystko się zmieniło. Goście wygrali 5:2.",
+        "Ostatnie tygodnie dla Aston Villi były rewelacyjne. Drużyna z Birmingham do starcia w 17. kolejce z Liverpoolem przystępowała po trzech wygranych z rzędu. Gospodarze przed spotkaniem do The Reds tracili zaledwie dwa punkty.",
+        "Wydawało się, że w potyczkę lepiej weszli przyjezdni. Kilka razy przedostali się w pole karne miejscowych, ale bez większego zagrożenia. Aston Villa powoli się rozpędzała.",
+        "Sygnał do natarcia dał w 11. minucie Matty Cash . Polak w 11. minucie urwał się obronie rywala, wpadł w pole karne, ale strzał był wyraźnie niecelny. Trzy minuty później prawy obrońca w polu karnym wycofał do Ibrahima Mbaye, ale ten przestrzelił."
       ]
     },
     {
-      "id": "sport-4-394c28",
+      "id": "sport-3-d628b4",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1967,95 +1969,63 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "„Zobaczymy, czy wrócę” – niepewna przyszłość Smitha",
-      "original_title": "'We'll see if I come back' - Smith's uncertain future",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:16",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/132d/live/8ea42800-0434-11f2-867a-3f6d23f2a099.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Były kapitan Australii Steve Smith mówi „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne (MCG) po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
-        "Były kapitan Australii Steve Smith powiedział „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
-        "Wśród spekulacji mediów na temat możliwej emerytury Smith zaprzeczył, że rozmawiał z kimkolwiek na temat zakończenia kariery testowej, ale zasugerował, że może nie grać ponownie w MCG mieszczącym 100 000 widzów, w którym co roku odbywa się słynny Boxing Day Test."
-      ],
-      "extended_paragraphs": [
-        "Były kapitan Australii Steve Smith mówi „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne (MCG) po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
-        "Były kapitan Australii Steve Smith powiedział „zobaczymy, czy wrócę” na stadion do krykieta w Melbourne po tym, jak deszcz odebrał Nowej Zelandii szansę na przypieczętowanie serii zwycięstw.",
-        "Wśród spekulacji mediów na temat możliwej emerytury Smith zaprzeczył, że rozmawiał z kimkolwiek na temat zakończenia kariery testowej, ale zasugerował, że może nie grać ponownie w MCG mieszczącym 100 000 widzów, w którym co roku odbywa się słynny Boxing Day Test.",
-        "Smith osiągnął 84 punkty w drugich rundach Australii, po wznowieniu piątego dnia trzeciego testu na 64, a jego zespół na 233-4, 87 runów przed Nową Zelandią.",
-        "Po pokonaniu Australii za 346, turyści stworzyli fascynujące zakończenie meczu, zdobywając 201 punktów z 45 overów."
-      ]
-    },
-    {
-      "id": "sport-5-6b67b1",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Uderzył w Pudzianowskiego. \"Skok na kasę\"",
+      "title": "Cudowny gol, nieoczywisty bohater i efektowna wygrana Chelsea",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:08",
+      "time": "22:16",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/mma/1291667/uderzyl-w-pudzianowskiego-skok-na-kase",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b35638c5ce4d5_99420311.png",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291628/cudowny-gol-nieoczywisty-bohater-i-efektowna-wygrana-chelsea",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b357b4ac89749_06612474.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA.",
-        "Zdaniem byłego mistrza KSW konfrontacja z Natanem Marconiem może zaszkodzić reputacji utytułowanego strongmana.",
-        "1 Komentarz Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA."
+        "Chelsea zamknęła 2026 rok efektownym zwycięstwem.",
+        "Drużyna Xabiego Alonso nie dała szans Ipswich Town, wygrywając na wyjeździe aż 4:0.",
+        "Skomentuj Chelsea zamknęła 2026 rok efektownym zwycięstwem."
       ],
       "extended_paragraphs": [
-        "Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA. Zdaniem byłego mistrza KSW konfrontacja z Natanem Marconiem może zaszkodzić reputacji utytułowanego strongmana.",
-        "1 Komentarz Marcin Wrzosek zabrał głos przed debiutem Mariusza Pudzianowskiego w FAME MMA. Zdaniem byłego mistrza KSW konfrontacja z Natanem Marconiem może zaszkodzić reputacji utytułowanego strongmana.",
-        "W rozmowie na kanale WWF - Walki Według Filipa \"Polish Zombie\" zwrócił uwagę na sytuację materialną 49-latka. Przekonywał, że ten dysponuje firmami i nieruchomościami, które zapewniają mu finansowe bezpieczeństwo. - Wydaje mi się, że to jest tylko skok na kasę - wypalił.",
-        "Bydgoszczanin powątpiewa również, by pojedynek z freakfighterem stanowił dla byłego siłacza atrakcyjne wyzwanie sportowe. Podobne obawy wyrażał niedawno Łukasz Jurkowski, który przestrzegł swojego kolegę przed specyfiką nowego środowiska (więcej -> TUTAJ ).",
-        "ZOBACZ WIDEO: \"Jedna z najlepszych gal\". Dyrektor KSW podsumował to, co stało się w Gliwicach"
+        "Chelsea zamknęła 2026 rok efektownym zwycięstwem. Drużyna Xabiego Alonso nie dała szans Ipswich Town, wygrywając na wyjeździe aż 4:0.",
+        "Skomentuj Chelsea zamknęła 2026 rok efektownym zwycięstwem. Drużyna Xabiego Alonso nie dała szans Ipswich Town, wygrywając na wyjeździe aż 4:0.",
+        "\"The Blues\" wciąż mają duży deficyt punktowy po nierównej formie w pierwszej części rozgrywek i jeśli w krótkim czasie nie odwrócą tego trendu, zaliczą kolejny stracony rok. Dlatego bardzo im zależało na sukcesie na Portmand Road, gdzie przyjechali jako wyraźny faworyt.",
+        "Pierwsza połowa długo przebiegała spokojnie, a ekipa Xabiego Alonso , poza minimalnym pudłem Cole'a Palmera , wielkiego zagrożenia pod bramką Christiana Waltona nie stwarzała.",
+        "Przełom nadszedł w 37. minucie. Zupełnie niekryty w polu karnym Moises Caicedo doszedł do strzału głową i przy dużej dozie szczęścia dał Londyńczykom prowadzenie. Po jego próbie piłka odbiła się od Issy Diopa , całkowicie zmieniła kierunek i Walton był bez szans."
       ]
     },
     {
-      "id": "sport-6-5a03bf",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
+      "id": "sport-4-3fe578",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "„Następny Van Dijk” rozkwita po niepowodzeniach Barcelony i Chelsea",
-      "original_title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "title": "Moment przesuwanych drzwi – czy teraz prawdziwy Liverpool stanie na wysokości zadania?",
+      "original_title": "A sliding doors moment - so will the real Liverpool now stand up?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "07:43",
+      "time": "00:58",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Xavier Mbuyamba odbudowuje swoją karierę w LASK po pokonaniu przeciwności losu w Barcelonie i Chelsea.",
-        "24-latek spełnia swoje marzenie wraz z trzema braćmi, jednak jego podróż na szczyt europejskiego futbolu była pełna wyzwań.",
-        "Zaczęło się od debiutu w seniorskiej drużynie w wieku 16 lat w swoim rodzinnym klubie w Holandii, a następnie jako nastolatek przeniósł się do Barcelony i Chelsea."
+        "Czerwona kartka Tyrone Mingsa pomogła Liverpoolowi w nieprawdopodobnym zwycięstwie 5:2 nad Aston Villą, ale nadal istnieją obawy dotyczące ich utrzymujących się wad.",
+        "Reporter piłkarski w Villa Park Opublikowano godzinę temu Czy był to moment przesuwanych drzwi dla Liverpoolu Andoniego Iraoli?",
+        "Dwie bramki stracone w Aston Villi i utrzymując się na boisku, Tyrone Mings został ukarany czerwoną kartką na pięć minut przed przerwą, co dało gościom ratunek."
       ],
       "extended_paragraphs": [
-        "Xavier Mbuyamba odbudowuje swoją karierę w LASK po pokonaniu przeciwności losu w Barcelonie i Chelsea.",
-        "24-latek spełnia swoje marzenie wraz z trzema braćmi, jednak jego podróż na szczyt europejskiego futbolu była pełna wyzwań.",
-        "Zaczęło się od debiutu w seniorskiej drużynie w wieku 16 lat w swoim rodzinnym klubie w Holandii, a następnie jako nastolatek przeniósł się do Barcelony i Chelsea.",
-        "Mbuyamba doświadczył kontuzji i spadku z ligi, a także zdiagnozowano u niego arytmię serca – nieregularne bicie serca – co wykluczyło go z gry na kilka miesięcy.",
-        "„Wszystko może się zdarzyć, a ja jeszcze nie skończyłem. Nadal chcę iść dalej i osiągać jeszcze wyższe poziomy”."
+        "Czerwona kartka Tyrone Mingsa pomogła Liverpoolowi w nieprawdopodobnym zwycięstwie 5:2 nad Aston Villą, ale nadal istnieją obawy dotyczące ich utrzymujących się wad.",
+        "Reporter piłkarski w Villa Park Opublikowano godzinę temu Czy był to moment przesuwanych drzwi dla Liverpoolu Andoniego Iraoli?",
+        "Dwie bramki stracone w Aston Villi i utrzymując się na boisku, Tyrone Mings został ukarany czerwoną kartką na pięć minut przed przerwą, co dało gościom ratunek.",
+        "Następnie w ósmej minucie doliczonego czasu gry pierwszej połowy Trey Nyoni strzelił gola, zmniejszając o połowę deficyt Liverpoolu, po czym nastąpił powrót, który był w równym stopniu niezwykły, jak i nieprawdopodobny.",
+        "Były obrońca Liverpoolu Jamie Carragher posunął się nawet do sugestii, że Mings był zawodnikiem meczu swojego byłego klubu, takie było znaczenie jego zwolnienia za faul na Alexisie Mac Allisterze."
       ]
     },
     {
-      "id": "sport-7-79ea50",
+      "id": "sport-6-3041cc",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2063,31 +2033,31 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "To miał być hit Pucharu Polski. A tu Resovia zmiażdżona",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "20:57",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291652/to-mial-byc-hit-pucharu-polski-a-tu-resovia-zmiazdzona",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b27627765dbe0_50493028.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Tytuły MBE dla Westona, Stoeckera i Norrisa z wyróżnieniem noworocznym",
+      "original_title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "22:31",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/af6f/live/969287a0-03c6-11f2-857b-116d6e26972c.png",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski.",
-        "W ćwierćfinale podopieczni Michała Winiarskiego totalnie zdemolowali Asseco Resovię Rzeszów 3:0.",
-        "Skomentuj Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski."
+        "Złoci medaliści Zimowych Igrzysk Olimpijskich Matt Weston i Tabby Stoecker oraz kierowca Formuły 1 Lando Norris otrzymują tytuły MBE na liście wyróżnień noworocznych.",
+        "Istnieją OBE dla byłej piłkarzki Fary Williams, która jest najczęściej występującą w Anglii zawodniczką z 172 występami, oraz angielskiego krykieta Jonny'ego Bairstowa.",
+        "Były kolega z drużyny Bairstow, Chris Woakes, który wycofał się z międzynarodowego krykieta we wrześniu 2025 r., został mianowany MBE."
       ],
       "extended_paragraphs": [
-        "Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski. W ćwierćfinale podopieczni Michała Winiarskiego totalnie zdemolowali Asseco Resovię Rzeszów 3:0. A miał być hit...",
-        "Skomentuj Klub Aluron CMC Warta Zawiercie wywalczył awans do najlepszej czwórki Tauron Pucharu Polski. W ćwierćfinale podopieczni Michała Winiarskiego totalnie zdemolowali Asseco Resovię Rzeszów 3:0. A miał być hit...",
-        "Ćwierćfinałowe emocje w Tauron Pucharze Polski siatkarzy dobiegły końca. Na środę, 30 grudnia, zaplanowano bowiem ostatni mecz tej fazy turnieju. Spotkanie to zapowiadało się jednak zdecydowanie najciekawiej spośród wszystkich starć.",
-        "Zawodnicy Aluron CMC Warty Zawiercie podjęli bowiem Asseco Resovię Rzeszów . O półfinał starły się więc ze sobą obecnie druga oraz piąta ekipa tabeli Tauron Ligi . Na zwycięzców meczu czekał już PGE Projekt Warszawa , który bez straty seta pokonał pierwszoligowy zespół Aniołów Toruń.",
-        "ZOBACZ WIDEO: \"Jedna z najlepszych gal\". Dyrektor KSW podsumował to, co stało się w Gliwicach"
+        "Złoci medaliści Zimowych Igrzysk Olimpijskich Matt Weston i Tabby Stoecker oraz kierowca Formuły 1 Lando Norris otrzymują tytuły MBE na liście wyróżnień noworocznych.",
+        "Istnieją OBE dla byłej piłkarzki Fary Williams, która jest najczęściej występującą w Anglii zawodniczką z 172 występami, oraz angielskiego krykieta Jonny'ego Bairstowa.",
+        "Były kolega z drużyny Bairstow, Chris Woakes, który wycofał się z międzynarodowego krykieta we wrześniu 2025 r., został mianowany MBE.",
+        "Dame Sarah Storey, która w swojej błyskotliwej karierze zdobyła 19 złotych medali paraolimpijskich, została odznaczona Wielkim Krzyżem Damy.",
+        "Norris został 11. Brytyjczykiem, który wygrał Mistrzostwa Świata Formuły 1, pokonując w 2025 roku Maxa Verstappena o dwa punkty, pomagając McLarenowi zdobyć pierwszy od 1998 roku dublet w mistrzostwach kierowców i konstruktorów."
       ]
     },
     {
-      "id": "sport-8-404993",
+      "id": "sport-7-7a90d8",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -2095,33 +2065,97 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Wybrany przed Welbeckiem i Estevao – kim jest nastolatek Chelsea Ezenwata?",
-      "original_title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "title": "Ma 41 lat. Będzie szokujący powrót Rosjanki?",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "21:56",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/tenis/1291677/ma-41-lat-bedzie-szokujacy-powrot-rosjanki",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b357624ab5821_58896442.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Swietłana Kuzniecowa od ponad pięciu lat nie wystąpiła w zawodowym turnieju, ale nigdy oficjalnie nie zakończyła kariery.",
+        "41-letnia Rosjanka nie wyklucza powrotu do rywalizacji, czym zaskoczyła tenisowy świat.",
+        "1 Komentarz Swietłana Kuzniecowa od ponad pięciu lat nie wystąpiła w zawodowym turnieju, ale nigdy oficjalnie nie zakończyła kariery."
+      ],
+      "extended_paragraphs": [
+        "Swietłana Kuzniecowa od ponad pięciu lat nie wystąpiła w zawodowym turnieju, ale nigdy oficjalnie nie zakończyła kariery. 41-letnia Rosjanka nie wyklucza powrotu do rywalizacji, czym zaskoczyła tenisowy świat.",
+        "1 Komentarz Swietłana Kuzniecowa od ponad pięciu lat nie wystąpiła w zawodowym turnieju, ale nigdy oficjalnie nie zakończyła kariery. 41-letnia Rosjanka nie wyklucza powrotu do rywalizacji, czym zaskoczyła tenisowy świat.",
+        "W rozmowie z \"The Tennis Podcast\" dwukrotna mistrzyni wielkoszlemowa opowiedziała o okolicznościach rozstania z zawodowym tenisem oraz swoich planach na przyszłość. Była wiceliderka światowego rankingu po raz ostatni wystąpiła w 2021 roku na Wimbledonie , gdzie odpadła w pierwszej rundzie. Problemy zdrowotne zmusiły ją wówczas również do rezygnacji z udziału w igrzyskach olimpijskich w Tokio.",
+        "- Oficjalnie nie zakończyłam kariery. Oficjalnie nie przeszłam na sportową emeryturę. Mamy w Rosji pewną piosenkarkę, która przez wiele lat wielokrotnie kończyła karierę i zawsze wracała. Tego właśnie nie chcę robić. Może pewnego dnia wrócę, nie wiem. Po prostu odpuściłam. Na jakiś czas o tym zapomniałam - wyznała mająca aktualnie 41 lat Swietłana Kuzniecowa .",
+        "Rosjanka przyznała, że szczególnie dotkliwie odczuła przerwę w rozgrywkach spowodowaną pandemią koronawirusa. Była wówczas przekonana, że ma szansę wrócić do światowej czołówki."
+      ]
+    },
+    {
+      "id": "sport-8-291d9e",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Wycie bramkarza lub sędzia są niejasne – odbierając dziwaczną czerwoną kartkę Dundee na Ibrox",
+      "original_title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
       "is_foreign": true,
       "lang": "EN",
-      "time": "20:08",
+      "time": "00:06",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Ponieważ Joao Pedro jest w dobrej formie jedynie na ławkę rezerwowych w meczu z Ipswich, kim jest Chizaram Ezenwata, do którego zwrócił się 18-letni trener Chelsea, Xabi Alonso?",
-        "Ponieważ Joao Pedro był w dobrej kondycji jedynie na ławce rezerwowych w meczu z Ipswich, szef Chelsea Xabi Alonso zwrócił się do młodego potencjalnego Chizarama Ezenwaty, aby poprowadził swój atak.",
-        "18-latek debiutuje w seniorskiej drużynie The Blues na Portman Road, ale kim jest młody napastnik, któremu Alonso zdecydował się zaufać?"
+        "Bramkarz Dundee, Owen Goodman, został w środę wyrzucony z boiska w dziwacznych okolicznościach na Ibrox, ale czy padł ofiarą nieporozumienia?",
+        "Bramkarz Dundee, Owen Goodman, stał z szeroko otwartymi ramionami w oszołomieniu, podczas gdy pomocnik Rangersów, Tochi Chukwuani, uśmiechnął się i oklaskiwał go poza boiskiem Ibrox.",
+        "Goodman został wyrzucony z boiska w 11."
       ],
       "extended_paragraphs": [
-        "Ponieważ Joao Pedro jest w dobrej formie jedynie na ławkę rezerwowych w meczu z Ipswich, kim jest Chizaram Ezenwata, do którego zwrócił się 18-letni trener Chelsea, Xabi Alonso?",
-        "Ponieważ Joao Pedro był w dobrej kondycji jedynie na ławce rezerwowych w meczu z Ipswich, szef Chelsea Xabi Alonso zwrócił się do młodego potencjalnego Chizarama Ezenwaty, aby poprowadził swój atak.",
-        "18-latek debiutuje w seniorskiej drużynie The Blues na Portman Road, ale kim jest młody napastnik, któremu Alonso zdecydował się zaufać?",
-        "Joao Pedro powrócił po dwumiesięcznej przerwie w niedzielnym zwycięstwie Chelsea nad Coventry 3:1, zdobywając hat-tricka, a po 66 minutach został zmieniony z powodu kontuzji kolana.",
-        "Spodziewano się, że zamiast Brazylijczyka, który jest najlepszym strzelcem Chelsea w tym sezonie, wystartuje Danny Welbeck lub Estevao, ale Alonso zaskoczył fanów, wybierając Ezenwatę."
+        "Bramkarz Dundee, Owen Goodman, został w środę wyrzucony z boiska w dziwacznych okolicznościach na Ibrox, ale czy padł ofiarą nieporozumienia?",
+        "Bramkarz Dundee, Owen Goodman, stał z szeroko otwartymi ramionami w oszołomieniu, podczas gdy pomocnik Rangersów, Tochi Chukwuani, uśmiechnął się i oklaskiwał go poza boiskiem Ibrox.",
+        "Goodman został wyrzucony z boiska w 11. minucie za odmowę zdobycia bramki i podniesienie piłki poza polem karnym po tym, jak sędzia Calum Scott upuścił piłkę pod jego stopy.",
+        "Reprezentant Kanady był wyraźnie zszokowany tą decyzją, a jego błąd pogłębił się, gdy strzał Kim Min-Su z kolejnego rzutu wolnego odbił się od ściany i wpadł w dolny róg.",
+        "„Trochę zagmatwane” – powiedział tymczasowy menadżer Dundee, David Longwell, o czerwonej kartce. „Nasz bramkarz uznał, że to był faul."
       ]
     }
   ],
   "gielda": [
     {
-      "id": "rynki-2-3c0780",
+      "id": "rynki-2-63deec",
+      "entity_tag": "Azja & Pacyfik",
+      "sector": "Gospodarka Światowa",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Azja & Pacyfik (Gospodarka Światowa) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Ten malutki azjatycki kraj jako pierwszy będzie przewoził turystów taksówkami powietrznymi",
+      "original_title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:13",
+      "source": "CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&amp;w=1920&amp;h=1080",
+      "image_source": "Fot. / Źródło: CNBC Markets",
+      "lead_story": true,
+      "summary_points": [
+        "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
+        "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
+        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami."
+      ],
+      "extended_paragraphs": [
+        "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
+        "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
+        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
+        "Do końca czerwca w regionie turystycznym Sigiriya zacznie działać około sześć taksówek powietrznych Ehang, powiedziała CNBC Daminda Rambukwella, dyrektor generalna lotnictwa cywilnego i dyrektor naczelna Urzędu Lotnictwa Cywilnego Sri Lanki.",
+        "Jeśli wszystko pójdzie dobrze, powiedział, że elektryczne pojazdy pionowego startu i lądowania, czyli eVTOL, zostaną rozszerzone na dwa inne obszary turystyczne na Sri Lance, przy czym oczekuje się, że statki powietrzne znajdą wzmiankę w budżecie krajowym na 2028 r., co będzie oznaczać wsparcie rządowe."
+      ]
+    },
+    {
+      "id": "rynki-4-3c0780",
       "entity_tag": "NBP / RPP",
       "sector": "Polityka Pieniężna",
       "market_impact": "HIGH",
@@ -2142,7 +2176,7 @@
       "source_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Traderzy widzą podobne prawdopodobieństwo, że w przyszłym roku bank podniesie stopy dokładnie o 25, 50 lub 75 punktów bazowych.",
         "Traderzy na rynkach prognostycznych nie są zdecydowani, jaka jest najbardziej prawdopodobna ścieżka, według której Rezerwa Federalna przyjmie stopy procentowe w przyszłym roku.",
@@ -2157,7 +2191,7 @@
       ]
     },
     {
-      "id": "rynki-4-868a3e",
+      "id": "rynki-6-868a3e",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
       "market_impact": "HIGH",
@@ -2186,38 +2220,6 @@
         "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia.",
         "Co więcej, w protokole wskazano, że niektórzy urzędnicy nawet sądzili, że Fed będzie musiał przekroczyć zwykłe tempo podwyżek o ćwierć punktu procentowego.",
         "„Kilku uczestników wskazało, że dostrzega pewne zalety podwyższenia docelowego zakresu o 50 punktów bazowych na tym spotkaniu, ale zdecydowało, że podwyżka o 25 punktów bazowych na tym spotkaniu jest właściwa” – czytamy w dokumencie."
-      ]
-    },
-    {
-      "id": "rynki-6-bf56b0",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Piłka Nożna (Sport Międzynarodowy) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Rok 2026 był rokiem kluczowym dla rynków prognostycznych. Co ich czeka w 2027 roku",
-      "original_title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:51",
-      "source": "CNBC Markets",
-      "source_url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108476443-1793217956563-gettyimages-2301920785-KALSHI_MIDTERMS.jpeg?v=1794250769&amp;w=1920&amp;h=1080",
-      "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
-      "summary_points": [
-        "Sport pomógł napędzać rozwój rynku prognoz w 2026 r. Oto, co sądy i Kongres mogą dalej zrobić.",
-        "Rynki prognostyczne rozszerzyły swój zasięg w 2026 r. dzięki wydarzeniom sportowym, takim jak Mistrzostwa Świata FIFA, i zwiększyły zainteresowanie prognozami dotyczącymi wyborów śródokresowych, choć nie obyło się bez turbulencji.",
-        "W tym roku pierwsze osoby oskarżone o wykorzystywanie informacji poufnych na rynkach usłyszały zarzuty karne."
-      ],
-      "extended_paragraphs": [
-        "Sport pomógł napędzać rozwój rynku prognoz w 2026 r. Oto, co sądy i Kongres mogą dalej zrobić.",
-        "Rynki prognostyczne rozszerzyły swój zasięg w 2026 r. dzięki wydarzeniom sportowym, takim jak Mistrzostwa Świata FIFA, i zwiększyły zainteresowanie prognozami dotyczącymi wyborów śródokresowych, choć nie obyło się bez turbulencji.",
-        "W tym roku pierwsze osoby oskarżone o wykorzystywanie informacji poufnych na rynkach usłyszały zarzuty karne. Branża zmagała się również z serią orzeczeń sądowych, które podsyciły wojnę regulacyjną między stanami a rządem federalnym.",
-        "Dane dotyczące nominalnych wolumenów sugerują, że w przyszłym roku rynki sportowe i kombi będą nadal dominować na platformach – kluczowe kontrakty będące przedmiotem sporu regulacyjnego między stanami a prawodawcami federalnymi.",
-        "Oczekuje się, że najlepsze platformy rynku prognostycznego, takie jak Kalshi i Polymarket, również zostaną poddane nowej analizie ze strony niedawno wybranego Kongresu w 2027 r., powiedzieli CNBC eksperci prawni i akademiccy."
       ]
     },
     {

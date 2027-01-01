@@ -3,10 +3,10 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2027.001",
-    "last_updated": "2027-01-01 03:26",
+    "last_updated": "2027-01-01 11:35",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
-    "foreign_translated_count": 19,
+    "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -81,7 +81,7 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,293",
+      "price": "$49,500",
       "change": "-3.00%",
       "is_positive": false
     },
@@ -89,8 +89,8 @@
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,594",
-      "change": "-2.73%",
+      "price": "$1,615",
+      "change": "-1.44%",
       "is_positive": false
     },
     {
@@ -910,38 +910,6 @@
   ],
   "rynki": [
     {
-      "id": "rynki-1-82c9bc",
-      "entity_tag": "PGE (GPW: PGE)",
-      "sector": "Energetyka",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących PGE (GPW: PGE) (Energetyka) (kluczowe liczby: 1,06 mld zł, 1,063 mld zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,06 mld zł",
-        "1,063 mld zł"
-      ],
-      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:10",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/8/1/08252fd03b8490-710-569-101-0-3058-2450.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": true,
-      "summary_points": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji.",
-        "Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,06 mld zł, 1,063 mld zł."
-      ],
-      "extended_paragraphs": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji. Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kontekst sektorowy (Energetyka — PGE (GPW: PGE)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,06 mld zł, 1,063 mld zł."
-      ]
-    },
-    {
       "id": "rynki-2-63deec",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
@@ -959,49 +927,18 @@
       "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
         "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
-        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami."
+        "W środę wyspiarski kraj u wybrzeży Indii przyznał chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami, według władz lotniczych Sri Lanki i spółki Ehang."
       ],
       "extended_paragraphs": [
         "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
         "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
-        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
+        "W środę wyspiarski kraj u wybrzeży Indii przyznał chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami, według władz lotniczych Sri Lanki i spółki Ehang. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
         "Do końca czerwca w regionie turystycznym Sigiriya zacznie działać około sześć taksówek powietrznych Ehang, powiedziała CNBC Daminda Rambukwella, dyrektor generalna lotnictwa cywilnego i dyrektor naczelna Urzędu Lotnictwa Cywilnego Sri Lanki.",
         "Jeśli wszystko pójdzie dobrze, powiedział, że elektryczne pojazdy pionowego startu i lądowania, czyli eVTOL, zostaną rozszerzone na dwa inne obszary turystyczne na Sri Lance, przy czym oczekuje się, że statki powietrzne znajdą wzmiankę w budżecie krajowym na 2028 r., co będzie oznaczać wsparcie rządowe."
-      ]
-    },
-    {
-      "id": "rynki-3-03ed0b",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 50 proc.) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "50 proc."
-      ],
-      "title": "Euvic chce przejąć kontrolę nad spółką yarrl, ogłosi wezwanie",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:45",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/euvic-chce-przejac-kontrole-nad-spolka-yarrl-oglosi-wezwanie-9244885.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/0/0dfee5a70d71dd-800-569-187-0-5625-4000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie.",
-        "Spółka planuje ogłosić wezwanie na akcje yarrl.",
-        "Kluczowe wartości wskazane w publikacji: 50 proc.."
-      ],
-      "extended_paragraphs": [
-        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie. Spółka planuje ogłosić wezwanie na akcje yarrl.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 50 proc.."
       ]
     },
     {
@@ -1041,6 +978,38 @@
       ]
     },
     {
+      "id": "rynki-5-82c9bc",
+      "entity_tag": "PGE (GPW: PGE)",
+      "sector": "Energetyka",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących PGE (GPW: PGE) (Energetyka) (kluczowe liczby: 1,06 mld zł, 1,063 mld zł) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "1,06 mld zł",
+        "1,063 mld zł"
+      ],
+      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:10",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/8/1/08252fd03b8490-710-569-101-0-3058-2450.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji.",
+        "Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
+        "Kluczowe wartości wskazane w publikacji: 1,06 mld zł, 1,063 mld zł."
+      ],
+      "extended_paragraphs": [
+        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji. Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
+        "Kontekst sektorowy (Energetyka — PGE (GPW: PGE)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,06 mld zł, 1,063 mld zł."
+      ]
+    },
+    {
       "id": "rynki-6-868a3e",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
@@ -1070,6 +1039,37 @@
         "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia.",
         "Co więcej, w protokole wskazano, że niektórzy urzędnicy nawet sądzili, że Fed będzie musiał przekroczyć zwykłe tempo podwyżek o ćwierć punktu procentowego.",
         "„Kilku uczestników wskazało, że dostrzega pewne zalety podwyższenia docelowego zakresu o 50 punktów bazowych na tym spotkaniu, ale zdecydowało, że podwyżka o 25 punktów bazowych na tym spotkaniu jest właściwa” – czytamy w dokumencie."
+      ]
+    },
+    {
+      "id": "rynki-7-03ed0b",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 50 proc.) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "50 proc."
+      ],
+      "title": "Euvic chce przejąć kontrolę nad spółką yarrl, ogłosi wezwanie",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "15:45",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/euvic-chce-przejac-kontrole-nad-spolka-yarrl-oglosi-wezwanie-9244885.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/0/0dfee5a70d71dd-800-569-187-0-5625-4000.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie.",
+        "Spółka planuje ogłosić wezwanie na akcje yarrl.",
+        "Kluczowe wartości wskazane w publikacji: 50 proc.."
+      ],
+      "extended_paragraphs": [
+        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie. Spółka planuje ogłosić wezwanie na akcje yarrl.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 50 proc.."
       ]
     },
     {
@@ -1107,72 +1107,67 @@
       ]
     },
     {
-      "id": "rynki-5-386b20",
-      "entity_tag": "Bank Pekao (GPW: PEO)",
-      "sector": "Bankowość",
-      "market_impact": "LOW",
+      "id": "rynki-1-a6c608",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Wpływ na kapitał: Czynnik równowagi dla kosztu kredytu, rentowności obligacji skarbowych oraz wyceny Bank Pekao (GPW: PEO) (kluczowe liczby: 500 mln zł).",
-      "key_metrics": [
-        "500 mln zł"
-      ],
-      "title": "KNF zgodziła się na zakwalifikowanie obligacji Pekao jako instrumentów dodatkowych w kapitale Tier I",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Nowy sposób na uniknięcie podatku Belki. Od dziś można zakładać OKI",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "10:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/knf-zgodzila-sie-na-zakwalifikowanie-obligacji-pekao-jako-instrumentow-dodatkowych-w-kapitale-tier-i-9244884.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/4/6/b425af8def7677-710-569-126-0-3780-3029.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/nowy-sposob-na-unikniecie-podatku-belki-od-dzis-mozna-zakladac-oki-9244946.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/1/a/dc0d749cb1718f-948-568-0-182-5568-3340.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "KNF zgodziła się na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao, o łącznej wartości nominalnej 500 mln zł, jako instrumentów dodatkowych w kapitale Tier I - poinformował bank w komunikacie.",
-        "Obszar tematyczny: Bankowość (Bank Pekao (GPW: PEO)).",
-        "Kluczowe wartości wskazane w publikacji: 500 mln zł."
+        "W piątek weszła w życie ustawa tworząca Osobiste Konta Inwestycyjne, czyli nową formę inwestycji kapitałowych zwolnioną z tzw. podatku Belki.",
+        "Instytucje finansowe, banki i domy maklerskie zamierzają oferować OKI wraz z wejściem w życie nowych przepisów.",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "KNF zgodziła się na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao, o łącznej wartości nominalnej 500 mln zł, jako instrumentów dodatkowych w kapitale Tier I - poinformował bank w komunikacie.",
-        "Kontekst sektorowy (Bankowość — Bank Pekao (GPW: PEO)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 500 mln zł."
+        "W piątek weszła w życie ustawa tworząca Osobiste Konta Inwestycyjne, czyli nową formę inwestycji kapitałowych zwolnioną z tzw. podatku Belki. Instytucje finansowe, banki i domy maklerskie zamierzają oferować OKI wraz z wejściem w życie nowych przepisów.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-7-edea05",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
+      "id": "rynki-3-795334",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 1,2 mln, 38 mln zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,2 mln",
-        "38 mln zł"
-      ],
-      "title": "Eurotel chce nabyć do 1,2 mln akcji własnych za maks. 38 mln zł",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Wall Street (USA) (Rynki Globalne) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Giełdy w USA w dół czwarty dzień z rzędu na koniec 2026 roku",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:10",
+      "time": "22:07",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/eurotel-chce-nabyc-do-12-mln-akcji-wlasnych-za-maks-38-mln-zl-9244870.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/2/a/e0b5a647b75554-800-569-164-0-4949-3519.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/gieldy-w-usa-w-dol-czwarty-dzien-z-rzedu-na-koniec-2026-roku-9244944.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/0/e/b10e0629d66bfc-948-569-0-102-3000-1803.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "NWZ Eurotelu zdecydowało w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia, a spółka przeznaczy na ten cel maksymalnie 38 mln zł – poinformowała spółka w komunikacie.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Kluczowe wartości wskazane w publikacji: 1,2 mln, 38 mln zł."
+        "Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu.",
+        "W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
+        "Wydarzenie sklasyfikowano w sektorze: Rynki Globalne (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "NWZ Eurotelu zdecydowało w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia, a spółka przeznaczy na ten cel maksymalnie 38 mln zł – poinformowała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,2 mln, 38 mln zł."
+        "Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu. W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
+        "Kontekst sektorowy (Rynki Globalne — Wall Street (USA)): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     }
   ],
   "makro": [
     {
-      "id": "makro-2-05f530",
+      "id": "makro-4-05f530",
       "entity_tag": "USA & Bezpieczeństwo",
       "sector": "Geopolityka",
       "market_impact": "HIGH",
@@ -1188,7 +1183,7 @@
       "original_title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:49",
+      "time": "04:10",
       "source": "BBC Business",
       "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
@@ -1197,18 +1192,18 @@
       "summary_points": [
         "Eksperci twierdzą, że opłaty mogą zakłócić sektor motoryzacyjny w Ameryce Północnej – drugi co do wielkości na świecie po Chinach.",
         "Prezydent Donald Trump podniósł amerykańskie cła na kanadyjskie pojazdy o kolejne 10%, co oznacza eskalację wojny handlowej między obydwoma krajami.",
-        "Trump podpisał w czwartek proklamację dotyczącą podniesienia ceł samochodowych z 25% do 35%."
+        "Trump podpisał w czwartek proklamację dotyczącą podwyżki ceł na samochody z 25% do 35%."
       ],
       "extended_paragraphs": [
         "Eksperci twierdzą, że opłaty mogą zakłócić sektor motoryzacyjny w Ameryce Północnej – drugi co do wielkości na świecie po Chinach.",
         "Prezydent Donald Trump podniósł amerykańskie cła na kanadyjskie pojazdy o kolejne 10%, co oznacza eskalację wojny handlowej między obydwoma krajami.",
-        "Trump podpisał w czwartek proklamację dotyczącą podniesienia ceł samochodowych z 25% do 35%. Zacznie obowiązywać za tydzień. Zarówno Waszyngton, jak i Ottawa stwierdziły, że wydaje się, że umowa handlowa jest w zasięgu ręki, ale nie rozwiązały jeszcze niektórych kluczowych kwestii.",
-        "Eksperci twierdzą, że opłaty mogą spowodować zakłócenia w sektorze motoryzacyjnym w Ameryce Północnej – drugim co do wielkości na świecie po Chinach – który jest głęboko zintegrowany między Kanadą, USA i Meksykiem.",
-        "Trump wcześniej groził podwyżką ceł samochodowych do 50% po zerwaniu rozmów handlowych między Kanadą a USA w sierpniu."
+        "Trump podpisał w czwartek proklamację dotyczącą podwyżki ceł na samochody z 25% do 35%. Zacznie obowiązywać za tydzień.",
+        "Przemawiając później na Florydzie Trump powiedział, że podniósł cła, ponieważ Kanada „wykorzystywała” Stany Zjednoczone przez „wiele, wiele lat”.",
+        "Powiedział jednak, że kraje „prawdopodobnie zawrą porozumienie”. Waszyngton i Ottawa zapewniały już wcześniej, że wydaje się, że umowa handlowa jest w zasięgu ręki, ale nie rozwiązały jeszcze niektórych kluczowych kwestii."
       ]
     },
     {
-      "id": "makro-4-e49bdb",
+      "id": "makro-6-e49bdb",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1229,89 +1224,86 @@
       "summary_points": [
         "Czy chińskie samochody są bardziej zaawansowane od tych produkowanych w USA, czy też dzięki dotacjom państwowym są tańsze?",
         "Źródło zdjęcia, BYD Tytuł zdjęcia: BYD Shark to rywal dla pick-upów takich jak Ford Ranger Prezydent Donald Trump podpisał jeden z najważniejszych od dziesięcioleci aktów prawnych dotyczących przemysłu samochodowego, zakazujący sprzedaży chińskich samochodów w USA do 2042 roku.",
-        "Następuje to po miesiącach kampanii prowadzonych przez amerykańskich prawodawców, którzy argumentowali, że krajowe przedsiębiorstwa należy chronić przed „zdarzeniem na poziomie wyginięcia” powodowanym przez chińskich producentów, takich jak BYD."
+        "Jest to następstwem miesięcy kampanii prowadzonych przez amerykańskich prawodawców, którzy argumentowali, że krajowe przedsiębiorstwa należy chronić przed „zdarzeniem na poziomie wyginięcia” powodowanym przez chińskich producentów, takich jak BYD."
       ],
       "extended_paragraphs": [
         "Czy chińskie samochody są bardziej zaawansowane od tych produkowanych w USA, czy też dzięki dotacjom państwowym są tańsze?",
         "Źródło zdjęcia, BYD Tytuł zdjęcia: BYD Shark to rywal dla pick-upów takich jak Ford Ranger",
         "Prezydent Donald Trump podpisał jeden z najważniejszych od dziesięcioleci aktów prawnych dotyczących przemysłu samochodowego, zakazujący sprzedaży chińskich samochodów w USA do 2042 roku.",
-        "Następuje to po miesiącach kampanii prowadzonych przez amerykańskich prawodawców, którzy argumentowali, że krajowe przedsiębiorstwa należy chronić przed „zdarzeniem na poziomie wyginięcia” powodowanym przez chińskich producentów, takich jak BYD.",
+        "Jest to następstwem miesięcy kampanii prowadzonych przez amerykańskich prawodawców, którzy argumentowali, że krajowe przedsiębiorstwa należy chronić przed „zdarzeniem na poziomie wyginięcia” powodowanym przez chińskich producentów, takich jak BYD.",
         "Prawo dotyczy także samochodów z Korei Północnej, Iranu i Rosji, chociaż chiński przemysł samochodowy jest zdecydowanie największy."
       ]
     },
     {
-      "id": "makro-5-ec48df",
-      "entity_tag": "Unia Europejska",
-      "sector": "Gospodarka & Regulacje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka & Regulacje” (kluczowe liczby: 13 mld euro, 12,7 mld euro, 60 mld zł) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "13 mld euro",
-        "12,7 mld euro",
-        "60 mld zł"
-      ],
-      "title": "Niemal 13 mld euro dla Polski. Ostatni przelew z KPO",
+      "id": "makro-1-87763c",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [],
+      "title": "Węgrzy planują przyjąć euro. Minister finansów wskazał datę",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "12:01",
+      "time": "11:01",
       "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/wegrzy-planuja-przyjac-euro-minister-finansow-wskazal-date/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/cc/cc53aznb4bfh8s47dfrknoakwvswcc9h.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Biznes",
       "lead_story": false,
       "summary_points": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
-        "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
-        "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
+        "Węgry mogą przyjąć euro już w 2032 roku - przekazał węgierski minister finansów Andras Karman.",
+        "Zapowiedział, że rząd dokona niebawem przeglądu kroków niezbędnych do przystąpienia do strefy euro.",
+        "Dopiero wtedy będziemy mogli określić, kiedy będzie to dla nas właściwe i optymalne - dodał Karman."
       ],
       "extended_paragraphs": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol. Część docelowej kwoty została jednak zatrzymana ze względu na zaległości Polski w modernizacji portów.",
-        "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
-        "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
-        "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
-        "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
+        "Węgry mogą przyjąć euro już w 2032 roku - przekazał węgierski minister finansów Andras Karman. Zapowiedział, że rząd dokona niebawem przeglądu kroków niezbędnych do przystąpienia do strefy euro. Dopiero wtedy będziemy mogli określić, kiedy będzie to dla nas właściwe i optymalne - dodał Karman.",
+        "Minister finansów Węgier Andras Karman stwierdził w opublikowanym wywiadzie dla tygodnika \"HVG\", że euro mogłoby stać się oficjalnym środkiem płatniczym na Węgrzech już w 2032 roku .",
+        "Karman zapowiedział, że rząd oraz Narodowy Bank Węgier dokonają w przyszłym roku przeglądu kroków niezbędnych do przystąpienia do mechanizmu ERM II . Jest to unijny mechanizm kursów walutowych, który wiąże kurs walut krajów spoza strefy euro z walutą wspólnotową i stanowi etap przejściowy przed przyjęciem euro.",
+        "Minister stwierdził też, że władze opracują w 2027 roku harmonogram wprowadzenia na Węgrzech euro .",
+        "\"Dopiero wtedy będziemy mogli określić, kiedy przystąpienie do mechanizmu kursowego ERM II byłoby dla nas właściwe i optymalne\" - podkreślił. Karman zaznaczył, że wejście do strefy euro do 1 stycznia 2032 roku jest \"możliwe\", biorąc pod uwagę, że Węgry zobowiązały się do spełnienia kryteriów niezbędnych do przyjęcia wspólnej waluty do 2030 roku."
       ]
     },
     {
-      "id": "makro-7-0f3fc9",
-      "entity_tag": "Ropa Naftowa",
-      "sector": "Surowce Energetyczne",
+      "id": "makro-2-feb80e",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Surowce Energetyczne” (kluczowe liczby: 1%, 26%) — istotne dla ochrony realnej wartości kapitału.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 20 milionów, 26%, 12%) wspierający aktywność gospodarczą i siłę nabywczą.",
       "key_metrics": [
-        "1%",
-        "26%"
+        "20 milionów",
+        "26%",
+        "12%"
       ],
-      "title": "Prognozuje się, że rachunki za energię w gospodarstwach domowych spadną wiosną, ale tylko o 1%",
-      "original_title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "title": "Rachunki za energię rosną o miliony w związku ze wzrostem pułapu cen o 26%",
+      "original_title": "Energy bills rise for millions as price cap jumps by 26%",
       "is_foreign": true,
       "lang": "EN",
-      "time": "09:21",
+      "time": "10:43",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Koszty pozostaną wysokie po gwałtownym wzroście w styczniu, przewiduje firma konsultingowa Cornwall Insight.",
-        "energii Cornwall Insight przewiduje, że wiosną rachunki spadną o mniej niż 1%, czyli 18 funtów, a typowy dom będzie płacił 2148 funtów rocznie.",
-        "Od piątku koszty energii wzrosną o 26% dla milionów ludzi w Anglii, Szkocji i Walii, kiedy wejdzie w życie górny pułap cenowy ustalany przez organ regulacyjny Ofgem co trzy miesiące."
+        "Koszty gazu i energii elektrycznej rosną wraz z ochłodzeniem się pogody, ale 20 milionów domów otrzyma opłatę w wysokości 100 funtów.",
+        "Nowy pułap cenowy regulatora Ofgem zaczął obowiązywać, podnosząc koszty krajowej energii o 26% w przypadku taryf zmiennych w Anglii, Szkocji i Walii.",
+        "Rosnące koszty, które pojawiają się wraz ze spadkiem temperatury, odzwierciedlają wyższą cenę hurtową gazu, spowodowaną przede wszystkim wpływem wojny w Iranie."
       ],
       "extended_paragraphs": [
-        "Koszty pozostaną wysokie po gwałtownym wzroście w styczniu, przewiduje firma konsultingowa Cornwall Insight.",
-        "Firma doradcza ds. energii Cornwall Insight przewiduje, że wiosną rachunki spadną o mniej niż 1%, czyli 18 funtów, a typowy dom będzie płacił 2148 funtów rocznie.",
-        "Od piątku koszty energii wzrosną o 26% dla milionów ludzi w Anglii, Szkocji i Walii, kiedy wejdzie w życie górny pułap cenowy ustalany przez organ regulacyjny Ofgem co trzy miesiące.",
-        "Rząd zapowiedział, że zapłaci 100 funtów wielu gospodarstwom domowym w Anglii za pomoc w pokryciu kosztów energii i usunął podatek VAT z rachunków za energię elektryczną do lipca przyszłego roku.",
-        "Cornwall Insight podaje, że spadek cen energii w kwietniu przyszłego roku zakończy serię podwyżek cen energii wywołanych wojną w Iranie, która poważnie zakłóciła światowe dostawy ropy i dostaw."
+        "Koszty gazu i energii elektrycznej rosną wraz z ochłodzeniem się pogody, ale 20 milionów domów otrzyma opłatę w wysokości 100 funtów.",
+        "Nowy pułap cenowy regulatora Ofgem zaczął obowiązywać, podnosząc koszty krajowej energii o 26% w przypadku taryf zmiennych w Anglii, Szkocji i Walii.",
+        "Rosnące koszty, które pojawiają się wraz ze spadkiem temperatury, odzwierciedlają wyższą cenę hurtową gazu, spowodowaną przede wszystkim wpływem wojny w Iranie.",
+        "Od poniedziałku rząd zacznie wypłacać jednorazowe wypłaty w wysokości 100 funtów na rzecz ponad 20 milionów gospodarstw domowych, ale organizacje charytatywne twierdzą, że zadłużenie i liczba chorób mogą wzrosnąć.",
+        "„Mamy przed sobą kilka zimnych miesięcy, a ludzie, którzy ledwo wiążą koniec z końcem, stają przed perspektywą jeszcze wyższych rachunków, gdy najmniej ich na nie stać” – powiedział Matt Hartley z National Debtline."
       ]
     },
     {
-      "id": "makro-1-6614ed",
+      "id": "makro-3-6614ed",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1343,7 +1335,7 @@
       ]
     },
     {
-      "id": "makro-3-84ca8d",
+      "id": "makro-5-84ca8d",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1379,7 +1371,7 @@
       ]
     },
     {
-      "id": "makro-6-9b3b9f",
+      "id": "makro-7-9b3b9f",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1410,43 +1402,11 @@
         "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy”",
         "W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
         "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin. Jednak jego mea culpa nie wystarczyła, aby cena akcji Keringa spadła o 4%.",
-        "Nie wiadomo, czy kontrowersje jeszcze bardziej osłabią spadającą sprzedaż Gucci – w 2025 r. spadła ona o 22%."
+        "Czas pokaże, czy kontrowersje jeszcze bardziej osłabią spadającą sprzedaż Gucci – w 2025 r. spadła ona o 22%."
       ]
     }
   ],
   "tech": [
-    {
-      "id": "tech-1-1debf3",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Energia z idealnego dwuwymiarowego labiryntu. Polscy badacze pokazują, jak geometria porów rewolucjonizuje superkondensatory",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "23:01",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/energia-z-idealnego-dwuwymiarowego-labiryntu-polscy-badacze-pokazuja-jak-geometria-porow-rewolucjonizuje-superkondensatory",
-      "image_url": "https://konto.chip.pl/uploads/2026/04/magnetyczny-labirynt.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": true,
-      "summary_points": [
-        "Jeśli inżynierii materiałowej uda się precyzyjnie kontrolować rozmiary porów w warstwowych elektrodach wykonanych z grafenu czy MXenów, dwuwymiarowe architektury szczelinowe mogą zastąpić obecnie stosowane, nieuporządkowane materiały węglowe 3D i umożliwić budowę znacznie szybszych oraz pojemniejszych urządzeń do magazynowania energii.",
-        "Dzisiejsze komercyjne rozwiązania opierają się na chaotycznych, trójwymiarowych sieciach węglowych pełnych krętych alejek i ślepych zaułków, które działają niczym źle zaprojektowany garaż w godzinach szczytu: jony zwalniają, część przestrzeni pozostaje pusta, inne ulegają zatłoczeniu, a pełne naładowanie wymaga powolnego przykładania napięcia.",
-        "Aby rozstrzygnąć, czy bardziej uporządkowane kształty zapewnią wyższą wydajność, zespół z IChF PAN przeprowadził systematyczne porównanie trzech architektur porów w skali angstremów: wąskich cylindrycznych kanałów jednowymiarowych (1D), płaskich szczelin dwuwymiarowych (2D) oraz realistycznego, nieuporządkowanego trójwymiarowego modelu elektrody węglowej (CDC)."
-      ],
-      "extended_paragraphs": [
-        "Jeśli inżynierii materiałowej uda się precyzyjnie kontrolować rozmiary porów w warstwowych elektrodach wykonanych z grafenu czy MXenów, dwuwymiarowe architektury szczelinowe mogą zastąpić obecnie stosowane, nieuporządkowane materiały węglowe 3D i umożliwić budowę znacznie szybszych oraz pojemniejszych urządzeń do magazynowania energii. Jak wykazali naukowcy z Instytutu Chemii Fizycznej Polskiej Akademii Nauk (IChF PAN) w Warszawie pod kierunkiem […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak wykazali naukowcy z Instytutu Chemii Fizycznej Polskiej Akademii Nauk (IChF PAN) w Warszawie pod kierunkiem Svyatoslava Kondrata na łamach The Journal of Chemical Physics , to właśnie nanometryczna geometria kanałów – wypełnionych ciekłym elektrolitem – decyduje o tym, jak sprawnie jony przemieszczają się podczas ładowania i rozładowywania superkondensatorów. Dzisiejsze komercyjne rozwiązania opierają się na chaotycznych, trójwymiarowych sieciach węglowych pełnych krętych alejek i ślepych zaułków, które działają niczym źle zaprojektowany garaż w godzinach szczytu: jony zwalniają, część przestrzeni pozostaje pusta, inne ulegają zatłoczeniu, a pełne naładowanie wymaga powolnego przykładania napięcia.",
-        "Aby rozstrzygnąć, czy bardziej uporządkowane kształty zapewnią wyższą wydajność, zespół z IChF PAN przeprowadził systematyczne porównanie trzech architektur porów w skali angstremów: wąskich cylindrycznych kanałów jednowymiarowych (1D), płaskich szczelin dwuwymiarowych (2D) oraz realistycznego, nieuporządkowanego trójwymiarowego modelu elektrody węglowej (CDC).",
-        "Badacze połączyli w tym celu trzy uzupełniające się metody teoretyczne i obliczeniowe: analitycznie rozwiązywalny model jednorzędowego poru Verkholyaka, wielkokanoniczne symulacje Monte Carlo (GCMC) oraz symulacje dynamiki molekularnej (MD). Zestawienie tych podejść pozwoliło uzyskać spójny opis mechanizmów ładowania nanoporów w różnych reżimach ograniczenia przestrzennego, przekładając teoretyczne rozważania na konkretne wskazówki dla inżynierów eksperymentalnych.",
-        "Wyniki jednoznacznie wykazały, że wymiarowość porów diametralnie zmienia parametry pracy ogniwa. Cylindryczne pory 1D charakteryzują się wprawdzie wysoką pojemnością i bardzo szybko osiągają stan równowagi, jednak z powodu zatłoczenia przestrzennego (sterycznego) błyskawicznie nasycają się przeciwjonami już przy stosunkowo niskich napięciach, co ogranicza ich gęstość magazynowanej energii; takie struktury mogą się jednak świetnie sprawdzić w innych zastosowaniach, na przykład w pojemnościowym odsalaniu wody. Najlepszy bilans oferują dwuwymiarowe pory szczelinowe, które łączą wysoką pojemność energetyczną z szybkim ładowaniem, pozwalając zgromadzić znacznie więcej ładunku i energii na jednostkę powierzchni niż ich jednowymiarowe odpowiedniki."
-      ]
-    },
     {
       "id": "tech-2-8cee8a",
       "entity_tag": "Rynek Krypto",
@@ -1460,7 +1420,7 @@
         "3 mld dolarów",
         "875 milionów dolarów"
       ],
-      "title": "Rząd wciska jeszcze jeden udział w startupie przed 2027 rokiem",
+      "title": "Rząd wciska jeszcze jeden udział startupowi przed 2027 rokiem",
       "original_title": "The government squeezes in one more startup stake before 2027",
       "is_foreign": true,
       "lang": "EN",
@@ -1469,82 +1429,54 @@
       "source_url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
       "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
+        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę przejąć nawet 10% tego ruchu.",
         "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie.",
         "Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym."
       ],
       "extended_paragraphs": [
-        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
+        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę przejąć nawet 10% tego ruchu.",
         "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie. Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym.",
         "Według dziennika The Wall Street Journal, który jako pierwszy poinformował o transakcji, nakaz obejmuje do 10% udziałów w spółce. To nic nie kosztuje z góry, a agencja nie jest zobowiązana do korzystania z niego. Administrator FAA Bryan Bedford powiedział, że umowa zapewnia podatnikom „możliwość udziału w przyszłej wartości” stworzonej przez tę technologię.",
         "Firma (obecnie należąca do ASI) została założona w 2018 r. i posiada wsparcie typu venture: Andreessen Horowitz poprowadził serię B w 2023 r., a w październiku Spark Capital poprowadził serię C o wartości 325 mln dolarów i wycenie na 3 mld dolarów. Craft Ventures, spółki zależne Citadel Securities i inne firmy również dołączyły do ​​tej rundy.",
-        "Część z tych inwestorów ma powiązania z administracją. Marc Andreessen, współzałożyciel Andreessen Horowitz, zasiada w Prezydenckiej Radzie Doradców ds. Nauki i Technologii i zarówno on, jak i współzałożyciel Ben Horowitz przekazali datki prezydentowi Trumpowi. Scott Kupor, były partner zarządzający firmy, prowadzi Biuro Zarządzania Personelem. David Sacks, który jest współzałożycielem Craft, był szefem AI Białego Domu i królem kryptowalut, a obecnie jest współprzewodniczącym tej samej rady naukowej."
+        "Część z tych inwestorów ma powiązania z administracją. Marc Andreessen zasiada w Prezydenckiej Radzie Doradców ds. Nauki i Technologii i zarówno on, jak i współzałożyciel Ben Horowitz przekazali datki prezydentowi Trumpowi. Scott Kupor, były partner zarządzający firmy, prowadzi Biuro Zarządzania Personelem. David Sacks, który jest współzałożycielem firmy Craft, był szefem AI Białego Domu i królem kryptowalut, a obecnie jest współprzewodniczącym tej samej rady naukowej."
       ]
     },
     {
-      "id": "tech-3-bb8e4b",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-5-0f9057",
+      "entity_tag": "Złoto (XAU/USD)",
+      "sector": "Surowce Szlachetne",
       "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Pierwszy w pełni niklowy analog błękitu pruskiego z rekordowym przewodnictwem protonowym. Japońscy naukowcy omijają ograniczenia chemiczne",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) (kluczowe liczby: 20 milionów, 40 milionów, 540 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "20 milionów",
+        "40 milionów",
+        "540 milionów"
+      ],
+      "title": "Obok Strefy 51 paleontolodzy szukają skamieniałości najstarszych przodków człowieka",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:38",
+      "time": "09:00",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/pierwszy-w-pelni-niklowy-analog-blekitu-pruskiego-z-rekordowym-przewodnictwem-protonowym-japonscy-naukowcy-omijaja-ograniczenia-chemiczne",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/blekit-pruski.webp",
+      "source_url": "https://www.chip.pl/2027/01/obok-strefy-51-paleontolodzy-szukaja-skamienialosci-najstarszych-przodkow-czlowieka",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/trylobitty.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Rozwój stałych elektrolitów, które umożliwiają sprawny przepływ jonów przy jednoczesnym rozdzieleniu pozostałych komponentów ogniwa elektrochemicznego, ma kluczowe znaczenie dla przyszłości ogniw paliwowych przekształcających energię chemiczną w elektryczną.",
-        "Nowy krok w tym kierunku wykonali naukowcy z japońskiego Uniwersytetu Kiusiu (Kyushu University), których badania opublikowano na łamach prestiżowego czasopisma Angewandte Chemie International Edition.",
-        "Jest to najwyższa wartość przewodnictwa protonowego odnotowana dotychczas dla tzw. analogu błękitu pruskiego (PBA), czyli rodziny związków badanych pod kątem szerokich zastosowań – od wychwytywania gazów po akumulatory wielokrotnego ładowania."
+        "Ponad 900 prób jądrowych przeprowadzonych do 1992 roku wstrząsało pustynią w Nevadzie, przez niemal 80 lat ograniczając naukowcom dostęp do rozległego obszaru Nevada National Security Site (NNSS), sąsiadującego bezpośrednio ze słynną Strefą 51 (znaną też jako Dreamland, Paradise Ranch czy Groom Lake).",
+        "Podczas wstępnego rekonesansu terenowego Schiffbauer, jego współpracowniczka prof. Tara Selly z Wydziału Nauk Geologicznych oraz reszta zespołu natrafili na obiecujące ślady: kambryjskie rafy gąbkowe i gęste sieci nor wydrążonych przez zwierzęta denne.",
+        "Około 20 milionów lat po rozpoczęciu eksplozji kambryjskiej dzisiejsze wypalone słońcem szczyty górskie Nevady znajdowały się pod wodą, gdzie wymarłe gąbki zwane archeocjatami budowały jedne z najstarszych raf zwierzęcych na Ziemi – na 40 milionów lat przed pojawieniem się rafotwórczych koralowców."
       ],
       "extended_paragraphs": [
-        "Rozwój stałych elektrolitów, które umożliwiają sprawny przepływ jonów przy jednoczesnym rozdzieleniu pozostałych komponentów ogniwa elektrochemicznego, ma kluczowe znaczenie dla przyszłości ogniw paliwowych przekształcających energię chemiczną w elektryczną. Nowy krok w tym kierunku wykonali naukowcy z japońskiego Uniwersytetu Kiusiu (Kyushu University), których badania opublikowano na łamach prestiżowego czasopisma Angewandte Chemie International Edition. Zespół opracował dwa nowe […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Zespół opracował dwa nowe materiały – jeden zawierający sód, drugi potas – przy czym wariant sodowy w temperaturze 85°C i przy wilgotności względnej wynoszącej 95 procent osiągnął przewodnictwo protonowe na poziomie 1,90 * 10^-2 S cm^-1. Jest to najwyższa wartość przewodnictwa protonowego odnotowana dotychczas dla tzw. analogu błękitu pruskiego (PBA), czyli rodziny związków badanych pod kątem szerokich zastosowań – od wychwytywania gazów po akumulatory wielokrotnego ładowania.",
-        "O wyjątkowości tych materiałów decydują niecodzienne luki w ich sieci krystalicznej, w której brakuje około 29 procent mostków cyjankowych. Tego typu defekty strukturalne (nazywane wakansami ligandowymi) zazwyczaj mogłyby osłabiać materiał, jednak w tym przypadku okazały się niezwykle korzystne: w obrębie jednej struktury część jonów niklu tworzy cztery wiązania w układzie płaskim, podczas gdy pozostałe formują sześć połączeń w trzech wymiarach.",
-        "To współistnienie obu konfiguracji daje silnie zdefektowaną, lecz stabilną sieć. W połączeniu z silnym przyciąganiem między jonami niklu a bogatymi w elektrony indywiduami chemicznymi, te właśnie puste przestrzenie znacząco ułatwiają wydajny transport dodatnio naładowanych jonów wodoru, czyli protonów.",
-        "Samo stworzenie trójwymiarowego szkieletu analogu błękitu pruskiego, w którym jedynym metalem jest nikiel, przez lata pozostawało niezwykle trudnym wyzwaniem inżynierii materiałowej. Tradycyjny błękit pruski przypomina swoją budową trójwymiarową konstrukcję szkieletową (niczym plac zabaw typu „małpi gaj”), w której jony metalu znajdują się w węzłach połączonych grupami cyjankowymi."
-      ]
-    },
-    {
-      "id": "tech-5-d9b41e",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Ta bateria przeczy nauce i zdrowemu rozsądkowi. Ładuje się w niezwykłych okolicznościach",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:56",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/bateria-laduje-laduje-sie-szybciej-gdy-rosnie",
-      "image_url": "https://konto.chip.pl/uploads/2024/10/Prad-energia-elektryczna-elektrycznosc-gniazdko-outlet-zarowka-generyczne-4.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Coś, co w przypadku tradycyjnych akumulatorów wydaje się niemożliwe, może stać się rzeczywistością dzięki mechanice kwantowej.",
-        "Baterie kwantowe wykorzystują zbiorowe zachowanie cząsteczek, aby przyspieszyć proces ładowania.",
-        "Najnowsze eksperymenty pokazują jak wielkie postępy udało się osiągnąć w zakresie ich stosowania."
-      ],
-      "extended_paragraphs": [
-        "Coś, co w przypadku tradycyjnych akumulatorów wydaje się niemożliwe, może stać się rzeczywistością dzięki mechanice kwantowej. Baterie kwantowe wykorzystują zbiorowe zachowanie cząsteczek, aby przyspieszyć proces ładowania. Najnowsze eksperymenty pokazują jak wielkie postępy udało się osiągnąć w zakresie ich stosowania. Akumulator, który ładuje się szybciej, gdy zwiększamy jego rozmiar? W konwencjonalnej elektronice taki scenariusz brzmi co […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Akumulator, który ładuje się szybciej, gdy zwiększamy jego rozmiar? W konwencjonalnej elektronice taki scenariusz brzmi co najmniej absurdalnie. Większa bateria oznacza przecież zazwyczaj więcej energii do uzupełnienia, a tym samym dłuższy proces ładowania. Jednak na poziomie kwantowym obowiązują nieco inne reguły. Właśnie na nich opiera się koncepcja baterii kwantowych, nad którymi pracują naukowcy z różnych ośrodków badawczych.",
-        "Czytaj też: Nawet w absolutnej ciemności światło ma coś do powiedzenia. Fizycy chcą z jego pomocą przeprojektować materiały",
-        "Sekret tej technologii tkwi w zjawiskach takich jak splątanie kwantowe oraz zbiorowe oddziaływanie cząsteczek. W odpowiednio przygotowanym układzie elementy magazynujące energię nie zachowują się jak niezależne jednostki. Mogą współdziałać, dzięki czemu energia jest przekazywana do całego systemu znacznie efektywniej. Jednym z najważniejszych mechanizmów jest tzw. superabsorpcja. To zjawisko, w którym grupa układów kwantowych może pochłaniać energię szybciej, niż wynikałoby to z prostego zsumowania możliwości poszczególnych elementów.",
-        "W określonych modelach czas ładowania może zmniejszać się proporcjonalnie do liczby elementów magazynujących energię. Oznacza to, iż zwiększenie liczby cząsteczek może przynieść z jednej strony większą pojemność, a z drugiej – szybsze ładowanie. Istotny krok w rozwoju tej technologii nastąpił w 2022 roku. Uczeni zademonstrowali wtedy zjawisko superabsorpcji w organicznej mikrownęce optycznej. Konstrukcja wykorzystywała specjalnie przygotowany materiał organiczny oraz strukturę pozwalającą na silne oddziaływanie światła z materią."
+        "Ponad 900 prób jądrowych przeprowadzonych do 1992 roku wstrząsało pustynią w Nevadzie, przez niemal 80 lat ograniczając naukowcom dostęp do rozległego obszaru Nevada National Security Site (NNSS), sąsiadującego bezpośrednio ze słynną Strefą 51 (znaną też jako Dreamland, Paradise Ranch czy Groom Lake). Choć ten zamknięty teren od dekad rozbudza wyobraźnię opowieściami o tajnych samolotach zwiadowczych […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Zespół kierowany przez paleobiologa Jima Schiffbauera z University of Missouri uzyskał rzadkie pozwolenie na eksplorację wyznaczonych sektorów poligonu – przy zastrzeżeniu, że wszystkie zdjęcia, współrzędne GPS i zebrane okazy muszą przejść kontrolę bezpieczeństwa przed opuszczeniem terenu – aby zbadać skały, które pół miliarda lat temu stanowiły dno pradawnego morza.",
+        "Podczas wstępnego rekonesansu terenowego Schiffbauer, jego współpracowniczka prof. Tara Selly z Wydziału Nauk Geologicznych oraz reszta zespołu natrafili na obiecujące ślady: kambryjskie rafy gąbkowe i gęste sieci nor wydrążonych przez zwierzęta denne. Około 20 milionów lat po rozpoczęciu eksplozji kambryjskiej dzisiejsze wypalone słońcem szczyty górskie Nevady znajdowały się pod wodą, gdzie wymarłe gąbki zwane archeocjatami budowały jedne z najstarszych raf zwierzęcych na Ziemi – na 40 milionów lat przed pojawieniem się rafotwórczych koralowców.",
+        "Jeśli formacje z terenu NNSS okażą się podobne do skamieniałej rafy opisanej w 2021 roku w pobliżu opuszczonego miasteczka Gold Point niedaleko Doliny Śmierci, w skałach mogą kryć się całe ekosystemy sprzed setek milionów lat, obejmujące trylobity, kolczaste chancelloriidy oraz zagadkowe hiolity o stożkowatych muszlach.",
+        "Sama eksplozja kambryjska, która rozpoczęła się około 540 milionów lat temu prawdopodobnie przy współudziale rosnącego poziomu tlenu, uchodzi za jedno z najważniejszych wydarzeń w historii Ziemi. Jak podkreśla Schiffbauer, to właśnie wtedy wyłoniły się złożone ekosystemy, nowe interakcje ekologiczne oraz przodkowie wielu współczesnych grup zwierząt, w tym wczesne strunowce – typ, do którego należy również człowiek."
       ]
     },
     {
@@ -1571,16 +1503,80 @@
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "Od wielokrotnie opóźnianej sztucznej inteligencji Siri firmy Apple po niechlujne uruchomienie „super aplikacji” OpenAI — oto projekty AI, które zostały zamknięte lub nie spełniły oczekiwań.",
+        "Od wielokrotnie opóźnianej AI Siri AI po niechlujne uruchomienie „superaplikacji” OpenAI – oto projekty AI, które zostały zamknięte lub nie spełniły oczekiwań.",
         "Cmentarz sztucznej inteligencji: bieżąca lista projektów i start-upów, którym się nie udało.",
         "Lauren Forristal TechCrunch Personel 10:30 czasu PST · 31 grudnia 2026 r. To był trudny rok dla niektórych startupów zajmujących się sztuczną inteligencją."
       ],
       "extended_paragraphs": [
-        "Od wielokrotnie opóźnianej sztucznej inteligencji Siri firmy Apple po niechlujne uruchomienie „super aplikacji” OpenAI — oto projekty AI, które zostały zamknięte lub nie spełniły oczekiwań.",
+        "Od wielokrotnie opóźnianej AI Siri AI po niechlujne uruchomienie „superaplikacji” OpenAI – oto projekty AI, które zostały zamknięte lub nie spełniły oczekiwań.",
         "Cmentarz sztucznej inteligencji: bieżąca lista projektów i start-upów, którym się nie udało. Lauren Forristal TechCrunch Personel 10:30 czasu PST · 31 grudnia 2026 r. To był trudny rok dla niektórych startupów zajmujących się sztuczną inteligencją. W październiku platforma chatbot Character.ai ogłosiła upadłość zaledwie pięć lat po jej założeniu. Od tego czasu aplikacja Mem do robienia notatek oparta na OpenAI ogłosiła, że ​​zostanie zamknięta w styczniu. Startup zajmujący się kodowaniem Vibe, Rocket, zawiesił swoją działalność na 31 grudnia, rywal Everything porzuca narzędzie do tworzenia aplikacji AI, a aplikacja randkowa AI Sitch planuje zamknąć pod koniec roku.",
         "Nawet giganci technologiczni, tacy jak Google, Microsoft i OpenAI, musieli porzucić lub przemyśleć niektóre ze swoich ambitnych założeń dotyczących sztucznej inteligencji. Według raportu S&P Global Market Intelligence z 2025 r. 42% firm porzuca większość swoich inicjatyw związanych ze sztuczną inteligencją, zanim trafią one do produkcji. Powody są różne: niewystarczające fundusze, wyzwania techniczne, konkurencja, skalowanie trudności lub po prostu słabe zapotrzebowanie użytkowników.",
         "Rezultatem jest rosnący cmentarz AI. Poniżej znajduje się przegląd niektórych z najbardziej znanych produktów AI, startupów, premier i zakładów, które zostały zamknięte, zmieniły się lub znacznie przekroczyły oczekiwania. Pomyśl o tym nie tyle jako o karcie wyników porażek, ile o zapisie tego, czego te próby mogą (miejmy nadzieję) nauczyć resztę branży.",
         "Startup Vibe-coding Everything ogłosił w grudniu 2026 r., że zaprzestanie tworzenia aplikacji opartych na sztucznej inteligencji nieco ponad rok po zebraniu 11 milionów dolarów przy wycenie na 100 milionów dolarów. (Start wydał również 2 miliony dolarów na zakup domeny Everything.com w 2025 roku.)"
+      ]
+    },
+    {
+      "id": "tech-1-095569",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Ducati bez benzyny i wyścigowych osiągów. Takiego pojazdu się nie spodziewacie",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "10:52",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2027/01/skuter-elektryczny-ducati-corse",
+      "image_url": "https://konto.chip.pl/uploads/2026/02/ducati-motocykl-formula-73-4.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Jednoślad w barwach fabrycznego zespołu Ducati, który nie jest w stanie rozpędzić się nawet do 100 km/h?",
+        "Na zapleczu MotoGP nikomu to specjalnie nie przeszkadza, bo nawet najlepsi motocykliści świata potrzebują czasem po prostu dostać się z jednego końca toru na drugi.",
+        "Obie firmy współpracują ze sobą od 2025 roku, a z elektrycznych jednośladów Silence korzystają członkowie fabrycznych zespołów Ducati w MotoGP i WorldSBK."
+      ],
+      "extended_paragraphs": [
+        "Jednoślad w barwach fabrycznego zespołu Ducati, który nie jest w stanie rozpędzić się nawet do 100 km/h? Na zapleczu MotoGP nikomu to specjalnie nie przeszkadza, bo nawet najlepsi motocykliści świata potrzebują czasem po prostu dostać się z jednego końca toru na drugi. Niebawem taki sam sprzęt będą mogli kupić również fani wyścigów, choć dla mnie […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Mowa tym razem o Silence S02 Paddock, czyli specjalnej wersji hiszpańskiego skutera elektrycznego, który powstał we współpracy z Ducati Corse. Obie firmy współpracują ze sobą od 2025 roku, a z elektrycznych jednośladów Silence korzystają członkowie fabrycznych zespołów Ducati w MotoGP i WorldSBK. Podczas listopadowych targów EICMA 2026 Hiszpanie zapowiedzieli wprowadzenie takiego skutera do sprzedaży w lutym 2027 roku.",
+        "Czerwone owiewki, charakterystyczne oznaczenia Ducati Corse, żółty amortyzator i czarne felgi z czerwonymi akcentami mogą sugerować bardziej sportowy charakter S02 Paddock, ale to tylko ułuda. Pod względem osiągów skuter nie odbiega jednak od standardowego modelu. Rozpędza się do 85 km/h i oferuje homologowany zasięg 138 km, a według Visordown jego silnik rozwija 4 kW mocy znamionowej i 6,3 kW mocy szczytowej.",
+        "Czytaj też: Jak to w ogóle możliwe? Światło odbiło się od czasu, zamiast przestrzeni!",
+        "Znacznie bardziej podoba mi się jednak rozwiązanie kwestii ładowania. Akumulator o pojemności 5,6 kWh możemy bowiem wysunąć ze skutera, rozłożyć zintegrowaną rączkę i ciągnąć za sobą niczym walizkę na kółkach. Docenicie ten patent, kiedy weźmiecie pod uwagę, że taki akumulator w standardowym S02 waży aż 41 kg, podczas gdy sam skuter bez niego waży 91 kg."
+      ]
+    },
+    {
+      "id": "tech-3-95c756",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Zamienili ludzką skórę w gładzik. Wystarczył miniaturowy radar",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "09:52",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2027/01/epipad-skora-zamiast-touchpada",
+      "image_url": "https://konto.chip.pl/uploads/2026/11/EpiPad.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Elektronikę możemy miniaturyzować, ale naszych palców już nie.",
+        "Doskonale widać to na przykładzie smartwatchy, które wprawdzie potrafią obsługiwać nawigację, wyświetlać mapy czy nawet pozwalają nam odpisywać na wiadomości, ale korzystanie z tych funkcji bywa zwyczajnie upierdliwe.",
+        "Co nam bowiem po coraz bardziej zaawansowanym sprzęcie, jeśli ogranicza nas sposób jego obsługi?"
+      ],
+      "extended_paragraphs": [
+        "Elektronikę możemy miniaturyzować, ale naszych palców już nie. Doskonale widać to na przykładzie smartwatchy, które wprawdzie potrafią obsługiwać nawigację, wyświetlać mapy czy nawet pozwalają nam odpisywać na wiadomości, ale korzystanie z tych funkcji bywa zwyczajnie upierdliwe. Co nam bowiem po coraz bardziej zaawansowanym sprzęcie, jeśli ogranicza nas sposób jego obsługi? Dlatego bardzo podoba mi się […]",
+        "Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Wyobraźcie sobie, że zamiast przesuwać palcem po ekranie zegarka, robicie to na własnym przedramieniu. Możecie przewijać zawartość ekranu dwoma palcami, przybliżać obraz poprzez ich oddalanie od siebie, obracać mapę, a nawet mocniej naciskać skórę, żeby wywołać dodatkową funkcję. Wszystko to bez konieczności przyklejania do przedramienia jakichkolwiek czujników. Dziś najwyraźniej jest to możliwe, co udowadnia EpiPad.",
+        "Zamiast kombinować z większymi ekranami, dodatkowymi przyciskami czy fizycznymi pokrętłami, tym razem naukowcy postanowili wykorzystać coś, co każdy posiadacz smartwatcha ma już do dyspozycji – własną skórę. Tak powstał system EpiPad, a jego sercem jest radar fal milimetrowych, którego układ antenowy mierzy zaledwie 5 x 4 mm.",
+        "Czytaj też: Polacy stworzyli czujnik, który pamięta światło. Tak wpłynie na naszą przyszłość",
+        "Naukowcy wykorzystali fakt, że nawet delikatne dotknięcie przedramienia powoduje odkształcenie skóry. Emitowane przez radar fale elektromagnetyczne odbijają się od palców i powierzchni przedramienia, a zmiany w odbieranym sygnale dostarczają informacji zarówno o położeniu palców, jak i sile ich nacisku. Za interpretację tych danych odpowiadają stosunkowo niewielkie modele uczenia maszynowego."
       ]
     },
     {
@@ -1616,37 +1612,35 @@
       ]
     },
     {
-      "id": "tech-7-4c6c32",
+      "id": "tech-7-2b2137",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 1 tys. zł) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "1 tys. zł"
-      ],
-      "title": "Kosztuje poniżej 1 tys. zł, a robi robotę jak sprzęt za ułamek fortuny. Test Hollyland Lark M3",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "TTArtisan 26mm f/2.8 - recenzja. Mały, tani i uniwersalny obiektyw - nie bez wad",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "18:00",
+      "time": "11:30",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/kosztuje-ponizej-1-tys-zl-a-robi-robote-jak-sprzet-za-ulamek-fortuny-test-hollyland-lark-m3",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/Hollyland-Lark-M3-1.jpg",
+      "source_url": "https://antyweb.pl/ttartisan-26mm-f-2-8-recenzja-maly-tani-i-uniwersalny-obiektyw-nie-bez-wad",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/ttartisan_27_4.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Wielu producentów oferuje bardzo przydatne modele mikrofonów do aparatów i smartfonów, a jedną z najciekawszych ostatnim czasem propozycji jest Hollyland Lark M3.",
-        "Stosunkowo niedrogi, ale obszerny zestaw - co naprawdę potrafi?",
-        "Do mnie dotarł Lark M3 w wersji z czterema nadajnikami i dwoma odbiornikami."
+        "Nie każdy dobry obiektyw musi kosztować fortunę, imponować jasnością przysłony i zajmować pół plecaka.",
+        "Czasami znacznie większą wartość ma konstrukcja, dzięki której częściej zabieramy aparat z domu.",
+        "TTArtisan AF 27mm f/2.8 jest właśnie takim obiektywem."
       ],
       "extended_paragraphs": [
-        "Wielu producentów oferuje bardzo przydatne modele mikrofonów do aparatów i smartfonów, a jedną z najciekawszych ostatnim czasem propozycji jest Hollyland Lark M3. Stosunkowo niedrogi, ale obszerny zestaw - co naprawdę potrafi?",
-        "Do mnie dotarł Lark M3 w wersji z czterema nadajnikami i dwoma odbiornikami. W oznaczeniach wariantów TX to nadajnik, czyli mikrofon noszony przez mówiącego, a RX to odbiornik, czyli moduł podłączany do kamery, aparatu, telefonu lub komputera. Hollyland oferuje też warianty 2TX + 1RX (dwa nadajniki i jeden odbiornik), 2TX + 2RX, 2TX + 4RX i 4TX + 4RX. Ten mały system bezprzewodowy ma sporo funkcji, ale brakuje mu kilku rzeczy, które oferuje droższy model Lark Max 2.",
-        "W zestawie 4TX + 2RX znajdziecie cztery nadajniki, odbiornik kamerowy oraz odbiornik USB-C. Do tego dochodzą etui ładujące, cztery magnesy, cztery osłony przeciwwietrzne, kabel TRS 3,5 mm (oraz zapasowy przewód TRS), kabel USB-C i miękki woreczek. W górnej części twardego etui wygospodarowano miejsce na przewody, więc cały komplet łatwo utrzymać w porządku w plecaku. Co ważne, futrzane osłony mieszczą się w środku bez konieczności ich zdejmowania – w terenie oszczędza to sporo nerwów i czasu.",
-        "Same nadajniki są malutkie – przypominają guzik albo monetę (około 26,5 mm średnicy i 10 mm grubości). Nie obciążają nawet cienkiego materiału i nie ciągną kołnierzyka w dół, co przy dłuższych nagraniach robi ogromną różnicę. Wyposażono je w jedną dookólną kapsułę umieszczoną na górze obudowy. Mocowanie odbywa się wyłącznie magnetycznie przez materiał ubrania. Nie ma tu klasycznego klipsa ani gniazda na zewnętrzny mikrofon krawatowy, co dla części twórców może być ograniczeniem. Osłony przeciwwietrzne zakłada się na przezroczyste klipsy, które nie zasłaniają diody. Jej kolor można przypisać do konkretnego mikrofonu, więc przy czterech rozmówcach od razu widać, który kanał jest który. Po włączeniu redukcji szumów dioda zmienia kolor na zielony.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Odbiornik USB-C nie ma własnej baterii i pobiera energię ze smartfona lub komputera. Ma za to przelotowy port ładowania, dzięki czemu możecie zasilać telefon w trakcie nagrywania – przy dłuższych ujęciach albo transmisjach na żywo to bardzo praktyczny detal. Diody pokazują liczbę podłączonych mikrofonów i status redukcji szumów, a jeden przycisk obsługuje redukcję, wyciszenie oraz parowanie."
+        "Nie każdy dobry obiektyw musi kosztować fortunę, imponować jasnością przysłony i zajmować pół plecaka. Czasami znacznie większą wartość ma konstrukcja, dzięki której częściej zabieramy aparat z domu. TTArtisan AF 27mm f/2.8 jest właśnie takim obiektywem. Niewielki, z AF, zamknięty w metalowej obudowie i przystępny cenowo stanowi interesującą alternatywę dla systemowej optyki Fujifilm.",
+        "W połączeniu z malutkim X-M5 nabiera jednak szczególnego sensu. Pozwala stworzyć wyjątkowo mobilny zestaw, który może konkurować pod względem poręczności z zaawansowanymi aparatami kompaktowymi. Ale czy za niewielkimi gabarytami i przystępną ceną idzie również satysfakcjonująca jakość?",
+        "TTArtisan AF 27mm f/2.8 należy do mojej ulubionej kategorii obiektywów, czyli tzw. naleśników. Jego długość wynosi około 29 mm, a waży raptem 94 gramy. W konstrukcji zastosowano sześć soczewek w pięciu grupach oraz siedmiolistkową przysłonę pracującą w zakresie od f/2.8 do f/16. Bardzo miłym zaskoczeniem jest metalowa obudowa - w tej kategorii cenowej to rzadkość. Producent nie zrezygnował również z fizycznego pierścienia przysłony, którego obecność doskonale wpisuje się w filozofię obsługi aparatów Fujifilm. Zmiana wartości przysłony odbywa się z wyczuwalnym skokiem, ograniczającym ryzyko przypadkowego przestawienia parametrów ekspozycji. Sporym ograniczeniem dla wielu może okazać się brak uszczelnień chroniących przed wilgocią i kurzem.",
+        "Fujifilm X-M5 waży około 350 gramów (wraz z akumulatorem i kartą pamięci), a po zamontowaniu tego szkła otrzymujemy zestaw ważący raptem 450 gramów, który bez problemu zmieści się w niewielkiej torbie. Kompaktowy obiektyw nie zaburza proporcji aparatu i prezentuje się na nim naprawdę dobrze. Co ważne: zachowuje minimalistyczny charakter sprzętu i sprawia, że X-M5 staje się solidnym narzędziem do codziennej fotografii.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Ogniskowa 27 mm na matrycy APS-C odpowiada około 41 mm na pełnej klatce. To fajny kompromis pomiędzy klasyczną reportażową trzydziestką piątką, a standardową pięćdziesiątką. Pozwala fotografować ludzi w ich naturalnym otoczeniu, miejskie detale, architekturę i codzienne sytuacje."
       ]
     },
     {
@@ -1684,105 +1678,71 @@
   ],
   "swiat": [
     {
-      "id": "swiat-2-f702a1",
+      "id": "swiat-2-7158f7",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Co najmniej 60 osób zginęło w wyniku lawiny, która zasypała wioskę w Kaszmirze",
-      "original_title": "At least 60 dead after avalanche buries Kashmir village",
+      "title": "Ponad 40 osób zginęło, a dziesiątki zaginęły w wyniku lawiny, która zasypała wioskę w Kaszmirze",
+      "original_title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
       "is_foreign": true,
       "lang": "EN",
-      "time": "01:43",
+      "time": "10:06",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": true,
       "summary_points": [
-        "Minister stwierdził, że odnalezienie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe.",
-        "Źródło zdjęcia, Indyjskie Siły Powietrzne Podpis pod zdjęciem, Indyjskie Siły Powietrzne opublikowały w Internecie to zdjęcie przedstawiające akcję ratunkową w obszarach Gurez i Sonarwein Według raportów co najmniej 60 osób zginęło w wyniku potężnej lawiny, która nawiedziła w ostatnich dniach odległą wioskę w Kaszmirze kontrolowanym przez Indie.",
-        "Minister federalny Jitendra Singh oszacował liczbę ofiar śmiertelnych na 65 osób, dodając, że wydobycie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe."
+        "Oczekuje się, że liczba ofiar śmiertelnych wzrośnie, gdy drugi dzień rozpoczną się akcje ratunkowe w odległej wiosce w dolinie Gurez.",
+        "Źródło obrazu, armia indyjska Tytuł zdjęcia: Ponad 100 osób ewakuowano z wioski dotkniętej lawiną w Gurez Akcja ratunkowa wkroczyła w drugi dzień po tym, jak potężna lawina nawiedziła odległą wioskę w Kaszmirze administrowanym przez Indie, w wyniku czego zginęło ponad 40 osób, a dziesiątki zaginęły – podają lokalni urzędnicy.",
+        "Lawina pogrzebała domy w wiosce GG Sheikh w malowniczej dolinie Gurez, popularnej miejscowości turystycznej w pobliżu Linii Kontroli oddzielającej Kaszmir administrowany przez Indie i Pakistan."
       ],
       "extended_paragraphs": [
-        "Minister stwierdził, że odnalezienie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe.",
-        "Źródło zdjęcia, Indyjskie Siły Powietrzne Podpis pod zdjęciem, Indyjskie Siły Powietrzne opublikowały w Internecie to zdjęcie przedstawiające akcję ratunkową w obszarach Gurez i Sonarwein",
-        "Według raportów co najmniej 60 osób zginęło w wyniku potężnej lawiny, która nawiedziła w ostatnich dniach odległą wioskę w Kaszmirze kontrolowanym przez Indie.",
-        "Minister federalny Jitendra Singh oszacował liczbę ofiar śmiertelnych na 65 osób, dodając, że wydobycie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe.",
-        "Lawina pochłonęła wiele domów w wiosce GG Sheikh w malowniczej dolinie Gurez, popularnej miejscowości turystycznej w pobliżu Linii Kontroli oddzielającej Kaszmir administrowany przez Indie i Pakistan."
+        "Oczekuje się, że liczba ofiar śmiertelnych wzrośnie, gdy drugi dzień rozpoczną się akcje ratunkowe w odległej wiosce w dolinie Gurez.",
+        "Źródło obrazu, armia indyjska Tytuł zdjęcia: Ponad 100 osób ewakuowano z wioski dotkniętej lawiną w Gurez",
+        "Akcja ratunkowa wkroczyła w drugi dzień po tym, jak potężna lawina nawiedziła odległą wioskę w Kaszmirze administrowanym przez Indie, w wyniku czego zginęło ponad 40 osób, a dziesiątki zaginęły – podają lokalni urzędnicy.",
+        "Lawina pogrzebała domy w wiosce GG Sheikh w malowniczej dolinie Gurez, popularnej miejscowości turystycznej w pobliżu Linii Kontroli oddzielającej Kaszmir administrowany przez Indie i Pakistan.",
+        "Armia stwierdziła, że ​​udało jej się otworzyć drogę do wioski, budząc nadzieję, że ekipy ratownicze i zaopatrzenie będą teraz mogły łatwiej dotrzeć do tego obszaru."
       ]
     },
     {
-      "id": "swiat-1-1aabea",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Wymijające słowa Trumpa ws. Iranu. Media o taktyce \"zasłony dymnej\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "23:57",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/wymijajace-slowa-trumpa-ws-iranu-media-o-taktyce-zaslony-dymnej/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/py/pya4qsdtp9r2ikd6qx1hcj2x7cth7s4t.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "- Nie podjęliśmy jeszcze decyzji - powiedział Donald Trump portalowi Axios w odpowiedzi na pytanie dotyczące kwestii Iranu.",
-        "Dziennikarze ostrzegają przy tym, że niektóre z poprzednich deklaracji polityka o braku decyzji okazywały się zasłoną dymną.",
-        "W środę Trump naradzał się w sprawie Iranu z kluczowymi doradcami, podczas gdy Teheran grozi odwetem."
-      ],
-      "extended_paragraphs": [
-        "- Nie podjęliśmy jeszcze decyzji - powiedział Donald Trump portalowi Axios w odpowiedzi na pytanie dotyczące kwestii Iranu. Dziennikarze ostrzegają przy tym, że niektóre z poprzednich deklaracji polityka o braku decyzji okazywały się zasłoną dymną. W środę Trump naradzał się w sprawie Iranu z kluczowymi doradcami, podczas gdy Teheran grozi odwetem.",
-        "- Nie mogę wam powiedzieć. Nie podjęliśmy jeszcze decyzji. Na razie żadnych decyzji – oświadczył Trump w wywiadzie telefonicznym, zapytany o spotkanie dotyczące Iranu . W środę amerykański prezydent naradzał się w tej sprawie z kluczowymi doradcami.",
-        "Według cytowanych przez portal amerykańskich urzędników Trump rozważa rozpoczęcie nowej kampanii bombardowań przeciwko Iranowi. Podczas spotkania miały być omawiane różne opcje, ale Trump nie podjął decyzji.",
-        "Axios zaznacza, że niektóre z poprzednich deklaracji Trumpa o braku decyzji okazywały się tylko zasłoną dymną .",
-        "Spotkanie Trumpa z doradcami miało dotyczyć również amerykańskiej blokady morskiej Iranu oraz zaostrzania presji na ten kraj . Jak przekazał amerykański urzędnik, uczestnicy dyskutowali o tym, czy Teheran może zdecydować się na wyprzedzające ataki, próbując w ten sposób przełamać obecny impas."
-      ]
-    },
-    {
-      "id": "swiat-3-206c2d",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
+      "id": "swiat-1-3ffec7",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) (kluczowe liczby: 3,9 tys.) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "3,9 tys."
-      ],
-      "title": "Uderzenia Rosji mimo zawieszenia broni. Wśród ofiar dziecko",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Rynki Globalne” (Wall Street (USA)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ukraiński ślad w sudańskiej tragedii. Media: Kijów pomagał rebeliantom",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:38",
+      "time": "09:56",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/uderzenie-rosji-mimo-zawieszenia-broni-nie-zyje-dziecko/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/31/311vdyip1t2vxbytnzudck632cno7rzn.png",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/ukrainski-slad-w-sudanskiej-tragedii-media-kijow-pomagal-rebeliantom/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/e4/e4mmor3i8wq28yztooojiyk67t13goe5.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Rosyjska armia zaatakowała w Charkowie mimo obowiązującego noworocznego zawieszenia broni - przekazały lokalne ukraińskie władze.",
-        "W wyniku uderzeń zginęło dziecko.",
-        "Ukraińska armia poinformowała w czwartek wieczorem, że w sumie trzy osoby poniosły śmierć w wyniku rosyjskich ostrzałów od momentu wejścia w życie rozejmu noworocznego."
+        "Kijów uwikłał się w sudańską wojnę domową - wynika ze śledztwa The Wall Street Journal.",
+        "Jak ustalili dziennikarze, ukraińskie siły specjalne miały odegrać istotną rolę w zdobyciu Al-Faszir przez sudańskich rebeliantów RSF w październiku 2025 roku.",
+        "Następstwem tego wydarzenia były masowe zbrodnie."
       ],
       "extended_paragraphs": [
-        "Rosyjska armia zaatakowała w Charkowie mimo obowiązującego noworocznego zawieszenia broni - przekazały lokalne ukraińskie władze. W wyniku uderzeń zginęło dziecko. Ukraińska armia poinformowała w czwartek wieczorem, że w sumie trzy osoby poniosły śmierć w wyniku rosyjskich ostrzałów od momentu wejścia w życie rozejmu noworocznego.",
-        "Zawieszenie broni rozpoczęło się w środę o godzinie 22.01 czasu polskiego (po północy 31 grudnia czasu moskiewskiego i o godzinie 23.01 czasu ukraińskiego). Potrwa dwie doby. Sztab Generalny Ukrainy zapewnił w środę, że będzie przestrzegać ustaleń o wstrzymaniu walk. Wyjaśnił także, że zawieszenie broni dotyczy wszystkich rodzajów uzbrojenia i obejmuje całe terytorium Ukrainy oraz akwen Morza Czarnego.",
-        "Według informacji przekazanych przez mera Charkowa Ihora Terechowa, rosyjskie drony uderzyły dwukrotnie w dzielnicy Nemyszlańskiej. Pierwsze z uderzeń bezzałogowca typu Mołnia trafiło w samochód cywilne. Zginęło przebywające w nim dziecko.",
-        "\"W wyniku tego uderzenia zginęło znajdujące się w samochodzie dziecko. Kolejne dwie osoby - ojciec, który był kierowcą i jego drugie dziecko zostali ranni\" - napisał na Telegramie Terechow.",
-        "Ukraińska armia poinformowała w czwartek, że trzy osoby zginęły w rosyjskich atakach od wejścia w życie rozejmu noworocznego . W sumie odnotowano ponad 3,9 tys. przypadków naruszenia go przez stronę rosyjską."
+        "Kijów uwikłał się w sudańską wojnę domową - wynika ze śledztwa The Wall Street Journal. Jak ustalili dziennikarze, ukraińskie siły specjalne miały odegrać istotną rolę w zdobyciu Al-Faszir przez sudańskich rebeliantów RSF w październiku 2025 roku. Następstwem tego wydarzenia były masowe zbrodnie.",
+        "Jak pisze \"WSJ\", w 2023 roku to Rosja wspierała sudańskie paramilitarne Siły Szybkiego Wsparcia ( RSF ), natomiast Ukraina opowiadała się za sudańskimi siłami rządowymi. W 2024 roku Moskwa zmieniła jednak stronę , dostrzegając możliwość uzyskania dostępu do Morza Czerwonego.",
+        "Na podstawie rozmów z członkami RSF i ukraińskimi żołnierzami amerykańska gazeta ustaliła, że Kijów wysłał do Sudanu łącznie ok. 300 żołnierzy wywiadu wojskowego (HUR) .",
+        "Wspierając rebeliantów, Ukraina dążyła - według \"WSJ\" - do osłabienia wpływów Rosji, która współpracuje z sudańską armią. Ukraińscy żołnierze, którzy pokazali dziennikarzom swoje zdjęcia z rejonu Al-Faszir, m.in. w mundurach RSF, przyznali jednak, że nie natrafili tam na ślady obecności Rosjan .",
+        "Ukraińskie operacje nadzorował ówczesny szef HUR, a obecnie szef kancelarii prezydenta Ukrainy Kyryło Budanow - opisał \"WSJ\"."
       ]
     },
     {
-      "id": "swiat-4-680bd0",
+      "id": "swiat-3-fab7e5",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1790,31 +1750,31 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Tysiące Amerykanów utknęły na Kubie. Donald Trump zabrał głos",
+      "title": "Ruch Trumpa po ataku na Kubę. Wraca ustawa z czasów makkartyzmu",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "21:26",
+      "time": "06:44",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/tysiace-amerykanow-utknely-na-kubie-trump-zabral-glos/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/fp/fpmb1iqm7kzsvun1fxn8ypkkj8o4eexb.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/ruch-trumpa-po-ataku-na-kube-wraca-ustawa-z-czasow-makkartyzmu/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/b4/b471uqpiy2p2hkwzg2t7jzdbm5sy487z.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Administracja USA pracuje nad wydostaniem z Kuby tysięcy amerykańskich obywateli, którzy utknęli na wyspie - wynika ze słów Donalda Trumpa, cytowanych przez NBC News.",
-        "Wcześniej Departament Stanu USA podkreślił, że sytuacja w zakresie bezpieczeństwa na Kubie jest złożona i może się szybko zmieniać.",
-        "Wcześniej Departament Stanu USA podkreślił, że \"sytuacja w zakresie bezpieczeństwa na Kubie jest złożona i może się szybko zmieniać\"."
+        "Donald Trump sięga po martwą dotąd ustawę z czasów makkartyzmu - radykalnego nurtu antykomunistycznego w amerykańskiej polityce.",
+        "Chodzi o przepisy przewidujące delegalizację partii komunistycznych.",
+        "Decyzja prezydenta ma związek z niedawnym atakiem na Kubę."
       ],
       "extended_paragraphs": [
-        "Administracja USA pracuje nad wydostaniem z Kuby tysięcy amerykańskich obywateli, którzy utknęli na wyspie - wynika ze słów Donalda Trumpa, cytowanych przez NBC News. Wcześniej Departament Stanu USA podkreślił, że sytuacja w zakresie bezpieczeństwa na Kubie jest złożona i może się szybko zmieniać.",
-        "Prezydent USA Donald Trump powiedział w czwartek telewizji NBC News, że jego administracja pracuje nad wydostaniem z Kuby amerykańskich obywatel i. Nie ujawnił jednak szczegółów.",
-        "Jak przekazała w środę osoba zaznajomiona z sytuacją, Departament Stanu nie rozpoczął ewakuacji amerykańskich dyplomatów z Hawany , ale może się to szybko zmienić.",
-        "Po amerykańskim ataku Kuba ogłosiła zerwanie stosunków dyplomatycznych z USA . Według wcześniejszych doniesień NBC do wtorku administracja Trumpa nie otrzymała żadnego terminu, w którym personel ambasady USA miałby opuścić wyspę.",
-        "Po przeprowadzeniu przez Amerykanów w poniedziałek nad ranem ataku na Hawanę linie zawiesiły połączenia lotnicze z Kubą w obie strony . Szacuje się, że na wyspie utknęły tysiące Amerykanów, ale dokładne dane nie są znane. Amerykańskie linie planuję wznowienie lotów 2 stycznia."
+        "Donald Trump sięga po martwą dotąd ustawę z czasów makkartyzmu - radykalnego nurtu antykomunistycznego w amerykańskiej polityce. Chodzi o przepisy przewidujące delegalizację partii komunistycznych. Decyzja prezydenta ma związek z niedawnym atakiem na Kubę. W czwartek Trump polecił amerykańskim służbom i prokuraturze wziąć pod lupę organizacje powiązane z kubańskim reżimem.",
+        "\"Dzisiaj z dumą podpisałem zarządzenie wprowadzające w życie ustawę o kontroli komunistów (ang. Communist Control Act) – ponadpartyjny akt prawny przyjęty za czasów prezydenta Eisenhowera - mający na celu uniemożliwienie organizacjom ekstremistycznym (...) nielegalnego sprzysięgania się z komunistycznym reżimem na Kubie bądź podejmowania nielegalnych prób obalenia amerykańskiego systemu rządów i zastąpienia go komunizmem\" - oznajmił prezydent USA Donald Trump na platformie Truth Social.",
+        "Podpisane przez prezydenta memorandum poleca amerykańskim służbom i organom ścigania ustalenie, czy \"osoby i organizacje powiązane z komunistycznym reżimem na Kubie mogą ponosić odpowiedzialność na mocy ustawy\" . Nakazuje również prokuratorowi generalnemu priorytetowe egzekwowanie przepisów ustawy wobec takich osób i organizacji.",
+        "Atak USA na Kubę nastąpił w miniony poniedziałek. Celem były obiekty wojskowe w porcie w Hawanie.",
+        "Trump i sekretarz stanu USA Marco Rubio zarzucali w poniedziałek władzom w Hawanie wspieranie i promowanie lewicowych organizacji o \"antyamerykańskim\" charakterze. Wśród nich wymienili m.in. ruch Black Lives Matter, który stał za masowymi protestami przeciwko brutalności policji i rasizmowi w 2020 r."
       ]
     },
     {
-      "id": "swiat-5-6c7924",
+      "id": "swiat-4-0f4617",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1822,62 +1782,129 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "„Najtrudniejszy rok dla Kubańczyków” – donosi BBC z Hawany",
-      "original_title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "title": "Trump twierdzi, że po doniesieniach, że rozważa możliwość przeprowadzenia strajku, „nic w najbliższej przyszłości nie planuje” przeciwko Iranowi",
+      "original_title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
       "is_foreign": true,
       "lang": "EN",
-      "time": "21:09",
+      "time": "06:13",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Will Grant z BBC donosi z ulic Hawany na Kubie, gdzie po amerykańskich strajkach utrzymuje się wysokie napięcie.",
-        "„Najtrudniejszy rok dla Kubańczyków” – doniesienia BBC z Havana Close Will Grant z BBC wyjaśnia, jak się czuje na ulicach Hawany na Kubie, zaledwie kilka dni po rozpoczęciu przez USA ataków na obiekt wojskowy i stocznię marynarki wojennej.",
-        "Prezydent USA Donald Trump twierdzi, że celem ataków była broń zagrażająca Stanom Zjednoczonym, czemu Kuba zaprzecza."
+        "Prezydent Trump oskarża Iran o „niewłaściwe zachowanie” po tym, jak Teheran stwierdził, że jest „zamknięty i obciążony”, aby stawić czoła nowej agresji.",
+        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia: Cieśnina Ormuz została poważnie ograniczona w wyniku wojny amerykańsko-irańskiej Po doniesieniach, że rozważa ponowne ataki na ten kraj, prezydent USA Donald Trump powiedział, że „nie ma żadnych bezpośrednich planów” przeciwko Iranowi.",
+        "Przesłuchiwany przez reporterów w jego kurorcie Mar-a-Lago na Florydzie wyraził frustrację w związku z Teheranem, który oskarżył o „niewłaściwe zachowanie”."
       ],
       "extended_paragraphs": [
-        "Will Grant z BBC donosi z ulic Hawany na Kubie, gdzie po amerykańskich strajkach utrzymuje się wysokie napięcie.",
-        "„Najtrudniejszy rok dla Kubańczyków” – doniesienia BBC z Havana Close Will Grant z BBC wyjaśnia, jak się czuje na ulicach Hawany na Kubie, zaledwie kilka dni po rozpoczęciu przez USA ataków na obiekt wojskowy i stocznię marynarki wojennej. Prezydent USA Donald Trump twierdzi, że celem ataków była broń zagrażająca Stanom Zjednoczonym, czemu Kuba zaprzecza."
+        "Prezydent Trump oskarża Iran o „niewłaściwe zachowanie” po tym, jak Teheran stwierdził, że jest „zamknięty i obciążony”, aby stawić czoła nowej agresji.",
+        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia: Cieśnina Ormuz została poważnie ograniczona w wyniku wojny amerykańsko-irańskiej",
+        "Po doniesieniach, że rozważa ponowne ataki na ten kraj, prezydent USA Donald Trump powiedział, że „nie ma żadnych bezpośrednich planów” przeciwko Iranowi.",
+        "Przesłuchiwany przez reporterów w jego kurorcie Mar-a-Lago na Florydzie wyraził frustrację w związku z Teheranem, który oskarżył o „niewłaściwe zachowanie”.",
+        "W czwartek minister spraw zagranicznych Iranu Abbas Araghchi ostrzegł, że siły zbrojne jego kraju są „zamknięte i obciążone tak, aby stawić czoła każdej nowej agresji”."
       ]
     },
     {
-      "id": "swiat-6-34d321",
+      "id": "swiat-5-af195c",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Trump twierdzi, że Stany Zjednoczone pracują nad wydostaniem osieroconych Amerykanów z Kuby",
-      "original_title": "Trump says US working to get stranded Americans out of Cuba",
+      "title": "Zełenski o \"grze\" Putina z Trumpem. Skomentował świąteczne zawieszenia broni",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:02",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/zelenski-o-grze-putina-z-trumpem-skomentowal-swiateczne-zawieszenia-broni/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/2k/2kjkzvvb5j3hyf5cn6eiymqsi8nspszv.png",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Wołodymyr Zełenski sceptycznie odniósł się do decyzji Władimira Putina.",
+        "W rozmowie z magazynem The Atlantic ocenił, że świąteczny rozejm to element gry Kremla, który nie chce stracić przychylności Donalda Trumpa.",
+        "Ukraiński prezydent nie krył też rozczarowania postawą Waszyngtonu."
+      ],
+      "extended_paragraphs": [
+        "Wołodymyr Zełenski sceptycznie odniósł się do decyzji Władimira Putina. W rozmowie z magazynem The Atlantic ocenił, że świąteczny rozejm to element gry Kremla, który nie chce stracić przychylności Donalda Trumpa. Ukraiński prezydent nie krył też rozczarowania postawą Waszyngtonu.",
+        "Prezydent Ukrainy Wołodymyr Zełenski ocenił, że Putin \"prowadzi grę\" i korzysta z tego fortelu, by \"całkowicie nie stracić Trumpa\" . Według niego to dlatego \"w przerwach między zawieszeniami broni (...) atakuje i zabija ludzi, bo chce powiedzieć: nie szanuję tego wszystkiego, ale nie powiem wam tego głośno\".",
+        "W ocenie Zełenskiego Putin wyraża się \"jasno, musimy go tylko usłyszeć\". - Dużo mówi: swoimi rakietami. Każdego dnia mówi bardzo dużo. Wystarczy, że otworzymy oczy i uszy i usłyszymy, z kim mamy do czynienia - kontynuował prezydent Ukrainy.",
+        "Zapewnił, że Kijów byłby gotowy na prawdziwe zawieszenie broni, a nawet trwałe zakończenie walk, wzdłuż obecnej linii frontu . - Ale Putin nie jest gotowy - dodał.",
+        "Jak wskazał \"The Atlantic\", ukraiński lider nie potrafi wyjaśnić, \"dlaczego Trump nie chce przyjąć do wiadomości rzeczywistości\" . Prezydent Ukrainy nie rozumie również, dlaczego Stany Zjednoczone zajmują \"neutralne stanowisko, a czasem nawet bardziej wspierające (ukraińskich - red.) wrogów\". Jego zdaniem właśnie ta neutralność jest jednym z powodów, dla których Putin nadal prowadzi wojnę."
+      ]
+    },
+    {
+      "id": "swiat-6-c770ff",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Raúl Castro mówi, że Kuba „pokona przeszkody”, ponieważ Trump twierdzi, że Castros może opuścić kraj",
+      "original_title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "is_foreign": true,
       "lang": "EN",
-      "time": "21:46",
+      "time": "10:41",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Prezydent USA powiedział, że został poinformowany przez izraelski wywiad, że Kuba może zaatakować jego posiadłość na Florydzie, chociaż były premier Izraela zaprzeczył tej wiedzy.",
-        "Prezydent USA Donald Trump powiedział, że jego administracja pracuje nad wydostaniem Amerykanów osieroconych na Kubie po tym, jak Stany Zjednoczone rozpoczęły atak wojskowy w tym kraju na początku tygodnia.",
-        "W wywiadzie Trump powiedział również, że został poinformowany przez izraelski wywiad, że kubańskie drony mogą zaatakować jego posiadłość Mar-a-Lago na Florydzie, chociaż były premier Izraela Benjamin Netanjahu zaprzeczył, jakoby miał wiedzę o zagrożeniu ani rozmawiał na ten temat z Trumpem."
+        "Prezydent Trump twierdzi, że spodziewa się, że rodzina Castro „opuści” Kubę, a „wszystkie opcje” pozostają nierozstrzygnięte.",
+        "95-letni były prezydent Kuby Raúl Castro w swoich pierwszych komentarzach od amerykańskiego ataku wojskowego na początku tygodnia stwierdził, że jego kraj „pokona wszystkie przeszkody”.",
+        "Castro – który zastąpił swojego brata Fidela przed ustąpieniem ze stanowiska w 2021 r. – w swoim noworocznym przesłaniu odczytanym w państwowej telewizji nie odniósł się bezpośrednio do poniedziałkowego ataku na stocznię marynarki wojennej w Hawanie."
       ],
       "extended_paragraphs": [
-        "Prezydent USA powiedział, że został poinformowany przez izraelski wywiad, że Kuba może zaatakować jego posiadłość na Florydzie, chociaż były premier Izraela zaprzeczył tej wiedzy.",
-        "Prezydent USA Donald Trump powiedział, że jego administracja pracuje nad wydostaniem Amerykanów osieroconych na Kubie po tym, jak Stany Zjednoczone rozpoczęły atak wojskowy w tym kraju na początku tygodnia.",
-        "W wywiadzie Trump powiedział również, że został poinformowany przez izraelski wywiad, że kubańskie drony mogą zaatakować jego posiadłość Mar-a-Lago na Florydzie, chociaż były premier Izraela Benjamin Netanjahu zaprzeczył, jakoby miał wiedzę o zagrożeniu ani rozmawiał na ten temat z Trumpem.",
-        "Trump powiedział, że „precyzyjny atak” był wymierzony w kubańskie drony i rakiety, które stanowiły zagrożenie dla USA, ale Kuba temu zaprzeczyła i oskarżyła Stany Zjednoczone o „oszczerstwa”.",
-        "CNN jako pierwsza poinformowała o ocenie wywiadu dotyczącej kubańskiej broni, a źródła potwierdziły również takim mediom, jak Reuters, że wywiad nie ustalił, że kubańska broń może dotrzeć do USA."
+        "Prezydent Trump twierdzi, że spodziewa się, że rodzina Castro „opuści” Kubę, a „wszystkie opcje” pozostają nierozstrzygnięte.",
+        "95-letni były prezydent Kuby Raúl Castro w swoich pierwszych komentarzach od amerykańskiego ataku wojskowego na początku tygodnia stwierdził, że jego kraj „pokona wszystkie przeszkody”.",
+        "Castro – który zastąpił swojego brata Fidela przed ustąpieniem ze stanowiska w 2021 r. – w swoim noworocznym przesłaniu odczytanym w państwowej telewizji nie odniósł się bezpośrednio do poniedziałkowego ataku na stocznię marynarki wojennej w Hawanie.",
+        "W czwartkowy wieczór rozmawiając z reporterami, prezydent USA Donald Trump powiedział, że spodziewa się, że rodzina Castro „opuści” Kubę i że „wszystkie opcje” pozostają rozważane.",
+        "Trump powiedział, że celem amerykańskiego ataku na stocznię marynarki wojennej w Hawanie były kubańskie drony i rakiety, które stanowiły zagrożenie dla Stanów Zjednoczonych, ale Kuba zaprzeczyła temu i oskarżyła Stany Zjednoczone o „oszczerstwo”."
+      ]
+    },
+    {
+      "id": "swiat-7-4f0934",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Ratownicy twierdzą, że w izraelskich atakach zginęło 13 Palestyńczyków w Gazie",
+      "original_title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "11:03",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Od czasu objęcia urzędu przez izraelskiego premiera Gadi Eisenkota, który obiecał położyć kres rządom Hamasu, ataki zdarzają się niemal codziennie.",
+        "Siedem osób, w tym dwoje dzieci, zginęło w wyniku izraelskiego ostrzału domu w mieście Gaza, podała służba Obrony Cywilnej, która działa pod rządami kierowanymi przez Hamas.",
+        "Dwie inne osoby, w tym kobieta, zginęły w izraelskim ataku drona w Dajr al-Balah w środkowej Gazie."
+      ],
+      "extended_paragraphs": [
+        "Od czasu objęcia urzędu przez izraelskiego premiera Gadi Eisenkota, który obiecał położyć kres rządom Hamasu, ataki zdarzają się niemal codziennie.",
+        "Siedem osób, w tym dwoje dzieci, zginęło w wyniku izraelskiego ostrzału domu w mieście Gaza, podała służba Obrony Cywilnej, która działa pod rządami kierowanymi przez Hamas. Dwie inne osoby, w tym kobieta, zginęły w izraelskim ataku drona w Dajr al-Balah w środkowej Gazie.",
+        "Izraelskie wojsko oświadczyło, że przeprowadziło dwa ataki na „terrorystów”, ale nie podało szczegółów.",
+        "Od czasu objęcia urzędu przez nowego premiera Gadiego Eisenkota, który obiecał położyć kres rządom Hamasu w Gazie, izraelskie ataki zdarzają się niemal codziennie.",
+        "Według palestyńskich urzędników ds. zdrowia zginęło kilkudziesięciu Palestyńczyków, w tym co najmniej ośmioro dzieci i cztery kobiety."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-4-9361b9",
+      "id": "sport-4-37fe5d",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
@@ -1885,129 +1912,63 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Real Madryt zgodził się podpisać trzyletni kontrakt z 16-letnim Gabrielem",
-      "original_title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "title": "Spotkanie noworoczne w Cheltenham opuszczone po deszczu i śniegu",
+      "original_title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
       "is_foreign": true,
       "lang": "EN",
-      "time": "16:28",
+      "time": "11:01",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": true,
       "summary_points": [
-        "Real Madryt zgodził się podpisać trzyletni kontrakt z wysoko ocenianym napastnikiem Manchesteru United, JJ Gabrielem.",
-        "JJ Gabriel mówi, że „spełnia marzenie” po tym, jak Real Madryt zgodził się podpisać trzyletni kontrakt z wysoko ocenianym napastnikiem Manchesteru United.",
-        "16-latek, który nigdy nie grał w piłkę nożną na poziomie seniorskim, odszedł z Manchesteru we wrześniu i po przeprowadzce z rodziną zaczął samodzielnie trenować w Hiszpanii."
+        "Spotkanie sylwestrowe w Cheltenham, do którego bilety wyprzedały się dla 46 000 widzów, zostało odwołane z powodu zalania.",
+        "Spodziewano się rekordowej liczby kibiców, ale trasa – na którą wpływała trwająca przez cały sezon letnia susza – została uznana za niemożliwą do ścigania.",
+        "Inspekcja odbyła się o 09:30 GMT po tym, jak od 05:00 GMT spadło ogółem 25 milimetrów opadów, które następnie zamieniły się w śnieg, pozostawiając na torze znaczne obszary stojącej wody."
       ],
       "extended_paragraphs": [
-        "Real Madryt zgodził się podpisać trzyletni kontrakt z wysoko ocenianym napastnikiem Manchesteru United, JJ Gabrielem.",
-        "JJ Gabriel mówi, że „spełnia marzenie” po tym, jak Real Madryt zgodził się podpisać trzyletni kontrakt z wysoko ocenianym napastnikiem Manchesteru United.",
-        "16-latek, który nigdy nie grał w piłkę nożną na poziomie seniorskim, odszedł z Manchesteru we wrześniu i po przeprowadzce z rodziną zaczął samodzielnie trenować w Hiszpanii.",
-        "Chociaż United wstrzymał jego rejestrację do końca tego sezonu, nie przeszkodziło mu to dołączyć do innego klubu w Unii Europejskiej, ponieważ obecnie posiada paszport UE wydany przez jego matkę, która ma cypryjskie korzenie.",
-        "Jednak oba kluby negocjują polubowne porozumienie, które daje Gabrielowi możliwość natychmiastowego dołączenia do Realu."
+        "Spotkanie sylwestrowe w Cheltenham, do którego bilety wyprzedały się dla 46 000 widzów, zostało odwołane z powodu zalania.",
+        "Spodziewano się rekordowej liczby kibiców, ale trasa – na którą wpływała trwająca przez cały sezon letnia susza – została uznana za niemożliwą do ścigania.",
+        "Inspekcja odbyła się o 09:30 GMT po tym, jak od 05:00 GMT spadło ogółem 25 milimetrów opadów, które następnie zamieniły się w śnieg, pozostawiając na torze znaczne obszary stojącej wody.",
+        "„Ze względu na znacznie więcej deszczu niż przewidywano od 5 rano i warunki, które mają się pogorszyć w ciągu nielicznych kilku godzin, na torze gromadzi się znaczna ilość wody, a na torze osadza się śnieg, a warunki nie ulegną poprawie przed wyścigami.",
+        "„Przepraszamy za niedogodności spowodowane wszystkim, którzy zamierzali dzisiaj do nas dołączyć, jednak bezpieczeństwo naszych uczestników, personelu i kibiców zawsze będzie naszym priorytetem numer jeden”."
       ]
     },
     {
-      "id": "sport-7-4f5cb5",
-      "entity_tag": "Formuła 1",
-      "sector": "Motorsport",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Motorsport): Kluczowa informacja z obszaru Formuła 1 o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Dostanie kolejną szansę w F1? Miliarder gotów pomóc",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "20:35",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/formula-1/1291805/dostanie-kolejna-szanse-w-f1-miliarder-gotow-pomoc",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6ae6226d9f7005_91711768.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Przyszłość Estebana Ocona w F1 wciąż stoi pod znakiem zapytania, ale nieoczekiwana pomoc może nadejść ze strony Lawrence'a Strolla.",
-        "Właściciel Astona Martina rozważa zaoferowanie Francuzowi posady w zespole z Silverstone.",
-        "Skomentuj Przyszłość Estebana Ocona w F1 wciąż stoi pod znakiem zapytania, ale nieoczekiwana pomoc może nadejść ze strony Lawrence'a Strolla."
-      ],
-      "extended_paragraphs": [
-        "Przyszłość Estebana Ocona w F1 wciąż stoi pod znakiem zapytania, ale nieoczekiwana pomoc może nadejść ze strony Lawrence'a Strolla. Właściciel Astona Martina rozważa zaoferowanie Francuzowi posady w zespole z Silverstone.",
-        "Skomentuj Przyszłość Estebana Ocona w F1 wciąż stoi pod znakiem zapytania, ale nieoczekiwana pomoc może nadejść ze strony Lawrence'a Strolla. Właściciel Astona Martina rozważa zaoferowanie Francuzowi posady w zespole z Silverstone.",
-        "Choć w tej chwili na stole nie leży kontrakt na regularne starty w wyścigach, Esteban Ocon miałby otrzymać rolę kierowcy rezerwowego w Formule 1 . Jak donosi dziennikarz Roberto Chinchero z włoskiego \"Motorsportu\", taki układ wiązałby się z realną perspektywą powrotu do ścigania w F1 w średnio- lub długoterminowej przyszłości.",
-        "Kluczem do potencjalnego transferu są doskonałe relacje, jakie Francuz utrzymuje zarówno z samym Lawrence'em Strollem , jak i jego synem Lance'em . Ich wspólna historia sięga 2018 roku, kiedy kanadyjski miliarder przejął upadający zespół Force India, przemianowany później na Racing Point.",
-        "\"Pamiętam, że Ocon był w zespole, potem przyszedł Sergio Perez, a następnie dołączył Lance i trzeba było zrezygnować z Estebana. Lawrence powiedział mu wtedy: Słuchaj, naprawdę mi przykro z tego powodu, ale jeśli w przyszłości nadarzy się okazja, żebym ci pomógł, wiedz, że będę przy tobie\" - przypomniał kulisy tamtych wydarzeń Roberto Chinchero."
-      ]
-    },
-    {
-      "id": "sport-8-231d50",
+      "id": "sport-8-ca17f8",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Bez świątecznej operacji Tribe mogło stracić wzrok na prawe oko",
-      "original_title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "title": "Rosnące koszty przebiegnięcia maratonu",
+      "original_title": "The rising cost of running a marathon",
       "is_foreign": true,
       "lang": "EN",
-      "time": "06:23",
+      "time": "08:45",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8117/live/f2038b00-f3d8-11f1-a11e-7d1d67700488.png",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Pałkarz z Anglii Asa Tribe ujawnia, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
-        "Korespondent krykieta w Johannesburgu Opublikowano 31 grudnia 2026 r. Angielski pałkarz Asa Tribe ujawnił, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
-        "22-latek, który swoim debiutem w pierwszym zwycięstwie Anglii nad RPA przeżył pół wieku, zaczął źle się czuć 23 grudnia, trzy dni przed drugim testem."
+        "Ceny startów w maratonach rosną.",
+        "BBC Sport sprawdza, czy ceny osób biorących udział w zawodach są przez wielu postrzegane jako „darmowy sport”.",
+        "Jeśli w 2027 r. będziesz biec maraton, prawdopodobnie potwierdziłeś już swoje miejsce, zapłaciłeś wpisowe i być może rozpocząłeś zniechęcające zadanie trenowania w mroźną i ciemną zimę."
       ],
       "extended_paragraphs": [
-        "Pałkarz z Anglii Asa Tribe ujawnia, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
-        "Korespondent krykieta w Johannesburgu Opublikowano 31 grudnia 2026 r. Angielski pałkarz Asa Tribe ujawnił, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
-        "22-latek, który swoim debiutem w pierwszym zwycięstwie Anglii nad RPA przeżył pół wieku, zaczął źle się czuć 23 grudnia, trzy dni przed drugim testem.",
-        "Nastąpił dramatyczny ciąg wydarzeń, który doprowadził do operacji dzień później, a wszystko to w czasie, gdy rodzice i brat Tribe’a podróżowali z domu w Jersey do Johannesburga.",
-        "Oczekuje się, że zawodnik z Glamorgan wróci do zdrowia i rozmawiał wyłącznie z BBC Sport, aby opisać, w jaki sposób infekcja zatok spowodowała operację."
+        "Ceny startów w maratonach rosną. BBC Sport sprawdza, czy ceny osób biorących udział w zawodach są przez wielu postrzegane jako „darmowy sport”.",
+        "Jeśli w 2027 r. będziesz biec maraton, prawdopodobnie potwierdziłeś już swoje miejsce, zapłaciłeś wpisowe i być może rozpocząłeś zniechęcające zadanie trenowania w mroźną i ciemną zimę.",
+        "A może jesteś jedną z tysięcy osób w Wielkiej Brytanii, które traktują bieganie jako noworoczny zastrzyk zdrowia, często dzięki inicjatywom takim jak Przebiegnięcie na 5 km z kanapy, marząc o tym, aby pewnego dnia przebiegnąć 42,2 km.",
+        "Ale co tak naprawdę daje Ci opłata za wstęp? Czy organizatorzy rzeczywiście podnoszą ceny zgodnie z rosnącymi kosztami, czy też niektórzy po prostu zarabiają na wydarzeniach, o których wiedzą, że zostaną wyprzedane – niezależnie od ich ceny?",
+        "Do inauguracyjnego maratonu londyńskiego w 1981 r. napłynęło 20 000 zgłoszeń na 7 000 miejsc, co dało biegaczom mniej więcej jedną trzecią szans na sukces."
       ]
     },
     {
-      "id": "sport-3-2720ed",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes (kluczowe liczby: 138,6 pkt) o wpływie sklasyfikowanym jako MEDIUM.",
-      "key_metrics": [
-        "138,6 pkt"
-      ],
-      "title": "Skoczył 135 metrów. Wąsek zaskoczył wyznaniem",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "21:24",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1291808/skoczyl-135-metrow-wasek-zaskoczyl-wyznaniem",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b36c3b7afaf26_78981220.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Paweł Wąsek zajął dziesiąte miejsce w sylwestrowych kwalifikacjach w Garmisch-Partenkirchen.",
-        "Jak się okazuje, reprezentant Polski w trakcie swojego skoku był przekonany, że nie awansuje do konkursu.",
-        "1 Komentarz Paweł Wąsek zajął dziesiąte miejsce w sylwestrowych kwalifikacjach w Garmisch-Partenkirchen."
-      ],
-      "extended_paragraphs": [
-        "Paweł Wąsek zajął dziesiąte miejsce w sylwestrowych kwalifikacjach w Garmisch-Partenkirchen. Jak się okazuje, reprezentant Polski w trakcie swojego skoku był przekonany, że nie awansuje do konkursu.",
-        "1 Komentarz Paweł Wąsek zajął dziesiąte miejsce w sylwestrowych kwalifikacjach w Garmisch-Partenkirchen. Jak się okazuje, reprezentant Polski w trakcie swojego skoku był przekonany, że nie awansuje do konkursu.",
-        "Paweł Wąsek był najlepszym z Polaków pod względem uzyskanej odległości. Podopieczny Macieja Maciusiaka wylądował na 135. metrze i otrzymał notę 138,6 pkt. Po zakończeniu rywalizacji zdradził w rozmowie z Eurosportem, jakie myśli towarzyszyły mu podczas lotu.",
-        "- Finalnie skok był super i dał mi dużo radości. Wszystko się poukładało. Szczerze mówiąc, nad bulą byłem wręcz przekonany, że nie przejdę kwalifikacji. (...) Sądziłem, że polecę maksymalnie 110 metrów - wyznał Wąsek.",
-        "- Najwidoczniej tam musiał być mocny przeciąg z tyłu i te narty nie pracowały. Natomiast na dole pojawiły się fajne warunki i jednak tej prędkości było wystarczająco, by odlecieć - dodał reprezentant Polski."
-      ]
-    },
-    {
-      "id": "sport-5-5d2224",
+      "id": "sport-3-6aeb66",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "MEDIUM",
@@ -2015,59 +1976,59 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Tomasiak zdradził, czego życzy sobie w nowym roku",
+      "title": "Hit na Turniej Czterech Skoczni: 300 zł od STS za wskazanie zwycięzcy w Ga-Pa!",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "20:51",
+      "time": "11:27",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1291807/tomasiak-zdradzil-czego-zyczy-sobie-w-nowym-roku",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b36bf10a7dc81_49208623.jpg",
+      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1291832/hit-na-turniej-czterech-skoczni-300-zl-od-sts-za-wskazanie-zwyciezcy-w-ga-pa",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6884c979df2096_78812249.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Kacper Tomasiak zakończył 2026 rok szóstym miejscem w kwalifikacjach w Garmisch-Partenkirchen.",
-        "Trzykrotny medalista olimpijski zdradził przed kamerami Eurosportu, czego życzy sobie na kolejne dwanaście miesięcy.",
-        "Skomentuj Kacper Tomasiak zakończył 2026 rok szóstym miejscem w kwalifikacjach w Garmisch-Partenkirchen."
+        "Noworoczny konkurs w Garmisch-Partenkirchen przyniesie kolejne emocje w 75.",
+        "Turnieju Czterech Skoczni.",
+        "STS przygotował specjalną promocję, w której można zdobyć 300 zł bonusu za poprawne wytypowanie triumfatora zawodów."
       ],
       "extended_paragraphs": [
-        "Kacper Tomasiak zakończył 2026 rok szóstym miejscem w kwalifikacjach w Garmisch-Partenkirchen. Trzykrotny medalista olimpijski zdradził przed kamerami Eurosportu, czego życzy sobie na kolejne dwanaście miesięcy.",
-        "Skomentuj Kacper Tomasiak zakończył 2026 rok szóstym miejscem w kwalifikacjach w Garmisch-Partenkirchen. Trzykrotny medalista olimpijski zdradził przed kamerami Eurosportu, czego życzy sobie na kolejne dwanaście miesięcy.",
-        "Mijający rok był wyjątkowy dla Kacpra Tomasiaka . Podczas zimowych igrzysk olimpijskich Mediolan-Cortina 2026 wywalczył srebro na skoczni normalnej, brąz na dużej oraz srebro w konkursie duetów wspólnie z Pawłem Wąskiem.",
-        "Mimo spektakularnych sukcesów apetyt 19-latka na kolejne osiągnięcia nie maleje. - W przyszłym roku życzę sobie, by był minimalnie lepszy od tego mijającego - przyznał Tomasiak w rozmowie z Eurosportem.",
-        "W Garmisch-Partenkirchen decyzją sztabu szkoleniowego Polak zrezygnował z porannych treningów. Był zadowolony z takiego rozwiązania, ponieważ miał okazję dłużej wypocząć i zregenerować siły. W kwalifikacjach uzyskał 127,5 metra, co przełożyło się na szóste miejsce."
+        "Noworoczny konkurs w Garmisch-Partenkirchen przyniesie kolejne emocje w 75. Turnieju Czterech Skoczni. STS przygotował specjalną promocję, w której można zdobyć 300 zł bonusu za poprawne wytypowanie triumfatora zawodów.",
+        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
+        "W piątek 1 stycznia 2027 roku odbędzie się tradycyjny noworoczny konkurs Turnieju Czterech Skoczni. Początek rywalizacji na skoczni w Garmisch-Partenkirchen zaplanowano na godzinę 16:30.",
+        "W czwartkowych kwalifikacjach najlepszy okazał się Domen Prevc, który uzyskał 136 metrów. Bardzo dobrze zaprezentowali się również Polacy. Kacper Tomasiak zajął szóste miejsce, a Paweł Wąsek uplasował się na dziesiątej pozycji. Do konkursu awansował także Maciej Kot.",
+        "Z okazji zawodów promocja STS pozwala zdobyć 300 zł bonusu za wskazanie skoczka, który wygra noworoczny konkurs. Wystarczy postawić pierwszy zakład za minimum 2 zł na wybranego zawodnika."
       ]
     },
     {
-      "id": "sport-1-280ad4",
+      "id": "sport-1-accaaa",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Ukrywała to przed światem. W sylwestra ujawniła radosną nowinę",
+      "title": "Był ulubieńcem kibiców kilku klubów. Teraz zaczyna zupełnie nowe życie",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "23:01",
+      "time": "11:30",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/tenis/1291809/ukrywala-to-przed-swiatem-w-sylwestra-ujawnila-radosna-nowine",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b36de0786cd32_37912727.jpg",
+      "source_url": "https://sportowefakty.wp.pl/zuzel/1291233/byl-ulubiencem-kibicow-kilku-klubow-teraz-zaczyna-zupelnie-nowe-zycie",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b323428ec9837_21775914.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną.",
-        "Była liderka światowego rankingu tenisistek ujawniła, że w 2026 roku po raz drugi została matką.",
-        "Skomentuj Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną."
+        "Po 20 latach spędzonych w Wielkiej Brytanii Jade Mudgway postanowił wrócić na antypody.",
+        "Były zawodnik, menedżer i mechanik żegna się z miejscem, które przez lata stało się jego drugim domem.",
+        "Skomentuj Po 20 latach spędzonych w Wielkiej Brytanii Jade Mudgway postanowił wrócić na antypody."
       ],
       "extended_paragraphs": [
-        "Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną. Była liderka światowego rankingu tenisistek ujawniła, że w 2026 roku po raz drugi została matką.",
-        "Skomentuj Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną. Była liderka światowego rankingu tenisistek ujawniła, że w 2026 roku po raz drugi została matką.",
-        "Jak informuje amerykański magazyn \"People\", 37-letnia Białorusinka przez dłuższy czas zachowywała tę informację dla siebie. Dopiero ostatniego dnia grudnia opublikowała na Instagramie serię rodzinnych fotografii, na których pokazała swoje drugie dziecko . Nie zdradziła jednak jego imienia ani płci. Nie wiadomo również, kto jest jego ojcem.",
-        "Na jednym ze zdjęć Wiktoria Azarenka trzyma malucha na rękach podczas meczu hokejowego starszego syna Leo. Pokazała również fotografię z okresu ciąży oraz ujęcie, na którym Leo trzyma młodsze rodzeństwo. \" Największe błogosławieństwo 2026 roku. Rodzina \" - napisała tenisistka (zobacz wpis poniżej).",
-        "Ojcem starszego syna Białorusinki jest jej były partner Billy McKeague. W grudniu Leo skończył 10 lat. \"Już dwucyfrowy wiek, mój chłopczyku! Nie mogę uwierzyć, że masz 10 lat! Moja mała legenda, kochająca hokej, piłkę nożną, golf, futbol flagowy, tenis i życie\" - przekazała wówczas Azarenka."
+        "Po 20 latach spędzonych w Wielkiej Brytanii Jade Mudgway postanowił wrócić na antypody. Były zawodnik, menedżer i mechanik żegna się z miejscem, które przez lata stało się jego drugim domem.",
+        "Skomentuj Po 20 latach spędzonych w Wielkiej Brytanii Jade Mudgway postanowił wrócić na antypody. Były zawodnik, menedżer i mechanik żegna się z miejscem, które przez lata stało się jego drugim domem.",
+        "Jade Mudgway przez lata był dobrze znany kibicom brytyjskiego żużla. Reprezentował barwy Buxton Bulls , Redcar Bears , Berwick Bandits i Glasgow Tigers , a z czasem pełnił również funkcje menedżera, współpromotora oraz mechanika. Do Wielkiej Brytanii przyjechał w 2007 roku jako 18-latek z marzeniami o karierze zawodowego żużlowca.",
+        "Teraz, po dwóch dekadach, zdecydował się zamknąć ten rozdział i razem z żoną Helen oraz synami bliźniakami przeprowadzić się do Adelajdy w Australii Południowej.",
+        "Decyzja o wyjeździe nie była przypadkowa. Mudgway ma 38 lat i uważa, że nadszedł odpowiedni moment, aby znaleźć się bliżej rodziny. Nie bez znaczenia jest również fakt, że w Wielkiej Brytanii spędził niemal połowę swojego życia, a teraz chciałby zapewnić dzieciom możliwość częstszego kontaktu z bliskimi. - W Wielkiej Brytanii było fantastycznie! - podkreśla."
       ]
     },
     {
@@ -2094,85 +2055,115 @@
       "lead_story": false,
       "summary_points": [
         "BBC Sport przygląda się niektórym gwiazdorskim piłkarzom, którzy mogą być w ruchu w zimowym oknie transferowym.",
-        "Okienko transferowe otwiera się 1 stycznia i jak zawsze jest wielu zawodników szukających transferów z różnych powodów.",
+        "Okienko transferowe jest otwarte i jak zawsze jest wielu zawodników szukających transferów z różnych powodów.",
         "W zeszłym sezonie angielskie kluby najwyższej klasy wydały zimą ponad 397 milionów funtów, podobnie jak 370 milionów funtów w styczniu 2025 roku."
       ],
       "extended_paragraphs": [
         "BBC Sport przygląda się niektórym gwiazdorskim piłkarzom, którzy mogą być w ruchu w zimowym oknie transferowym.",
-        "Okienko transferowe otwiera się 1 stycznia i jak zawsze jest wielu zawodników szukających transferów z różnych powodów.",
+        "Okienko transferowe jest otwarte i jak zawsze jest wielu zawodników szukających transferów z różnych powodów.",
         "W zeszłym sezonie angielskie kluby najwyższej klasy wydały zimą ponad 397 milionów funtów, podobnie jak 370 milionów funtów w styczniu 2025 roku.",
         "BBC Sport przygląda się zawodnikom płci męskiej, którzy mogą desperacko chcieć zmienić klub, aby móc ponownie grać w konkurencyjną piłkę nożną, oraz tym, którzy mają nadzieję na duży ruch – i kilka dzikich kart.",
         "Przede wszystkim zaczniemy od zawodników, którzy potrzebują ruchu, jeśli chcą ponownie grać w regularną piłkę nożną."
       ]
     },
     {
-      "id": "sport-6-cff4ba",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
+      "id": "sport-5-148494",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna (kluczowe liczby: 29 milionów funtów) o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [
-        "29 milionów funtów"
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Ten wypadek zmienił życie Różalskiego. Był sparaliżowany",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "11:26",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/sporty-walki/1291836/ten-wypadek-zmienil-zycie-rozalskiego-byl-sparalizowany",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b378b63ea1bd6_31989846.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Marcin \"Różal\" Różalski zmarł w wieku 48 lat we własnym domu.",
+        "Przed laty czempion sportów walki doznał złamania kręgosłupa i przez 43 dni pozostawał bezwładny od pasa w dół.",
+        "Skomentuj Marcin \"Różal\" Różalski zmarł w wieku 48 lat we własnym domu."
       ],
-      "title": "Everton rozpocznie rozmowy z napastnikiem Espanyolu Fernandezem",
-      "original_title": "Everton to open talks with Espanyol striker Fernandez",
+      "extended_paragraphs": [
+        "Marcin \"Różal\" Różalski zmarł w wieku 48 lat we własnym domu. Przed laty czempion sportów walki doznał złamania kręgosłupa i przez 43 dni pozostawał bezwładny od pasa w dół.",
+        "Skomentuj Marcin \"Różal\" Różalski zmarł w wieku 48 lat we własnym domu. Przed laty czempion sportów walki doznał złamania kręgosłupa i przez 43 dni pozostawał bezwładny od pasa w dół.",
+        "Nagła śmierć 48-letniego Marcina Różalskiego (więcej TUTAJ>> ) wstrząsnęła środowiskiem sportów walki w Polsce. W przeszłości \"Różal\" uczestniczył w dramatycznym wypadku drogowym.",
+        "W wyniku zderzenia samochodowego 18-letni wtedy Różalski doznał złamania kręgosłupa i przez 43 dni pozostawał bezwładny od pasa w dół, mierząc się z kryzysem psychicznym.",
+        "O tamtym doświadczeniu sportowiec opowiadał na łamach portalu natemat.pl. - Kaleką jestem od 18. roku życia, od momentu wypadku, po którym byłem przez jakiś czas sparaliżowany od pasa w dół, robiłem w pieluchy i planowałem samobójstwo - wspominał."
+      ]
+    },
+    {
+      "id": "sport-6-e93d69",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Czy rok 2027 wreszcie przyniesie nowe imię w Pucharze Świata w Rugby?",
+      "original_title": "Will 2027 finally see a new name on the Rugby World Cup?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "20:03",
+      "time": "08:54",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6dbe/live/43618b70-fdff-11f1-b16b-6d56b4275ee4.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Espanyol udzielił Evertonowi pozwolenia na rozmowę z napastnikiem Roberto Fernandezem na temat transferu w styczniu.",
-        "Z klauzulą ​​odstępnego wynoszącą 29 milionów funtów 24-latek był celem kilku klubów, w tym Manchesteru United i Tottenhamu.",
-        "Everton zobowiązał się do złożenia oferty, która uruchamia klauzulę, chociaż nie złożono jeszcze żadnej formalnej oferty."
+        "W 10 turniejach Pucharu Świata w Rugby było tylko czterech zwycięzców i tylko jeden pochodził z półkuli północnej.",
+        "Czy edycja 2027 przyniesie koronację nowych mistrzów?",
+        "Zwycięstwo Anglii w 2003 roku pozostaje anomalią w rejestrze wielu zwycięstw Republiki Południowej Afryki, Nowej Zelandii i Australii."
       ],
       "extended_paragraphs": [
-        "Espanyol udzielił Evertonowi pozwolenia na rozmowę z napastnikiem Roberto Fernandezem na temat transferu w styczniu.",
-        "Z klauzulą ​​odstępnego wynoszącą 29 milionów funtów 24-latek był celem kilku klubów, w tym Manchesteru United i Tottenhamu.",
-        "Everton zobowiązał się do złożenia oferty, która uruchamia klauzulę, chociaż nie złożono jeszcze żadnej formalnej oferty.",
-        "Jednak zaangażowanie oznacza, że ​​Espanyol umożliwi drużynie Premier League rozpoczęcie rozmów z Fernandezem, który w październiku wygrał pierwszy ze swoich dwóch występów w reprezentacji Hiszpanii.",
-        "Jest mało prawdopodobne, aby jakikolwiek transfer został sfinalizowany w ten weekend, a już na pewno nie przed wizytą Evertonu w Leeds 1 stycznia na pierwszym meczu Premier League w 2027 roku."
+        "W 10 turniejach Pucharu Świata w Rugby było tylko czterech zwycięzców i tylko jeden pochodził z półkuli północnej. Czy edycja 2027 przyniesie koronację nowych mistrzów?",
+        "Zwycięstwo Anglii w 2003 roku pozostaje anomalią w rejestrze wielu zwycięstw Republiki Południowej Afryki, Nowej Zelandii i Australii.",
+        "Ale skoro Puchar Świata w Rugby obchodzi swoje 40. urodziny, a w turnieju biorą udział 24 drużyny, czy rok 2027 może przynieść nowego zwycięzcę, potencjalnie jednego z rywali Anglii z Sześciu Narodów?",
+        "Czy francuski styl w końcu zwycięży? Czy Irlandii uda się przełamać ćwierćfinałowe szaleństwo? A może trzecie z rzędu zwycięstwo Republiki Południowej Afryki jest nieuniknione?",
+        "Australia, dwukrotny gospodarz i dwukrotny mistrz świata, obiecała „najbardziej ambitną edycję dla mężczyzn” w historii turniejów."
+      ]
+    },
+    {
+      "id": "sport-7-4b3bfc",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "\"Nie bał się być niewygodny\". Głos z Brazylii po śmierci Różalskiego",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "11:24",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/mma/1291837/nie-bal-sie-byc-niewygodny-glos-z-brazylii-po-smierci-rozalskiego",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b378c384a72d8_06870017.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "pożegnał Marcina Różalskiego.",
+        "Brazylijczyk, który przegrał z nim walkę o pas KSW na Stadionie Narodowym, we wpisie skierowanym do Polaków wspomina nie tylko rywala, lecz także człowieka, którego darzył szacunkiem.",
+        "Skomentuj Fernando Rodrigues Jr."
+      ],
+      "extended_paragraphs": [
+        "Fernando Rodrigues Jr. pożegnał Marcina Różalskiego. Brazylijczyk, który przegrał z nim walkę o pas KSW na Stadionie Narodowym, we wpisie skierowanym do Polaków wspomina nie tylko rywala, lecz także człowieka, którego darzył szacunkiem.",
+        "Skomentuj Fernando Rodrigues Jr. pożegnał Marcina Różalskiego. Brazylijczyk, który przegrał z nim walkę o pas KSW na Stadionie Narodowym, we wpisie skierowanym do Polaków wspomina nie tylko rywala, lecz także człowieka, którego darzył szacunkiem.",
+        "Wiadomość o śmierci Marcin Różalskiego dotarła do Fernando Rodriguesa Jr w Nowy Rok. Zamiast planowanych życzeń opublikował pożegnanie dawnego przeciwnika. Podkreślił, że choć stanęli naprzeciw siebie w klatce, nie było między nimi złej krwi. Napisał na Facebooku:",
+        "\"Drodzy Polacy, Chciałem życzyć Wam szczęśliwego Nowego Roku, ale wiadomość o śmierci Marcina 'Różala' Różalskiego sprawiła, że ten dzień nabrał zupełnie innego znaczenia. Miałem zaszczyt stanąć naprzeciwko Marcina na Stadionie Narodowym w Warszawie. Byliśmy przeciwnikami podczas walki, ale nigdy nie było między nami złej krwi. Zawsze darzyłem go ogromnym szacunkiem.",
+        "Marcin był nie tylko wojownikiem, ale przede wszystkim dobrym człowiekiem. Miał wielkie serce dla ludzi i zwierząt. Kochał wolność, mówił to, co myślał, i nie bał się być niewygodny. Pozostawał wierny swoim wartościom, nawet wtedy, gdy łatwiej byłoby milczeć. Chciałbym, aby wszyscy, którzy go szanowali, jeszcze mocniej walczyli w jego imieniu i w obronie idei, którym był wierny. Nie pozwólcie się zniewolić. Pozostańcie niezłomni, miejcie otwarte umysły i serca. Nigdy nie bójcie się bronić swoich przekonań."
       ]
     }
   ],
   "gielda": [
-    {
-      "id": "rynki-1-82c9bc",
-      "entity_tag": "PGE (GPW: PGE)",
-      "sector": "Energetyka",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących PGE (GPW: PGE) (Energetyka) (kluczowe liczby: 1,06 mld zł, 1,063 mld zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,06 mld zł",
-        "1,063 mld zł"
-      ],
-      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:10",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/8/1/08252fd03b8490-710-569-101-0-3058-2450.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": true,
-      "summary_points": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji.",
-        "Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,06 mld zł, 1,063 mld zł."
-      ],
-      "extended_paragraphs": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji. Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kontekst sektorowy (Energetyka — PGE (GPW: PGE)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,06 mld zł, 1,063 mld zł."
-      ]
-    },
     {
       "id": "rynki-2-63deec",
       "entity_tag": "Azja & Pacyfik",
@@ -2191,49 +2182,18 @@
       "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
         "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
-        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami."
+        "W środę wyspiarski kraj u wybrzeży Indii przyznał chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami, według władz lotniczych Sri Lanki i spółki Ehang."
       ],
       "extended_paragraphs": [
         "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
         "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
-        "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
+        "W środę wyspiarski kraj u wybrzeży Indii przyznał chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami, według władz lotniczych Sri Lanki i spółki Ehang. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
         "Do końca czerwca w regionie turystycznym Sigiriya zacznie działać około sześć taksówek powietrznych Ehang, powiedziała CNBC Daminda Rambukwella, dyrektor generalna lotnictwa cywilnego i dyrektor naczelna Urzędu Lotnictwa Cywilnego Sri Lanki.",
         "Jeśli wszystko pójdzie dobrze, powiedział, że elektryczne pojazdy pionowego startu i lądowania, czyli eVTOL, zostaną rozszerzone na dwa inne obszary turystyczne na Sri Lance, przy czym oczekuje się, że statki powietrzne znajdą wzmiankę w budżecie krajowym na 2028 r., co będzie oznaczać wsparcie rządowe."
-      ]
-    },
-    {
-      "id": "rynki-3-03ed0b",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 50 proc.) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "50 proc."
-      ],
-      "title": "Euvic chce przejąć kontrolę nad spółką yarrl, ogłosi wezwanie",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:45",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/euvic-chce-przejac-kontrole-nad-spolka-yarrl-oglosi-wezwanie-9244885.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/e/0/0dfee5a70d71dd-800-569-187-0-5625-4000.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie.",
-        "Spółka planuje ogłosić wezwanie na akcje yarrl.",
-        "Kluczowe wartości wskazane w publikacji: 50 proc.."
-      ],
-      "extended_paragraphs": [
-        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie. Spółka planuje ogłosić wezwanie na akcje yarrl.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 50 proc.."
       ]
     },
     {
@@ -2273,6 +2233,38 @@
       ]
     },
     {
+      "id": "rynki-5-82c9bc",
+      "entity_tag": "PGE (GPW: PGE)",
+      "sector": "Energetyka",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących PGE (GPW: PGE) (Energetyka) (kluczowe liczby: 1,06 mld zł, 1,063 mld zł) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "1,06 mld zł",
+        "1,063 mld zł"
+      ],
+      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "16:10",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/8/1/08252fd03b8490-710-569-101-0-3058-2450.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji.",
+        "Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
+        "Kluczowe wartości wskazane w publikacji: 1,06 mld zł, 1,063 mld zł."
+      ],
+      "extended_paragraphs": [
+        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji. Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
+        "Kontekst sektorowy (Energetyka — PGE (GPW: PGE)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,06 mld zł, 1,063 mld zł."
+      ]
+    },
+    {
       "id": "rynki-6-868a3e",
       "entity_tag": "Fed (USA)",
       "sector": "Banki Centralne",
@@ -2302,6 +2294,37 @@
         "„Jeśli chodzi o perspektywy polityki pieniężnej po bieżącym posiedzeniu, prawie wszyscy uczestnicy ocenili, że dalsze podwyższanie zakresu docelowego stopy funduszy federalnych byłoby prawdopodobnie właściwe w ramach ich bazowych perspektyw” – stwierdzono w podsumowaniu zgromadzenia Federalnego Komitetu Otwartego Rynku w dniach 8–9 grudnia.",
         "Co więcej, w protokole wskazano, że niektórzy urzędnicy nawet sądzili, że Fed będzie musiał przekroczyć zwykłe tempo podwyżek o ćwierć punktu procentowego.",
         "„Kilku uczestników wskazało, że dostrzega pewne zalety podwyższenia docelowego zakresu o 50 punktów bazowych na tym spotkaniu, ale zdecydowało, że podwyżka o 25 punktów bazowych na tym spotkaniu jest właściwa” – czytamy w dokumencie."
+      ]
+    },
+    {
+      "id": "rynki-7-03ed0b",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 50 proc.) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [
+        "50 proc."
+      ],
+      "title": "Euvic chce przejąć kontrolę nad spółką yarrl, ogłosi wezwanie",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "15:45",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/euvic-chce-przejac-kontrole-nad-spolka-yarrl-oglosi-wezwanie-9244885.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/e/0/0dfee5a70d71dd-800-569-187-0-5625-4000.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie.",
+        "Spółka planuje ogłosić wezwanie na akcje yarrl.",
+        "Kluczowe wartości wskazane w publikacji: 50 proc.."
+      ],
+      "extended_paragraphs": [
+        "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie. Spółka planuje ogłosić wezwanie na akcje yarrl.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 50 proc.."
       ]
     },
     {
@@ -2339,66 +2362,61 @@
       ]
     },
     {
-      "id": "rynki-5-386b20",
-      "entity_tag": "Bank Pekao (GPW: PEO)",
-      "sector": "Bankowość",
-      "market_impact": "LOW",
+      "id": "rynki-1-a6c608",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Wpływ na kapitał: Czynnik równowagi dla kosztu kredytu, rentowności obligacji skarbowych oraz wyceny Bank Pekao (GPW: PEO) (kluczowe liczby: 500 mln zł).",
-      "key_metrics": [
-        "500 mln zł"
-      ],
-      "title": "KNF zgodziła się na zakwalifikowanie obligacji Pekao jako instrumentów dodatkowych w kapitale Tier I",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Nowy sposób na uniknięcie podatku Belki. Od dziś można zakładać OKI",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "15:40",
+      "time": "10:00",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/knf-zgodzila-sie-na-zakwalifikowanie-obligacji-pekao-jako-instrumentow-dodatkowych-w-kapitale-tier-i-9244884.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/4/6/b425af8def7677-710-569-126-0-3780-3029.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/nowy-sposob-na-unikniecie-podatku-belki-od-dzis-mozna-zakladac-oki-9244946.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/1/a/dc0d749cb1718f-948-568-0-182-5568-3340.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "KNF zgodziła się na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao, o łącznej wartości nominalnej 500 mln zł, jako instrumentów dodatkowych w kapitale Tier I - poinformował bank w komunikacie.",
-        "Obszar tematyczny: Bankowość (Bank Pekao (GPW: PEO)).",
-        "Kluczowe wartości wskazane w publikacji: 500 mln zł."
+        "W piątek weszła w życie ustawa tworząca Osobiste Konta Inwestycyjne, czyli nową formę inwestycji kapitałowych zwolnioną z tzw. podatku Belki.",
+        "Instytucje finansowe, banki i domy maklerskie zamierzają oferować OKI wraz z wejściem w życie nowych przepisów.",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "KNF zgodziła się na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao, o łącznej wartości nominalnej 500 mln zł, jako instrumentów dodatkowych w kapitale Tier I - poinformował bank w komunikacie.",
-        "Kontekst sektorowy (Bankowość — Bank Pekao (GPW: PEO)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 500 mln zł."
+        "W piątek weszła w życie ustawa tworząca Osobiste Konta Inwestycyjne, czyli nową formę inwestycji kapitałowych zwolnioną z tzw. podatku Belki. Instytucje finansowe, banki i domy maklerskie zamierzają oferować OKI wraz z wejściem w życie nowych przepisów.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     },
     {
-      "id": "rynki-7-edea05",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "LOW",
+      "id": "rynki-3-795334",
+      "entity_tag": "Wall Street (USA)",
+      "sector": "Rynki Globalne",
+      "market_impact": "MEDIUM",
       "sentiment": "neutral",
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Rynek Kapitałowy (Giełda & Inwestycje) (kluczowe liczby: 1,2 mln, 38 mln zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,2 mln",
-        "38 mln zł"
-      ],
-      "title": "Eurotel chce nabyć do 1,2 mln akcji własnych za maks. 38 mln zł",
+      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących Wall Street (USA) (Rynki Globalne) bez bezpośredniego szoku wycenowego.",
+      "key_metrics": [],
+      "title": "Giełdy w USA w dół czwarty dzień z rzędu na koniec 2026 roku",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:10",
+      "time": "22:07",
       "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/eurotel-chce-nabyc-do-12-mln-akcji-wlasnych-za-maks-38-mln-zl-9244870.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/2/a/e0b5a647b75554-800-569-164-0-4949-3519.jpg",
+      "source_url": "https://www.bankier.pl/wiadomosc/gieldy-w-usa-w-dol-czwarty-dzien-z-rzedu-na-koniec-2026-roku-9244944.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/0/e/b10e0629d66bfc-948-569-0-102-3000-1803.jpg",
       "image_source": "Fot. / Źródło: Bankier Giełda",
       "lead_story": false,
       "summary_points": [
-        "NWZ Eurotelu zdecydowało w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia, a spółka przeznaczy na ten cel maksymalnie 38 mln zł – poinformowała spółka w komunikacie.",
-        "Obszar tematyczny: Giełda & Inwestycje (Rynek Kapitałowy).",
-        "Kluczowe wartości wskazane w publikacji: 1,2 mln, 38 mln zł."
+        "Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu.",
+        "W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
+        "Wydarzenie sklasyfikowano w sektorze: Rynki Globalne (wpływ: MEDIUM)."
       ],
       "extended_paragraphs": [
-        "NWZ Eurotelu zdecydowało w sprawie upoważnienia zarządu do nabycia do 1,2 mln akcji własnych w celu ich umorzenia, a spółka przeznaczy na ten cel maksymalnie 38 mln zł – poinformowała spółka w komunikacie.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,2 mln, 38 mln zł."
+        "Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu. W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
+        "Kontekst sektorowy (Rynki Globalne — Wall Street (USA)): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
     }
   ]

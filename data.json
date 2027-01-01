@@ -2,11 +2,11 @@
   "metadata": {
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
-    "edition": "#2026.365",
-    "last_updated": "2026-12-31 22:56",
+    "edition": "#2027.001",
+    "last_updated": "2027-01-01 03:26",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
-    "foreign_translated_count": 20,
+    "foreign_translated_count": 19,
     "breaking_banner": {
       "enabled": false,
       "label": "PILNE",
@@ -81,17 +81,17 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$49,574",
-      "change": "-0.05%",
+      "price": "$49,293",
+      "change": "-3.00%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,608",
-      "change": "+1.75%",
-      "is_positive": true
+      "price": "$1,594",
+      "change": "-2.73%",
+      "is_positive": false
     },
     {
       "symbol": "WIG20",
@@ -1172,7 +1172,43 @@
   ],
   "makro": [
     {
-      "id": "makro-2-e49bdb",
+      "id": "makro-2-05f530",
+      "entity_tag": "USA & Bezpieczeństwo",
+      "sector": "Geopolityka",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Geopolityka” (kluczowe liczby: 10%, 25%, 35%) — istotne dla ochrony realnej wartości kapitału.",
+      "key_metrics": [
+        "10%",
+        "25%",
+        "35%"
+      ],
+      "title": "Trump podnosi amerykańskie cła samochodowe na Kanadę w związku z eskalacją wojny handlowej",
+      "original_title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "23:49",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": true,
+      "summary_points": [
+        "Eksperci twierdzą, że opłaty mogą zakłócić sektor motoryzacyjny w Ameryce Północnej – drugi co do wielkości na świecie po Chinach.",
+        "Prezydent Donald Trump podniósł amerykańskie cła na kanadyjskie pojazdy o kolejne 10%, co oznacza eskalację wojny handlowej między obydwoma krajami.",
+        "Trump podpisał w czwartek proklamację dotyczącą podniesienia ceł samochodowych z 25% do 35%."
+      ],
+      "extended_paragraphs": [
+        "Eksperci twierdzą, że opłaty mogą zakłócić sektor motoryzacyjny w Ameryce Północnej – drugi co do wielkości na świecie po Chinach.",
+        "Prezydent Donald Trump podniósł amerykańskie cła na kanadyjskie pojazdy o kolejne 10%, co oznacza eskalację wojny handlowej między obydwoma krajami.",
+        "Trump podpisał w czwartek proklamację dotyczącą podniesienia ceł samochodowych z 25% do 35%. Zacznie obowiązywać za tydzień. Zarówno Waszyngton, jak i Ottawa stwierdziły, że wydaje się, że umowa handlowa jest w zasięgu ręki, ale nie rozwiązały jeszcze niektórych kluczowych kwestii.",
+        "Eksperci twierdzą, że opłaty mogą spowodować zakłócenia w sektorze motoryzacyjnym w Ameryce Północnej – drugim co do wielkości na świecie po Chinach – który jest głęboko zintegrowany między Kanadą, USA i Meksykiem.",
+        "Trump wcześniej groził podwyżką ceł samochodowych do 50% po zerwaniu rozmów handlowych między Kanadą a USA w sierpniu."
+      ]
+    },
+    {
+      "id": "makro-4-e49bdb",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "HIGH",
@@ -1189,7 +1225,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Czy chińskie samochody są bardziej zaawansowane od tych produkowanych w USA, czy też dzięki dotacjom państwowym są tańsze?",
         "Źródło zdjęcia, BYD Tytuł zdjęcia: BYD Shark to rywal dla pick-upów takich jak Ford Ranger Prezydent Donald Trump podpisał jeden z najważniejszych od dziesięcioleci aktów prawnych dotyczących przemysłu samochodowego, zakazujący sprzedaży chińskich samochodów w USA do 2042 roku.",
@@ -1204,39 +1240,43 @@
       ]
     },
     {
-      "id": "makro-1-87763c",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Węgrzy planują przyjąć euro. Minister finansów wskazał datę",
+      "id": "makro-5-ec48df",
+      "entity_tag": "Unia Europejska",
+      "sector": "Gospodarka & Regulacje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka & Regulacje” (kluczowe liczby: 13 mld euro, 12,7 mld euro, 60 mld zł) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "13 mld euro",
+        "12,7 mld euro",
+        "60 mld zł"
+      ],
+      "title": "Niemal 13 mld euro dla Polski. Ostatni przelew z KPO",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:01",
+      "time": "12:01",
       "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/wegrzy-planuja-przyjac-euro-minister-finansow-wskazal-date/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/cc/cc53aznb4bfh8s47dfrknoakwvswcc9h.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Biznes",
       "lead_story": false,
       "summary_points": [
-        "Węgry mogą przyjąć euro już w 2032 roku - przekazał węgierski minister finansów Andras Karman.",
-        "Zapowiedział, że rząd dokona niebawem przeglądu kroków niezbędnych do przystąpienia do strefy euro.",
-        "Dopiero wtedy będziemy mogli określić, kiedy będzie to dla nas właściwe i optymalne - dodał Karman."
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
+        "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
+        "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
       ],
       "extended_paragraphs": [
-        "Węgry mogą przyjąć euro już w 2032 roku - przekazał węgierski minister finansów Andras Karman. Zapowiedział, że rząd dokona niebawem przeglądu kroków niezbędnych do przystąpienia do strefy euro. Dopiero wtedy będziemy mogli określić, kiedy będzie to dla nas właściwe i optymalne - dodał Karman.",
-        "Minister finansów Węgier Andras Karman stwierdził w opublikowanym wywiadzie dla tygodnika \"HVG\", że euro mogłoby stać się oficjalnym środkiem płatniczym na Węgrzech już w 2032 roku .",
-        "Karman zapowiedział, że rząd oraz Narodowy Bank Węgier dokonają w przyszłym roku przeglądu kroków niezbędnych do przystąpienia do mechanizmu ERM II . Jest to unijny mechanizm kursów walutowych, który wiąże kurs walut krajów spoza strefy euro z walutą wspólnotową i stanowi etap przejściowy przed przyjęciem euro.",
-        "Minister stwierdził też, że władze opracują w 2027 roku harmonogram wprowadzenia na Węgrzech euro .",
-        "\"Dopiero wtedy będziemy mogli określić, kiedy przystąpienie do mechanizmu kursowego ERM II byłoby dla nas właściwe i optymalne\" - podkreślił. Karman zaznaczył, że wejście do strefy euro do 1 stycznia 2032 roku jest \"możliwe\", biorąc pod uwagę, że Węgry zobowiązały się do spełnienia kryteriów niezbędnych do przyjęcia wspólnej waluty do 2030 roku."
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol. Część docelowej kwoty została jednak zatrzymana ze względu na zaległości Polski w modernizacji portów.",
+        "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
+        "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
+        "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
+        "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
       ]
     },
     {
-      "id": "makro-6-0f3fc9",
+      "id": "makro-7-0f3fc9",
       "entity_tag": "Ropa Naftowa",
       "sector": "Surowce Energetyczne",
       "market_impact": "MEDIUM",
@@ -1271,7 +1311,7 @@
       ]
     },
     {
-      "id": "makro-3-6614ed",
+      "id": "makro-1-6614ed",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1303,42 +1343,7 @@
       ]
     },
     {
-      "id": "makro-4-9b3b9f",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 4%, 22%) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "4%",
-        "22%"
-      ],
-      "title": "Od Gucciego do Lululemona: jak błąd szefa może zaszkodzić firmie",
-      "original_title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:06",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Źle ocenione uwagi liderów firm mogą wywołać reakcję, której usunięcie wymaga czasu.",
-        "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy” W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
-        "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin."
-      ],
-      "extended_paragraphs": [
-        "Źle ocenione uwagi liderów firm mogą wywołać reakcję, której usunięcie wymaga czasu.",
-        "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy”",
-        "W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
-        "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin. Jednak jego mea culpa nie wystarczyła, aby cena akcji Keringa spadła o 4%.",
-        "Nie wiadomo, czy kontrowersje jeszcze bardziej osłabią spadającą sprzedaż Gucci – w 2025 r. spadła ona o 22%."
-      ]
-    },
-    {
-      "id": "makro-5-84ca8d",
+      "id": "makro-3-84ca8d",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1374,44 +1379,112 @@
       ]
     },
     {
-      "id": "makro-7-8818dd",
-      "entity_tag": "Miedź (LME)",
-      "sector": "Surowce Przemysłowe",
+      "id": "makro-6-9b3b9f",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Surowce Przemysłowe” (Miedź (LME)) (kluczowe liczby: 15%, 30%) przy planowaniu budżetu i inwestycji.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 4%, 22%) — istotne dla ochrony realnej wartości kapitału.",
       "key_metrics": [
-        "15%",
-        "30%"
+        "4%",
+        "22%"
       ],
-      "title": "Trump podpisuje ustawę zakazującą chińskim samochodom wjazdu na rynek amerykański",
-      "original_title": "Trump signs legislation to ban Chinese cars from US market",
+      "title": "Od Gucciego do Lululemona: jak błąd szefa może zaszkodzić firmie",
+      "original_title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "is_foreign": true,
       "lang": "EN",
-      "time": "07:20",
+      "time": "12:06",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Środek ten, będący jednym z największych działań Waszyngtonu w branży motoryzacyjnej od dziesięcioleci, jest następstwem obaw o bezpieczeństwo narodowe i miejsca pracy.",
-        "Orzeczenie to nadeszło po tym, jak prawodawcy wyrazili obawy dotyczące bezpieczeństwa narodowego i miejsc pracy pomimo istniejących wysokich ceł na chińskie samochody, które już skutecznie blokują dostęp chińskich samochodów do rynku amerykańskiego.",
-        "Środek ten, będący jednym z najważniejszych działań Waszyngtonu w branży motoryzacyjnej od dziesięcioleci, umożliwi Departamentowi Handlu przedłużenie zakazu na czas nieokreślony."
+        "Źle ocenione uwagi liderów firm mogą wywołać reakcję, której usunięcie wymaga czasu.",
+        "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy” W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
+        "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin."
       ],
       "extended_paragraphs": [
-        "Środek ten, będący jednym z największych działań Waszyngtonu w branży motoryzacyjnej od dziesięcioleci, jest następstwem obaw o bezpieczeństwo narodowe i miejsca pracy.",
-        "Orzeczenie to nadeszło po tym, jak prawodawcy wyrazili obawy dotyczące bezpieczeństwa narodowego i miejsc pracy pomimo istniejących wysokich ceł na chińskie samochody, które już skutecznie blokują dostęp chińskich samochodów do rynku amerykańskiego.",
-        "Środek ten, będący jednym z najważniejszych działań Waszyngtonu w branży motoryzacyjnej od dziesięcioleci, umożliwi Departamentowi Handlu przedłużenie zakazu na czas nieokreślony.",
-        "Również w środę Trump podpisał proklamację o nałożeniu ceł na import miedzi do USA. Od 1 stycznia import miedzi rafinowanej, w tym jej stopów, będzie objęty cłem w wysokości 15%, a rok później podwoi się do 30%.",
-        "Ustawa dotycząca importu samochodów, znana jako ustawa o bezpieczeństwie pojazdów podłączonych do sieci i popierana zarówno przez Republikanów, jak i Demokratów, została przyjęta przez prawodawców 17 grudnia."
+        "Źle ocenione uwagi liderów firm mogą wywołać reakcję, której usunięcie wymaga czasu.",
+        "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy”",
+        "W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
+        "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin. Jednak jego mea culpa nie wystarczyła, aby cena akcji Keringa spadła o 4%.",
+        "Nie wiadomo, czy kontrowersje jeszcze bardziej osłabią spadającą sprzedaż Gucci – w 2025 r. spadła ona o 22%."
       ]
     }
   ],
   "tech": [
     {
-      "id": "tech-1-bb8e4b",
+      "id": "tech-1-1debf3",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Energia z idealnego dwuwymiarowego labiryntu. Polscy badacze pokazują, jak geometria porów rewolucjonizuje superkondensatory",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "23:01",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2027/01/energia-z-idealnego-dwuwymiarowego-labiryntu-polscy-badacze-pokazuja-jak-geometria-porow-rewolucjonizuje-superkondensatory",
+      "image_url": "https://konto.chip.pl/uploads/2026/04/magnetyczny-labirynt.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": true,
+      "summary_points": [
+        "Jeśli inżynierii materiałowej uda się precyzyjnie kontrolować rozmiary porów w warstwowych elektrodach wykonanych z grafenu czy MXenów, dwuwymiarowe architektury szczelinowe mogą zastąpić obecnie stosowane, nieuporządkowane materiały węglowe 3D i umożliwić budowę znacznie szybszych oraz pojemniejszych urządzeń do magazynowania energii.",
+        "Dzisiejsze komercyjne rozwiązania opierają się na chaotycznych, trójwymiarowych sieciach węglowych pełnych krętych alejek i ślepych zaułków, które działają niczym źle zaprojektowany garaż w godzinach szczytu: jony zwalniają, część przestrzeni pozostaje pusta, inne ulegają zatłoczeniu, a pełne naładowanie wymaga powolnego przykładania napięcia.",
+        "Aby rozstrzygnąć, czy bardziej uporządkowane kształty zapewnią wyższą wydajność, zespół z IChF PAN przeprowadził systematyczne porównanie trzech architektur porów w skali angstremów: wąskich cylindrycznych kanałów jednowymiarowych (1D), płaskich szczelin dwuwymiarowych (2D) oraz realistycznego, nieuporządkowanego trójwymiarowego modelu elektrody węglowej (CDC)."
+      ],
+      "extended_paragraphs": [
+        "Jeśli inżynierii materiałowej uda się precyzyjnie kontrolować rozmiary porów w warstwowych elektrodach wykonanych z grafenu czy MXenów, dwuwymiarowe architektury szczelinowe mogą zastąpić obecnie stosowane, nieuporządkowane materiały węglowe 3D i umożliwić budowę znacznie szybszych oraz pojemniejszych urządzeń do magazynowania energii. Jak wykazali naukowcy z Instytutu Chemii Fizycznej Polskiej Akademii Nauk (IChF PAN) w Warszawie pod kierunkiem […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Jak wykazali naukowcy z Instytutu Chemii Fizycznej Polskiej Akademii Nauk (IChF PAN) w Warszawie pod kierunkiem Svyatoslava Kondrata na łamach The Journal of Chemical Physics , to właśnie nanometryczna geometria kanałów – wypełnionych ciekłym elektrolitem – decyduje o tym, jak sprawnie jony przemieszczają się podczas ładowania i rozładowywania superkondensatorów. Dzisiejsze komercyjne rozwiązania opierają się na chaotycznych, trójwymiarowych sieciach węglowych pełnych krętych alejek i ślepych zaułków, które działają niczym źle zaprojektowany garaż w godzinach szczytu: jony zwalniają, część przestrzeni pozostaje pusta, inne ulegają zatłoczeniu, a pełne naładowanie wymaga powolnego przykładania napięcia.",
+        "Aby rozstrzygnąć, czy bardziej uporządkowane kształty zapewnią wyższą wydajność, zespół z IChF PAN przeprowadził systematyczne porównanie trzech architektur porów w skali angstremów: wąskich cylindrycznych kanałów jednowymiarowych (1D), płaskich szczelin dwuwymiarowych (2D) oraz realistycznego, nieuporządkowanego trójwymiarowego modelu elektrody węglowej (CDC).",
+        "Badacze połączyli w tym celu trzy uzupełniające się metody teoretyczne i obliczeniowe: analitycznie rozwiązywalny model jednorzędowego poru Verkholyaka, wielkokanoniczne symulacje Monte Carlo (GCMC) oraz symulacje dynamiki molekularnej (MD). Zestawienie tych podejść pozwoliło uzyskać spójny opis mechanizmów ładowania nanoporów w różnych reżimach ograniczenia przestrzennego, przekładając teoretyczne rozważania na konkretne wskazówki dla inżynierów eksperymentalnych.",
+        "Wyniki jednoznacznie wykazały, że wymiarowość porów diametralnie zmienia parametry pracy ogniwa. Cylindryczne pory 1D charakteryzują się wprawdzie wysoką pojemnością i bardzo szybko osiągają stan równowagi, jednak z powodu zatłoczenia przestrzennego (sterycznego) błyskawicznie nasycają się przeciwjonami już przy stosunkowo niskich napięciach, co ogranicza ich gęstość magazynowanej energii; takie struktury mogą się jednak świetnie sprawdzić w innych zastosowaniach, na przykład w pojemnościowym odsalaniu wody. Najlepszy bilans oferują dwuwymiarowe pory szczelinowe, które łączą wysoką pojemność energetyczną z szybkim ładowaniem, pozwalając zgromadzić znacznie więcej ładunku i energii na jednostkę powierzchni niż ich jednowymiarowe odpowiedniki."
+      ]
+    },
+    {
+      "id": "tech-2-8cee8a",
+      "entity_tag": "Rynek Krypto",
+      "sector": "Aktywa Cyfrowe",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Rynek Krypto (Aktywa Cyfrowe) (kluczowe liczby: 325 mln dolarów, 3 mld dolarów, 875 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "325 mln dolarów",
+        "3 mld dolarów",
+        "875 milionów dolarów"
+      ],
+      "title": "Rząd wciska jeszcze jeden udział w startupie przed 2027 rokiem",
+      "original_title": "The government squeezes in one more startup stake before 2027",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "00:27",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
+        "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie.",
+        "Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym."
+      ],
+      "extended_paragraphs": [
+        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
+        "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie. Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym.",
+        "Według dziennika The Wall Street Journal, który jako pierwszy poinformował o transakcji, nakaz obejmuje do 10% udziałów w spółce. To nic nie kosztuje z góry, a agencja nie jest zobowiązana do korzystania z niego. Administrator FAA Bryan Bedford powiedział, że umowa zapewnia podatnikom „możliwość udziału w przyszłej wartości” stworzonej przez tę technologię.",
+        "Firma (obecnie należąca do ASI) została założona w 2018 r. i posiada wsparcie typu venture: Andreessen Horowitz poprowadził serię B w 2023 r., a w październiku Spark Capital poprowadził serię C o wartości 325 mln dolarów i wycenie na 3 mld dolarów. Craft Ventures, spółki zależne Citadel Securities i inne firmy również dołączyły do ​​tej rundy.",
+        "Część z tych inwestorów ma powiązania z administracją. Marc Andreessen, współzałożyciel Andreessen Horowitz, zasiada w Prezydenckiej Radzie Doradców ds. Nauki i Technologii i zarówno on, jak i współzałożyciel Ben Horowitz przekazali datki prezydentowi Trumpowi. Scott Kupor, były partner zarządzający firmy, prowadzi Biuro Zarządzania Personelem. David Sacks, który jest współzałożycielem Craft, był szefem AI Białego Domu i królem kryptowalut, a obecnie jest współprzewodniczącym tej samej rady naukowej."
+      ]
+    },
+    {
+      "id": "tech-3-bb8e4b",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "HIGH",
@@ -1428,7 +1501,7 @@
       "source_url": "https://www.chip.pl/2026/12/pierwszy-w-pelni-niklowy-analog-blekitu-pruskiego-z-rekordowym-przewodnictwem-protonowym-japonscy-naukowcy-omijaja-ograniczenia-chemiczne",
       "image_url": "https://konto.chip.pl/uploads/2026/12/blekit-pruski.webp",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Rozwój stałych elektrolitów, które umożliwiają sprawny przepływ jonów przy jednoczesnym rozdzieleniu pozostałych komponentów ogniwa elektrochemicznego, ma kluczowe znaczenie dla przyszłości ogniw paliwowych przekształcających energię chemiczną w elektryczną.",
         "Nowy krok w tym kierunku wykonali naukowcy z japońskiego Uniwersytetu Kiusiu (Kyushu University), których badania opublikowano na łamach prestiżowego czasopisma Angewandte Chemie International Edition.",
@@ -1443,41 +1516,7 @@
       ]
     },
     {
-      "id": "tech-6-6c9435",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Wall Street (USA) (Rynki Globalne) (kluczowe liczby: 28 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "28 milionów"
-      ],
-      "title": "Elizabeth Holmes wkracza w rok 2027, wciąż walcząc z przekonaniem",
-      "original_title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "18:13",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "Elizabeth Holmes chce zmiany, ale będzie musiała poczekać do nowego roku, aby dowiedzieć się, czy ją otrzyma.",
-        "Wielu z nas spędza sylwestra myśląc o nowym początku.",
-        "Elizabeth Holmes najwyraźniej też na to liczy."
-      ],
-      "extended_paragraphs": [
-        "Elizabeth Holmes chce zmiany, ale będzie musiała poczekać do nowego roku, aby dowiedzieć się, czy ją otrzyma.",
-        "Wielu z nas spędza sylwestra myśląc o nowym początku. Elizabeth Holmes najwyraźniej też na to liczy.",
-        "Założycielka Theranos, która odsiaduje w Teksasie około 11 lat wyroku za oszukiwanie inwestorów, zwróciła się do sędziego federalnego o oddalenie jej wyroku skazującego lub przynajmniej o zorganizowanie rozprawy w oparciu o nowo uzyskane dowody. Jej nowi prawnicy wskazują na ponad 28 milionów plików danych laboratoryjnych, które ich zdaniem pokazują, że testy Theranos mogą dawać dokładne wyniki i które rząd określił jako utracone lub zniszczone.",
-        "John Carreyrou, którego doniesienia w „Wall Street Journal” rozdmuchały skandal z Theranos, tego nie kupuje. \"To jest baza danych badań krwi, do której Theranos \"zgubił\" hasło, a następnie je zniszczył. A teraz jest to wina prokuratorów!\" zamieścił na początku tego miesiąca na X. „Powodzenia w podtrzymywaniu tego argumentu”.",
-        "Nie będzie miała odpowiedzi, zanim piłka spadnie. Sędzia Edward Davila nie wydał żadnego orzeczenia podczas wtorkowej rozprawy, podczas której prokurator nazwał jej twierdzenia „przepakowaną wersją” starych argumentów. Federalny sąd apelacyjny odrzucił już jej apelację w zeszłym roku."
-      ]
-    },
-    {
-      "id": "tech-3-d9b41e",
+      "id": "tech-5-d9b41e",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "MEDIUM",
@@ -1509,7 +1548,7 @@
       ]
     },
     {
-      "id": "tech-4-2185b3",
+      "id": "tech-6-2185b3",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "MEDIUM",
@@ -1545,39 +1584,7 @@
       ]
     },
     {
-      "id": "tech-5-c8d42a",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "MEDIUM",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Galaxy Fit 4 zaliczy kilka ulepszeń, ale prawdziwej rewolucji wciąż brak",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "19:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2026/12/galaxy-fit-4-rendery-specyfikacja",
-      "image_url": "https://konto.chip.pl/uploads/2024/04/Samsung-Galaxy-Fit3-zdj-10-1600x1200.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Nie jest trudno zapomnieć, że wśród całej masy smartwatchy, słuchawek i smartfonów Samsung ma też opaski sportowe.",
-        "Swoje robi tu brak regularnych premier.",
-        "To nie są sprzęty wydawane co roku lub chociaż cyklicznie, przez co można odnieść wrażenie, że gigant sam czasem zapomina, że coś takiego w ofercie ma i przydałoby się wprowadzić już nową […] Chcesz czytać więcej treści jak „ Galaxy Fit 4 zaliczy kilka ulepszeń, ale prawdziwej rewolucji wciąż brak \" ?"
-      ],
-      "extended_paragraphs": [
-        "Nie jest trudno zapomnieć, że wśród całej masy smartwatchy, słuchawek i smartfonów Samsung ma też opaski sportowe. Swoje robi tu brak regularnych premier. To nie są sprzęty wydawane co roku lub chociaż cyklicznie, przez co można odnieść wrażenie, że gigant sam czasem zapomina, że coś takiego w ofercie ma i przydałoby się wprowadzić już nową […]",
-        "Chcesz czytać więcej treści jak „ Galaxy Fit 4 zaliczy kilka ulepszeń, ale prawdziwej rewolucji wciąż brak \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Teraz, po niemal trzech latach od premiery Galaxy Fit 3 z lutego 2024 roku, Samsung szykuje Galaxy Fit 4, a doniesienia na jego temat pojawiają się w sieci od dobrych kilku miesięcy, powoli zbliżając nas do premiery. Najnowszy raport podrzucił oficjalnie wyglądające rendery, które pozwalają dokładnie przyjrzeć się konstrukcji opaski.",
-        "Rendery dostarczył nam niezawodny Evan Blass i ujawniają one wszystkie konstrukcyjne szczegóły, zaczynając od najbardziej widocznych, czyli wariantów kolorystycznych. Do wyboru będą trzy – czarny, srebrny z białym paskiem oraz zielony. Pod względem wzornictwa koreański producent nie zdecydował się na żadne eksperymenty. Projekt w gruncie rzeczy jest taki sam, jak u poprzednika, bo mamy tu wysoki, prostokątny wyświetlacz, smukłą kopertę z pojedynczym przyciskiem z boku oraz klasyczny silikonowy pasek zapinany na tradycyjną sprzączkę.",
-        "Więcej o zmianach mówią nam poprzednie przecieki (oraz instrukcja obsługi, która wyciekła), bardziej skupiające się na specyfikacji. Na pokładzie opaski znajdzie się ekran AMOLED, który w tej generacji urósł z 1,6 do 1,7 cala, a jego rozdzielczość podskoczyła z 256 × 402 do 258 × 428 pikseli. Mimo większego panelu Samsungowi udało się nieco odchudzić samą konstrukcję – obudowa mierzy 43,5 × 28,4 × 9,9 mm i bez paska waży zaledwie 17,4 grama, co oznacza, że jest minimalnie lżejsza od starszego modelu.",
-        "Do tego dochodzi dwukrotnie większa pamięć operacyjna (32 MB) oraz pojemniejszy akumulator, który urósł z 208 mAh do 237 mAh. Na razie nie wiadomo jednak, jak przełoży się to na realny czas pracy z dala od ładowarki, ale na pewno będzie lepiej niż u poprzednika, oferującego do 13 dni na jednym ładowaniu. Bez zmian pozostaje natomiast poziom odporności na wodę i pył. Obudowa zachowuje klasy 5 ATM oraz IP68, więc bez obaw można w niej pływać na basenie czy brać prysznic."
-      ]
-    },
-    {
-      "id": "tech-2-e1e178",
+      "id": "tech-4-e1e178",
       "entity_tag": "Sektor AI",
       "sector": "Sztuczna Inteligencja",
       "market_impact": "LOW",
@@ -1677,7 +1684,71 @@
   ],
   "swiat": [
     {
-      "id": "swiat-1-206c2d",
+      "id": "swiat-2-f702a1",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Co najmniej 60 osób zginęło w wyniku lawiny, która zasypała wioskę w Kaszmirze",
+      "original_title": "At least 60 dead after avalanche buries Kashmir village",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "01:43",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": true,
+      "summary_points": [
+        "Minister stwierdził, że odnalezienie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe.",
+        "Źródło zdjęcia, Indyjskie Siły Powietrzne Podpis pod zdjęciem, Indyjskie Siły Powietrzne opublikowały w Internecie to zdjęcie przedstawiające akcję ratunkową w obszarach Gurez i Sonarwein Według raportów co najmniej 60 osób zginęło w wyniku potężnej lawiny, która nawiedziła w ostatnich dniach odległą wioskę w Kaszmirze kontrolowanym przez Indie.",
+        "Minister federalny Jitendra Singh oszacował liczbę ofiar śmiertelnych na 65 osób, dodając, że wydobycie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe."
+      ],
+      "extended_paragraphs": [
+        "Minister stwierdził, że odnalezienie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe.",
+        "Źródło zdjęcia, Indyjskie Siły Powietrzne Podpis pod zdjęciem, Indyjskie Siły Powietrzne opublikowały w Internecie to zdjęcie przedstawiające akcję ratunkową w obszarach Gurez i Sonarwein",
+        "Według raportów co najmniej 60 osób zginęło w wyniku potężnej lawiny, która nawiedziła w ostatnich dniach odległą wioskę w Kaszmirze kontrolowanym przez Indie.",
+        "Minister federalny Jitendra Singh oszacował liczbę ofiar śmiertelnych na 65 osób, dodając, że wydobycie ciał „okazuje się trudne” ze względu na ekstremalne warunki pogodowe.",
+        "Lawina pochłonęła wiele domów w wiosce GG Sheikh w malowniczej dolinie Gurez, popularnej miejscowości turystycznej w pobliżu Linii Kontroli oddzielającej Kaszmir administrowany przez Indie i Pakistan."
+      ]
+    },
+    {
+      "id": "swiat-1-1aabea",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Wymijające słowa Trumpa ws. Iranu. Media o taktyce \"zasłony dymnej\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "23:57",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/wymijajace-slowa-trumpa-ws-iranu-media-o-taktyce-zaslony-dymnej/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/py/pya4qsdtp9r2ikd6qx1hcj2x7cth7s4t.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "- Nie podjęliśmy jeszcze decyzji - powiedział Donald Trump portalowi Axios w odpowiedzi na pytanie dotyczące kwestii Iranu.",
+        "Dziennikarze ostrzegają przy tym, że niektóre z poprzednich deklaracji polityka o braku decyzji okazywały się zasłoną dymną.",
+        "W środę Trump naradzał się w sprawie Iranu z kluczowymi doradcami, podczas gdy Teheran grozi odwetem."
+      ],
+      "extended_paragraphs": [
+        "- Nie podjęliśmy jeszcze decyzji - powiedział Donald Trump portalowi Axios w odpowiedzi na pytanie dotyczące kwestii Iranu. Dziennikarze ostrzegają przy tym, że niektóre z poprzednich deklaracji polityka o braku decyzji okazywały się zasłoną dymną. W środę Trump naradzał się w sprawie Iranu z kluczowymi doradcami, podczas gdy Teheran grozi odwetem.",
+        "- Nie mogę wam powiedzieć. Nie podjęliśmy jeszcze decyzji. Na razie żadnych decyzji – oświadczył Trump w wywiadzie telefonicznym, zapytany o spotkanie dotyczące Iranu . W środę amerykański prezydent naradzał się w tej sprawie z kluczowymi doradcami.",
+        "Według cytowanych przez portal amerykańskich urzędników Trump rozważa rozpoczęcie nowej kampanii bombardowań przeciwko Iranowi. Podczas spotkania miały być omawiane różne opcje, ale Trump nie podjął decyzji.",
+        "Axios zaznacza, że niektóre z poprzednich deklaracji Trumpa o braku decyzji okazywały się tylko zasłoną dymną .",
+        "Spotkanie Trumpa z doradcami miało dotyczyć również amerykańskiej blokady morskiej Iranu oraz zaostrzania presji na ten kraj . Jak przekazał amerykański urzędnik, uczestnicy dyskutowali o tym, czy Teheran może zdecydować się na wyprzedzające ataki, próbując w ten sposób przełamać obecny impas."
+      ]
+    },
+    {
+      "id": "swiat-3-206c2d",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1696,7 +1767,7 @@
       "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/uderzenie-rosji-mimo-zawieszenia-broni-nie-zyje-dziecko/",
       "image_url": "https://ipla.pluscdn.pl/dituel/cp/31/311vdyip1t2vxbytnzudck632cno7rzn.png",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Rosyjska armia zaatakowała w Charkowie mimo obowiązującego noworocznego zawieszenia broni - przekazały lokalne ukraińskie władze.",
         "W wyniku uderzeń zginęło dziecko.",
@@ -1711,36 +1782,7 @@
       ]
     },
     {
-      "id": "swiat-2-6c7924",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "„Najtrudniejszy rok dla Kubańczyków” – donosi BBC z Hawany",
-      "original_title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "21:09",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Will Grant z BBC donosi z ulic Hawany na Kubie, gdzie po amerykańskich strajkach utrzymuje się wysokie napięcie.",
-        "„Najtrudniejszy rok dla Kubańczyków” – doniesienia BBC z Havana Close Will Grant z BBC wyjaśnia, jak się czuje na ulicach Hawany na Kubie, zaledwie kilka dni po rozpoczęciu przez USA ataków na obiekt wojskowy i stocznię marynarki wojennej.",
-        "Prezydent USA Donald Trump twierdzi, że celem ataków była broń zagrażająca Stanom Zjednoczonym, czemu Kuba zaprzecza."
-      ],
-      "extended_paragraphs": [
-        "Will Grant z BBC donosi z ulic Hawany na Kubie, gdzie po amerykańskich strajkach utrzymuje się wysokie napięcie.",
-        "„Najtrudniejszy rok dla Kubańczyków” – doniesienia BBC z Havana Close Will Grant z BBC wyjaśnia, jak się czuje na ulicach Hawany na Kubie, zaledwie kilka dni po rozpoczęciu przez USA ataków na obiekt wojskowy i stocznię marynarki wojennej. Prezydent USA Donald Trump twierdzi, że celem ataków była broń zagrażająca Stanom Zjednoczonym, czemu Kuba zaprzecza."
-      ]
-    },
-    {
-      "id": "swiat-3-680bd0",
+      "id": "swiat-4-680bd0",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1772,7 +1814,36 @@
       ]
     },
     {
-      "id": "swiat-4-34d321",
+      "id": "swiat-5-6c7924",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "„Najtrudniejszy rok dla Kubańczyków” – donosi BBC z Hawany",
+      "original_title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "21:09",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "Fot. / Źródło: BBC World",
+      "lead_story": false,
+      "summary_points": [
+        "Will Grant z BBC donosi z ulic Hawany na Kubie, gdzie po amerykańskich strajkach utrzymuje się wysokie napięcie.",
+        "„Najtrudniejszy rok dla Kubańczyków” – doniesienia BBC z Havana Close Will Grant z BBC wyjaśnia, jak się czuje na ulicach Hawany na Kubie, zaledwie kilka dni po rozpoczęciu przez USA ataków na obiekt wojskowy i stocznię marynarki wojennej.",
+        "Prezydent USA Donald Trump twierdzi, że celem ataków była broń zagrażająca Stanom Zjednoczonym, czemu Kuba zaprzecza."
+      ],
+      "extended_paragraphs": [
+        "Will Grant z BBC donosi z ulic Hawany na Kubie, gdzie po amerykańskich strajkach utrzymuje się wysokie napięcie.",
+        "„Najtrudniejszy rok dla Kubańczyków” – doniesienia BBC z Havana Close Will Grant z BBC wyjaśnia, jak się czuje na ulicach Hawany na Kubie, zaledwie kilka dni po rozpoczęciu przez USA ataków na obiekt wojskowy i stocznię marynarki wojennej. Prezydent USA Donald Trump twierdzi, że celem ataków była broń zagrażająca Stanom Zjednoczonym, czemu Kuba zaprzecza."
+      ]
+    },
+    {
+      "id": "swiat-6-34d321",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1799,106 +1870,8 @@
         "Prezydent USA powiedział, że został poinformowany przez izraelski wywiad, że Kuba może zaatakować jego posiadłość na Florydzie, chociaż były premier Izraela zaprzeczył tej wiedzy.",
         "Prezydent USA Donald Trump powiedział, że jego administracja pracuje nad wydostaniem Amerykanów osieroconych na Kubie po tym, jak Stany Zjednoczone rozpoczęły atak wojskowy w tym kraju na początku tygodnia.",
         "W wywiadzie Trump powiedział również, że został poinformowany przez izraelski wywiad, że kubańskie drony mogą zaatakować jego posiadłość Mar-a-Lago na Florydzie, chociaż były premier Izraela Benjamin Netanjahu zaprzeczył, jakoby miał wiedzę o zagrożeniu ani rozmawiał na ten temat z Trumpem.",
-        "Trump powiedział, że „precyzyjny atak” był wymierzony w kubańskie drony i rakiety, które stanowiły zagrożenie dla Stanów Zjednoczonych, chociaż Kuba zaprzeczyła temu i oskarżyła Stany Zjednoczone o „oszczerstwo”.",
+        "Trump powiedział, że „precyzyjny atak” był wymierzony w kubańskie drony i rakiety, które stanowiły zagrożenie dla USA, ale Kuba temu zaprzeczyła i oskarżyła Stany Zjednoczone o „oszczerstwa”.",
         "CNN jako pierwsza poinformowała o ocenie wywiadu dotyczącej kubańskiej broni, a źródła potwierdziły również takim mediom, jak Reuters, że wywiad nie ustalił, że kubańska broń może dotrzeć do USA."
-      ]
-    },
-    {
-      "id": "swiat-5-1c18e4",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Putin \"dumny\" z rosyjskich żołnierzy. Wygłosił propagandowe orędzie",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "22:32",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/putin-dumny-z-rosyjskich-zolnierzy-wyglosil-oredzie-razem-zwyciezymy/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/m6/m68wx6nm6x4vmnnpeqf685o2nz4ae1j7.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "- Przesyłam wam specjalne noworoczne życzenia oraz najgorętsze, płynące z głębi serca podziękowania - zwrócił się do rosyjskich żołnierzy Władimir Putin.",
-        "Osoby biorące udział w pełnoskalowej inwazji na Ukrainę nazwał bohaterami oraz prawdziwymi synami i córkami ojczyzny.",
-        "- Jesteśmy z was dumni i oddajemy hołd waszym czynom."
-      ],
-      "extended_paragraphs": [
-        "- Przesyłam wam specjalne noworoczne życzenia oraz najgorętsze, płynące z głębi serca podziękowania - zwrócił się do rosyjskich żołnierzy Władimir Putin. Osoby biorące udział w pełnoskalowej inwazji na Ukrainę nazwał bohaterami oraz prawdziwymi synami i córkami ojczyzny. - Jesteśmy z was dumni i oddajemy hołd waszym czynom. I wiemy, że razem zwyciężymy - dodał.",
-        "Władimir Putin wygłosił na Kremlu orędzie do narodu z okazji nadchodzącego 2027 roku . Wystąpienie zostało wyemitowane przez rosyjskie stacje telewizyjne na Dalekim Wschodzie. Jako pierwsi orędzie usłyszeli mieszkańcy Kamczatki i Czukotki.",
-        "ZOBACZ: Marija Zacharowa ostrzega ws. obwodu królewieckiego. \"Rosja podejmie środki militarne\"",
-        "- Patriotyzm, solidarność oraz duma z ojczyzny i przodków były i pozostają naszym największym dziedzictwem , naszym kodem kulturowym i fundamentem suwerenności naszego narodu - powiedział przywódca Rosji.",
-        "Putin podziękował obywatelom \"za jedność, zdolność do sprostania wyzwaniom naszych czasów oraz za gotowość do obrony interesów Rosji i wspierania naszego kraju\". - Dziękuję za szczere wsparcie, jakiego ludzie w całym kraju udzielają uczestnikom \"specjalnej operacji wojskowej\" - dodał. W ten sposób Kreml określa inwazję na Ukrainę."
-      ]
-    },
-    {
-      "id": "swiat-6-10168a",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Co najmniej 31 osób nie żyje, a dziesiątki zaginęły po tym, jak lawina zasypała wioskę w Kaszmirze",
-      "original_title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:53",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Trwają akcje poszukiwawczo-ratownicze po tym, jak potężna lawina nawiedziła odległą dolinę Kaszmiru.",
-        "Źródło obrazu, Indyjskie Siły Powietrzne Tytuł Zdjęcia, Trwa akcja ratunkowa po tym, jak małą wioskę w Kaszmirze nawiedziła silna lawina Co najmniej 31 osób zginęło, a 25 kolejnych uważa się za zaginione w wyniku potężnej lawiny, która nawiedziła odległą wioskę w Kaszmirze kontrolowanym przez Indie – twierdzą urzędnicy.",
-        "Lawina pochłonęła wiele domów w wiosce GG Sheikh w malowniczej dolinie Gurez, popularnej miejscowości turystycznej w pobliżu Linii Kontroli oddzielającej Kaszmir administrowany przez Indie i Pakistan."
-      ],
-      "extended_paragraphs": [
-        "Trwają akcje poszukiwawczo-ratownicze po tym, jak potężna lawina nawiedziła odległą dolinę Kaszmiru.",
-        "Źródło obrazu, Indyjskie Siły Powietrzne Tytuł Zdjęcia, Trwa akcja ratunkowa po tym, jak małą wioskę w Kaszmirze nawiedziła silna lawina",
-        "Co najmniej 31 osób zginęło, a 25 kolejnych uważa się za zaginione w wyniku potężnej lawiny, która nawiedziła odległą wioskę w Kaszmirze kontrolowanym przez Indie – twierdzą urzędnicy.",
-        "Lawina pochłonęła wiele domów w wiosce GG Sheikh w malowniczej dolinie Gurez, popularnej miejscowości turystycznej w pobliżu Linii Kontroli oddzielającej Kaszmir administrowany przez Indie i Pakistan.",
-        "W czwartek wieczorem trwały akcje poszukiwawczo-ratownicze, ale intensywne opady śniegu i słaba widoczność na górzystym terenie utrudniały akcję. Jedno dziecko zostało uratowane żywcem przez służby ratunkowe."
-      ]
-    },
-    {
-      "id": "swiat-7-6687ef",
-      "entity_tag": "Ropa Naftowa",
-      "sector": "Surowce Energetyczne",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Surowce Energetyczne” (Ropa Naftowa) (kluczowe liczby: 6%) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [
-        "6%"
-      ],
-      "title": "Iran ostrzega, że jest „zamknięty i obciążony”, ponieważ Trump podobno rozważa poważne ataki USA",
-      "original_title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:33",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
-      "image_source": "Fot. / Źródło: BBC World",
-      "lead_story": false,
-      "summary_points": [
-        "Ceny ropy podskoczyły o ponad 6% po doniesieniach, że amerykański prezydent omawiał na środowym spotkaniu wznowienie głównych operacji bojowych.",
-        "Źródło zdjęcia, EPA Tytuł zdjęcia: Minister spraw zagranicznych Iranu zorganizował konferencję prasową w szkole w Minab, gdzie według lokalnych władz w lutym w amerykańskim ataku rakietowym zginęło co najmniej 156 osób Iran jest gotowy na wszelkie nowe ataki, powiedział minister spraw zagranicznych Abbas Araghchi po tym, jak amerykańskie media doniosły, że prezydent Donald Trump rozważa nową rundę ataków.",
-        "Według „New York Times” i „Axios” Trump spotkał się w środę z czołowymi doradcami, aby omówić możliwość wznowienia głównych operacji bojowych przeciwko Iranowi w obliczu frustracji związanej z brakiem postępów w rozmowach na temat zakończenia wojny i eskalacją irańskich ataków na żeglugę w Cieśninie Ormuz i wokół niej."
-      ],
-      "extended_paragraphs": [
-        "Ceny ropy podskoczyły o ponad 6% po doniesieniach, że amerykański prezydent omawiał na środowym spotkaniu wznowienie głównych operacji bojowych.",
-        "Źródło zdjęcia, EPA Tytuł zdjęcia: Minister spraw zagranicznych Iranu zorganizował konferencję prasową w szkole w Minab, gdzie według lokalnych władz w lutym w amerykańskim ataku rakietowym zginęło co najmniej 156 osób",
-        "Iran jest gotowy na wszelkie nowe ataki, powiedział minister spraw zagranicznych Abbas Araghchi po tym, jak amerykańskie media doniosły, że prezydent Donald Trump rozważa nową rundę ataków.",
-        "Według „New York Times” i „Axios” Trump spotkał się w środę z czołowymi doradcami, aby omówić możliwość wznowienia głównych operacji bojowych przeciwko Iranowi w obliczu frustracji związanej z brakiem postępów w rozmowach na temat zakończenia wojny i eskalacją irańskich ataków na żeglugę w Cieśninie Ormuz i wokół niej.",
-        "„Słyszeliśmy, że może nastąpić kolejna runda strajków” – powiedział Araghchi na konferencji prasowej. „Nasze potężne siły zbrojne są zamknięte i obciążone, aby stawić czoła każdej nowej agresji”."
       ]
     }
   ],
@@ -1936,7 +1909,7 @@
       ]
     },
     {
-      "id": "sport-5-4f5cb5",
+      "id": "sport-7-4f5cb5",
       "entity_tag": "Formuła 1",
       "sector": "Motorsport",
       "market_impact": "HIGH",
@@ -1988,19 +1961,19 @@
       "lead_story": false,
       "summary_points": [
         "Pałkarz z Anglii Asa Tribe ujawnia, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
-        "Korespondent krykieta w Johannesburgu Opublikowano 31 grudnia 2026 r., 06:23 GMT Angielski pałkarz Asa Tribe ujawnił, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
+        "Korespondent krykieta w Johannesburgu Opublikowano 31 grudnia 2026 r. Angielski pałkarz Asa Tribe ujawnił, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
         "22-latek, który swoim debiutem w pierwszym zwycięstwie Anglii nad RPA przeżył pół wieku, zaczął źle się czuć 23 grudnia, trzy dni przed drugim testem."
       ],
       "extended_paragraphs": [
         "Pałkarz z Anglii Asa Tribe ujawnia, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
-        "Korespondent krykieta w Johannesburgu Opublikowano 31 grudnia 2026 r., 06:23 GMT Angielski pałkarz Asa Tribe ujawnił, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
+        "Korespondent krykieta w Johannesburgu Opublikowano 31 grudnia 2026 r. Angielski pałkarz Asa Tribe ujawnił, że mógł stracić wzrok na prawe oko, gdyby nie przeszedł pilnej operacji w Wigilię Bożego Narodzenia.",
         "22-latek, który swoim debiutem w pierwszym zwycięstwie Anglii nad RPA przeżył pół wieku, zaczął źle się czuć 23 grudnia, trzy dni przed drugim testem.",
         "Nastąpił dramatyczny ciąg wydarzeń, który doprowadził do operacji dzień później, a wszystko to w czasie, gdy rodzice i brat Tribe’a podróżowali z domu w Jersey do Johannesburga.",
         "Oczekuje się, że zawodnik z Glamorgan wróci do zdrowia i rozmawiał wyłącznie z BBC Sport, aby opisać, w jaki sposób infekcja zatok spowodowała operację."
       ]
     },
     {
-      "id": "sport-1-2720ed",
+      "id": "sport-3-2720ed",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "MEDIUM",
@@ -2034,7 +2007,7 @@
       ]
     },
     {
-      "id": "sport-3-5d2224",
+      "id": "sport-5-5d2224",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "MEDIUM",
@@ -2063,6 +2036,38 @@
         "Mijający rok był wyjątkowy dla Kacpra Tomasiaka . Podczas zimowych igrzysk olimpijskich Mediolan-Cortina 2026 wywalczył srebro na skoczni normalnej, brąz na dużej oraz srebro w konkursie duetów wspólnie z Pawłem Wąskiem.",
         "Mimo spektakularnych sukcesów apetyt 19-latka na kolejne osiągnięcia nie maleje. - W przyszłym roku życzę sobie, by był minimalnie lepszy od tego mijającego - przyznał Tomasiak w rozmowie z Eurosportem.",
         "W Garmisch-Partenkirchen decyzją sztabu szkoleniowego Polak zrezygnował z porannych treningów. Był zadowolony z takiego rozwiązania, ponieważ miał okazję dłużej wypocząć i zregenerować siły. W kwalifikacjach uzyskał 127,5 metra, co przełożyło się na szóste miejsce."
+      ]
+    },
+    {
+      "id": "sport-1-280ad4",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Ukrywała to przed światem. W sylwestra ujawniła radosną nowinę",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "23:01",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/tenis/1291809/ukrywala-to-przed-swiatem-w-sylwestra-ujawnila-radosna-nowine",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b36de0786cd32_37912727.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną.",
+        "Była liderka światowego rankingu tenisistek ujawniła, że w 2026 roku po raz drugi została matką.",
+        "Skomentuj Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną."
+      ],
+      "extended_paragraphs": [
+        "Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną. Była liderka światowego rankingu tenisistek ujawniła, że w 2026 roku po raz drugi została matką.",
+        "Skomentuj Wiktoria Azarenka podzieliła się w sylwestra radosną nowiną. Była liderka światowego rankingu tenisistek ujawniła, że w 2026 roku po raz drugi została matką.",
+        "Jak informuje amerykański magazyn \"People\", 37-letnia Białorusinka przez dłuższy czas zachowywała tę informację dla siebie. Dopiero ostatniego dnia grudnia opublikowała na Instagramie serię rodzinnych fotografii, na których pokazała swoje drugie dziecko . Nie zdradziła jednak jego imienia ani płci. Nie wiadomo również, kto jest jego ojcem.",
+        "Na jednym ze zdjęć Wiktoria Azarenka trzyma malucha na rękach podczas meczu hokejowego starszego syna Leo. Pokazała również fotografię z okresu ciąży oraz ujęcie, na którym Leo trzyma młodsze rodzeństwo. \" Największe błogosławieństwo 2026 roku. Rodzina \" - napisała tenisistka (zobacz wpis poniżej).",
+        "Ojcem starszego syna Białorusinki jest jej były partner Billy McKeague. W grudniu Leo skończył 10 lat. \"Już dwucyfrowy wiek, mój chłopczyku! Nie mogę uwierzyć, że masz 10 lat! Moja mała legenda, kochająca hokej, piłkę nożną, golf, futbol flagowy, tenis i życie\" - przekazała wówczas Azarenka."
       ]
     },
     {
@@ -2132,38 +2137,6 @@
         "Everton zobowiązał się do złożenia oferty, która uruchamia klauzulę, chociaż nie złożono jeszcze żadnej formalnej oferty.",
         "Jednak zaangażowanie oznacza, że ​​Espanyol umożliwi drużynie Premier League rozpoczęcie rozmów z Fernandezem, który w październiku wygrał pierwszy ze swoich dwóch występów w reprezentacji Hiszpanii.",
         "Jest mało prawdopodobne, aby jakikolwiek transfer został sfinalizowany w ten weekend, a już na pewno nie przed wizytą Evertonu w Leeds 1 stycznia na pierwszym meczu Premier League w 2027 roku."
-      ]
-    },
-    {
-      "id": "sport-7-76c9e2",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Tak Lewandowska wkracza w nowy rok. \"Z odwagą, spokojem\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "20:13",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/sportowybar/1291806/tak-lewandowska-wkracza-w-nowy-rok-z-odwaga-spokojem",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b36b6c7e4a190_55659117.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Anna i Robert Lewandowscy są gotowi na powitanie 2027 roku.",
-        "Żona reprezentanta Polski opublikowała w mediach społecznościowych ich wspólne zdjęcie, do którego dołączyła wymowny komentarz.",
-        "3 Komentarze Anna i Robert Lewandowscy są gotowi na powitanie 2027 roku."
-      ],
-      "extended_paragraphs": [
-        "Anna i Robert Lewandowscy są gotowi na powitanie 2027 roku. Żona reprezentanta Polski opublikowała w mediach społecznościowych ich wspólne zdjęcie, do którego dołączyła wymowny komentarz.",
-        "3 Komentarze Anna i Robert Lewandowscy są gotowi na powitanie 2027 roku. Żona reprezentanta Polski opublikowała w mediach społecznościowych ich wspólne zdjęcie, do którego dołączyła wymowny komentarz.",
-        "Ostatnie godziny 2026 roku to dla wielu gwiazd sportu okazja do podsumowań i podzielenia się z kibicami planami na kolejne dwanaście miesięcy. Głos w mediach społecznościowych zabrała również Anna Lewandowska .",
-        "Trenerka fitness pochwaliła się wspólną fotografią z mężem. Małżonkowie postawili na eleganckie, czarne stylizacje . Uwagę zwracała krótka sukienka Anny, która swoją kreację uzupełniła marynarką i okularami przeciwsłonecznymi.",
-        "Do publikacji żona polskiego piłkarza dołączyła piosenkę \"Alien Superstar\" z repertuaru Beyonce. Nie zabrakło również kilku słów dotyczących jej nastawienia do nadchodzącego roku."
       ]
     }
   ],

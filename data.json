@@ -3,9 +3,9 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2027.002",
-    "last_updated": "2027-01-02 14:42",
+    "last_updated": "2027-01-02 19:46",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
-    "polish_articles_count": 18,
+    "polish_articles_count": 12,
     "foreign_translated_count": 20,
     "breaking_banner": {
       "enabled": false,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$46,791",
-      "change": "-4.39%",
+      "price": "$47,165",
+      "change": "-3.94%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,512",
-      "change": "-5.89%",
+      "price": "$1,501",
+      "change": "-6.99%",
       "is_positive": false
     },
     {
@@ -910,35 +910,6 @@
   ],
   "rynki": [
     {
-      "id": "rynki-1-179867",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Inflacja nie odpuszcza, kredyty biją rekordy, giełda świętuje",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/inflacja-nie-odpuszcza-kredyty-bija-rekordy-gielda-swietuje-9244978.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/3/c/81b9228b8157a7-948-568-128-0-3840-2304.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": true,
-      "summary_points": [
-        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie.",
-        "Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: HIGH)."
-      ],
-      "extended_paragraphs": [
-        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie. Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
-      ]
-    },
-    {
       "id": "rynki-2-63deec",
       "entity_tag": "Azja & Pacyfik",
       "sector": "Gospodarka Światowa",
@@ -956,7 +927,7 @@
       "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
         "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
@@ -968,6 +939,35 @@
         "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
         "Do końca czerwca w regionie turystycznym Sigiriya zacznie działać około sześć taksówek powietrznych Ehang, powiedziała CNBC Daminda Rambukwella, dyrektor generalna lotnictwa cywilnego i dyrektor naczelna Urzędu Lotnictwa Cywilnego Sri Lanki.",
         "Jeśli wszystko pójdzie dobrze, powiedział, że elektryczne pojazdy pionowego startu i lądowania, czyli eVTOL, zostaną rozszerzone na dwa inne obszary turystyczne na Sri Lance, przy czym oczekuje się, że statki powietrzne znajdą wzmiankę w budżecie krajowym na 2028 r., co będzie oznaczać wsparcie rządowe."
+      ]
+    },
+    {
+      "id": "rynki-3-179867",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Inflacja nie odpuszcza, kredyty biją rekordy, giełda świętuje",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/inflacja-nie-odpuszcza-kredyty-bija-rekordy-gielda-swietuje-9244978.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/3/c/81b9228b8157a7-948-568-128-0-3840-2304.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie.",
+        "Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: HIGH)."
+      ],
+      "extended_paragraphs": [
+        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie. Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
       ]
     },
     {
@@ -1039,38 +1039,6 @@
       ]
     },
     {
-      "id": "rynki-7-82c9bc",
-      "entity_tag": "PGE (GPW: PGE)",
-      "sector": "Energetyka",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących PGE (GPW: PGE) (Energetyka) (kluczowe liczby: 1,06 mld zł, 1,063 mld zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,06 mld zł",
-        "1,063 mld zł"
-      ],
-      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:10",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/8/1/08252fd03b8490-710-569-101-0-3058-2450.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji.",
-        "Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,06 mld zł, 1,063 mld zł."
-      ],
-      "extended_paragraphs": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji. Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kontekst sektorowy (Energetyka — PGE (GPW: PGE)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,06 mld zł, 1,063 mld zł."
-      ]
-    },
-    {
       "id": "rynki-8-f59d70",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
@@ -1105,7 +1073,7 @@
       ]
     },
     {
-      "id": "rynki-3-793883",
+      "id": "rynki-5-793883",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -1134,7 +1102,7 @@
       ]
     },
     {
-      "id": "rynki-5-795334",
+      "id": "rynki-7-795334",
       "entity_tag": "Wall Street (USA)",
       "sector": "Rynki Globalne",
       "market_impact": "MEDIUM",
@@ -1161,79 +1129,74 @@
         "Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu. W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
         "Kontekst sektorowy (Rynki Globalne — Wall Street (USA)): Informacja o charakterze równoważnym lub sprawozdawczym."
       ]
+    },
+    {
+      "id": "rynki-1-11575d",
+      "entity_tag": "PKO BP (GPW: PKO)",
+      "sector": "Bankowość",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Wpływ na kapitał: Czynnik równowagi dla kosztu kredytu, rentowności obligacji skarbowych oraz wyceny PKO BP (GPW: PKO) (kluczowe liczby: 10 tys.).",
+      "key_metrics": [
+        "10 tys."
+      ],
+      "title": "PKO BP otworzyło 10 tys. rachunków OKI w ciągu pierwszych pięciu godzin",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:30",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/pko-bp-otworzylo-10-tys-rachunkow-oki-w-ciagu-pierwszych-pieciu-godzin-9245041.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "PKO BP otworzyło 10 tys. rachunków OKI w ciągu pierwszych pięciu godzin od uruchomienia oferty Osobistych Kont Inwestycyjnych - poinformował bank na swoim koncie X.",
+        "Obszar tematyczny: Bankowość (PKO BP (GPW: PKO)).",
+        "Kluczowe wartości wskazane w publikacji: 10 tys.."
+      ],
+      "extended_paragraphs": [
+        "PKO BP otworzyło 10 tys. rachunków OKI w ciągu pierwszych pięciu godzin od uruchomienia oferty Osobistych Kont Inwestycyjnych - poinformował bank na swoim koncie X.",
+        "Kontekst sektorowy (Bankowość — PKO BP (GPW: PKO)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 10 tys.."
+      ]
     }
   ],
   "makro": [
     {
-      "id": "makro-2-f4ff54",
-      "entity_tag": "NBP / RPP",
-      "sector": "Polityka Pieniężna",
+      "id": "makro-2-dc150b",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
       "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
       "key_metrics": [],
-      "title": "Konflikt na Bliskim Wschodzie może przybliżyć świat do recesji – ostrzega ekonomista",
-      "original_title": "Middle East conflict could tip world closer to recession, economist warns",
+      "title": "Jak Pepsi straciła smak w wojnach gazowanych",
+      "original_title": "How Pepsi lost its fizz in the soda wars",
       "is_foreign": true,
       "lang": "EN",
-      "time": "10:51",
+      "time": "01:07",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": true,
       "summary_points": [
-        "Wyższe koszty energii i oprocentowanie kredytów hipotecznych będą „prawie nieuniknione”, jeśli ostatnia eskalacja między USA, Izraelem i Iranem będzie się utrzymywać, mówi Mohamed El-Erian.",
-        "Źródło zdjęcia, Reuters Autor: Cachella Smith Opublikowano 2 stycznia 2027 r., 10:49 GMT Zaktualizowano 3 godziny temu Ostatnia eskalacja między Stanami Zjednoczonymi, Izraelem i Iranem zwiększy presję na koszty życia i spowoduje ryzyko, że światowa gospodarka będzie bliżej recesji, twierdzi ekonomista.",
-        "Mohamed El-Erian, profesor w The Wharton School na Uniwersytecie Pensylwanii i doradca ubezpieczyciela Allianz, podkreślił, że będzie to trzeci szok energetyczny w ciągu sześciu lat, a jego następstwem będzie presja na taryfy i stopy procentowe."
+        "Marka stoi w obliczu utraty głównych kontraktów, zmiany nawyków konsumenckich i presji związanej z kosztami utrzymania gospodarstw domowych.",
+        "Jest to częsty refren wśród kelnerów i barmanów w całych Stanach Zjednoczonych, ponieważ wielu amerykańskich fanów napojów bezalkoholowych ma zdecydowane preferencje, jeśli chodzi o colę.",
+        "Chociaż wersja Pepsi od dawna dorównuje swojemu kultowemu czerwonemu rywalowi w USA, jej działalność w Ameryce Północnej radzi sobie ostatnio szczególnie słabo."
       ],
       "extended_paragraphs": [
-        "Wyższe koszty energii i oprocentowanie kredytów hipotecznych będą „prawie nieuniknione”, jeśli ostatnia eskalacja między USA, Izraelem i Iranem będzie się utrzymywać, mówi Mohamed El-Erian.",
-        "Źródło zdjęcia, Reuters Autor: Cachella Smith Opublikowano 2 stycznia 2027 r., 10:49 GMT Zaktualizowano 3 godziny temu Ostatnia eskalacja między Stanami Zjednoczonymi, Izraelem i Iranem zwiększy presję na koszty życia i spowoduje ryzyko, że światowa gospodarka będzie bliżej recesji, twierdzi ekonomista.",
-        "Mohamed El-Erian, profesor w The Wharton School na Uniwersytecie Pensylwanii i doradca ubezpieczyciela Allianz, podkreślił, że będzie to trzeci szok energetyczny w ciągu sześciu lat, a jego następstwem będzie presja na taryfy i stopy procentowe.",
-        "W programie Today BBC Radio 4 El-Erian powiedział: „To, co na pewno się wydarzy, to większa presja na koszty życia, wynikająca z wyższych kosztów energii, wyższych oprocentowania kredytów hipotecznych i wyższej inflacji.",
-        "Aktualizacje na żywo: USA i Izrael rozpoczynają falę ataków na Iran, podczas gdy Teheran bierze odwet atakami"
+        "Marka stoi w obliczu utraty głównych kontraktów, zmiany nawyków konsumenckich i presji związanej z kosztami utrzymania gospodarstw domowych.",
+        "Jest to częsty refren wśród kelnerów i barmanów w całych Stanach Zjednoczonych, ponieważ wielu amerykańskich fanów napojów bezalkoholowych ma zdecydowane preferencje, jeśli chodzi o colę.",
+        "Chociaż wersja Pepsi od dawna dorównuje swojemu kultowemu czerwonemu rywalowi w USA, jej działalność w Ameryce Północnej radzi sobie ostatnio szczególnie słabo.",
+        "Co będzie poważnym ciosem, od stycznia nie będzie już dostępny w 3700 amerykańskich placówkach KFC – utracił swoje miejsce na rzecz Coca-Coli.",
+        "Analitycy twierdzą, że 128-letnia marka ma kłopoty, ponieważ grozi jej utrata dużych kontraktów, zmiana nawyków konsumenckich z powodu leków odchudzających oraz gospodarstwa domowe borykające się z większą presją związaną z kosztami życia."
       ]
     },
     {
-      "id": "makro-5-ec48df",
-      "entity_tag": "Unia Europejska",
-      "sector": "Gospodarka & Regulacje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka & Regulacje” (kluczowe liczby: 13 mld euro, 12,7 mld euro, 60 mld zł) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "13 mld euro",
-        "12,7 mld euro",
-        "60 mld zł"
-      ],
-      "title": "Niemal 13 mld euro dla Polski. Ostatni przelew z KPO",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "12:01",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
-        "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
-        "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
-      ],
-      "extended_paragraphs": [
-        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol. Część docelowej kwoty została jednak zatrzymana ze względu na zaległości Polski w modernizacji portów.",
-        "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
-        "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
-        "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
-        "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
-      ]
-    },
-    {
-      "id": "makro-7-05f530",
+      "id": "makro-4-05f530",
       "entity_tag": "USA & Bezpieczeństwo",
       "sector": "Geopolityka",
       "market_impact": "HIGH",
@@ -1269,7 +1232,39 @@
       ]
     },
     {
-      "id": "makro-6-feb80e",
+      "id": "makro-1-272b7d",
+      "entity_tag": "Gospodarka & Makro",
+      "sector": "Makroekonomia",
+      "market_impact": "MEDIUM",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” — istotne dla ochrony realnej wartości kapitału.",
+      "key_metrics": [],
+      "title": "Konflikt na Bliskim Wschodzie prawdopodobnie odnowi presję na ceny energii",
+      "original_title": "Middle East conflict likely to renew pressure on energy prices",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:40",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": false,
+      "summary_points": [
+        "Wyższe koszty energii i oprocentowanie kredytów hipotecznych będą „prawie nieuniknione”, jeśli ostatnia eskalacja między USA, Izraelem i Iranem będzie się utrzymywać, mówi Mohamed El-Erian.",
+        "Źródło zdjęcia, Reuters Autor: Faisal Islam, redaktor ds.",
+        "ekonomii, Simon Jack, redaktor ds."
+      ],
+      "extended_paragraphs": [
+        "Wyższe koszty energii i oprocentowanie kredytów hipotecznych będą „prawie nieuniknione”, jeśli ostatnia eskalacja między USA, Izraelem i Iranem będzie się utrzymywać, mówi Mohamed El-Erian.",
+        "Źródło zdjęcia, Reuters Autor: Faisal Islam, redaktor ds. ekonomii, Simon Jack, redaktor ds. biznesowych i Cachella Smith Opublikowano 2 stycznia 2027 r., 10:49 GMT Zaktualizowano 2 godziny temu Ostatnia eskalacja między USA, Izraelem i Iranem prawdopodobnie będzie miała natychmiastowy efekt domina na ceny energii, wywierając dalszą presję na wzrost kosztów życia.",
+        "Wznowienie działań wojennych wywarło już wpływ na podróże w regionie i obecnie zagraża dostawom gazu ziemnego, przy czym Europa jest szczególnie narażona na zakłócenia.",
+        "Jeden z ekonomistów ostrzegł, że strajki stwarzają ryzyko skierowania światowej gospodarki na ścieżkę recesji, która zachowała niezwykłą odporność na zeszłoroczne szoki podażowe.",
+        "W piątek wieczorem USA i Izrael rozpoczęły falę ataków na Iran. Teheran wziął odwet, atakując kraje w całym regionie."
+      ]
+    },
+    {
+      "id": "makro-3-feb80e",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1303,213 +1298,175 @@
         "Od poniedziałku rząd zacznie wypłacać jednorazowe wypłaty w wysokości 100 funtów na rzecz ponad 20 milionów gospodarstw domowych, ale organizacje charytatywne twierdzą, że zadłużenie i liczba chorób mogą wzrosnąć.",
         "„Mamy przed sobą kilka zimnych miesięcy, a ludzie, którzy ledwo wiążą koniec z końcem, stają przed perspektywą jeszcze wyższych rachunków, gdy najmniej ich na nie stać” – powiedział Matt Hartley z National Debtline."
       ]
-    },
-    {
-      "id": "makro-1-6614ed",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [],
-      "title": "Maksymalne ceny paliw. Rząd zdecydował w sprawie programu po Nowym Roku",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "13:25",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-29/maksymalne-ceny-paliw-rzad-zdecydowal-w-sprawie-programu-po-nowym-roku/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4u/4uzhd6iqtvcivnany4pnnaotqhsu88je.png",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Pakiet CPN będzie przedłużony do końca stycznia - przekazał minister energii Miłosz Motyka.",
-        "Akcyza wróci do poprzednich stawek.",
-        "Jak dodał minister, przedłużony program pozwoli obniżyć cenę diesla o 1 zł, a benzyny 95 o blisko 90 groszy."
-      ],
-      "extended_paragraphs": [
-        "Pakiet CPN będzie przedłużony do końca stycznia - przekazał minister energii Miłosz Motyka. Akcyza wróci do poprzednich stawek. Jak dodał minister, przedłużony program pozwoli obniżyć cenę diesla o 1 zł, a benzyny 95 o blisko 90 groszy.",
-        "- Dzisiaj po analizach przeprowadzonych w ramach rządu zdecydowaliśmy o tym, aby ten pakiet (CPN) został przedłużony. Od stycznia pakiet Ceny Paliwa Niżej będzie zawierał obniżony VAT. Akcyza wróci do poprzednich stawek, będzie jednak wyznaczona stale maksymalnie - powiedział Miłosz Motyka podczas konferencji prasowej po wtorkowym posiedzeniu Rady Ministrów.",
-        "Jak dodał, pakiet będzie obowiązywał przez cały styczeń. Stwierdził też, że przedłużony CPN pozwoli obniżyć cenę diesla o 1 zł , a benzyny 95 o blisko 90 groszy.",
-        "Obecny, obowiązujący do końca grudnia program CPN zakłada obniżkę podatku VAT i akcyzy na oba rodzaje benzyny oraz diesel, przy jednoczesnym mechanizmie ceny maksymalnej ogłaszanej przez Ministra Energii.",
-        "- Sytuacja międzynarodowa jest niezwykle niestabilna. Zareagowaliśmy najbardziej masywnym programem osłonowym dla kierowców - mówił we wtorek Motyka. - Nie ingerujemy w gospodarkę sztucznie zaniżając ceny, tylko skutecznie obniżając je o podatek VAT, tak aby paliwo było dostępne."
-      ]
-    },
-    {
-      "id": "makro-3-84ca8d",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” (kluczowe liczby: 74,5 proc., 106,9 proc., 25,5 proc.) wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [
-        "74,5 proc.",
-        "106,9 proc.",
-        "25,5 proc."
-      ],
-      "title": "W Polsce jest taniej niż w Niemczech. Ale za te produkty płacimy więcej",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "11:55",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/w-polsce-jest-taniej-niz-w-niemczech-ale-za-te-produkty-placimy-wiecej/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/dw/dw85je5b35z99w1u2asrfron4rp2qgrd.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Polska pozostaje jednym z tańszych krajów Unii Europejskiej.",
-        "Z grudniowych danych Eurostatu wynika, że w 2025 roku poziom cen w naszym kraju sięgnął 74,5 proc. średniej unijnej.",
-        "W Niemczech było to 106,9 proc., czyli o 32,4 punktu procentowego więcej niż nad Wisłą."
-      ],
-      "extended_paragraphs": [
-        "Polska pozostaje jednym z tańszych krajów Unii Europejskiej. Z grudniowych danych Eurostatu wynika, że w 2025 roku poziom cen w naszym kraju sięgnął 74,5 proc. średniej unijnej. W Niemczech było to 106,9 proc., czyli o 32,4 punktu procentowego więcej niż nad Wisłą. Nie oznacza to jednak, że przy każdych zakupach zapłacimy mniej niż nasi zachodni sąsiedzi.",
-        "Zestawienie Eurostatu pokazuje, że przewaga cenowa Polski nie rozkłada się równomiernie na wszystkie grupy produktów. W niektórych przypadkach sytuacja jest wręcz odwrotna i to niemieccy klienci mogą zapłacić mniej za te same towary.",
-        "Wskaźnik poziomu cen pokazuje, ile kosztują dobra i usługi w danym kraju na tle średniej UE. ​ ​ Wynik 74,5 oznacza, że ogólny poziom cen w Polsce jest o 25,5 proc. niższy od unijnej średniej . Niemcy, ze wskaźnikiem 106,9, znajdują się powyżej tego poziomu. To jednak średnia z szeregu kategorii. Poszczególne ceny ppotrafią się znacząco różnić.",
-        "​ ​ ​ Największe zaskoczenie przynosi porównanie cen obuwia . W Polsce ich poziom wyniósł 107,2 proc. średniej unijnej, a w Niemczech 99,2 proc. Buty są więc u nas droższe zarówno od tych kupowanych za zachodnią granicą, jak i od unijnej średniej.",
-        "Podobnie wygląda sytuacja ze sprzętem komputerowym i smartfonami . Polski wskaźnik wyniósł 99,2 proc. średniej UE, a niemiecki 95 proc."
-      ]
-    },
-    {
-      "id": "makro-4-dc150b",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "How Pepsi lost its fizz in the soda wars",
-      "original_title": "How Pepsi lost its fizz in the soda wars",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "01:07",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
-        "It is a common refrain for waiters and bartenders across the US, as many American soft drink fans have a strong preference when it comes to cola.",
-        "While Pepsi's version has long trailed its iconic red rival in the US, its North American business has been doing particularly poorly of late."
-      ],
-      "extended_paragraphs": [
-        "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
-        "It is a common refrain for waiters and bartenders across the US, as many American soft drink fans have a strong preference when it comes to cola.",
-        "While Pepsi's version has long trailed its iconic red rival in the US, its North American business has been doing particularly poorly of late.",
-        "In a major blow, it will no longer be on tap at KFC's 3,700 American outlets from January - having lost its spot to Coca-Cola.",
-        "Analysts say the 128-year-old brand is in trouble as it faces the loss of major contracts, a shift in consumer habits thanks to weight loss drugs and households struggling with greater cost of living pressures."
-      ]
     }
   ],
   "tech": [
     {
-      "id": "tech-4-65f6e1",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
+      "id": "tech-1-1ff64c",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
       "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Wall Street (USA) (Rynki Globalne) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "SPAC powracają, a twórcy robotów ustawiają się w kolejce, aby z nich skorzystać",
-      "original_title": "SPACs are back, and robot makers are lining up to use them",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "17:00",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": true,
-      "summary_points": [
-        "W 2026 roku preferowaną drogą wejścia na rynki publiczne były fuzje ze spółkami przejmowanymi celowo.",
-        "SPAC powracają, a twórcy robotów ustawiają się w kolejce, aby z nich skorzystać Tim Fernholz Kirsten Korosec 9:00 PST · 1 stycznia 2027 Roboty, drony, satelity – co tylko chcesz.",
-        "W 2026 r. firmy zajmujące się robotyką, próbujące zastosować swoją autonomiczną technologię w świecie rzeczywistym, musiały stawić czoła ograniczeniom kapitałowym wynikającym ze swoich ambicji."
-      ],
-      "extended_paragraphs": [
-        "W 2026 roku preferowaną drogą wejścia na rynki publiczne były fuzje ze spółkami przejmowanymi celowo.",
-        "SPAC powracają, a twórcy robotów ustawiają się w kolejce, aby z nich skorzystać Tim Fernholz Kirsten Korosec 9:00 PST · 1 stycznia 2027 Roboty, drony, satelity – co tylko chcesz. W 2026 r. firmy zajmujące się robotyką, próbujące zastosować swoją autonomiczną technologię w świecie rzeczywistym, musiały stawić czoła ograniczeniom kapitałowym wynikającym ze swoich ambicji. Wydaje się, że odpowiedzi na to pytanie udzieliły publiczne giełdy.",
-        "Prawie kilkanaście spółek związanych z robotyką zadebiutowało w 2026 r. na amerykańskich giełdach w drodze tradycyjnych IPO, fuzji odwrotnych (w których prywatna spółka wchodzi na giełdę poprzez połączenie z już notowaną na giełdzie) oraz fuzji ze spółką celową, SPAC, która jest spółką fasadową nieposiadającą własnej działalności.",
-        "SPAC być może nie wróciły już do swoich najlepszych dni w 2021 r., ale liczba firm z branży twardych technologii, które wybrały tę drogę, pokazuje, że jest to nadal preferowana ścieżka dla startupów o kapitałochłonnych ambicjach, które przewyższają to, co są skłonni finansować inwestorzy kapitału wysokiego ryzyka.",
-        "Według danych PitchBook w 2026 r. sześć start-upów związanych z robotyką w sektorach obronności, kosmosu i transportu weszło na giełdę poprzez połączenie się ze SPAC, co stanowi najwyższą liczbę od 2021 r., kiedy uczyniło to 18 start-upów. Kilka innych ogłoszonych transakcji SPAC, które spodziewają się sfinalizować w 2027 r. Kilka innych spółek weszło na giełdę w drodze IPO, w tym Exyn Technologies, która opracowuje samonawigujące roboty powietrzne i naziemne, oraz Swarmer, który tworzy oprogramowanie umożliwiające dronom autonomiczne działanie."
-      ]
-    },
-    {
-      "id": "tech-6-8cee8a",
-      "entity_tag": "Rynek Krypto",
-      "sector": "Aktywa Cyfrowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Rynek Krypto (Aktywa Cyfrowe) (kluczowe liczby: 325 mln dolarów, 3 mld dolarów, 875 milionów dolarów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "325 mln dolarów",
-        "3 mld dolarów",
-        "875 milionów dolarów"
-      ],
-      "title": "Rząd wciska jeszcze jeden udział w startupie przed 2027 rokiem",
-      "original_title": "The government squeezes in one more startup stake before 2027",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:27",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
-      "image_source": "Fot. / Źródło: TechCrunch",
-      "lead_story": false,
-      "summary_points": [
-        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
-        "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie.",
-        "Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym."
-      ],
-      "extended_paragraphs": [
-        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
-        "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie. Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym.",
-        "Według dziennika The Wall Street Journal, który jako pierwszy poinformował o transakcji, nakaz obejmuje do 10% udziałów w spółce. To nic nie kosztuje z góry, a agencja nie jest zobowiązana do korzystania z niego. Administrator FAA Bryan Bedford powiedział, że umowa zapewnia podatnikom „możliwość udziału w przyszłej wartości” stworzonej przez tę technologię.",
-        "Firma (obecnie należąca do ASI) została założona w 2018 r. i posiada wsparcie typu venture: Andreessen Horowitz poprowadził serię B w 2023 r., a w październiku Spark Capital poprowadził serię C o wartości 325 mln dolarów i wycenie na 3 mld dolarów. Craft Ventures, spółki zależne Citadel Securities i inne firmy również dołączyły do ​​tej rundy.",
-        "Część z tych inwestorów ma powiązania z administracją. Marc Andreessen zasiada w Prezydenckiej Radzie Doradców ds. Nauki i Technologii i zarówno on, jak i współzałożyciel Ben Horowitz przekazali datki prezydentowi Trumpowi. Scott Kupor, były partner zarządzający firmy, prowadzi Biuro Zarządzania Personelem. David Sacks, który jest współzałożycielem Craft, był szefem AI Białego Domu i królem kryptowalut, a obecnie jest współprzewodniczącym tej samej rady naukowej."
-      ]
-    },
-    {
-      "id": "tech-1-3b624c",
-      "entity_tag": "Technologia & Innowacje",
-      "sector": "Sektor Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 12 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [
-        "12 milionów"
-      ],
-      "title": "Nowy gatunek „ślepego węża” ukrywał się w muzeach od 1902 roku. Odkrycie Siphonops maria w Brazylii porządkuje drzewo ewolucyjne płazów",
+      "title": "CERN zidentyfikował nową rodzinę egzotycznych cząstek. Zadziwiają składem",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:05",
+      "time": "18:20",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/nowy-gatunek-slepego-weza-ukrywal-sie-w-muzeach-od-1902-roku-odkrycie-siphonops-maria-w-brazylii-porzadkuje-drzewo-ewolucyjne-plazow",
-      "image_url": "https://konto.chip.pl/uploads/2027/01/maria-caecilian-blind-snake.webp",
+      "source_url": "https://www.chip.pl/2027/01/nowa-rodzina-egzotycznych-czastek-cern",
+      "image_url": "https://konto.chip.pl/uploads/2027/01/cms-cern.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
-        "Brak dostępu do historycznych okazów przechowywanych w europejskich muzeach od czasów kolonialnych pozostaje jedną z największych przeszkód dla badaczy bioróżnorodności z Globalnego Południa, którzy często nie mogą zweryfikować gatunków występujących we własnych krajach.",
-        "Przekonał się o tym zespół brazylijskich biologów, który podczas rewizji systematyki beznogich płazów natrafił na dwie kolejne, prawdopodobnie nieopisane jeszcze linie ewolucyjne […] Mimo tych trudności zespół opisał na łamach czasopisma Zoological Journal zupełnie nowy gatunek płaza beznogiego, który przez ponad 120 lat ukrywał się na widoku w zbiorach muzealnych, mylnie klasyfikowany jako S.",
-        "Holotyp Siphonops maria zebrano w 2015 roku w Parku Narodowym Serra dos Órgãos w stanie Rio de Janeiro i przekazano do kolekcji MPEG."
+        "Naukowcy pracujący przy Wielkim Zderzaczu Hadronów zgromadzili twarde dowody na istnienie niezwykłej rodziny cząstek subatomowych, których skład jest zupełnie inny niż w przypadku zwykłej materii.",
+        "Chodzi o tetrakwarki zbudowane wyłącznie z kwarków powabnych i ich antycząstek.",
+        "Wyniki badań w tej sprawie dotyczą trzech struktur oznaczonych jako X(6600), X(6900) oraz X(7100)."
       ],
       "extended_paragraphs": [
-        "Brak dostępu do historycznych okazów przechowywanych w europejskich muzeach od czasów kolonialnych pozostaje jedną z największych przeszkód dla badaczy bioróżnorodności z Globalnego Południa, którzy często nie mogą zweryfikować gatunków występujących we własnych krajach. Przekonał się o tym zespół brazylijskich biologów, który podczas rewizji systematyki beznogich płazów natrafił na dwie kolejne, prawdopodobnie nieopisane jeszcze linie ewolucyjne […]",
-        "Mimo tych trudności zespół opisał na łamach czasopisma Zoological Journal zupełnie nowy gatunek płaza beznogiego, który przez ponad 120 lat ukrywał się na widoku w zbiorach muzealnych, mylnie klasyfikowany jako S. hardyi . Holotyp Siphonops maria zebrano w 2015 roku w Parku Narodowym Serra dos Órgãos w stanie Rio de Janeiro i przekazano do kolekcji MPEG. Maciel od razu zwrócił uwagę na odmienną liczbę pierścieni na ciele oraz inne uzębienie zwierzęcia, a sekwencjonowanie wybranych genów potwierdziło, że jest to odrębna linia ewolucyjna.",
-        "Gdy w 2018 i 2022 roku badacz odwiedził Muzeum Historii Naturalnej w Paryżu oraz Muzeum Narodowe w Rio de Janeiro, odkrył tam kolejne okazy nowego gatunku błędnie oznaczone jako S. hardyi – najstarszy z nich pochodził z Serra dos Órgãos z 1902 roku. Obok analiz genetycznych i porównań anatomii zewnętrznej naukowcy wykorzystali mikrotomografię komputerową wysokiej rozdzielczości (microCT), uzyskując trójwymiarowe obrazy szkieletów. Ujawniły one subtelne różnice w budowie czaszki, stanowiące ostateczny dowód odrębności gatunku.",
-        "Siphonops maria należy do grupy płazów beznogich (nazywanych potocznie „ślepymi wężami” od łacińskiego słowa caecus – ślepy), które mimo wężowatego kształtu ciała są bliskimi krewnymi żab i salamander. Większość życia spędzają pod ziemią, posługując się w nawigacji wyspecjalizowanymi narządami zmysłów na głowie, ponieważ ich niewielkie, zredukowane oczy zapewniają jedynie ograniczone widzenie.",
-        "Nazwa gatunkowa upamiętnia w pierwszej kolejności konkretną kobietę – Marię, jedną z jedenastu zniewolonych osób, które w latach 1861–1874 zasadziły ponad 100 tysięcy drzew w lesie Tijuca, tworząc największy na świecie odtworzony las miejski. Jak podkreśla Maciel, wybór ten stał się jednocześnie hołdem dla wszystkich Brazylijek – w kraju żyje bowiem ponad 12 milionów kobiet noszących to imię – oraz próbą zwrócenia uwagi opinii publicznej na wyjątkowo słabo poznaną grupę zwierząt, którą nawet specjaliści tacy jak prof. Toledo widują w naturze niezwykle rzadko."
+        "Naukowcy pracujący przy Wielkim Zderzaczu Hadronów zgromadzili twarde dowody na istnienie niezwykłej rodziny cząstek subatomowych, których skład jest zupełnie inny niż w przypadku zwykłej materii. Chodzi o tetrakwarki zbudowane wyłącznie z kwarków powabnych i ich antycząstek. Wyniki badań w tej sprawie dotyczą trzech struktur oznaczonych jako X(6600), X(6900) oraz X(7100). Każda z nich odzwierciedla stan […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Wyniki badań w tej sprawie dotyczą trzech struktur oznaczonych jako X(6600), X(6900) oraz X(7100). Każda z nich odzwierciedla stan egzotycznego hadronu zawierającego dwa kwarki powabne oraz dwa antykwarki powabne.",
+        "Czytaj też: Mimo braku pola magnetycznego ten metal robi coś niespodziewanego. Fizyczny paradoks zmieni przyszłość technologii",
+        "Odkrycie, o jakim dziś mówimy, stanowi rozwinięcie wcześniejszych badań CMS z 2024 roku. Wówczas naukowcy zauważyli trzy struktury w rozkładzie mas par cząstek J/ψ, które mogły wskazywać na istnienie tetrakwarków. Zebrane dane nie pozwalały jednak na jednoznaczne określenie ich właściwości. W najnowszej analizie badacze wykorzystali niemal czterokrotnie większą liczbę zarejestrowanych par J/ψ, co umożliwiło znacznie dokładniejsze rozpoznanie obserwowanych sygnałów.",
+        "Ale czym w ogóle są kwarki? To fundamentalne składniki materii, które występują w sześciu odmianach: górnej, dolnej, powabnej, dziwnej, wysokiej i niskiej. Łączą się ze sobą, tworząc hadrony. Protony i neutrony należą do barionów zbudowanych z trzech kwarków, natomiast mezony składają się z kwarka i antykwarka. Tetrakwarki reprezentują bardziej złożoną konfigurację: zawierają dwa kwarki i dwa antykwarki. Ich istnienie przewidywano teoretycznie, lecz obserwowanie i badanie takich obiektów okazało się niezwykle trudne. Najbardziej interesujące są układy zawierające wyłącznie ciężkie kwarki powabne i odpowiadające im antykwarki."
       ]
     },
     {
-      "id": "tech-2-692887",
+      "id": "tech-3-815dfd",
+      "entity_tag": "Apple (NASDAQ: AAPL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Apple (NASDAQ: AAPL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Honor szykuje mocną odpowiedź na iPhone’a Duo. Nowy składak zrówna się z dotychczasowym rekordzistą",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "17:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2027/01/honor-nowy-skladany-smartfon-bateria",
+      "image_url": "https://konto.chip.pl/uploads/2026/07/honor-magic-v6-premiera-2.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Gdy we wrześniu 2026 roku Apple w końcu dołączył do wyścigu na składane smartfony i zaprezentował iPhone’a Duo, zrobił to w swoim stylu – mocno spóźnione, ale od razu zbierając świetne recenzje za wydajność, brak widocznego zagięcia na środku ekranu i solidne wykonanie.",
+        "Gigant z Cupertino upchnął w środku dwa ekrany (7,6 i 5,4 cala), […] powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Honor szykuje mocną odpowiedź na iPhone’a Duo.",
+        "Nowy składak zrówna się z dotychczasowym rekordzistą \" ?"
+      ],
+      "extended_paragraphs": [
+        "Gdy we wrześniu 2026 roku Apple w końcu dołączył do wyścigu na składane smartfony i zaprezentował iPhone’a Duo, zrobił to w swoim stylu – mocno spóźnione, ale od razu zbierając świetne recenzje za wydajność, brak widocznego zagięcia na środku ekranu i solidne wykonanie. Gigant z Cupertino upchnął w środku dwa ekrany (7,6 i 5,4 cala), […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Honor szykuje mocną odpowiedź na iPhone’a Duo. Nowy składak zrówna się z dotychczasowym rekordzistą \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Gigant z Cupertino upchnął w środku dwa ekrany (7,6 i 5,4 cala), procesor Apple A20 Pro, do 2 TB pamięci oraz podwójne ogniwo o łącznej pojemności 4883 mAh (podzielone na baterie 2962 mAh i 1921 mAh). W realiach produktów z nadgryzionym jabłkiem to naprawdę przyzwoity wynik, ale na tle chińskiej konkurencji? To już zupełnie inna bajka i Honor chce pokazać rywalowi, jaką baterię naprawdę powinny mieć składaki.",
+        "Według najnowszych doniesień opublikowanych przez znanego informatora Digital Chat Station (które wychwycił serwis IT Home), w bazach regulacyjnych pojawiły się dane dotyczące nadchodzącego, szerokiego składaka marki Honor. Co prawda producent od 2022 roku i premiery Magic V zdążył już zbudować solidne portfolio składanych telefonów, ale tym razem ma postawić na zupełnie nowy, szeroki format, o wymiarach zbliżonych właśnie do iPhone’a Duo.",
+        "To mnie akurat nie dziwi, bo w ostatnim czasie Honor bardzo mocno szuka inspiracji w portfolio giganta z Cupertino. Jednak, żeby być sprawiedliwym, to nie Apple wymyślił tu taką konstrukcję, bo on również podpiął się pod nowy trend. Tak czy inaczej, szersze składaki zdają się być bardziej funkcjonalne i chyba przypadły klientom do gustu, więc nic dziwnego, że będzie ich teraz przybywać.",
+        "Wracając jednak do głównego tematu, czyli do zasilania w nowym modelu Honora. Dokumentacja wskazuje na zastosowanie dwóch akumulatorów- większego o pojemności 4790 mAh oraz mniejszego 2150 mAh. Po zsumowaniu daje to wynik 6940 mAh, czyli niemal okrągłe 7000 mAh i zapewne tak też w specyfikacji będzie to określane. W porównaniu do iPhone’a Duo oznacza to baterię większą o ponad 40 procent (blisko połowę pojemności)."
+      ]
+    },
+    {
+      "id": "tech-5-071766",
+      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
+      "sector": "Big Tech",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) (kluczowe liczby: 700 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "700 milionów"
+      ],
+      "title": "Uśpiona czarna dziura zaledwie 420 lat świetlnych od Ziemi. Gaia BH27 może pobić rekord bliskości i zaskakuje historią swojego towarzysza",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:57",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2027/01/uspiona-czarna-dziura-zaledwie-420-lat-swietlnych-od-ziemi-gaia-bh27-moze-pobic-rekord-bliskosci-i-zaskakuje-historia-swojego-towarzysza",
+      "image_url": "https://konto.chip.pl/uploads/2021/07/czarna-dziura.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Astronomii oraz Kevin Burdge z MIT opisali układ w gwiazdozbiorze Herkulesa oddalony od Ziemi prawdopodobnie o około 420 lat świetlnych.",
+        "Publikacja ta ukazała się zaledwie dwa dni po tym, jak 2 grudnia 2026 roku Europejska Agencja Kosmiczna (ESA) ogłosiła odkrycie 23 nowych czarnych dziur i wskazała obiekt Gaia BH21 (około 650 lat świetlnych) jako najbliższy znany przypadek.",
+        "Jeśli wyliczenia zespołu El-Badry’ego – który już w 2022 roku kierował odkryciem ówczesnej rekordzistki Gaia BH1 (około 1600 lat świetlnych) – się potwierdzą, Gaia BH27 przejmie miano najbliższej nam znanej czarnej dziury."
+      ],
+      "extended_paragraphs": [
+        "Choć uruchomiony w 2026 roku dziesięcioletni przegląd południowego nieba w Obserwatorium Very Rubin może w przyszłości – we współpracy z kolejnymi danymi z misji Gaia – ujawnić uśpione czarne dziury oddalone o zaledwie około 330 lat świetlnych i o okresach orbitalnych sięgających nawet 40 lat, to na ten moment uwagę astronomów przyciąga obiekt znany jako […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google W pracy opublikowanej w serwisie arXiv (czekającej jeszcze na niezależną recenzję) Kareem El-Badry z Caltech, Hans-Walter Rix z Instytutu Maxa Plancka ds. Astronomii oraz Kevin Burdge z MIT opisali układ w gwiazdozbiorze Herkulesa oddalony od Ziemi prawdopodobnie o około 420 lat świetlnych.",
+        "Publikacja ta ukazała się zaledwie dwa dni po tym, jak 2 grudnia 2026 roku Europejska Agencja Kosmiczna (ESA) ogłosiła odkrycie 23 nowych czarnych dziur i wskazała obiekt Gaia BH21 (około 650 lat świetlnych) jako najbliższy znany przypadek. Jeśli wyliczenia zespołu El-Badry’ego – który już w 2022 roku kierował odkryciem ówczesnej rekordzistki Gaia BH1 (około 1600 lat świetlnych) – się potwierdzą, Gaia BH27 przejmie miano najbliższej nam znanej czarnej dziury.",
+        "Co niezwykle intrygujące , wokół tego ciemnego obiektu krąży biały karzeł, którego właściwości podpowiadają burzliwą przeszłość całego układu. Gęste jądro martwej gwiazdy mieści około 1,1 masy Słońca w kuli mniejszej od Ziemi, ma atmosferę zdominowaną przez węgiel, silne pole magnetyczne oraz obraca się wokół własnej osi co 21,7 minuty. Takie połączenie cech astronomowie zazwyczaj wiążą z fuzją dwóch innych białych karłów; z tempa stygnięcia gwiazdy wynika, że do takiego połączenia mogło dojść około 700 milionów lat temu.",
+        "Ponieważ włączenie w ten scenariusz czarnej dziury wymagałoby istnienia w przeszłości aż trzech gwiazd – podobnie jak w odkrytym przez zespół Burdge’a w 2024 roku potrójnym układzie z czarną dziurą V404 Cygni – kłóci się to nieco z niemal kołowym kształtem obecnej orbity, który zwykle sugeruje spokojniejszy transfer gazu w układzie podwójnym. Autorzy pozostawiają więc ostateczne rozstrzygnięcie historii Gaia BH27 przyszłym modelom teoretycznym."
+      ]
+    },
+    {
+      "id": "tech-2-ae179f",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Dyrektor generalny Xbox twierdzi, że rok 2027 będzie rokiem, w którym „gry rozwiną superinteligencję”",
+      "original_title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:53",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-2174641784.jpg?resize=1200,800",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Asha Sharma nadal jest optymistyczna w kwestii sztucznej inteligencji.",
+        "Twórcy największej gry roku 2026 mogą stanowczo twierdzić, że nie korzystali z generatywnej sztucznej inteligencji, ale dyrektor generalna Xbox, Asha Sharma, przewidziała, że technologia ta będzie miała rewolucyjny wpływ na branżę w 2027 roku.",
+        "W noworocznym poście na portalu X Sharma napisała, że „możliwe, że w grudniu powstało więcej gier wideo niż w całej historii naszej branży przed 2026 rokiem” – i sugeruje, że trend ten będzie się utrzymywał."
+      ],
+      "extended_paragraphs": [
+        "Asha Sharma nadal jest optymistyczna w kwestii sztucznej inteligencji.",
+        "Twórcy największej gry roku 2026 mogą stanowczo twierdzić, że nie korzystali z generatywnej sztucznej inteligencji, ale dyrektor generalna Xbox, Asha Sharma, przewidziała, że technologia ta będzie miała rewolucyjny wpływ na branżę w 2027 roku.",
+        "W noworocznym poście na portalu X Sharma napisała, że „możliwe, że w grudniu powstało więcej gier wideo niż w całej historii naszej branży przed 2026 rokiem” – i sugeruje, że trend ten będzie się utrzymywał.",
+        "I choć Sharma przyznała, że ​​„odkrycie już się rozpada” i „nie wszystko będzie warte zagrania”, argumentowała również, „historia sugeruje, że każde medium staje się bogatsze, gdy więcej ludzi może tworzyć”.",
+        "„Kiedy jednak myślę o tym, jak sztuczna inteligencja będzie miała wpływ na gry wideo w 2027 r., uważam, że ważniejszą historią będzie to, w jaki sposób gry będą w dalszym ciągu rozwijać superinteligencję” – powiedział Sharma, dodając: „Niewiele osób ma tak duże doświadczenie w robieniu więcej przy mniejszej mocy obliczeniowej, a dziedzina sztucznej inteligencji dopiero zaczyna się uczyć z tego doświadczenia”."
+      ]
+    },
+    {
+      "id": "tech-4-668c20",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 10%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [
+        "10%"
+      ],
+      "title": "Zły tydzień dla Anthropic i prywatności",
+      "original_title": "A bad week for Anthropic and privacy",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "18:12",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2304538389.jpg?w=1024",
+      "image_source": "Fot. / Źródło: TechCrunch",
+      "lead_story": false,
+      "summary_points": [
+        "Zły tydzień dla Anthropic i prywatności Anthony Ha 10:12 PST · 2 stycznia 2027 r. Reputacja firmy Anthropic w tym tygodniu wielokrotnie ucierpiała, ponieważ firma najpierw przyznała, że ​​umieściła w aplikacji Claude Desktop nieujawniony wcześniej kod odcisku palca urządzenia, a następnie przyznała się do wysyłania danych czatu użytkowników do zewnętrznego dostawcy.",
+        "W pierwszym przypadku chiński programista o nazwie Wild Variable twierdził, że znalazł w Claude Desktop moduł o nazwie Umber Finch, który mógł zbierać dane użytkownika, takie jak unikalne identyfikatory maszyny, a nawet naciśnięcia klawiszy.",
+        "Członek zespołu Claude Code, Addy Osmani, opisał to jako „test na niektórych kontach Claude Desktop, który ma pomóc nam wyłapać farmy kont i osoby odsprzedające dostęp do Claude, co jest sprzeczne z naszymi zasadami”."
+      ],
+      "extended_paragraphs": [
+        "Zły tydzień dla Anthropic i prywatności Anthony Ha 10:12 PST · 2 stycznia 2027 r. Reputacja firmy Anthropic w tym tygodniu wielokrotnie ucierpiała, ponieważ firma najpierw przyznała, że ​​umieściła w aplikacji Claude Desktop nieujawniony wcześniej kod odcisku palca urządzenia, a następnie przyznała się do wysyłania danych czatu użytkowników do zewnętrznego dostawcy.",
+        "W pierwszym przypadku chiński programista o nazwie Wild Variable twierdził, że znalazł w Claude Desktop moduł o nazwie Umber Finch, który mógł zbierać dane użytkownika, takie jak unikalne identyfikatory maszyny, a nawet naciśnięcia klawiszy.",
+        "Członek zespołu Claude Code, Addy Osmani, opisał to jako „test na niektórych kontach Claude Desktop, który ma pomóc nam wyłapać farmy kont i osoby odsprzedające dostęp do Claude, co jest sprzeczne z naszymi zasadami”. Osmani dodał: „Nie odczytał twoich czatów i wyłączyliśmy test”.",
+        "Firma stwierdziła następnie, że test dotyczył „mniej niż 10% kont Free, Pro, Max i Ultra”. Napisano również, że kod został usunięty z najnowszej wersji aplikacji.",
+        "Następnie pod koniec czwartku firma opublikowała osobne ogłoszenie o „nieumyślnym” udostępnianiu danych użytkowników firmie Sift, „dostawcy, którego używamy do wykrywania fałszywych kont i oszustw”. W niektórych przypadkach dane te sięgały czerwca 2024 r. i obejmowały tytuły czatów, adresy stron, a w „ograniczonych” przypadkach lokalizację użytkownika."
+      ]
+    },
+    {
+      "id": "tech-6-692887",
       "entity_tag": "Technologia & Innowacje",
       "sector": "Sektor Tech",
       "market_impact": "LOW",
@@ -1535,105 +1492,41 @@
       "extended_paragraphs": [
         "Łatwiej powiedzieć, niż zrobić, aby zrezygnować z mediów społecznościowych. Jeśli jednak masz już dość swoich kanałów i nie jesteś gotowy, aby całkowicie zrezygnować z mediów społecznościowych, możesz podjąć kroki, aby odzyskać swój kanał i sprawić, by znów działał dla Ciebie.",
         "Jak odzyskać kontrolę nad swoim kanałem, jeśli pozostajesz przy mediach społecznościowych Aisha Malik 10:00 PST · 1 stycznia 2027 r. Łatwiej powiedzieć, niż zrobić, zrezygnować z mediów społecznościowych. Jeśli jednak masz już dość swoich kanałów i nie jesteś gotowy, aby całkowicie zrezygnować z mediów społecznościowych, możesz podjąć kroki, aby odzyskać swoje kanały na swoich ulubionych platformach.",
-        "Przez lata giganci mediów społecznościowych kontrolowali to, co użytkownicy widzieli w swoich kanałach. Chociaż ludzie mogli obserwować konta, dodawać posty lub ukrywać treści, które im się nie podobały, algorytmy rekomendacji kontrolowały to, co im się wyświetlało. Teraz platformy społecznościowe oddają część swojej władzy, umożliwiając użytkownikom personalizację algorytmów za pomocą sztucznej inteligencji.",
+        "Przez lata giganci mediów społecznościowych kontrolowali to, co użytkownicy widzieli w swoich kanałach. Chociaż ludzie mogli śledzić konta, dodawać posty lub ukrywać treści, które im się nie podobały, algorytmy rekomendacji kontrolowały to, co im się wyświetlało. Teraz platformy społecznościowe oddają część swojej władzy, umożliwiając użytkownikom personalizację algorytmów za pomocą sztucznej inteligencji.",
         "Oprócz tradycyjnych przycisków „Nie interesuje mnie” aplikacje takie jak Threads, Instagram, Bluesky i TikTok wprowadziły narzędzia, które pozwalają użytkownikom trenować własne algorytmy i wpływać na to, co pojawia się w ich kanałach.",
         "Ta zmiana odzwierciedla ewolucję sposobu działania systemów rekomendacji. Kanały mediów społecznościowych odchodzą od uniwersalnego kanału telewizyjnego na rzecz czegoś bardziej przypominającego usługę przesyłania strumieniowego, w której użytkownicy mogą dostosowywać rekomendacje do swoich zainteresowań i mieć większą kontrolę nad tym, co widzą."
       ]
     },
     {
-      "id": "tech-3-f3acd4",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
+      "id": "tech-7-67e870",
+      "entity_tag": "Tesla / SpaceX",
+      "sector": "Motoryzacja & Tech",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Tesla / SpaceX (Motoryzacja & Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Naukowcy z Google odwrócili kwantowe mieszanie informacji. 49 kubitów posłużyło jako precyzyjny czujnik",
+      "title": "Tesla zaliczyła falstart w Nowym Roku. Autonomiczne taksówki zablokowały ulice",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "13:03",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/naukowcy-z-google-odwrocili-kwantowe-mieszanie-informacji-49-kubitow-posluzylo-jako-precyzyjny-czujnik",
-      "image_url": "https://konto.chip.pl/uploads/2026/11/komputery-kwantowe-nadprzewodzacy-kubit-tls.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Przekształcenie kontrolowanego odwracania czasu w protokół obrazowania o wysokiej rozdzielczości pozwoliło badaczom z Google Quantum AI oraz Unitary Foundation nie tylko odzyskać pozornie utraconą informację kwantową, lecz także zwiększyć czułość pomiarową i zrekonstruować dwuwymiarową mapę pola magnetycznego.",
-        "W publikacji zamieszczonej w serwisie preprintów arXiv zespół wykazał, że za pomocą macierzy 49 nadprzewodzących kubitów w układzie […] powrót Tech Testy Moto Nauka Publicystyka Grafika wygenerowana z pomocą AI Chcesz czytać więcej treści jak „ Naukowcy z Google odwrócili kwantowe mieszanie informacji.",
-        "49 kubitów posłużyło jako precyzyjny czujnik \" ?"
-      ],
-      "extended_paragraphs": [
-        "Przekształcenie kontrolowanego odwracania czasu w protokół obrazowania o wysokiej rozdzielczości pozwoliło badaczom z Google Quantum AI oraz Unitary Foundation nie tylko odzyskać pozornie utraconą informację kwantową, lecz także zwiększyć czułość pomiarową i zrekonstruować dwuwymiarową mapę pola magnetycznego. W publikacji zamieszczonej w serwisie preprintów arXiv zespół wykazał, że za pomocą macierzy 49 nadprzewodzących kubitów w układzie […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Grafika wygenerowana z pomocą AI",
-        "Chcesz czytać więcej treści jak „ Naukowcy z Google odwrócili kwantowe mieszanie informacji. 49 kubitów posłużyło jako precyzyjny czujnik \" ? Dodaj CHIP.pl do preferowanych źródeł w Google W publikacji zamieszczonej w serwisie preprintów arXiv zespół wykazał, że za pomocą macierzy 49 nadprzewodzących kubitów w układzie 7 × 7 można skutecznie odwracać tzw. kwantowe mieszanie informacji ( quantum scrambling ), osiągając przy tym około 90 procent wydajności oczekiwanej w idealnym przypadku dla nieoddziałujących ze sobą kubitów.",
-        "Zjawisko to, wynikające z rozprzestrzeniania się i rozpraszania danych po całym układzie, stanowi poważne wyzwanie dla komputerów kwantowych przechowujących informacje w superpozycji stanów 0 i 1 – jednak sama natura mechaniki kwantowej sprawia, że proces ten pozostaje potencjalnie odwracalny.",
-        "Kluczem do pomiaru pola magnetycznego okazała się precyzyjna analiza niewielkich odchyleń podczas powrotu układu do stanu wyjściowego. Zaprogramowawszy nadprzewodzącą siatkę kubitów tak, by naśladowała dwuwymiarowy model Isinga w poprzecznym polu magnetycznym – standardowy schemat teoretyczny służący do badania magnetyzmu kwantowego – badacze zastosowali sekwencje ewolucji w przód i w tył w czasie. Każda z nich składała się z ośmiu kroków Trottera, czyli dyskretnych wycinków czasowych w symulacji kwantowej."
-      ]
-    },
-    {
-      "id": "tech-5-d0a2b9",
-      "entity_tag": "Alphabet (NASDAQ: GOOGL)",
-      "sector": "Big Tech",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Dołożyli silnik do przedniego koła, żeby motocykl wydawał się lżejszy. Gdzie tu logika?",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "12:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/furion-taran-motocykl-elektryczny",
-      "image_url": "https://konto.chip.pl/uploads/2026/12/furion-taran-motocykl-elektryczny-5.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Gdybyście chcieli poprawić zwinność motocykla, to dokładanie dodatkowych kilogramów do przedniego koła byłoby zapewne jedną z ostatnich rzeczy, które przyszłyby wam do głowy.",
-        "Francuska firma Furion chce jednak zrobić dokładnie to.",
-        "Chociaż cały pomysł brzmi absurdalnie, to za tym pomysłem stoi ta sama zasada fizyczna, którą od lat wykorzystują inżynierowie motocykli MotoGP."
-      ],
-      "extended_paragraphs": [
-        "Gdybyście chcieli poprawić zwinność motocykla, to dokładanie dodatkowych kilogramów do przedniego koła byłoby zapewne jedną z ostatnich rzeczy, które przyszłyby wam do głowy. Francuska firma Furion chce jednak zrobić dokładnie to. Chociaż cały pomysł brzmi absurdalnie, to za tym pomysłem stoi ta sama zasada fizyczna, którą od lat wykorzystują inżynierowie motocykli MotoGP. O pomysłach tej […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Dołożyli silnik do przedniego koła, żeby motocykl wydawał się lżejszy. Gdzie tu logika? \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Chociaż cały pomysł brzmi absurdalnie, to za tym pomysłem stoi ta sama zasada fizyczna, którą od lat wykorzystują inżynierowie motocykli MotoGP. O pomysłach tej firmy pisałem już przy okazji hybrydowej Yamahy MT-07 , ale tym razem znacznie bardziej interesuje mnie to, co Furion chce zrobić z pełnoprawnym motocyklem elektrycznym, który mocą wręcz przeraża.",
-        "Każde obracające się koło motocykla jest w pewnym sensie żyroskopem. Im większy moment pędu takiego koła, tym silniejszy efekt żyroskopowy, który wpływa na zachowanie motocykla podczas zmiany kierunku jazdy. Między innymi dlatego Ducati w swoim Panigale V4 wykorzystuje przeciwbieżny wał korbowy, który obraca się w kierunku przeciwnym do kół i częściowo kompensuje generowany przez nie efekt żyroskopowy. Furion chce osiągnąć podobny efekt za sprawą silnika elektrycznego.",
-        "Czytaj też: Polacy stworzyli akumulator, który może zawstydzić konkurencję. Parametry imponują",
-        "Podstawą opracowanej przez Francuzów technologii EVERSOR jest zintegrowany z przednim kołem silnik o strumieniu osiowym, którego wirnik obraca się w przeciwnym kierunku względem samego koła. W efekcie dodatkowy element wirujący może paradoksalnie zmniejszyć wypadkowy moment pędu całego układu. Według symulacji Furion takie rozwiązanie ma poprawiać zwinność motocykla o 11 procent, choć bez dokładnej metodologii pomiaru trudno ocenić, jak dużą różnicę odczuje sam motocyklista."
-      ]
-    },
-    {
-      "id": "tech-7-dad681",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Anthropic przeprasza użytkowników Claude’a. Porozsyłali wasze rozmowy i projekty",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:00",
+      "time": "18:02",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/anthropic-przeprasza-uzytkownikow-claudea-porozsylali-wasze-rozmowy-i-projekty",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/06/claude-anthroipic.jpg",
+      "source_url": "https://antyweb.pl/tesla-zaliczyla-falstart-w-nowym-roku-autonomiczne-taksowki-zablokowaly-ulice",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/09/cybercab-1.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Claude jest jednym z najpopularniejszych modeli Sztucznej Inteligencji.",
-        "Sprawdza się szczególnie dobrze w przypadku kodowania.",
-        "Możliwe jednak, że Anthropic, firma odpowiedzialna za model, skutecznie podkopała zaufanie do swojej sztucznej inteligencji."
+        "Pierwszy Sylwester Cybercabów zakończył się serią awarii i interwencjami policji.",
+        "We wrześniu ubiegłego już roku Cybercaby, czyli autonomiczne taksówki Tesli, zaczęły wozić pasażerów w Austin.",
+        "Nie będzie więc kłamstwem stwierdzenie, że Cybercaby dopiero rozpoczynają swoją przygodę, choć de facto Tesla ma już sporo doświadczenia w usługach autonomicznych taksówek – wcześniej jednak ten pomysł był rozwijany w specjalnych wersjach Modelu Y."
       ],
       "extended_paragraphs": [
-        "Claude jest jednym z najpopularniejszych modeli Sztucznej Inteligencji. Sprawdza się szczególnie dobrze w przypadku kodowania. Możliwe jednak, że Anthropic, firma odpowiedzialna za model, skutecznie podkopała zaufanie do swojej sztucznej inteligencji. Zaliczyli dwie wpadki w zaledwie tydzień.",
-        "Sztuczna inteligencja jest coraz bardziej zaawansowana, a co za tym idzie — można zlecać jej coraz bardziej złożone zadania i projekty. Problem pojawia się, gdy to, co miało zostać na naszym komputerze lub koncie firmowym, nagle trafia w niepowołane ręce. Anthropic, firma odpowiedzialna za popularny model Claude, zaliczyła już drugą wpadkę w ciągu zaledwie tygodnia. I choć za każdym razem tłumaczy, że chodziło o bezpieczeństwo, to jednak takie gafy nie powinny mieć miejsca.",
-        "Najświeższa sprawa dotyczy Sift, czyli dostawcy, którego Anthropic używa do wykrywania fałszywych kont i oszustw. Firma przyznaje, że przez pomyłkę wysłała mu tytuły rozmów, projektów i artefaktów. Takie tytuły w większości są krótkimi podsumowaniami generowanymi przez Claude’a, ale mogą też cytować prompty dosłownie i być edytowane przez użytkowników. Co prawda Sift zapewnia, że nie wykorzystuje tych danych do trenowania swoich modeli, a pełne rozmowy nie zostały udostępnione, jednak nie zmienia to faktu, że coś, co miało zostać w obrębie konta, trafiło do zewnętrznego podmiotu. Dziś tylko tytuły, a jutro może całe rozmowy.",
-        "Szczególnie że zakres przesłanych informacji jest szeroki i obejmuje dane Claude w wersji webowej i desktopowej na wszystkich planach od czerwca 2024 do grudnia 2026, Claude Code w webie od stycznia do maja 2026, Claude Code na desktopie od stycznia do grudnia 2026 oraz Claude Duet w webie i na desktopie od września do grudnia 2026. Poza tym nie objęto API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code w terminalu, trybu third-party ani wersji dla administracji. W niektórych przypadkach udostępniono też adresy stron. Jeśli otwieraliśmy Claude’a z linku z gotowym promptem, adres mógł go zawierać. W konsoli mogły to być frazy wyszukiwania, filtry użycia albo początek promptu z udostępnionego linku Playground. Do tego dochodzi lokalizacja. Jeżeli użytkownik przyznał aplikacji mobilnej dostęp do położenia, Sift mógł zbierać dane o lokalizacji urządzenia w wersjach aplikacji z okresu wrzesień 2025 – lipiec 2026.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Anthropic aktualnie narzuca presję na Sift, by firma usunęła odpowiednie dane."
+        "Pierwszy Sylwester Cybercabów zakończył się serią awarii i interwencjami policji.",
+        "We wrześniu ubiegłego już roku Cybercaby, czyli autonomiczne taksówki Tesli, zaczęły wozić pasażerów w Austin. Nie będzie więc kłamstwem stwierdzenie, że Cybercaby dopiero rozpoczynają swoją przygodę, choć de facto Tesla ma już sporo doświadczenia w usługach autonomicznych taksówek – wcześniej jednak ten pomysł był rozwijany w specjalnych wersjach Modelu Y. Miniony sylwester można więc uznać za pierwszy poważny test obciążeniowy Cybercabów w warunkach dużego ruchu. Jak nowe dzieci Elona Muska się sprawdziły? Cóż, wygląda na to, że nie najlepiej, bo media zza oceanu donoszą, że Cybercaby w sylwestrową noc borykały się z licznymi problemami. Autonomiczne samochody Tesli miały nagle przestać się poruszać, blokując ulice, przejazdy i dostęp do budynków.",
+        "Sylwester to jeden z najbardziej pracowitych dni dla kierowców taksówek. Z powodu wysokiego zapotrzebowania na usługę ostatni dzień roku jest też problematyczny dla samych imprezowiczów, bo czas oczekiwania na podwózkę jest dłuższy niż zazwyczaj, a ceny wysokie. Autonomiczne taksówki poniekąd miały ten problem rozwiązywać, bo po pierwsze, jest to nowa flota niezależna od ludzkiego kierowcy, który może potrzebować przerwy, a po drugie, przejazdy autonomicznymi samochodami są niejednokrotnie tańsze. Sylwester te założenia brutalnie jednak zweryfikował, a osoby, które postawiły na Cybercaby, musiały ostro się nadenerwować.",
+        "Najgłośniejszy przypadek pochodzi z Fort Worth w Teksasie, gdzie osoba wychodząca z koncertu w hali Ariat Arena zastała tam sześć autonomicznych aut (Tesli Model Y i Cybercabów) z włączonymi światłami awaryjnymi, które blokowały oba pasy ruchu. Zamówione auto nie chciało się odblokować i po około 50 minutach rezerwację anulowano – ostatecznie na miejsce przyjechała policja.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → W Austin świadkowie nagrali nieruchome Cybercaby na ulicy Rainey Street, a jeden z kierowców napisał na Reddicie , że naliczył w mieście 44 takie pojazdy. Samochody Tesli ciężką noc przeżywały także w Miami, gdzie Model Y zatrzymał się zaś na moście zwodzonym i według relacji pasażera uniemożliwiał jego otwarcie. Cybercaby stanęły zaś przed jednym z hoteli, gdzie znów interweniowała policja w celu przestawienia pojazdów. Zdaniem świadka jedno z aut udało się ruszyć dopiero za pomocą ekranu dotykowego."
       ]
     },
     {
@@ -1664,14 +1557,14 @@
         "Matematyka opisująca roztwór mydła przepływający obok przeszkody odpowiada zachowaniu kwantowemu.",
         "Okazało się, że zmarszczki w mydle mają ten sam charakterystyczny kształt obserwowany w płynach kwantowych, ponieważ w przypadku małych fal oba podlegają prawie tym samym matematycznym zmianom. Autorzy badania sugerują, że stosunkowo niedrogi eksperyment stołowy mógłby podpowiedzieć fizykom, czego szukać w układach, które są znacznie trudniejsze do zbadania.",
         "Wzór, jaki pozostawia obiekt poruszający się w płynie, zależy od szybkości przemieszczania się w nim fal o różnych długościach. W powietrzu wszystkie fale dźwiękowe poruszają się z tą samą prędkością. Kiedy odrzutowiec leci szybciej, fale gromadzą się za nim, tworząc zgrabny stożek, co odczuwamy jako huk dźwiękowy. Na głębokich wodach długie fale przemieszczają się szybciej niż krótkie, co powoduje, że łodzie tworzą pierzaste kilwatery w kształcie litery V.",
-        "Z drugiej strony płyny kwantowe łączą dwa rodzaje zachowań. W płynie kwantowym, takim jak kondensat Bosego-Einsteina (gaz chłodzony do momentu, gdy jego atomy osiągną pojedynczy stan kwantowy), długie fale zachowują się jak dźwięk i wszystkie poruszają się z jedną prędkością. Krótkie fale w tym samym ośrodku działają odwrotnie niż fale na głębokiej wodzie: im są krótsze, tym szybciej biegną.",
+        "Z drugiej strony płyny kwantowe łączą dwa rodzaje zachowań. W płynie kwantowym, takim jak kondensat Bosego-Einsteina (gaz schładzany do momentu, gdy jego atomy osiągną pojedynczy stan kwantowy), długie fale zachowują się jak dźwięk i wszystkie poruszają się z jedną prędkością. Krótkie fale w tym samym ośrodku działają odwrotnie niż fale na głębokiej wodzie: im są krótsze, tym szybciej biegną.",
         "Tak więc, gdy obiekt porusza się przez płyn kwantowy szybciej niż jego dźwięk, powstaje hybryda. Długie fale gromadzą się w stożek o prostych ścianach, zupełnie jak za strumieniem. Jednak te najkrótsze wyprzedzają obiekt i rozciągają się przed nim w formie wachlarza zakrzywionych zmarszczek."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-2-41f82c",
+      "id": "swiat-1-41f82c",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "MEDIUM",
@@ -1683,7 +1576,7 @@
       "original_title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
       "is_foreign": true,
       "lang": "EN",
-      "time": "13:33",
+      "time": "19:14",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
@@ -1703,7 +1596,7 @@
       ]
     },
     {
-      "id": "swiat-1-ec1098",
+      "id": "swiat-2-01ffd1",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1711,126 +1604,31 @@
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Atak USA i Izraela na Iran. Donald Trump zabrał głos",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "15:25",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/atak-usa-i-izraela-na-iran-donald-trump-zabral-glos/",
-      "image_url": "https://www.polsatnews.pl/templates/pnews2018/build/gfx/zost-maxi.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "- Wczoraj rozpoczęliśmy zmasowane ataki na Islamską Republikę Iranu.",
-        "Celem jest rozmontowanie zagrożenia, jakie stwarza ten terrorystyczny, fanatyczny reżim - powiedział Donald Trump o działaniach USA i Izraela na Bliskim Wschodzie.",
-        "W nocy z piątku na sobotę amerykańskie i izraelskie siły przeprowadziły atak na Iran, w którym - według relacji irańskich mediów - zginęło co najmniej 60 osób."
-      ],
-      "extended_paragraphs": [
-        "- Wczoraj rozpoczęliśmy zmasowane ataki na Islamską Republikę Iranu. Celem jest rozmontowanie zagrożenia, jakie stwarza ten terrorystyczny, fanatyczny reżim - powiedział Donald Trump o działaniach USA i Izraela na Bliskim Wschodzie. W nocy z piątku na sobotę amerykańskie i izraelskie siły przeprowadziły atak na Iran, w którym - według relacji irańskich mediów - zginęło co najmniej 60 osób.",
-        "- Użyliśmy ogromnej liczby samolotów, rakiet, dronów, sił powietrznych na niespotykaną wcześniej skalę. Mamy najwspanialszą broń na świecie. Jesteśmy najwspanialszym producentem broni na świecie . Mamy najlepszą technologię. na świecie i mamy najwspanialsze wojsko na świecie. Od 47 lat ten krwiożerczy reżim irański jest największym państwowym sponsorem terroryzmu. To trwa od wielu lat - stwierdził amerykański prezydent.",
-        "Donald Trump podczas konferencji przystąpił do wymieniania wrogich działań władz Iranu wobec USA od czasu rewolucji islamskiej. - Od 47 lat ich głównym celem są Stany Zjednoczone - stwierdził Donald Trump.",
-        "- Pod moim przywództwem Ameryka w końcu walczy, odpowiada . Inni prezydenci powinni to byli zrobić, (w odwecie -red.) za te ataki z 47 lat. Ale my teraz walczymy, walczymy po to, aby zwyciężyć. Tak jak to zrobiliśmy w Wenezueli, tak jak to robimy tutaj. Odnieśliśmy ogromny sukces - powiedział amerykański prezydent."
-      ]
-    },
-    {
-      "id": "swiat-3-98cfd0",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Będzie wniosek o impeachment Trumpa. \"Nie mamy wyboru\"",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:45",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/bedzie-wniosek-o-impeachment-trumpa-nie-mamy-wyboru/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ih/ihft1k1xv12q6ut7vxuj3uvtccg5x7ru.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Nadszedł czas, by wszcząć procedurę impeachmentu wobec Trumpa - poinformowała Angela Gonzales-Torres, deputowana do Izby Reprezentantów z ramienia Partii Demokratycznej.",
-        "Torres zapowiedziała złożenie wniosku o wszczęcie procedury, a jego wsparcie zadeklarował republikanin Ro Khanna.",
-        "Kongresmeni chcą także wyzerowania funduszy na wszczynanie nowych wojen."
-      ],
-      "extended_paragraphs": [
-        "Nadszedł czas, by wszcząć procedurę impeachmentu wobec Trumpa - poinformowała Angela Gonzales-Torres, deputowana do Izby Reprezentantów z ramienia Partii Demokratycznej. Torres zapowiedziała złożenie wniosku o wszczęcie procedury, a jego wsparcie zadeklarował republikanin Ro Khanna. Kongresmeni chcą także wyzerowania funduszy na wszczynanie nowych wojen.",
-        "\"Nadszedł czas, by wszcząć procedurę impeachmentu wobec Trumpa\" - poinformowała Angela Gonzales-Torres, deputowana do Izby Reprezentantów z ramienia Partii Demokratycznej. Torres zapowiedziała złożenie wniosku o wszczęcie procedury, a jego wsparcie zadeklarował republikanin Ro Khanna. Kongresmeni chcą także \"wyzerowania funduszy na wszczynanie nowych wojen\".",
-        "Republikański deputowany do Izby Reprezentantów Ro Khanna zapowiedział wsparcie prac nad wnioskiem o wszczęcie procedury impeachmentu Donalda Trumpa .",
-        "\"Trump wznowił nielegalną wojnę w Iranie. A do tego jeszcze Kuba. Nie mamy wyboru. Współpracuję z deputowaną Angelą Gonzales-Torres, która przedstawi wniosek o postawienie w stan oskarżenia 3 stycznia \" - przekazał Ro Kahnna za pośrednictwem mediów społecznościowych.",
-        "Gonzales-Torres, deputowana demokratów z Los Angeles, deklaruje, że jej zespół wyrabia nadgodziny, by przedstawić wniosek o impeachment jak najszybciej."
-      ]
-    },
-    {
-      "id": "swiat-4-01ffd1",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
       "title": "Co wiemy o ostatnich atakach USA i Izraela na Iran",
       "original_title": "What we know about US and Israel's latest strikes on Iran",
       "is_foreign": true,
       "lang": "EN",
-      "time": "14:05",
+      "time": "19:24",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0203/live/b8fe4f80-06dd-11f2-a288-bda57e09bef0.png",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Stany Zjednoczone twierdzą, że zrzuciły na Iran „Matkę Wszystkich Bomb”, uznawaną za ich najpotężniejszą amunicję niejądrową.",
+        "Prezydent USA Donald Trump oskarża Teheran o spiski zamachowe oraz opracowywanie broni chemicznej i biologicznej.",
         "Stany Zjednoczone i Izrael rozpoczęły serię ataków na Iran, wznawiając wojnę rozpoczętą w lutym ubiegłego roku, a Teheran odpowiedział atakiem na kraje na całym Bliskim Wschodzie.",
-        "Celem ataków były irańskie obiekty wojskowe oraz Najwyższy Przywódca Mojtaba Chamenei, którego stan pozostaje nieznany."
+        "Prezydent USA Donald Trump oskarżył Iran o spiskowanie mające na celu zamordowanie amerykańskich przywódców politycznych oraz o opracowanie broni chemicznej i biologicznej."
       ],
       "extended_paragraphs": [
-        "Stany Zjednoczone twierdzą, że zrzuciły na Iran „Matkę Wszystkich Bomb”, uznawaną za ich najpotężniejszą amunicję niejądrową.",
+        "Prezydent USA Donald Trump oskarża Teheran o spiski zamachowe oraz opracowywanie broni chemicznej i biologicznej.",
         "Stany Zjednoczone i Izrael rozpoczęły serię ataków na Iran, wznawiając wojnę rozpoczętą w lutym ubiegłego roku, a Teheran odpowiedział atakiem na kraje na całym Bliskim Wschodzie.",
-        "Celem ataków były irańskie obiekty wojskowe oraz Najwyższy Przywódca Mojtaba Chamenei, którego stan pozostaje nieznany.",
-        "Prezydent USA Donald Trump powiedział, że Iran planuje zamordowanie amerykańskich urzędników i jest zaangażowany w „szybki rozwój broni chemicznej”.",
-        "Przywódcy irańscy zapowiedzieli „miażdżącą” reakcję. W całym Izraelu zawyły syreny alarmowe, a w innych częściach Bliskiego Wschodu, w tym w Jordanii i Dubaju, odnotowano eksplozje i groźby rakietowe."
+        "Prezydent USA Donald Trump oskarżył Iran o spiskowanie mające na celu zamordowanie amerykańskich przywódców politycznych oraz o opracowanie broni chemicznej i biologicznej. Zdefiniował zwycięstwo jako to, że Teheran nigdy nie będzie miał broni nuklearnej.",
+        "Iran podał, że co najmniej 216 osób zginęło w atakach na obiekty cywilne, gospodarcze i wojskowe w całym Iranie.",
+        "Trump i izraelski premier Gadi Eisenkot twierdzą, że najwyższy przywódca Mojtaba Chamenei był jednym z wysokich rangą urzędników irańskich zabitych w atakach. Irańskie władze poinformowały wcześniej, że nadal żyje."
       ]
     },
     {
-      "id": "swiat-5-54c0de",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "\"Awanturnicze działania\". Rosja reaguje na atak na Iran",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:38",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/awanturnicze-dzialania-rosja-reaguje-na-atak-na-iran/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/m9/m9en4osovonfv227s3u822c4y22utin4.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran.",
-        "Działania krajów na Bliskim Wschodzie ocenione zostały przez Moskwę mianem awanturniczych.",
-        "\"Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu\" - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran."
-      ],
-      "extended_paragraphs": [
-        "Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran. Działania krajów na Bliskim Wschodzie ocenione zostały przez Moskwę mianem awanturniczych.",
-        "\"Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu\" - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran. Działania krajów na Bliskim Wschodzie ocenione zostały przez Moskwę mianem \"awanturniczych\".",
-        "Rosyjskie ministerstwo spraw zagranicznych wydało komunikat, w którym potępiło amerykańsko-izraelski atak na Iran , do którego doszło w nocy z 1 na 2 stycznia. Jak wskazano, był to \"niesprowokowany akt agresji\".",
-        "\"Wyrażamy kondolencje z powodu śmierci kilku prominentnych postaci wojskowo-politycznych oraz pokojowych obywateli Iranu , w tym dzieci\" - czytamy w oświadczeniu.",
-        "Rosyjskie MSZ wskazuje, że narracja USA i Izraela argumentująca atak koniecznością wyeliminowania irańskiego zagrożenia nuklearnego jest fałszywa i \"raczej nikogo nie wprowadzi w błąd\". Jak zasugerowano, jednym z prawdziwych celów działań jest \" zniszczenie państwa, którego (USA i Izrael) nie lubią \"."
-      ]
-    },
-    {
-      "id": "swiat-6-3c14bd",
+      "id": "swiat-3-3c14bd",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1842,7 +1640,7 @@
       "original_title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "14:34",
+      "time": "15:20",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
@@ -1862,105 +1660,137 @@
       ]
     },
     {
-      "id": "swiat-7-7385cc",
+      "id": "swiat-4-bfb63a",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Kuba twierdzi, że drony będące celem amerykańskich ataków miały służyć do celów obronnych",
-      "original_title": "Cuba says drones targeted in US strikes were for defensive use",
+      "title": "Impreza Rose Bowl została zatrzymana po raz pierwszy, gdy tornado i ulewny deszcz uderzyły w Los Angeles",
+      "original_title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "is_foreign": true,
       "lang": "EN",
-      "time": "18:18",
+      "time": "21:48",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "Szef kompleksu wojskowego powiedział, że mieści się w nim do 30 dronów powietrznych i 50 morskich, z których żaden nie był przeznaczony do użytku ofensywnego.",
-        "Kuba stwierdziła, że ​​drony powietrzne i morskie wyprodukowane na terenie obiektu wojskowego zbombardowanego przez USA były przeznaczone wyłącznie do celów „obronnych”.",
-        "Kapitan Lazaro Hernandez Gomez powiedział w piątek, że kompleks wojskowo-przemysłowy Granma w Hawanie mieścił do 30 dronów powietrznych i 50 dronów morskich, które „w żaden sposób nie mogły być ofensywne”."
+        "Powodzie, ewakuacje i zagrożenie tornadem wymusiły pierwsze w historii przełożenie meczu sylwestrowego w ponad 100-letniej historii.",
+        "Mecz, jeden z najchętniej oglądanych w futbolu uniwersyteckim, zostanie przeniesiony na sobotę wraz z Paradą Róż i platformami pokrytymi kwiatami.",
+        "Jest to pierwszy w ich ponad 100-letniej historii przypadek przeniesienia któregokolwiek wydarzenia ze względu na pogodę."
       ],
       "extended_paragraphs": [
-        "Szef kompleksu wojskowego powiedział, że mieści się w nim do 30 dronów powietrznych i 50 morskich, z których żaden nie był przeznaczony do użytku ofensywnego.",
-        "Kuba stwierdziła, że ​​drony powietrzne i morskie wyprodukowane na terenie obiektu wojskowego zbombardowanego przez USA były przeznaczone wyłącznie do celów „obronnych”.",
-        "Kapitan Lazaro Hernandez Gomez powiedział w piątek, że kompleks wojskowo-przemysłowy Granma w Hawanie mieścił do 30 dronów powietrznych i 50 dronów morskich, które „w żaden sposób nie mogły być ofensywne”.",
-        "Prezydent USA Donald Trump powiedział, że zarządził strajk, ponieważ miejsce to było wykorzystywane do opracowywania „broni ofensywnej”. Prezydent Kuby Miguel Díaz-Canel nazwał to „całkowicie oszczerstwem i kłamstwem” i zaprzeczył nabywaniu lub opracowywaniu jakiejkolwiek broni skierowanej przeciwko USA.",
-        "Urzędnicy wywiadu USA opublikowali dokumenty szczegółowo opisujące krajowy program dronów i ostrzegające przed potencjalnym zagrożeniem dla interesów USA."
+        "Powodzie, ewakuacje i zagrożenie tornadem wymusiły pierwsze w historii przełożenie meczu sylwestrowego w ponad 100-letniej historii.",
+        "Mecz, jeden z najchętniej oglądanych w futbolu uniwersyteckim, zostanie przeniesiony na sobotę wraz z Paradą Róż i platformami pokrytymi kwiatami. Jest to pierwszy w ich ponad 100-letniej historii przypadek przeniesienia któregokolwiek wydarzenia ze względu na pogodę.",
+        "Orzeczenie to nadeszło po tym, jak National Weather Service (NWS) wydała w piątek ostrzeżenie przed tornadem w hrabstwie Los Angeles, dzień po tym, jak przez ten obszar przeszedł twister.",
+        "Bezlitosna burza, w połączeniu z silnym wiatrem i ulewnymi deszczami, od środy pozostawiła po sobie ślad zniszczeń.",
+        "Straż powodziowa obowiązuje przez cały piątkowy wieczór, ponieważ NWS ostrzega o stanach zagrażających życiu. Zdjęcia i filmy z burzy pokazują domy pochłonięte przez gwałtowne powodzie oraz zalanie pojazdów na drogach."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-1-b7e817",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
+      "id": "sport-2-27ac69",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "HIGH",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "26 lat od wybuchu Małyszomanii. Tutaj zobaczysz wszystkie skarby naszego mistrza!",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:37",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/wideo/52398/26-lat-od-wybuchu-malyszomanii-tutaj-zobaczysz-wszystkie-skarby-naszego-mistrza",
-      "image_url": "https://i.wpimg.pl/1280x/sportowefakty.wp.pl/images/sportowefakty1200.png",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Jak „artyści” Brighton stają się najbliższymi rywalami Arsenalu o tytuł",
+      "original_title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "16:55",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0bc1/live/1aa7e3b0-06be-11f2-bcdd-2d50b06c43b3.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": true,
       "summary_points": [
-        "To był Turniej Czterech Skoczni, który zmienił polski sport.",
-        "Najpierw w Oberstdorfie Adam Małysz był czwarty, potem w Nowy Rok 2001 po czteroletniej przerwie wrócił na podium Pucharu Świata, a od Innsbrucku już się nie zatrzymywał.",
-        "Po Ga-Pa wygrał aż osiem z dziesięciu kolejnych konkursów, wygrał Turniej, przyciągnął przed telewizory miliony, już na finał TCS w Bischofshofen ruszyły z Polski setki samochodów."
+        "Zdecydowane zwycięstwo Brighton 4:2 nad Manchesterem United zapewniło drużynie drugie miejsce w Premier League.",
+        "Najwięcej strzelonych bramek i najściślejsza obrona – Brighton to najlepsi artyści Premier League w tym sezonie.",
+        "Podopieczni Fabiana Hurzelera zajmują drugie miejsce w najwyższej klasie rozgrywkowej po dominującym zwycięstwie 4:2 nad Manchesterem United."
       ],
       "extended_paragraphs": [
-        "To był Turniej Czterech Skoczni, który zmienił polski sport. Najpierw w Oberstdorfie Adam Małysz był czwarty, potem w Nowy Rok 2001 po czteroletniej przerwie wrócił na podium Pucharu Świata, a od Innsbrucku już się nie zatrzymywał. Po Ga-Pa wygrał aż osiem z dziesięciu kolejnych konkursów, wygrał Turniej, przyciągnął przed telewizory miliony, już na finał TCS w Bischofshofen ruszyły z Polski setki samochodów. Na koniec sezonu Małysz sięgnął po pierwszą Kryształową Kulę. A to był tylko początek.",
-        "Narodził się fenomen, którego w naszym kraju nie było nigdy przedtem i zapewne nigdy później nie będzie. Małyszomania!",
-        "Pamiątki z tego czasu można teraz oglądać w jednym, wyjątkowym miejscu. Oryginalne medale olimpijskie, Kryształowe Kule, narty i samochód rajdowy - w Beskidzkim Centrum Narciarstwa im. Adama Małysza w Wiśle są eksponaty z różnych etapów kariery skoczka. W naszym materiale zaglądamy do tego niezwykłego miejsca, a sam Małysz opowiada, co ono dla niego znaczy. Centrum otwarto 14 lipca 2026 roku.",
-        "Zwiedzając, można obejrzeć narty, na których skakał Małysz. Wolno je nawet podnieść, by sprawdzić, ile ważą. Przy tej okazji wraca opowieść o wymaganiach, z jakimi mierzyli się zawodnicy. Jak słyszymy, w szczytowym okresie kariery Małysz miał wyliczony dzienny limit 1500 kalorii, a jednocześnie odbywał cztery ciężkie treningi dziennie. Stąd wzięła się słynna bułka z bananem - posiłek, który mieścił się w jego planie żywieniowym.",
-        "Wśród eksponatów kryje się również historia złotych nart. Pojawił się pomysł, by Małysz wystąpił na nich podczas igrzysk w 2002 roku, ale skoczek się na to nie zdecydował."
+        "Zdecydowane zwycięstwo Brighton 4:2 nad Manchesterem United zapewniło drużynie drugie miejsce w Premier League. Czy powalczą o tytuł?",
+        "Najwięcej strzelonych bramek i najściślejsza obrona – Brighton to najlepsi artyści Premier League w tym sezonie.",
+        "Podopieczni Fabiana Hurzelera zajmują drugie miejsce w najwyższej klasie rozgrywkowej po dominującym zwycięstwie 4:2 nad Manchesterem United.",
+        "Dla Seagulls po raz szósty w pierwszych 19 meczach w Premier League w tym sezonie strzelili cztery lub więcej goli w jednym meczu – żadna inna drużyna nie zrobiła tego więcej niż trzy razy.",
+        "„Naprawdę można się ukłonić przez cały sezon” – powiedział w „Final Score” były napastnik Coventry i Aston Villi, Dion Dublin."
       ]
     },
     {
-      "id": "sport-3-d4ed90",
+      "id": "sport-5-8f184f",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
       "key_metrics": [],
-      "title": "Espanyol – Barcelona: zgarnij 500 zł za Bet Builder! Promocja STS z kodem SFBB",
+      "title": "TCS: To nie zadowala Wąska. \"Za długo z tym walczę\"",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:33",
+      "time": "19:14",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1291924/espanyol-barcelona-zgarnij-500-zl-za-bet-builder-promocja-sts-z-kodem-sfbb",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/697a60aa91ca75_99132108.jpg",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/1292014/tcs-to-nie-zadowala-waska-za-dlugo-z-tym-walcze",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b394c3bb7ee03_34493793.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Barcelona jest w znakomitej formie, ale Espanyol również ostatnio nie przegrywa.",
-        "STS przygotował specjalną promocję, w której za trafiony Bet Builder można otrzymać 500 zł bonusu.",
-        "Derby Katalonii rozpoczną się 2 stycznia o godzinie 21:00."
+        "- To nie są próby, które mnie zadowalają.",
+        "Nie jest łatwo naprawić błędy.",
+        "Za długo z nimi walczę - powiedział po kwalifikacjach w Innsbrucku Paweł Wąsek."
       ],
       "extended_paragraphs": [
-        "Barcelona jest w znakomitej formie, ale Espanyol również ostatnio nie przegrywa. STS przygotował specjalną promocję, w której za trafiony Bet Builder można otrzymać 500 zł bonusu. Derby Katalonii rozpoczną się 2 stycznia o godzinie 21:00.",
-        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
-        "Barcelona Hansiego Flicka wygrała 12 kolejnych spotkań we wszystkich rozgrywkach i triumfowała w 17 z 18 ligowych meczów. Espanyol nie zamierza jednak łatwo oddać punktów. Gospodarze są niepokonani od siedmiu kolejek, dlatego sobotnie derby zapowiadają się interesująco.",
-        "Z tej okazji STS uruchomił promocję dla nowych użytkowników. Nagrodą jest 500 zł bonusu za prawidłowe wytypowanie zdarzeń w zakładzie Bet Builder. Trzeba jednak pamiętać, że liczy się pierwszy kupon zawarty po rejestracji konta.",
-        "3. Postaw pierwszy zakład z wykorzystaniem Bet Buildera na mecz Espanyol – Barcelona. Kupon musi zawierać minimum 3 zdarzenia, mieć kurs co najmniej 2.00 i stawkę minimum 2 zł. Dozwolone są zakłady SOLO i AKO z oferty przedmeczowej."
+        "- To nie są próby, które mnie zadowalają. Nie jest łatwo naprawić błędy. Za długo z nimi walczę - powiedział po kwalifikacjach w Innsbrucku Paweł Wąsek. Polak oddał w nich słabszy skok, choć w całym turnieju wciąż ma o co walczyć.",
+        "Skomentuj - To nie są próby, które mnie zadowalają. Nie jest łatwo naprawić błędy. Za długo z nimi walczę - powiedział po kwalifikacjach w Innsbrucku Paweł Wąsek. Polak oddał w nich słabszy skok, choć w całym turnieju wciąż ma o co walczyć.",
+        "Turniej Czterech Skoczni przeniósł się do Innsbrucka, gdzie w sobotę (2 stycznia) rozegrano treningi oraz kwalifikacje. Tradycyjnie najlepiej z Polaków spisał się Kacper Tomasiak , który awansował do konkursu z 7. wynikiem.",
+        "Standardowo już również drugim najlepszym podopiecznym Macieja Maciusiaka był Paweł Wąsek . 27-latek zaprezentował się jednak znacznie słabiej niż podczas treningów czy niemieckiej części turnieju. Był bowiem 40., a wcześniej skakał na poziomie drugiej i trzeciej dziesiątki.",
+        "Medalista olimpijski z Predazzo po kwalifikacjach nie wiedział, co było przyczyną nieudanej próby. - Trudno mi powiedzieć, co nie zagrało. Musimy przeanalizować ten skok z trenerem i wyciągnąć wnioski. Sam nie będę niczego wymyślał - oznajmił."
       ]
     },
     {
-      "id": "sport-2-4f4f72",
+      "id": "sport-6-55d320",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "HIGH",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
+      "key_metrics": [],
+      "title": "Brook nie boi się wysokiego tempa – mówi Root",
+      "original_title": "Brook is not scared of high pace, says Root",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "15:47",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3670/live/0e3f56f0-06c6-11f2-bcdd-2d50b06c43b3.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Joe Root broni Harry'ego Brooka po tym, jak były kapitan RPA Graeme Smith oskarżył pałkarza z Anglii o „boi się” szybkiej gry w kręgle.",
+        "krykieta w Newlands w Cape Town Opublikowano 3 godziny temu Joe Root bronił Harry'ego Brooka po tym, jak były kapitan Republiki Południowej Afryki Graeme Smith oskarżył pałkarza z Anglii o „lęk” szybkiej gry w kręgle.",
+        "Brook został skrytykowany za płochliwe 22 punkty w drugich rundach wyrównującej serii porażki Anglii z Proteas w drugim teście na Centurion Park."
+      ],
+      "extended_paragraphs": [
+        "Joe Root broni Harry'ego Brooka po tym, jak były kapitan RPA Graeme Smith oskarżył pałkarza z Anglii o „boi się” szybkiej gry w kręgle.",
+        "Korespondent ds. krykieta w Newlands w Cape Town Opublikowano 3 godziny temu Joe Root bronił Harry'ego Brooka po tym, jak były kapitan Republiki Południowej Afryki Graeme Smith oskarżył pałkarza z Anglii o „lęk” szybkiej gry w kręgle.",
+        "Brook został skrytykowany za płochliwe 22 punkty w drugich rundach wyrównującej serii porażki Anglii z Proteas w drugim teście na Centurion Park.",
+        "W czterech rundach tej serii wicekapitan Anglii Brook był dwukrotnie zwalniany przez parę południowoafrykańskich zawodników ekspresowych, Kagiso Rabadę i Anricha Nortje.",
+        "Ogólnie rzecz biorąc, Brook ma jeszcze za sobą stulecie testowe w połączonych siedmiu testach, w których brał udział w Australii i Republice Południowej Afryki, czyli krajach, które tradycyjnie mają szybsze niż gdzie indziej rzuty i charakteryzują się większym odbiciem."
+      ]
+    },
+    {
+      "id": "sport-1-c299ef",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1968,155 +1798,122 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Kto zabłysnął w przełomowym dniu, a kto był zardzewiały? Oceny Brighton vs Man Utd",
-      "original_title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "14:28",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ce11/live/f2c9ad50-06b4-11f2-857b-116d6e26972c.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
+      "title": "Kliczko wybrał się na front. \"Mam jedną wiadomość\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:39",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/boks-zawodowy/1292016/kliczko-wybral-sie-na-front-mam-jedna-wiadomosc",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3952f38ecab4_58804711.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Brighton utrzymuje swój udział w Lidze Mistrzów kosztem Manchesteru United na stadionie Amex – oto jak ocenili.",
-        "Główny reporter piłkarski na stadionie Amex Opublikowano 13 minut temu Manchester United ponownie przegrał z Brighton.",
-        "Kto przypieczętował swój setny występ w Brighton bramką i jak poradzili sobie pozostali?"
+        "Władimir Kliczko odwiedził ukraińskich żołnierzy na froncie, by złożyć im noworoczne życzenia.",
+        "Były mistrz świata w boksie zaapelował również do międzynarodowej społeczności, zwracając uwagę na potrzebę trwałego pokoju.",
+        "Skomentuj Władimir Kliczko odwiedził ukraińskich żołnierzy na froncie, by złożyć im noworoczne życzenia."
       ],
       "extended_paragraphs": [
-        "Brighton utrzymuje swój udział w Lidze Mistrzów kosztem Manchesteru United na stadionie Amex – oto jak ocenili.",
-        "Główny reporter piłkarski na stadionie Amex Opublikowano 13 minut temu Manchester United ponownie przegrał z Brighton.",
-        "Kto przypieczętował swój setny występ w Brighton bramką i jak poradzili sobie pozostali? Oto jak oceniłem graczy, a Wasze oceny znajdują się poniżej.",
-        "Opublikowano 21 sierpnia 2026 Brighton Bart Verbruggen: Doskonała interwencja jedną ręką, która uniemożliwia Rashfordowi, a następnie jeszcze lepsza interwencja całą piłką, która odbiła strzał napastnika od słupka. 8",
-        "Ferdi Kadioglu: Długie rzuty są przydatną bronią do ataku, a strzał z dużej odległości stworzył drugą bramkę Brighton. 7"
+        "Władimir Kliczko odwiedził ukraińskich żołnierzy na froncie, by złożyć im noworoczne życzenia. Były mistrz świata w boksie zaapelował również do międzynarodowej społeczności, zwracając uwagę na potrzebę trwałego pokoju.",
+        "Skomentuj Władimir Kliczko odwiedził ukraińskich żołnierzy na froncie, by złożyć im noworoczne życzenia. Były mistrz świata w boksie zaapelował również do międzynarodowej społeczności, zwracając uwagę na potrzebę trwałego pokoju.",
+        "Władimir Kliczko od początku pełnoskalowej rosyjskiej inwazji na Ukrainę angażuje się w pomoc swojej ojczyźnie. Przy okazji nadejścia 2027 roku były pięściarz postanowił osobiście spotkać się z żołnierzami walczącymi na froncie.",
+        "\"Dzisiaj (1 stycznia - przyp. red.) przyjechałem na front, aby wesprzeć naszych żołnierzy i życzyć im szczęśliwego Nowego Roku\" - przekazał za pośrednictwem Instagrama.",
+        "Kliczko podziękował obrońcom Ukrainy oraz ich rodzinom za odwagę i siłę. Wyraził również nadzieję, że kolejny Nowy Rok wojskowi powitają w domach, w gronie najbliższych. Zapewnił, że dopóki będzie słyszany na świecie, będzie o nich mówił."
       ]
     },
     {
-      "id": "sport-4-c56f86",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
+      "id": "sport-3-0a3c39",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Kibice Barcelony mają dość. Wymowne sceny po meczu z Realem Madryt",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "19:23",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/koszykowka/wideo/52414/kibice-barcelony-maja-dosc-wymowne-sceny-po-meczu-z-realem-madryt",
+      "image_url": "https://i.wpimg.pl/1280x/sportowefakty.wp.pl/images/sportowefakty1200.png",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "FC Barcelona zanotowała czwartą porażkę z rzędu z Realem Madryt.",
+        "W ramach ligi hiszpańskiej \"Duma Katalonii\" przegrała u siebie z \"Królewskimi\" aż 89:107.",
+        "Sytuacja Barcelony w lidze nie jest ciekawa."
+      ],
+      "extended_paragraphs": [
+        "FC Barcelona zanotowała czwartą porażkę z rzędu z Realem Madryt. W ramach ligi hiszpańskiej \"Duma Katalonii\" przegrała u siebie z \"Królewskimi\" aż 89:107.",
+        "Sytuacja Barcelony w lidze nie jest ciekawa. Zespół przegrał trzy z pięciu ostatnich pojedynków i wciąż nie wiadomo, czy zapewni sobie udział w fazie play-off.",
+        "Po spotkaniu z Realem koszykarzy gospodarzy czekały gwizdy i białe chusteczki. Sygnał był jasny - fani oczekiwali zwolnienia trenera. \"Gwizdy mówią same za siebie. Kibice mają dość Barcelony. Aleksander Sekulić siedzi na gorącym krześle\" - mówił komentator SportKlubu.",
+        "W znacznie innej sytuacji jest Real Madryt. W 14. ligowych spotkaniach ekipa ze stolicy zanotowała same zwycięstwa i pewnie przewodzi w tabeli."
+      ]
+    },
+    {
+      "id": "sport-4-d85093",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Nieoczekiwane spotkanie – czy Benitez uratuje Ipswich?",
+      "original_title": "An appointment out of the blue - will Benitez save Ipswich?",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "17:57",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cqwyyjl0ll10o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3317/live/1c3ff9c0-06c7-11f2-9baf-476164de8fe1.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Rafael Benitez był zaskakująco mianowany na sobotnie wolne stanowisko menadżerskie w Ipswich.",
+        "Przed jakim wyzwaniem stoi były szef Liverpoolu, Newcastle, Chelsea i Evertonu?",
+        "Wiadomość, że Rafael Benitez został menadżerem Ipswich Town, zaskoczyła piłkarski świat."
+      ],
+      "extended_paragraphs": [
+        "Rafael Benitez był zaskakująco mianowany na sobotnie wolne stanowisko menadżerskie w Ipswich. Przed jakim wyzwaniem stoi były szef Liverpoolu, Newcastle, Chelsea i Evertonu?",
+        "Wiadomość, że Rafael Benitez został menadżerem Ipswich Town, zaskoczyła piłkarski świat.",
+        "W dobie mediów społecznościowych niewiele jest nominacji na stanowiska kierownicze lub transferów, które pojawiają się niespodziewanie – ale to był jeden z nich.",
+        "Nazwisko Hiszpana nie zostało nigdzie wymienione, ponieważ Tractor Boys rozważali asystenta reprezentacji Anglii Anthony'ego Barry'ego i byłego menedżera West Bromwich Albion Carlosa Corberana.",
+        "Benitez, który obserwował z trybun sobotnią porażkę Ipswich 2:0 z Arsenalem i utrzymanie się na dole, ma przed sobą trudne zadanie – dlaczego więc Town zwróciło się w stronę jednego z największych nazwisk w sporcie?"
+      ]
+    },
+    {
+      "id": "sport-7-70c837",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Benitez mianowany menadżerem Ipswich",
-      "original_title": "Benitez appointed as Ipswich boss",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "12:48",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Rafael Benitez zostaje nowym menedżerem Ipswich Town z umową obowiązującą do lata 2029 roku.",
-        "Rafael Benitez został nowym menedżerem Ipswich Town na mocy umowy ważnej do lata 2029 roku.",
-        "Benitez, który w 2005 roku poprowadził Liverpool do zwycięstwa w Lidze Mistrzów, zastępuje Gary'ego O'Neila, który został zwolniony po porażce 4:0 z Brighton 20 grudnia."
-      ],
-      "extended_paragraphs": [
-        "Rafael Benitez zostaje nowym menedżerem Ipswich Town z umową obowiązującą do lata 2029 roku.",
-        "Rafael Benitez został nowym menedżerem Ipswich Town na mocy umowy ważnej do lata 2029 roku.",
-        "Benitez, który w 2005 roku poprowadził Liverpool do zwycięstwa w Lidze Mistrzów, zastępuje Gary'ego O'Neila, który został zwolniony po porażce 4:0 z Brighton 20 grudnia.",
-        "66-latek, który grał także w Realu Madryt, Newcastle United i Interze Mediolan, od lata pozostaje bez pracy po zwolnieniu z greckiego Panathinaikosu.",
-        "Ipswich znajduje się na dnie tabeli Premier League i o godzinie 15:00 GMT zmierzy się z mistrzem Arsenalem na stadionie Emirates."
-      ]
-    },
-    {
-      "id": "sport-5-49e3c9",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Zdjęcie ze szpitala psychiatrycznego. Szokujące wyznanie transpłciowej zawodniczki",
+      "title": "Gdańszczanie na fali wznoszącej. Gierżot znów na świeczniku",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "14:30",
+      "time": "19:14",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/dart/1291981/zdjecie-ze-szpitala-psychiatrycznego-szokujace-wyznanie-transplciowej-zawodniczk",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b39085482e338_29702791.jpg",
+      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291978/gdanszczanie-na-fali-wznoszacej-gierzot-znow-na-swieczniku",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b394342775f11_26998067.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym.",
-        "Nie ujawniła powodu hospitalizacji, ale zapewniła, że skupia się na powrocie do zdrowia.",
-        "Skomentuj Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym."
+        "Energa Trefl Gdańsk z przytupem rozpoczął 2027 rok.",
+        "Podopieczni Olliego Kunnariego wykorzystali atut własnego parkietu i pokonali PGE GiEK Skrę Bełchatów.",
+        "Pierwszoplanową postacią meczu był Michał Gierżot, który poprowadził Gdańszczan do zwycięstwa."
       ],
       "extended_paragraphs": [
-        "Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym. Nie ujawniła powodu hospitalizacji, ale zapewniła, że skupia się na powrocie do zdrowia.",
-        "Skomentuj Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym. Nie ujawniła powodu hospitalizacji, ale zapewniła, że skupia się na powrocie do zdrowia.",
-        "\" Moje życie wygląda obecnie nieco inaczej, niż wyobrażałam sobie na początku zeszłego roku . W mediach społecznościowych często dzielimy się najlepszymi chwilami, sukcesami i tym, z czego jesteśmy dumni. Jednak druga strona życia również zasługuje na dostrzeżenie\" - napisała na Instagramie Noa-Lynn van Leuven .",
-        "\" Pierwsze dni 2027 roku spędzam na oddziale psychiatrycznym - nigdy nie przypuszczałam, że podzielę się czymś takim publicznie, a tym bardziej, że tego doświadczę \" - dodała 31-letnia darterka.",
-        "Do przejmującego wpisu van Leuven dodała kilka zdjęć podsumowujących 2026 rok. Wśród nich znalazło się ujęcie ze szpitalnego pokoju. Holenderka podkreśliła, że mimo pobytu w szpitalu nadal przeżywała chwile radości. Zwróciła też uwagę na znaczenie współczucia oraz większej wyrozumiałości wobec siebie i innych osób."
-      ]
-    },
-    {
-      "id": "sport-6-39cf4b",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Żołnierze z bronią boczną – poznajcie tajną broń Anglii",
-      "original_title": "The sidearm men - meet England's secret weapons",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "06:41",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fef4/live/627d4020-0607-11f2-9482-1fe8b740ebf2.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Jak specjaliści od broni bocznej Saurabh Ambatkar i Aalim Ansari po raz pierwszy pomagają Anglii podczas tournée testowego.",
-        "Korespondent krykieta w Cape Town Opublikowano 8 godzin temu Jeśli pałkarze Anglii zdołają dojść do siebie po kapitulacji w drugim teście przeciwko Republice Południowej Afryki w decydującym meczu w Kapsztadzie, być może będą musieli podziękować niektórym członkom personelu zaplecza.",
-        "Po raz pierwszy podczas tournée testowego Anglia podróżuje ze specjalistycznymi bocznymi obrońcami – trenerami, którzy mogą ćwiczyć pałkarzy długo po tym, jak meloniki się zmęczą."
-      ],
-      "extended_paragraphs": [
-        "Jak specjaliści od broni bocznej Saurabh Ambatkar i Aalim Ansari po raz pierwszy pomagają Anglii podczas tournée testowego.",
-        "Korespondent krykieta w Cape Town Opublikowano 8 godzin temu Jeśli pałkarze Anglii zdołają dojść do siebie po kapitulacji w drugim teście przeciwko Republice Południowej Afryki w decydującym meczu w Kapsztadzie, być może będą musieli podziękować niektórym członkom personelu zaplecza.",
-        "Po raz pierwszy podczas tournée testowego Anglia podróżuje ze specjalistycznymi bocznymi obrońcami – trenerami, którzy mogą ćwiczyć pałkarzy długo po tym, jak meloniki się zmęczą.",
-        "Saurabh Ambatkar i Aalim Ansari zostali zwerbowani z indyjskiej drużyny Premier League Kolkata Knight Riders i będą częścią wszystkich zagranicznych tournee po Anglii, w zależności od ich zobowiązań franczyzowych.",
-        "Broń boczna stała się wszechobecnym narzędziem na treningach wszystkich profesjonalnych drużyn krykieta."
-      ]
-    },
-    {
-      "id": "sport-7-36aa32",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Sześć goli i wielkie emocje. Manchester United znów na kolanach",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "14:28",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291983/szesc-goli-i-wielkie-emocje-manchester-united-znow-na-kolanach",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3905da6c4955_71472354.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Manchester United rozpoczął 2027 rok od porażki.",
-        "Choć podopieczni Mauricio Pochettino dwukrotnie odrabiali straty w wyjazdowym spotkaniu z Brighton & Hove Albion, ostatecznie przegrali 2:4.",
-        "Kibice obejrzeli aż pięć bramek po przerwie."
-      ],
-      "extended_paragraphs": [
-        "Manchester United rozpoczął 2027 rok od porażki. Choć podopieczni Mauricio Pochettino dwukrotnie odrabiali straty w wyjazdowym spotkaniu z Brighton & Hove Albion, ostatecznie przegrali 2:4. Kibice obejrzeli aż pięć bramek po przerwie.",
-        "Skomentuj Manchester United rozpoczął 2027 rok od porażki. Choć podopieczni Mauricio Pochettino dwukrotnie odrabiali straty w wyjazdowym spotkaniu z Brighton & Hove Albion, ostatecznie przegrali 2:4. Kibice obejrzeli aż pięć bramek po przerwie.",
-        "Po fatalnych pierwszych miesiącach sezonu w Manchesterze United pojawiły się wreszcie powody do optymizmu. Czerwone Diabły zakończyły 2026 rok zwycięstwami nad Nottingham Forest i Sunderlandem (oba po 2:0), dzięki którym wydostały się ze strefy spadkowej. W sobotę czekało je jednak znacznie trudniejsze zadanie.",
-        "O tym, dlaczego Brighton and Hove Albion jest jedną z największych rewelacji obecnego sezonu Premier League, goście przekonali się już w dziewiątej minucie.",
-        "Gospodarze przeprowadzili efektowną akcję na przedpolu bramki rywali. Chema Andres popisał się świetnym prostopadłym podaniem między nogami jednego z obrońców, a Maxim De Cuyper uderzył z kilku metrów. Piłka odbiła się jeszcze od poprzeczki i wpadła do siatki."
+        "Energa Trefl Gdańsk z przytupem rozpoczął 2027 rok. Podopieczni Olliego Kunnariego wykorzystali atut własnego parkietu i pokonali PGE GiEK Skrę Bełchatów. Pierwszoplanową postacią meczu był Michał Gierżot, który poprowadził Gdańszczan do zwycięstwa.",
+        "Skomentuj Energa Trefl Gdańsk z przytupem rozpoczął 2027 rok. Podopieczni Olliego Kunnariego wykorzystali atut własnego parkietu i pokonali PGE GiEK Skrę Bełchatów. Pierwszoplanową postacią meczu był Michał Gierżot, który poprowadził Gdańszczan do zwycięstwa.",
+        "Gdański Trefl podejmował przed własną publicznością bełchatowską Skrę. Obie drużyny w ostatnich tygodniach zmagały się z problemami z utrzymaniem stabilnej formy. Gdańszczanie, prowadzeni przez nowego szkoleniowca, zakończyli jednak poprzedni rok zwycięstwem, czego nie udało się dokonać ich rywalom. Bełchatowianie mieli za to znacznie więcej czasu na przygotowanie się do tego spotkania.",
+        "Gospodarze od pierwszych piłek zaczęli budować przewagę. Jednym z głównych autorów dobrej gry Trefla był Michał Gierżot, który znakomicie prezentował się na parkiecie i napędzał swój zespół. Po stronie Skry zbyt wiele uwagi poświęcano natomiast decyzjom sędziowskim, które goście uznawali za błędne (18:13).",
+        "W efekcie tracili koncentrację i oddawali rywalom stosunkowo łatwe punkty. Statystyki obu zespołów były bardzo zbliżone, dlatego o losach spotkania przesądziły detale. Więcej prostych błędów popełnili Bełchatowianie, co ostatecznie zaważyło na ich niekorzyść (25:20)."
       ]
     },
     {
@@ -2124,11 +1921,11 @@
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Raducanu helps GB win on her return from injury",
+      "title": "Raducanu pomaga Wielkiej Brytanii wygrać po powrocie po kontuzji",
       "original_title": "Raducanu helps GB win on her return from injury",
       "is_foreign": true,
       "lang": "EN",
@@ -2139,49 +1936,20 @@
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
-        "Emma Raducanu returned to action after almost seven months out injured with a 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney.",
-        "A stress fracture in her lower right leg meant the 24-year-old Briton had not played since losing the Queens final to Donna Vekic in June."
+        "Emma Raducanu powraca po niemal siedmiomiesięcznej przerwie spowodowanej kontuzją, aby pomóc Wielkiej Brytanii rozpocząć kampanię United Cup od czystego meczu z Francją.",
+        "Emma Raducanu wróciła do gry po prawie siedmiu miesiącach kontuzji po zwycięstwie 7:5, 6:4 z Francuzką Diane Parry podczas United Cup w Sydney.",
+        "Złamanie przeciążeniowe prawej dolnej części nogi oznaczało, że 24-letnia Brytyjka nie grała od czasu, gdy w czerwcu przegrała finał Queen z Donną Vekic."
       ],
       "extended_paragraphs": [
-        "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
-        "Emma Raducanu returned to action after almost seven months out injured with a 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney.",
-        "A stress fracture in her lower right leg meant the 24-year-old Briton had not played since losing the Queens final to Donna Vekic in June.",
-        "But she gave Great Britain a perfect start to the mixed team event before Wimbledon semi-finalist Arthur Fery beat Geoffrey Blancaneaux - a late replacement for the ill Arthur Fils - 6-0 6-0.",
-        "Olivia Nicholls and Neal Skupski then defeated Manuel Guinard and Leolia Jeanjean in the doubles 6-1 6-4 to give GB a 3-0 clean sweep."
+        "Emma Raducanu powraca po niemal siedmiomiesięcznej przerwie spowodowanej kontuzją, aby pomóc Wielkiej Brytanii rozpocząć kampanię United Cup od czystego meczu z Francją.",
+        "Emma Raducanu wróciła do gry po prawie siedmiu miesiącach kontuzji po zwycięstwie 7:5, 6:4 z Francuzką Diane Parry podczas United Cup w Sydney.",
+        "Złamanie przeciążeniowe prawej dolnej części nogi oznaczało, że 24-letnia Brytyjka nie grała od czasu, gdy w czerwcu przegrała finał Queen z Donną Vekic.",
+        "Zapewniła jednak Wielkiej Brytanii doskonały start w mieszanym turnieju drużynowym, zanim półfinalista Wimbledonu Arthur Fery pokonał Geoffreya Blancaneaux, który w ostatniej chwili zastąpił chorego Arthura Filsa, 6:0, 6:0.",
+        "Następnie Olivia Nicholls i Neal Skupski pokonali Manuela Guinarda i Leolię Jeanjean w grze podwójnej 6:1, 6:4, dając GB remis 3:0."
       ]
     }
   ],
   "gielda": [
-    {
-      "id": "rynki-1-179867",
-      "entity_tag": "Rynek Kapitałowy",
-      "sector": "Giełda & Inwestycje",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
-      "key_metrics": [],
-      "title": "Inflacja nie odpuszcza, kredyty biją rekordy, giełda świętuje",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:00",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/inflacja-nie-odpuszcza-kredyty-bija-rekordy-gielda-swietuje-9244978.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/3/c/81b9228b8157a7-948-568-128-0-3840-2304.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": true,
-      "summary_points": [
-        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie.",
-        "Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
-        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: HIGH)."
-      ],
-      "extended_paragraphs": [
-        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie. Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
-        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
-      ]
-    },
     {
       "id": "rynki-2-63deec",
       "entity_tag": "Azja & Pacyfik",
@@ -2200,7 +1968,7 @@
       "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "image_url": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&amp;w=1920&amp;h=1080",
       "image_source": "Fot. / Źródło: CNBC Markets",
-      "lead_story": false,
+      "lead_story": true,
       "summary_points": [
         "Chińska firma taksówkarska powietrzna Ehang otrzymała w środę certyfikat przewoźnika lotniczego ze Sri Lanki, pierwszy poza Chinami.",
         "PEKIN — Sri Lanka, która właśnie pobiła własny rekord w turystyce, ma stać się pierwszym krajem, który umożliwi zwiedzanie autonomicznymi taksówkami powietrznymi.",
@@ -2212,6 +1980,35 @@
         "Według władz lotniczych Sri Lanki i spółki Ehang ten wyspiarski kraj u wybrzeży Indii przyznał w środę chińskiej firmie Ehang certyfikat operatora lotniczego – pierwszy poza Chinami. Sri Lanka testowała pojazdy i w zeszłym miesiącu odbyła lot bez pilota z urzędnikami rządowymi.",
         "Do końca czerwca w regionie turystycznym Sigiriya zacznie działać około sześć taksówek powietrznych Ehang, powiedziała CNBC Daminda Rambukwella, dyrektor generalna lotnictwa cywilnego i dyrektor naczelna Urzędu Lotnictwa Cywilnego Sri Lanki.",
         "Jeśli wszystko pójdzie dobrze, powiedział, że elektryczne pojazdy pionowego startu i lądowania, czyli eVTOL, zostaną rozszerzone na dwa inne obszary turystyczne na Sri Lance, przy czym oczekuje się, że statki powietrzne znajdą wzmiankę w budżecie krajowym na 2028 r., co będzie oznaczać wsparcie rządowe."
+      ]
+    },
+    {
+      "id": "rynki-3-179867",
+      "entity_tag": "Rynek Kapitałowy",
+      "sector": "Giełda & Inwestycje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Znaczenie dla portfela: Pozytywny impuls fundamentalny dla Rynek Kapitałowy (Giełda & Inwestycje) — wspiera sentyment popytowy w sektorze.",
+      "key_metrics": [],
+      "title": "Inflacja nie odpuszcza, kredyty biją rekordy, giełda świętuje",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "06:00",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/inflacja-nie-odpuszcza-kredyty-bija-rekordy-gielda-swietuje-9244978.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://galeria.bankier.pl/p/3/c/81b9228b8157a7-948-568-128-0-3840-2304.jpg",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie.",
+        "Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
+        "Wydarzenie sklasyfikowano w sektorze: Giełda & Inwestycje (wpływ: HIGH)."
+      ],
+      "extended_paragraphs": [
+        "Utrzymująca się inflacja, rekordowy rynek kredytów hipotecznych i udany rok na giełdzie. Oto podsumowanie najważniejszych wydarzeń gospodarczych ostatniego tygodnia 2026 roku.",
+        "Kontekst sektorowy (Giełda & Inwestycje — Rynek Kapitałowy): Przewaga czynników wzrostowych i pozytywnych danych w komunikacie."
       ]
     },
     {
@@ -2283,38 +2080,6 @@
       ]
     },
     {
-      "id": "rynki-7-82c9bc",
-      "entity_tag": "PGE (GPW: PGE)",
-      "sector": "Energetyka",
-      "market_impact": "HIGH",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Znaczenie dla portfela: Informacja sprawozdawcza dla obserwujących PGE (GPW: PGE) (Energetyka) (kluczowe liczby: 1,06 mld zł, 1,063 mld zł) bez bezpośredniego szoku wycenowego.",
-      "key_metrics": [
-        "1,06 mld zł",
-        "1,063 mld zł"
-      ],
-      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "16:10",
-      "source": "Bankier Giełda",
-      "source_url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
-      "image_url": "https://galeria.bankier.pl/p/8/1/08252fd03b8490-710-569-101-0-3058-2450.jpg",
-      "image_source": "Fot. / Źródło: Bankier Giełda",
-      "lead_story": false,
-      "summary_points": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji.",
-        "Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kluczowe wartości wskazane w publikacji: 1,06 mld zł, 1,063 mld zł."
-      ],
-      "extended_paragraphs": [
-        "PKP Cargo zawarło z PGE Energetyka Kolejowa umowę kompleksową sprzedaży energii elektrycznej i świadczenia usługi dystrybucji. Szacowana wartość umowy za dwuletni okres wynosi ok. 1,063 mld zł netto - podało PKP Cargo w komunikacie.",
-        "Kontekst sektorowy (Energetyka — PGE (GPW: PGE)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 1,06 mld zł, 1,063 mld zł."
-      ]
-    },
-    {
       "id": "rynki-8-f59d70",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
@@ -2349,7 +2114,7 @@
       ]
     },
     {
-      "id": "rynki-3-793883",
+      "id": "rynki-5-793883",
       "entity_tag": "Rynek Kapitałowy",
       "sector": "Giełda & Inwestycje",
       "market_impact": "MEDIUM",
@@ -2378,7 +2143,7 @@
       ]
     },
     {
-      "id": "rynki-5-795334",
+      "id": "rynki-7-795334",
       "entity_tag": "Wall Street (USA)",
       "sector": "Rynki Globalne",
       "market_impact": "MEDIUM",
@@ -2404,6 +2169,37 @@
       "extended_paragraphs": [
         "Amerykańskie giełdy zakończyły czwartkową, ostatnią w tym roku, sesję na minusach, a indeks S&P 500 zanotował czwartą spadkową sesję z rzędu. W skali całego 2026 roku główne indeksy osiągnęły dodatnie stopy zwrotu, chociaż były one najniższe w ostatnich kilku latach.",
         "Kontekst sektorowy (Rynki Globalne — Wall Street (USA)): Informacja o charakterze równoważnym lub sprawozdawczym."
+      ]
+    },
+    {
+      "id": "rynki-1-11575d",
+      "entity_tag": "PKO BP (GPW: PKO)",
+      "sector": "Bankowość",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Wpływ na kapitał: Czynnik równowagi dla kosztu kredytu, rentowności obligacji skarbowych oraz wyceny PKO BP (GPW: PKO) (kluczowe liczby: 10 tys.).",
+      "key_metrics": [
+        "10 tys."
+      ],
+      "title": "PKO BP otworzyło 10 tys. rachunków OKI w ciągu pierwszych pięciu godzin",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "20:30",
+      "source": "Bankier Giełda",
+      "source_url": "https://www.bankier.pl/wiadomosc/pko-bp-otworzylo-10-tys-rachunkow-oki-w-ciagu-pierwszych-pieciu-godzin-9245041.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Gielda",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+      "image_source": "Fot. / Źródło: Bankier Giełda",
+      "lead_story": false,
+      "summary_points": [
+        "PKO BP otworzyło 10 tys. rachunków OKI w ciągu pierwszych pięciu godzin od uruchomienia oferty Osobistych Kont Inwestycyjnych - poinformował bank na swoim koncie X.",
+        "Obszar tematyczny: Bankowość (PKO BP (GPW: PKO)).",
+        "Kluczowe wartości wskazane w publikacji: 10 tys.."
+      ],
+      "extended_paragraphs": [
+        "PKO BP otworzyło 10 tys. rachunków OKI w ciągu pierwszych pięciu godzin od uruchomienia oferty Osobistych Kont Inwestycyjnych - poinformował bank na swoim koncie X.",
+        "Kontekst sektorowy (Bankowość — PKO BP (GPW: PKO)): Informacja o charakterze równoważnym lub sprawozdawczym. Kluczowe wskaźniki i liczby przytoczone w depeszy to: 10 tys.."
       ]
     }
   ]

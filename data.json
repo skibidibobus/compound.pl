@@ -3,7 +3,7 @@
     "title": "compound.pl — Rynki, Gospodarka, Technologia i Świat",
     "domain": "compound.pl",
     "edition": "#2027.002",
-    "last_updated": "2027-01-02 07:21",
+    "last_updated": "2027-01-02 14:42",
     "ai_status": "Silnik Faktograficzny Zero-Hallucination + Neural Translator EN→PL",
     "polish_articles_count": 18,
     "foreign_translated_count": 20,
@@ -81,16 +81,16 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": "$46,945",
-      "change": "-4.75%",
+      "price": "$46,791",
+      "change": "-4.39%",
       "is_positive": false
     },
     {
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "group": "crypto",
-      "price": "$1,527",
-      "change": "-4.39%",
+      "price": "$1,512",
+      "change": "-5.89%",
       "is_positive": false
     },
     {
@@ -1165,7 +1165,75 @@
   ],
   "makro": [
     {
-      "id": "makro-4-05f530",
+      "id": "makro-2-f4ff54",
+      "entity_tag": "NBP / RPP",
+      "sector": "Polityka Pieniężna",
+      "market_impact": "HIGH",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "investor_takeaway": "Wpływ na kapitał: Sygnał ostrożności dla ekspozycji na sektor finansowy i stopy procentowe.",
+      "key_metrics": [],
+      "title": "Konflikt na Bliskim Wschodzie może przybliżyć świat do recesji – ostrzega ekonomista",
+      "original_title": "Middle East conflict could tip world closer to recession, economist warns",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "10:51",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "image_source": "Fot. / Źródło: BBC Business",
+      "lead_story": true,
+      "summary_points": [
+        "Wyższe koszty energii i oprocentowanie kredytów hipotecznych będą „prawie nieuniknione”, jeśli ostatnia eskalacja między USA, Izraelem i Iranem będzie się utrzymywać, mówi Mohamed El-Erian.",
+        "Źródło zdjęcia, Reuters Autor: Cachella Smith Opublikowano 2 stycznia 2027 r., 10:49 GMT Zaktualizowano 3 godziny temu Ostatnia eskalacja między Stanami Zjednoczonymi, Izraelem i Iranem zwiększy presję na koszty życia i spowoduje ryzyko, że światowa gospodarka będzie bliżej recesji, twierdzi ekonomista.",
+        "Mohamed El-Erian, profesor w The Wharton School na Uniwersytecie Pensylwanii i doradca ubezpieczyciela Allianz, podkreślił, że będzie to trzeci szok energetyczny w ciągu sześciu lat, a jego następstwem będzie presja na taryfy i stopy procentowe."
+      ],
+      "extended_paragraphs": [
+        "Wyższe koszty energii i oprocentowanie kredytów hipotecznych będą „prawie nieuniknione”, jeśli ostatnia eskalacja między USA, Izraelem i Iranem będzie się utrzymywać, mówi Mohamed El-Erian.",
+        "Źródło zdjęcia, Reuters Autor: Cachella Smith Opublikowano 2 stycznia 2027 r., 10:49 GMT Zaktualizowano 3 godziny temu Ostatnia eskalacja między Stanami Zjednoczonymi, Izraelem i Iranem zwiększy presję na koszty życia i spowoduje ryzyko, że światowa gospodarka będzie bliżej recesji, twierdzi ekonomista.",
+        "Mohamed El-Erian, profesor w The Wharton School na Uniwersytecie Pensylwanii i doradca ubezpieczyciela Allianz, podkreślił, że będzie to trzeci szok energetyczny w ciągu sześciu lat, a jego następstwem będzie presja na taryfy i stopy procentowe.",
+        "W programie Today BBC Radio 4 El-Erian powiedział: „To, co na pewno się wydarzy, to większa presja na koszty życia, wynikająca z wyższych kosztów energii, wyższych oprocentowania kredytów hipotecznych i wyższej inflacji.",
+        "Aktualizacje na żywo: USA i Izrael rozpoczynają falę ataków na Iran, podczas gdy Teheran bierze odwet atakami"
+      ]
+    },
+    {
+      "id": "makro-5-ec48df",
+      "entity_tag": "Unia Europejska",
+      "sector": "Gospodarka & Regulacje",
+      "market_impact": "HIGH",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Gospodarka & Regulacje” (kluczowe liczby: 13 mld euro, 12,7 mld euro, 60 mld zł) wspierający aktywność gospodarczą i siłę nabywczą.",
+      "key_metrics": [
+        "13 mld euro",
+        "12,7 mld euro",
+        "60 mld zł"
+      ],
+      "title": "Niemal 13 mld euro dla Polski. Ostatni przelew z KPO",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "12:01",
+      "source": "PolsatNews Biznes",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-23/niemal-13-mld-euro-dla-polski-ostatni-przelew-z-kpo/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/4v/4vnnhkdr941decycbk96cnterx46xnwo.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Biznes",
+      "lead_story": false,
+      "summary_points": [
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy.",
+        "Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO!",
+        "- przekazała minister funduszy i polityki regionalnej Agnieszka Bartol."
+      ],
+      "extended_paragraphs": [
+        "Komisja Europejska wypłaciła Polsce 12,7 mld euro w ramach ostatniej płatności z Krajowego Planu Odbudowy. Przed chwilą do Polski trafiło blisko 60 mld zł - rekordowa płatność z KPO! - przekazała minister funduszy i polityki regionalnej Agnieszka Bartol. Część docelowej kwoty została jednak zatrzymana ze względu na zaległości Polski w modernizacji portów.",
+        "Komisja Europejska wypłaciła Polsce ostatnią transzę środków z Krajowego Planu Odbudowy. Siódmy przelew został pomniejszony w związku z zaległościami przy modernizacji portów , jego kwota wyniosła 12,7 mld euro, czyli niecałe 60 mld zł.",
+        "Komisja Europejska podała w komunikacie, że \"łączna kwota wypłat w ramach polskiego planu jest zbliżona do 100 proc. łącznej alokacji dla tego kraju \".",
+        "Według KE Polska nie osiągnęła jednej z wartości docelowej związanej z modernizacją portów . W związku z tym wypłata części kwoty docelowej została wstrzymana. Podobna sytuacja spotkała Chorwacje i Węgry. Wszystkie trzy kraje mają dwa miesiące na przedstawienie uwag.",
+        "\"Jeżeli Komisja, na podstawie uwag i potencjalnie dodatkowych dowodów przedstawionych przez Chorwację, Węgry i Polskę, zmieni swoje wnioski, całość lub część zatrzymanej kwoty może zostać wypłacona na późniejszym etapie \" - podano w komunikacie."
+      ]
+    },
+    {
+      "id": "makro-7-05f530",
       "entity_tag": "USA & Bezpieczeństwo",
       "sector": "Geopolityka",
       "market_impact": "HIGH",
@@ -1186,7 +1254,7 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": true,
+      "lead_story": false,
       "summary_points": [
         "Eksperci twierdzą, że opłaty mogą zakłócić sektor motoryzacyjny w Ameryce Północnej – drugi co do wielkości na świecie po Chinach.",
         "Prezydent Donald Trump podniósł amerykańskie cła na kanadyjskie pojazdy o kolejne 10%, co oznacza eskalację wojny handlowej między obydwoma krajami.",
@@ -1201,71 +1269,7 @@
       ]
     },
     {
-      "id": "makro-6-e49bdb",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Pozytywny sygnał z obszaru „Makroekonomia” wspierający aktywność gospodarczą i siłę nabywczą.",
-      "key_metrics": [],
-      "title": "Dlaczego USA zakazały chińskim samochodom?",
-      "original_title": "Why has the US banned Chinese cars?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "15:16",
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-      "image_source": "Fot. / Źródło: BBC Business",
-      "lead_story": false,
-      "summary_points": [
-        "Czy chińskie samochody są bardziej zaawansowane od tych produkowanych w USA, czy też dzięki dotacjom państwowym są tańsze?",
-        "Źródło zdjęcia, BYD Tytuł zdjęcia: BYD Shark to rywal dla pick-upów takich jak Ford Ranger Prezydent Donald Trump podpisał jeden z najważniejszych od dziesięcioleci aktów prawnych dotyczących przemysłu samochodowego, zakazujący sprzedaży chińskich samochodów w USA do 2042 roku.",
-        "Następuje to po miesiącach kampanii prowadzonych przez amerykańskich prawodawców, którzy argumentowali, że krajowe przedsiębiorstwa należy chronić przed „zdarzeniem na poziomie wyginięcia” powodowanym przez chińskich producentów, takich jak BYD."
-      ],
-      "extended_paragraphs": [
-        "Czy chińskie samochody są bardziej zaawansowane od tych produkowanych w USA, czy też dzięki dotacjom państwowym są tańsze?",
-        "Źródło zdjęcia, BYD Tytuł zdjęcia: BYD Shark to rywal dla pick-upów takich jak Ford Ranger",
-        "Prezydent Donald Trump podpisał jeden z najważniejszych od dziesięcioleci aktów prawnych dotyczących przemysłu samochodowego, zakazujący sprzedaży chińskich samochodów w USA do 2042 roku.",
-        "Następuje to po miesiącach kampanii prowadzonych przez amerykańskich prawodawców, którzy argumentowali, że krajowe przedsiębiorstwa należy chronić przed „zdarzeniem na poziomie wyginięcia” powodowanym przez chińskich producentów, takich jak BYD.",
-        "Prawo dotyczy także samochodów z Korei Północnej, Iranu i Rosji, choć chiński przemysł samochodowy jest zdecydowanie największy."
-      ]
-    },
-    {
-      "id": "makro-1-87763c",
-      "entity_tag": "Gospodarka & Makro",
-      "sector": "Makroekonomia",
-      "market_impact": "MEDIUM",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
-      "key_metrics": [],
-      "title": "Węgrzy planują przyjąć euro. Minister finansów wskazał datę",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "11:01",
-      "source": "PolsatNews Biznes",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/wegrzy-planuja-przyjac-euro-minister-finansow-wskazal-date/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/cc/cc53aznb4bfh8s47dfrknoakwvswcc9h.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Biznes",
-      "lead_story": false,
-      "summary_points": [
-        "Węgry mogą przyjąć euro już w 2032 roku - przekazał węgierski minister finansów Andras Karman.",
-        "Zapowiedział, że rząd dokona niebawem przeglądu kroków niezbędnych do przystąpienia do strefy euro.",
-        "Dopiero wtedy będziemy mogli określić, kiedy będzie to dla nas właściwe i optymalne - dodał Karman."
-      ],
-      "extended_paragraphs": [
-        "Węgry mogą przyjąć euro już w 2032 roku - przekazał węgierski minister finansów Andras Karman. Zapowiedział, że rząd dokona niebawem przeglądu kroków niezbędnych do przystąpienia do strefy euro. Dopiero wtedy będziemy mogli określić, kiedy będzie to dla nas właściwe i optymalne - dodał Karman.",
-        "Minister finansów Węgier Andras Karman stwierdził w opublikowanym wywiadzie dla tygodnika \"HVG\", że euro mogłoby stać się oficjalnym środkiem płatniczym na Węgrzech już w 2032 roku .",
-        "Karman zapowiedział, że rząd oraz Narodowy Bank Węgier dokonają w przyszłym roku przeglądu kroków niezbędnych do przystąpienia do mechanizmu ERM II . Jest to unijny mechanizm kursów walutowych, który wiąże kurs walut krajów spoza strefy euro z walutą wspólnotową i stanowi etap przejściowy przed przyjęciem euro.",
-        "Minister stwierdził też, że władze opracują w 2027 roku harmonogram wprowadzenia na Węgrzech euro .",
-        "\"Dopiero wtedy będziemy mogli określić, kiedy przystąpienie do mechanizmu kursowego ERM II byłoby dla nas właściwe i optymalne\" - podkreślił. Karman zaznaczył, że wejście do strefy euro do 1 stycznia 2032 roku jest \"możliwe\", biorąc pod uwagę, że Węgry zobowiązały się do spełnienia kryteriów niezbędnych do przyjęcia wspólnej waluty do 2030 roku."
-      ]
-    },
-    {
-      "id": "makro-2-feb80e",
+      "id": "makro-6-feb80e",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "MEDIUM",
@@ -1301,7 +1305,7 @@
       ]
     },
     {
-      "id": "makro-3-6614ed",
+      "id": "makro-1-6614ed",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1333,7 +1337,7 @@
       ]
     },
     {
-      "id": "makro-5-84ca8d",
+      "id": "makro-3-84ca8d",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
@@ -1369,38 +1373,35 @@
       ]
     },
     {
-      "id": "makro-7-9b3b9f",
+      "id": "makro-4-dc150b",
       "entity_tag": "Gospodarka & Makro",
       "sector": "Makroekonomia",
       "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Rosnąca presja regulacyjna lub kosztowa w obszarze „Makroekonomia” (kluczowe liczby: 4%, 22%) — istotne dla ochrony realnej wartości kapitału.",
-      "key_metrics": [
-        "4%",
-        "22%"
-      ],
-      "title": "Od Gucciego do Lululemona: jak błąd szefa może zaszkodzić firmie",
-      "original_title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Dla przedsiębiorców i oszczędzających: Istotny punkt odniesienia w segmencie „Makroekonomia” (Gospodarka & Makro) przy planowaniu budżetu i inwestycji.",
+      "key_metrics": [],
+      "title": "How Pepsi lost its fizz in the soda wars",
+      "original_title": "How Pepsi lost its fizz in the soda wars",
       "is_foreign": true,
       "lang": "EN",
-      "time": "12:06",
+      "time": "01:07",
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg",
       "image_source": "Fot. / Źródło: BBC Business",
       "lead_story": false,
       "summary_points": [
-        "Źle ocenione uwagi liderów firm mogą wywołać reakcję, której usunięcie wymaga czasu.",
-        "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy” W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
-        "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin."
+        "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "It is a common refrain for waiters and bartenders across the US, as many American soft drink fans have a strong preference when it comes to cola.",
+        "While Pepsi's version has long trailed its iconic red rival in the US, its North American business has been doing particularly poorly of late."
       ],
       "extended_paragraphs": [
-        "Źle ocenione uwagi liderów firm mogą wywołać reakcję, której usunięcie wymaga czasu.",
-        "Podpis pod rysunkiem, Obejrzyj: Szef firmy-matki Gucci twierdzi, że doją klientów „jak krowy”",
-        "W materiale, który wyciekł do mediów społecznościowych, Luca de Meo, dyrektor naczelny Kering, nazwał wydających dużo klientów Gucci „szalonymi”, których należy doić „jak krowy”.",
-        "Jego uwagi wywołały oburzenie, zmuszając de Meo do publicznych przeprosin. Jednak jego mea culpa nie wystarczyła, aby cena akcji Keringa spadła o 4%.",
-        "Nie wiadomo, czy kontrowersje jeszcze bardziej osłabią spadającą sprzedaż Gucci – w 2025 r. spadła ona o 22%."
+        "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "It is a common refrain for waiters and bartenders across the US, as many American soft drink fans have a strong preference when it comes to cola.",
+        "While Pepsi's version has long trailed its iconic red rival in the US, its North American business has been doing particularly poorly of late.",
+        "In a major blow, it will no longer be on tap at KFC's 3,700 American outlets from January - having lost its spot to Coca-Cola.",
+        "Analysts say the 128-year-old brand is in trouble as it faces the loss of major contracts, a shift in consumer habits thanks to weight loss drugs and households struggling with greater cost of living pressures."
       ]
     }
   ],
@@ -1450,7 +1451,7 @@
         "3 mld dolarów",
         "875 milionów dolarów"
       ],
-      "title": "Rząd wciska jeszcze jeden udział startupowi przed 2027 rokiem",
+      "title": "Rząd wciska jeszcze jeden udział w startupie przed 2027 rokiem",
       "original_title": "The government squeezes in one more startup stake before 2027",
       "is_foreign": true,
       "lang": "EN",
@@ -1461,50 +1462,50 @@
       "image_source": "Fot. / Źródło: TechCrunch",
       "lead_story": false,
       "summary_points": [
-        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę przejąć nawet 10% tego ruchu.",
+        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
         "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie.",
         "Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym."
       ],
       "extended_paragraphs": [
-        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę przejąć nawet 10% tego ruchu.",
+        "FAA już płaci temu start-upowi zajmującemu się sztuczną inteligencją za pomoc w rozwikłaniu ruchu lotniczego, a teraz ma szansę na posiadanie nawet 10% tego ruchu.",
         "Rząd wcisnął jeszcze jeden udział w startupie przed 2027 r. Connie Loizos 16:27 PST · 31 grudnia 2026 r. Wraz z końcem roku 2026 rząd przygotowuje ostatni udział w startupie. Federalna Administracja Lotnicza poinformowała w czwartek, że uzyskała nakaz w Air Space Intelligence, bostońskiej firmie, której oprogramowanie AI pomaga zarządzać ruchem lotniczym.",
         "Według dziennika The Wall Street Journal, który jako pierwszy poinformował o transakcji, nakaz obejmuje do 10% udziałów w spółce. To nic nie kosztuje z góry, a agencja nie jest zobowiązana do korzystania z niego. Administrator FAA Bryan Bedford powiedział, że umowa zapewnia podatnikom „możliwość udziału w przyszłej wartości” stworzonej przez tę technologię.",
         "Firma (obecnie należąca do ASI) została założona w 2018 r. i posiada wsparcie typu venture: Andreessen Horowitz poprowadził serię B w 2023 r., a w październiku Spark Capital poprowadził serię C o wartości 325 mln dolarów i wycenie na 3 mld dolarów. Craft Ventures, spółki zależne Citadel Securities i inne firmy również dołączyły do ​​tej rundy.",
-        "Część z tych inwestorów ma powiązania z administracją. Marc Andreessen zasiada w Prezydenckiej Radzie Doradców ds. Nauki i Technologii i zarówno on, jak i współzałożyciel Ben Horowitz przekazali datki prezydentowi Trumpowi. Scott Kupor, były partner zarządzający firmy, prowadzi Biuro Zarządzania Personelem. David Sacks, który jest współzałożycielem firmy Craft, był szefem AI Białego Domu i królem kryptowalut, a obecnie jest współprzewodniczącym tej samej rady naukowej."
+        "Część z tych inwestorów ma powiązania z administracją. Marc Andreessen zasiada w Prezydenckiej Radzie Doradców ds. Nauki i Technologii i zarówno on, jak i współzałożyciel Ben Horowitz przekazali datki prezydentowi Trumpowi. Scott Kupor, były partner zarządzający firmy, prowadzi Biuro Zarządzania Personelem. David Sacks, który jest współzałożycielem Craft, był szefem AI Białego Domu i królem kryptowalut, a obecnie jest współprzewodniczącym tej samej rady naukowej."
       ]
     },
     {
-      "id": "tech-1-c25eaa",
-      "entity_tag": "Sektor AI",
-      "sector": "Sztuczna Inteligencja",
+      "id": "tech-1-3b624c",
+      "entity_tag": "Technologia & Innowacje",
+      "sector": "Sektor Tech",
       "market_impact": "LOW",
       "sentiment": "positive",
       "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) (kluczowe liczby: 20%) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Technologia & Innowacje (Sektor Tech) (kluczowe liczby: 12 milionów) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [
-        "20%"
+        "12 milionów"
       ],
-      "title": "Niemcy nauczyli robota tego, czego brakuje wielu ludziom",
+      "title": "Nowy gatunek „ślepego węża” ukrywał się w muzeach od 1902 roku. Odkrycie Siphonops maria w Brazylii porządkuje drzewo ewolucyjne płazów",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "05:00",
+      "time": "14:05",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/robot-ai-ocena-wlasnych-mozliwosci",
-      "image_url": "https://konto.chip.pl/uploads/2026/11/robot-ai-ocena-wlasnych-mozliwosci-2-1600x900.jpg",
+      "source_url": "https://www.chip.pl/2027/01/nowy-gatunek-slepego-weza-ukrywal-sie-w-muzeach-od-1902-roku-odkrycie-siphonops-maria-w-brazylii-porzadkuje-drzewo-ewolucyjne-plazow",
+      "image_url": "https://konto.chip.pl/uploads/2027/01/maria-caecilian-blind-snake.webp",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Jeśli regularnie korzystacie z modeli sztucznej inteligencji pokroju ChatGPT czy Gemini, to zapewne nie raz spotkaliście się z sytuacją, w której te z ogromną pewnością siebie opowiadały kompletne bzdury.",
-        "Przy chatbocie to po prostu irytujące, ale co jeśli podobny mechanizm odpowiada za ruchy kilkudziesięciokilogramowej maszyny, która pracuje tuż obok nas?",
-        "Zespół Ralfa Römera i prof. Angeli Schoellig skupił się na zdolności sztucznej inteligencji do oceny własnych kompetencji."
+        "Brak dostępu do historycznych okazów przechowywanych w europejskich muzeach od czasów kolonialnych pozostaje jedną z największych przeszkód dla badaczy bioróżnorodności z Globalnego Południa, którzy często nie mogą zweryfikować gatunków występujących we własnych krajach.",
+        "Przekonał się o tym zespół brazylijskich biologów, który podczas rewizji systematyki beznogich płazów natrafił na dwie kolejne, prawdopodobnie nieopisane jeszcze linie ewolucyjne […] Mimo tych trudności zespół opisał na łamach czasopisma Zoological Journal zupełnie nowy gatunek płaza beznogiego, który przez ponad 120 lat ukrywał się na widoku w zbiorach muzealnych, mylnie klasyfikowany jako S.",
+        "Holotyp Siphonops maria zebrano w 2015 roku w Parku Narodowym Serra dos Órgãos w stanie Rio de Janeiro i przekazano do kolekcji MPEG."
       ],
       "extended_paragraphs": [
-        "Jeśli regularnie korzystacie z modeli sztucznej inteligencji pokroju ChatGPT czy Gemini, to zapewne nie raz spotkaliście się z sytuacją, w której te z ogromną pewnością siebie opowiadały kompletne bzdury. Przy chatbocie to po prostu irytujące, ale co jeśli podobny mechanizm odpowiada za ruchy kilkudziesięciokilogramowej maszyny, która pracuje tuż obok nas? Wtedy robi się już nieciekawie, […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Naukowcy z Uniwersytetu Technicznego w Monachium postanowili podejść do rozwoju robotyki od nieco innej strony. Zespół Ralfa Römera i prof. Angeli Schoellig skupił się na zdolności sztucznej inteligencji do oceny własnych kompetencji. W efekcie robot może nie tylko rozpoznać sytuację, w której zwyczajnie nie powinien sobie ufać, ale też wykorzystać ją jako okazję do dalszej nauki.",
-        "Roboty przemysłowe od dekad potrafią przerywać pracę w obliczu konkretnie określonego zagrożenia, więc sama zdolność do zatrzymania maszyny nie jest tutaj żadną nowością. W klasycznej automatyce inżynierowie muszą jednak zdefiniować warunki, w których powinno do tego dojść. Niemieccy naukowcy chcą z kolei, żeby sztuczna inteligencja sama rozpoznawała sytuacje wykraczające poza jej kompetencje i to nawet jeśli człowiek wcześniej nie przewidział konkretnego scenariusza.",
-        "Czytaj też: Mieści się w kontenerze i wypuszcza rój dronów. USA mają robota bojowego rodem z filmu",
-        "Badacze korzystają w tym celu z modeli VLA (Vision-Language-Action), które na podstawie poleceń językowych oraz obrazu z kamer generują ruchy robota. Ogromne znaczenie ma tutaj czas reakcji i stąd zainteresowanie naukowców stosunkowo niewielkimi modelami językowo-wizyjnymi pokroju PaliGemma od Google. Do oceny niepewności badacze wykorzystują z kolei m.in. różnice między przewidywaniami dwóch niezależnie wytrenowanych modeli. Im bardziej rozbieżne są ich przewidywania dotyczące ruchu, tym większe podstawy ma system, żeby zakwestionować poprawność planowanego działania."
+        "Brak dostępu do historycznych okazów przechowywanych w europejskich muzeach od czasów kolonialnych pozostaje jedną z największych przeszkód dla badaczy bioróżnorodności z Globalnego Południa, którzy często nie mogą zweryfikować gatunków występujących we własnych krajach. Przekonał się o tym zespół brazylijskich biologów, który podczas rewizji systematyki beznogich płazów natrafił na dwie kolejne, prawdopodobnie nieopisane jeszcze linie ewolucyjne […]",
+        "Mimo tych trudności zespół opisał na łamach czasopisma Zoological Journal zupełnie nowy gatunek płaza beznogiego, który przez ponad 120 lat ukrywał się na widoku w zbiorach muzealnych, mylnie klasyfikowany jako S. hardyi . Holotyp Siphonops maria zebrano w 2015 roku w Parku Narodowym Serra dos Órgãos w stanie Rio de Janeiro i przekazano do kolekcji MPEG. Maciel od razu zwrócił uwagę na odmienną liczbę pierścieni na ciele oraz inne uzębienie zwierzęcia, a sekwencjonowanie wybranych genów potwierdziło, że jest to odrębna linia ewolucyjna.",
+        "Gdy w 2018 i 2022 roku badacz odwiedził Muzeum Historii Naturalnej w Paryżu oraz Muzeum Narodowe w Rio de Janeiro, odkrył tam kolejne okazy nowego gatunku błędnie oznaczone jako S. hardyi – najstarszy z nich pochodził z Serra dos Órgãos z 1902 roku. Obok analiz genetycznych i porównań anatomii zewnętrznej naukowcy wykorzystali mikrotomografię komputerową wysokiej rozdzielczości (microCT), uzyskując trójwymiarowe obrazy szkieletów. Ujawniły one subtelne różnice w budowie czaszki, stanowiące ostateczny dowód odrębności gatunku.",
+        "Siphonops maria należy do grupy płazów beznogich (nazywanych potocznie „ślepymi wężami” od łacińskiego słowa caecus – ślepy), które mimo wężowatego kształtu ciała są bliskimi krewnymi żab i salamander. Większość życia spędzają pod ziemią, posługując się w nawigacji wyspecjalizowanymi narządami zmysłów na głowie, ponieważ ich niewielkie, zredukowane oczy zapewniają jedynie ograniczone widzenie.",
+        "Nazwa gatunkowa upamiętnia w pierwszej kolejności konkretną kobietę – Marię, jedną z jedenastu zniewolonych osób, które w latach 1861–1874 zasadziły ponad 100 tysięcy drzew w lesie Tijuca, tworząc największy na świecie odtworzony las miejski. Jak podkreśla Maciel, wybór ten stał się jednocześnie hołdem dla wszystkich Brazylijek – w kraju żyje bowiem ponad 12 milionów kobiet noszących to imię – oraz próbą zwrócenia uwagi opinii publicznej na wyjątkowo słabo poznaną grupę zwierząt, którą nawet specjaliści tacy jak prof. Toledo widują w naturze niezwykle rzadko."
       ]
     },
     {
@@ -1534,105 +1535,105 @@
       "extended_paragraphs": [
         "Łatwiej powiedzieć, niż zrobić, aby zrezygnować z mediów społecznościowych. Jeśli jednak masz już dość swoich kanałów i nie jesteś gotowy, aby całkowicie zrezygnować z mediów społecznościowych, możesz podjąć kroki, aby odzyskać swój kanał i sprawić, by znów działał dla Ciebie.",
         "Jak odzyskać kontrolę nad swoim kanałem, jeśli pozostajesz przy mediach społecznościowych Aisha Malik 10:00 PST · 1 stycznia 2027 r. Łatwiej powiedzieć, niż zrobić, zrezygnować z mediów społecznościowych. Jeśli jednak masz już dość swoich kanałów i nie jesteś gotowy, aby całkowicie zrezygnować z mediów społecznościowych, możesz podjąć kroki, aby odzyskać swoje kanały na swoich ulubionych platformach.",
-        "Przez lata giganci mediów społecznościowych kontrolowali to, co użytkownicy widzieli w swoich kanałach. Chociaż ludzie mogli śledzić konta, dodawać posty lub ukrywać treści, które im się nie podobały, algorytmy rekomendacji kontrolowały to, co im się wyświetlało. Teraz platformy społecznościowe oddają część swojej władzy, umożliwiając użytkownikom personalizację algorytmów za pomocą sztucznej inteligencji.",
+        "Przez lata giganci mediów społecznościowych kontrolowali to, co użytkownicy widzieli w swoich kanałach. Chociaż ludzie mogli obserwować konta, dodawać posty lub ukrywać treści, które im się nie podobały, algorytmy rekomendacji kontrolowały to, co im się wyświetlało. Teraz platformy społecznościowe oddają część swojej władzy, umożliwiając użytkownikom personalizację algorytmów za pomocą sztucznej inteligencji.",
         "Oprócz tradycyjnych przycisków „Nie interesuje mnie” aplikacje takie jak Threads, Instagram, Bluesky i TikTok wprowadziły narzędzia, które pozwalają użytkownikom trenować własne algorytmy i wpływać na to, co pojawia się w ich kanałach.",
         "Ta zmiana odzwierciedla ewolucję sposobu działania systemów rekomendacji. Kanały mediów społecznościowych odchodzą od uniwersalnego kanału telewizyjnego na rzecz czegoś bardziej przypominającego usługę przesyłania strumieniowego, w której użytkownicy mogą dostosowywać rekomendacje do swoich zainteresowań i mieć większą kontrolę nad tym, co widzą."
       ]
     },
     {
-      "id": "tech-3-42250d",
+      "id": "tech-3-f3acd4",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "Mimo braku pola magnetycznego ten metal robi coś niespodziewanego. Fizyczny paradoks zmieni przyszłość technologii",
+      "title": "Naukowcy z Google odwrócili kwantowe mieszanie informacji. 49 kubitów posłużyło jako precyzyjny czujnik",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "19:56",
+      "time": "13:03",
       "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/metal-magnetyzm-falowy-wlasciwosci",
-      "image_url": "https://konto.chip.pl/uploads/2025/06/magnetyzm-mit.jpg",
+      "source_url": "https://www.chip.pl/2027/01/naukowcy-z-google-odwrocili-kwantowe-mieszanie-informacji-49-kubitow-posluzylo-jako-precyzyjny-czujnik",
+      "image_url": "https://konto.chip.pl/uploads/2026/11/komputery-kwantowe-nadprzewodzacy-kubit-tls.jpg",
       "image_source": "Fot. / Źródło: Chip.pl Tech",
       "lead_story": false,
       "summary_points": [
-        "Krzemek europu znalazł się w centrum zainteresowania naukowców, którzy doszli do sensacyjnych wniosków.",
-        "Bo choć mogłoby się wydawać, że magnes, który nie wytwarza zewnętrznego pola magnetycznego, nie powinien wpływać na ruch elektronów, to eksperymenty pokazały coś zgoła odmiennego.",
-        "O tym, czego się dowiedzieli, piszą na łamach Nature."
+        "Przekształcenie kontrolowanego odwracania czasu w protokół obrazowania o wysokiej rozdzielczości pozwoliło badaczom z Google Quantum AI oraz Unitary Foundation nie tylko odzyskać pozornie utraconą informację kwantową, lecz także zwiększyć czułość pomiarową i zrekonstruować dwuwymiarową mapę pola magnetycznego.",
+        "W publikacji zamieszczonej w serwisie preprintów arXiv zespół wykazał, że za pomocą macierzy 49 nadprzewodzących kubitów w układzie […] powrót Tech Testy Moto Nauka Publicystyka Grafika wygenerowana z pomocą AI Chcesz czytać więcej treści jak „ Naukowcy z Google odwrócili kwantowe mieszanie informacji.",
+        "49 kubitów posłużyło jako precyzyjny czujnik \" ?"
       ],
       "extended_paragraphs": [
-        "Krzemek europu znalazł się w centrum zainteresowania naukowców, którzy doszli do sensacyjnych wniosków. Bo choć mogłoby się wydawać, że magnes, który nie wytwarza zewnętrznego pola magnetycznego, nie powinien wpływać na ruch elektronów, to eksperymenty pokazały coś zgoła odmiennego. O tym, czego się dowiedzieli, piszą na łamach Nature. Kluczowe jest w tym kontekście rozróżnienie magnetyzmu – […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Mimo braku pola magnetycznego ten metal robi coś niespodziewanego. Fizyczny paradoks zmieni przyszłość technologii \" ? Dodaj CHIP.pl do preferowanych źródeł w Google O tym, czego się dowiedzieli, piszą na łamach Nature . Kluczowe jest w tym kontekście rozróżnienie magnetyzmu – w którym momenty magnetyczne elektronów są uporządkowane w podobnym kierunku, dzięki czemu powstaje mierzalne pole magnetyczne – od antyferromagnetyzmu. W takim materiale sąsiadujące momenty magnetyczne ustawiają się przeciwnie do siebie, przez co ich oddziaływania wzajemnie się znoszą. Nie wykazuje on wtedy typowego zewnętrznego namagnesowania.",
-        "Czytaj też: Nawet w absolutnej ciemności światło ma coś do powiedzenia. Fizycy chcą z jego pomocą przeprojektować materiały",
-        "Nowe badania dotyczą jeszcze innego zjawiska: magnetyzmu p-falowego. W tym przypadku pierwszorzędne znaczenie ma zależność między kierunkiem ruchu elektronów a orientacją ich spinów, czyli właściwością kwantową, którą można w uproszczeniu porównać do wewnętrznego momentu magnetycznego cząstki. W idealnym stanie magnetyzmu p-falowego polaryzacja spinowa zmienia znak, gdy elektron porusza się w przeciwnym kierunku. Mimo braku wypadkowego namagnesowania materiał zachowuje uporządkowanie magnetyczne wpływające na jego właściwości elektroniczne.",
-        "Autorzy wspomnianych badań wzięli na tapet związek chemiczny europu i krzemu. Materiał ten wydaje się prosty pod względem składu, lecz jego zachowanie w bardzo niskich temperaturach okazało się wyjątkowo interesujące. W przedziale od minus 240 do minus 211 stopni Celsjusza momenty magnetyczne atomów europu układają się w spiralę. Poszczególne warstwy atomów zmieniają orientację magnetyczną, tworząc regularny wzór przypominający skręcone schody."
+        "Przekształcenie kontrolowanego odwracania czasu w protokół obrazowania o wysokiej rozdzielczości pozwoliło badaczom z Google Quantum AI oraz Unitary Foundation nie tylko odzyskać pozornie utraconą informację kwantową, lecz także zwiększyć czułość pomiarową i zrekonstruować dwuwymiarową mapę pola magnetycznego. W publikacji zamieszczonej w serwisie preprintów arXiv zespół wykazał, że za pomocą macierzy 49 nadprzewodzących kubitów w układzie […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Grafika wygenerowana z pomocą AI",
+        "Chcesz czytać więcej treści jak „ Naukowcy z Google odwrócili kwantowe mieszanie informacji. 49 kubitów posłużyło jako precyzyjny czujnik \" ? Dodaj CHIP.pl do preferowanych źródeł w Google W publikacji zamieszczonej w serwisie preprintów arXiv zespół wykazał, że za pomocą macierzy 49 nadprzewodzących kubitów w układzie 7 × 7 można skutecznie odwracać tzw. kwantowe mieszanie informacji ( quantum scrambling ), osiągając przy tym około 90 procent wydajności oczekiwanej w idealnym przypadku dla nieoddziałujących ze sobą kubitów.",
+        "Zjawisko to, wynikające z rozprzestrzeniania się i rozpraszania danych po całym układzie, stanowi poważne wyzwanie dla komputerów kwantowych przechowujących informacje w superpozycji stanów 0 i 1 – jednak sama natura mechaniki kwantowej sprawia, że proces ten pozostaje potencjalnie odwracalny.",
+        "Kluczem do pomiaru pola magnetycznego okazała się precyzyjna analiza niewielkich odchyleń podczas powrotu układu do stanu wyjściowego. Zaprogramowawszy nadprzewodzącą siatkę kubitów tak, by naśladowała dwuwymiarowy model Isinga w poprzecznym polu magnetycznym – standardowy schemat teoretyczny służący do badania magnetyzmu kwantowego – badacze zastosowali sekwencje ewolucji w przód i w tył w czasie. Każda z nich składała się z ośmiu kroków Trottera, czyli dyskretnych wycinków czasowych w symulacji kwantowej."
       ]
     },
     {
-      "id": "tech-5-124515",
-      "entity_tag": "Złoto (XAU/USD)",
-      "sector": "Surowce Szlachetne",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Złoto (XAU/USD) (Surowce Szlachetne) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
-      "key_metrics": [],
-      "title": "Koniec z nudnymi zegarkami żeglarskimi. Citizen stawia na szampański błysk i Eco-Drive",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "17:00",
-      "source": "Chip.pl Tech",
-      "source_url": "https://www.chip.pl/2027/01/koniec-z-nudnymi-zegarkami-zeglarskimi-citizen-stawia-na-szampanski-blysk-i-eco-drive",
-      "image_url": "https://konto.chip.pl/uploads/2027/01/citizen-endeavor-chrono-ca4792-4-1600x980.jpg",
-      "image_source": "Fot. / Źródło: Chip.pl Tech",
-      "lead_story": false,
-      "summary_points": [
-        "Jachty, statki i ogólnie morsko-marynistyczny klimat to bardzo wdzięczny temat do inspiracji przy tworzeniu zegarków.",
-        "Niestety, jak to czasem bywa, niektórzy projektanci wolą iść na łatwiznę, każąc nam zadowalać się granatową tarczą, masywnym bezelem i srebrną bransoletą z może jednym, bardziej sugestywnym detalem.",
-        "Japońska marka połączyła klasyczny, marynistyczny charakter z ciepłą, elegancką stylistyką i dodała do tego flagową technologię Eco-Drive."
-      ],
-      "extended_paragraphs": [
-        "Jachty, statki i ogólnie morsko-marynistyczny klimat to bardzo wdzięczny temat do inspiracji przy tworzeniu zegarków. Niestety, jak to czasem bywa, niektórzy projektanci wolą iść na łatwiznę, każąc nam zadowalać się granatową tarczą, masywnym bezelem i srebrną bransoletą z może jednym, bardziej sugestywnym detalem. Jasne, to nadal wygląda dobrze, jednak ciężko powiedzieć, by było w takich […]",
-        "powrót Tech Testy Moto Nauka Publicystyka Dodaj CHIP.pl jako preferowane źródło Częściej pojawimy się w Twoich wynikach wyszukiwania Google Inaczej jest z nowym Endeavor Chrono (CA4792-01P) od Citizena. Japońska marka połączyła klasyczny, marynistyczny charakter z ciepłą, elegancką stylistyką i dodała do tego flagową technologię Eco-Drive. Efekt robi wrażenie, choć wiadomo – za takie cacko trochę trzeba będzie zapłacić.",
-        "Tym, co od razu przyciąga wzrok w nowej propozycji Citizena, jest odważna gra kontrastów. Producent zamknął całość w sporej, 44-milimetrowej kopercie ze stali nierdzewnej pokrytej wykończeniem w odcieniu jasnego, żółtego złota. Charakteru dodaje jej piaskowany, obrotowy bezel z wyczuwalnym reliefem, który wprowadza do projektu nieco bardziej surową, narzędziową fakturę i przełamuje elegancję samej powłoki.",
-        "Oczywiście, najwięcej do zaoferowania ma sama tarcza, utrzymana w ciepłym, szampańskim odcieniu i ozdobiona delikatnym, falistym tłoczeniem nawiązującym do morskiej tematyki. Dla zachowania dobrej czytelności małe subtarcze chronografu wykonano w ciemnym, kontrastującym kolorze. W układzie znalazło się też dyskretne okienko datownika oraz wskaźnik czasu w formacie 12/24-godzinnym. Całość przykryto szafirowym szkłem, które w codziennym użytkowaniu znacznie lepiej radzi sobie z zarysowaniami niż tańsze szkło mineralne, wciąż spotykane w wielu przystępniejszych cenowo modelach.",
-        "Co ciekawe, Citizen nie zdecydował się tu na bransoletę, wybierając zamiast niej czarny pasek z poliuretanu z klasyczną sprzączką. To dobry wybór, bo dzięki temu całość nie wygląda masywnie i nie będzie aż tak ciążyć na nadgarstku. Jeśli jednak będziecie woleli coś innego, to standardowy rozstaw uszu 22 mm pozwala łatwo znaleźć zamiennik -na przykład skórzany lub materiałowy NATO – i szybko zmienić charakter zegarka z plażowo-sportowego na bardziej miejski."
-      ]
-    },
-    {
-      "id": "tech-7-2b2137",
+      "id": "tech-5-d0a2b9",
       "entity_tag": "Alphabet (NASDAQ: GOOGL)",
       "sector": "Big Tech",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Alphabet (NASDAQ: GOOGL) (Big Tech) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
       "key_metrics": [],
-      "title": "TTArtisan 26mm f/2.8 - recenzja. Mały, tani i uniwersalny obiektyw - nie bez wad",
+      "title": "Dołożyli silnik do przedniego koła, żeby motocykl wydawał się lżejszy. Gdzie tu logika?",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "11:30",
+      "time": "12:00",
+      "source": "Chip.pl Tech",
+      "source_url": "https://www.chip.pl/2027/01/furion-taran-motocykl-elektryczny",
+      "image_url": "https://konto.chip.pl/uploads/2026/12/furion-taran-motocykl-elektryczny-5.jpg",
+      "image_source": "Fot. / Źródło: Chip.pl Tech",
+      "lead_story": false,
+      "summary_points": [
+        "Gdybyście chcieli poprawić zwinność motocykla, to dokładanie dodatkowych kilogramów do przedniego koła byłoby zapewne jedną z ostatnich rzeczy, które przyszłyby wam do głowy.",
+        "Francuska firma Furion chce jednak zrobić dokładnie to.",
+        "Chociaż cały pomysł brzmi absurdalnie, to za tym pomysłem stoi ta sama zasada fizyczna, którą od lat wykorzystują inżynierowie motocykli MotoGP."
+      ],
+      "extended_paragraphs": [
+        "Gdybyście chcieli poprawić zwinność motocykla, to dokładanie dodatkowych kilogramów do przedniego koła byłoby zapewne jedną z ostatnich rzeczy, które przyszłyby wam do głowy. Francuska firma Furion chce jednak zrobić dokładnie to. Chociaż cały pomysł brzmi absurdalnie, to za tym pomysłem stoi ta sama zasada fizyczna, którą od lat wykorzystują inżynierowie motocykli MotoGP. O pomysłach tej […]",
+        "powrót Tech Testy Moto Nauka Publicystyka Chcesz czytać więcej treści jak „ Dołożyli silnik do przedniego koła, żeby motocykl wydawał się lżejszy. Gdzie tu logika? \" ? Dodaj CHIP.pl do preferowanych źródeł w Google Chociaż cały pomysł brzmi absurdalnie, to za tym pomysłem stoi ta sama zasada fizyczna, którą od lat wykorzystują inżynierowie motocykli MotoGP. O pomysłach tej firmy pisałem już przy okazji hybrydowej Yamahy MT-07 , ale tym razem znacznie bardziej interesuje mnie to, co Furion chce zrobić z pełnoprawnym motocyklem elektrycznym, który mocą wręcz przeraża.",
+        "Każde obracające się koło motocykla jest w pewnym sensie żyroskopem. Im większy moment pędu takiego koła, tym silniejszy efekt żyroskopowy, który wpływa na zachowanie motocykla podczas zmiany kierunku jazdy. Między innymi dlatego Ducati w swoim Panigale V4 wykorzystuje przeciwbieżny wał korbowy, który obraca się w kierunku przeciwnym do kół i częściowo kompensuje generowany przez nie efekt żyroskopowy. Furion chce osiągnąć podobny efekt za sprawą silnika elektrycznego.",
+        "Czytaj też: Polacy stworzyli akumulator, który może zawstydzić konkurencję. Parametry imponują",
+        "Podstawą opracowanej przez Francuzów technologii EVERSOR jest zintegrowany z przednim kołem silnik o strumieniu osiowym, którego wirnik obraca się w przeciwnym kierunku względem samego koła. W efekcie dodatkowy element wirujący może paradoksalnie zmniejszyć wypadkowy moment pędu całego układu. Według symulacji Furion takie rozwiązanie ma poprawiać zwinność motocykla o 11 procent, choć bez dokładnej metodologii pomiaru trudno ocenić, jak dużą różnicę odczuje sam motocyklista."
+      ]
+    },
+    {
+      "id": "tech-7-dad681",
+      "entity_tag": "Sektor AI",
+      "sector": "Sztuczna Inteligencja",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Perspektywa Tech & AI: Wydarzenie wokół Sektor AI (Sztuczna Inteligencja) kształtuje przewagi konkurencyjne oraz alokację kapitału w spółki technologiczne.",
+      "key_metrics": [],
+      "title": "Anthropic przeprasza użytkowników Claude’a. Porozsyłali wasze rozmowy i projekty",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:00",
       "source": "Antyweb Innowacje",
-      "source_url": "https://antyweb.pl/ttartisan-26mm-f-2-8-recenzja-maly-tani-i-uniwersalny-obiektyw-nie-bez-wad",
-      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/12/ttartisan_27_4.jpg",
+      "source_url": "https://antyweb.pl/anthropic-przeprasza-uzytkownikow-claudea-porozsylali-wasze-rozmowy-i-projekty",
+      "image_url": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/06/claude-anthroipic.jpg",
       "image_source": "Fot. / Źródło: Antyweb Innowacje",
       "lead_story": false,
       "summary_points": [
-        "Nie każdy dobry obiektyw musi kosztować fortunę, imponować jasnością przysłony i zajmować pół plecaka.",
-        "Czasami znacznie większą wartość ma konstrukcja, dzięki której częściej zabieramy aparat z domu.",
-        "TTArtisan AF 27mm f/2.8 jest właśnie takim obiektywem."
+        "Claude jest jednym z najpopularniejszych modeli Sztucznej Inteligencji.",
+        "Sprawdza się szczególnie dobrze w przypadku kodowania.",
+        "Możliwe jednak, że Anthropic, firma odpowiedzialna za model, skutecznie podkopała zaufanie do swojej sztucznej inteligencji."
       ],
       "extended_paragraphs": [
-        "Nie każdy dobry obiektyw musi kosztować fortunę, imponować jasnością przysłony i zajmować pół plecaka. Czasami znacznie większą wartość ma konstrukcja, dzięki której częściej zabieramy aparat z domu. TTArtisan AF 27mm f/2.8 jest właśnie takim obiektywem. Niewielki, z AF, zamknięty w metalowej obudowie i przystępny cenowo stanowi interesującą alternatywę dla systemowej optyki Fujifilm.",
-        "W połączeniu z malutkim X-M5 nabiera jednak szczególnego sensu. Pozwala stworzyć wyjątkowo mobilny zestaw, który może konkurować pod względem poręczności z zaawansowanymi aparatami kompaktowymi. Ale czy za niewielkimi gabarytami i przystępną ceną idzie również satysfakcjonująca jakość?",
-        "TTArtisan AF 27mm f/2.8 należy do mojej ulubionej kategorii obiektywów, czyli tzw. naleśników. Jego długość wynosi około 29 mm, a waży raptem 94 gramy. W konstrukcji zastosowano sześć soczewek w pięciu grupach oraz siedmiolistkową przysłonę pracującą w zakresie od f/2.8 do f/16. Bardzo miłym zaskoczeniem jest metalowa obudowa - w tej kategorii cenowej to rzadkość. Producent nie zrezygnował również z fizycznego pierścienia przysłony, którego obecność doskonale wpisuje się w filozofię obsługi aparatów Fujifilm. Zmiana wartości przysłony odbywa się z wyczuwalnym skokiem, ograniczającym ryzyko przypadkowego przestawienia parametrów ekspozycji. Sporym ograniczeniem dla wielu może okazać się brak uszczelnień chroniących przed wilgocią i kurzem.",
-        "Fujifilm X-M5 waży około 350 gramów (wraz z akumulatorem i kartą pamięci), a po zamontowaniu tego szkła otrzymujemy zestaw ważący raptem 450 gramów, który bez problemu zmieści się w niewielkiej torbie. Kompaktowy obiektyw nie zaburza proporcji aparatu i prezentuje się na nim naprawdę dobrze. Co ważne: zachowuje minimalistyczny charakter sprzętu i sprawia, że X-M5 staje się solidnym narzędziem do codziennej fotografii.",
-        "Hej, obserwuj nas w Google Discover Obserwuj nas → Ogniskowa 27 mm na matrycy APS-C odpowiada około 41 mm na pełnej klatce. To fajny kompromis pomiędzy klasyczną reportażową trzydziestką piątką, a standardową pięćdziesiątką. Pozwala fotografować ludzi w ich naturalnym otoczeniu, miejskie detale, architekturę i codzienne sytuacje."
+        "Claude jest jednym z najpopularniejszych modeli Sztucznej Inteligencji. Sprawdza się szczególnie dobrze w przypadku kodowania. Możliwe jednak, że Anthropic, firma odpowiedzialna za model, skutecznie podkopała zaufanie do swojej sztucznej inteligencji. Zaliczyli dwie wpadki w zaledwie tydzień.",
+        "Sztuczna inteligencja jest coraz bardziej zaawansowana, a co za tym idzie — można zlecać jej coraz bardziej złożone zadania i projekty. Problem pojawia się, gdy to, co miało zostać na naszym komputerze lub koncie firmowym, nagle trafia w niepowołane ręce. Anthropic, firma odpowiedzialna za popularny model Claude, zaliczyła już drugą wpadkę w ciągu zaledwie tygodnia. I choć za każdym razem tłumaczy, że chodziło o bezpieczeństwo, to jednak takie gafy nie powinny mieć miejsca.",
+        "Najświeższa sprawa dotyczy Sift, czyli dostawcy, którego Anthropic używa do wykrywania fałszywych kont i oszustw. Firma przyznaje, że przez pomyłkę wysłała mu tytuły rozmów, projektów i artefaktów. Takie tytuły w większości są krótkimi podsumowaniami generowanymi przez Claude’a, ale mogą też cytować prompty dosłownie i być edytowane przez użytkowników. Co prawda Sift zapewnia, że nie wykorzystuje tych danych do trenowania swoich modeli, a pełne rozmowy nie zostały udostępnione, jednak nie zmienia to faktu, że coś, co miało zostać w obrębie konta, trafiło do zewnętrznego podmiotu. Dziś tylko tytuły, a jutro może całe rozmowy.",
+        "Szczególnie że zakres przesłanych informacji jest szeroki i obejmuje dane Claude w wersji webowej i desktopowej na wszystkich planach od czerwca 2024 do grudnia 2026, Claude Code w webie od stycznia do maja 2026, Claude Code na desktopie od stycznia do grudnia 2026 oraz Claude Duet w webie i na desktopie od września do grudnia 2026. Poza tym nie objęto API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code w terminalu, trybu third-party ani wersji dla administracji. W niektórych przypadkach udostępniono też adresy stron. Jeśli otwieraliśmy Claude’a z linku z gotowym promptem, adres mógł go zawierać. W konsoli mogły to być frazy wyszukiwania, filtry użycia albo początek promptu z udostępnionego linku Playground. Do tego dochodzi lokalizacja. Jeżeli użytkownik przyznał aplikacji mobilnej dostęp do położenia, Sift mógł zbierać dane o lokalizacji urządzenia w wersjach aplikacji z okresu wrzesień 2025 – lipiec 2026.",
+        "Hej, obserwuj nas w Google Discover Obserwuj nas → Anthropic aktualnie narzuca presję na Sift, by firma usunęła odpowiednie dane."
       ]
     },
     {
@@ -1663,78 +1664,109 @@
         "Matematyka opisująca roztwór mydła przepływający obok przeszkody odpowiada zachowaniu kwantowemu.",
         "Okazało się, że zmarszczki w mydle mają ten sam charakterystyczny kształt obserwowany w płynach kwantowych, ponieważ w przypadku małych fal oba podlegają prawie tym samym matematycznym zmianom. Autorzy badania sugerują, że stosunkowo niedrogi eksperyment stołowy mógłby podpowiedzieć fizykom, czego szukać w układach, które są znacznie trudniejsze do zbadania.",
         "Wzór, jaki pozostawia obiekt poruszający się w płynie, zależy od szybkości przemieszczania się w nim fal o różnych długościach. W powietrzu wszystkie fale dźwiękowe poruszają się z tą samą prędkością. Kiedy odrzutowiec leci szybciej, fale gromadzą się za nim, tworząc zgrabny stożek, co odczuwamy jako huk dźwiękowy. Na głębokich wodach długie fale przemieszczają się szybciej niż krótkie, co powoduje, że łodzie tworzą pierzaste kilwatery w kształcie litery V.",
-        "Z drugiej strony płyny kwantowe łączą dwa rodzaje zachowań. W płynie kwantowym, takim jak kondensat Bosego-Einsteina (gaz schładzany do momentu, gdy jego atomy osiągną pojedynczy stan kwantowy), długie fale zachowują się jak dźwięk i wszystkie poruszają się z jedną prędkością. Krótkie fale w tym samym ośrodku działają odwrotnie niż fale na głębokiej wodzie: im są krótsze, tym szybciej biegną.",
+        "Z drugiej strony płyny kwantowe łączą dwa rodzaje zachowań. W płynie kwantowym, takim jak kondensat Bosego-Einsteina (gaz chłodzony do momentu, gdy jego atomy osiągną pojedynczy stan kwantowy), długie fale zachowują się jak dźwięk i wszystkie poruszają się z jedną prędkością. Krótkie fale w tym samym ośrodku działają odwrotnie niż fale na głębokiej wodzie: im są krótsze, tym szybciej biegną.",
         "Tak więc, gdy obiekt porusza się przez płyn kwantowy szybciej niż jego dźwięk, powstaje hybryda. Długie fale gromadzą się w stożek o prostych ścianach, zupełnie jak za strumieniem. Jednak te najkrótsze wyprzedzają obiekt i rozciągają się przed nim w formie wachlarza zakrzywionych zmarszczek."
       ]
     }
   ],
   "swiat": [
     {
-      "id": "swiat-4-21d7b3",
+      "id": "swiat-2-41f82c",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
-      "market_impact": "HIGH",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Analiza: Trump wznawia wojnę w Iranie i przygotowuje się do walki z Kongresem",
-      "original_title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "title": "Jeremy Bowen: Udane wojny mają jasne cele strategiczne – ta nie ma",
+      "original_title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
       "is_foreign": true,
       "lang": "EN",
-      "time": "03:28",
+      "time": "13:33",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": true,
       "summary_points": [
-        "Prezydent rozpoczął poważne działania wojskowe na Kubie i w Iranie na kilka dni przed przejęciem kontroli przez Demokratów w Kongresie, pisze Anthony Zurcher.",
-        "Źródło zdjęcia, Reuters Autor: Anthony Zurcher Korespondent w Ameryce Północnej Opublikowano 3 godziny temu W następstwie listopadowych, bolesnych wyborów śródokresowych okazało się, że prezydent Donald Trump wycofał się z perspektywy rozpoczęcia wznowionej kampanii wojskowej przeciwko Iranowi.",
-        "Amerykańscy wyborcy ostro naganili jego Partię Republikańską, a sondaże wykazały, że głównym powodem były koszty gospodarcze wojny w Iranie, a mianowicie rosnące ceny paliwa."
+        "Stany Zjednoczone i Izrael ponownie rozpoczęły wojnę z Iranem.",
+        "Ale jaki jest cel tego konfliktu?",
+        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia: Irańczycy wyszli na ulice w proteście w Teheranie po strajkach w całym kraju Stany Zjednoczone i Izrael rozpoczęły nowy rok od przywołania duchów starego, nowym atakiem na Iran, rozpoczynającym się od próby zabicia Najwyższego Przywódcy Republiki Islamskiej."
       ],
       "extended_paragraphs": [
-        "Prezydent rozpoczął poważne działania wojskowe na Kubie i w Iranie na kilka dni przed przejęciem kontroli przez Demokratów w Kongresie, pisze Anthony Zurcher.",
-        "Źródło zdjęcia, Reuters Autor: Anthony Zurcher Korespondent w Ameryce Północnej Opublikowano 3 godziny temu W następstwie listopadowych, bolesnych wyborów śródokresowych okazało się, że prezydent Donald Trump wycofał się z perspektywy rozpoczęcia wznowionej kampanii wojskowej przeciwko Iranowi.",
-        "Amerykańscy wyborcy ostro naganili jego Partię Republikańską, a sondaże wykazały, że głównym powodem były koszty gospodarcze wojny w Iranie, a mianowicie rosnące ceny paliwa.",
-        "Zapytany zaledwie kilka dni po wyborach, czy planuje eskalację konfliktu, powiedział CBS: „Cóż, nie mam zamiaru. Nie sądzę, żeby był ku temu powód”.",
-        "Wydaje się, że ostatnio zmienił kurs – czego kulminacją była seria spotkań z czołowymi doradcami wojskowymi i te główne noworoczne ataki rakietowe i dronowe."
+        "Stany Zjednoczone i Izrael ponownie rozpoczęły wojnę z Iranem. Ale jaki jest cel tego konfliktu?",
+        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia: Irańczycy wyszli na ulice w proteście w Teheranie po strajkach w całym kraju",
+        "Stany Zjednoczone i Izrael rozpoczęły nowy rok od przywołania duchów starego, nowym atakiem na Iran, rozpoczynającym się od próby zabicia Najwyższego Przywódcy Republiki Islamskiej.",
+        "Rozpoczynając wojnę 28 lutego ubiegłego roku, Stany Zjednoczone i Izrael udowodniły, że mogą spowodować ogromne szkody i zapewnić zwycięstwa taktyczne.",
+        "W zeszłym roku zabili ajatollaha Alego Chamenei i większość jego najbliższych współpracowników. W tym roku Iran podał, że w nalocie zginął Saeed Jalili, czołowy ultratwardogłowy, jego żona i syn."
       ]
     },
     {
-      "id": "swiat-1-4ac0e0",
-      "entity_tag": "Wall Street (USA)",
-      "sector": "Rynki Globalne",
+      "id": "swiat-1-ec1098",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Rynki Globalne” (Wall Street (USA)) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Doniesienia irańskiego Czerwonego Krzyża. Uderzono w niemal wszystkie prowincje",
+      "title": "Atak USA i Izraela na Iran. Donald Trump zabrał głos",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "06:56",
+      "time": "15:25",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/doniesienia-iranskiego-czerwonego-krzyza-uderzono-w-niemal-wszystkie-prowincje/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/6b/6bvu5q3dyh7ifokpufcuo5to3runr2cu.jpg",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/atak-usa-i-izraela-na-iran-donald-trump-zabral-glos/",
+      "image_url": "https://www.polsatnews.pl/templates/pnews2018/build/gfx/zost-maxi.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Co najmniej 27 z 31 irańskich prowincji zostało dotkniętych atakami wojsk USA i Izraela - poinformował w sobotę szef irańskiego Czerwonego Krzyża Pirhossein Choliwand.",
-        "Według przekazanych przez niego informacji, ataki objęły też tereny mieszkalne.",
-        "- Z dostępnych nam informacji wynika, że co najmniej 27 prowincji zostało zaatakowanych, a za cel obrano też strefy mieszkalne - powiedział szef irańskiego Czerwonego Krzyża Pirhossein Choliwand, cytowany przez organizację we wpisie na platformie X."
+        "- Wczoraj rozpoczęliśmy zmasowane ataki na Islamską Republikę Iranu.",
+        "Celem jest rozmontowanie zagrożenia, jakie stwarza ten terrorystyczny, fanatyczny reżim - powiedział Donald Trump o działaniach USA i Izraela na Bliskim Wschodzie.",
+        "W nocy z piątku na sobotę amerykańskie i izraelskie siły przeprowadziły atak na Iran, w którym - według relacji irańskich mediów - zginęło co najmniej 60 osób."
       ],
       "extended_paragraphs": [
-        "Co najmniej 27 z 31 irańskich prowincji zostało dotkniętych atakami wojsk USA i Izraela - poinformował w sobotę szef irańskiego Czerwonego Krzyża Pirhossein Choliwand. Według przekazanych przez niego informacji, ataki objęły też tereny mieszkalne.",
-        "- Z dostępnych nam informacji wynika, że co najmniej 27 prowincji zostało zaatakowanych, a za cel obrano też strefy mieszkalne - powiedział szef irańskiego Czerwonego Krzyża Pirhossein Choliwand, cytowany przez organizację we wpisie na platformie X.",
-        "ZOBACZ: USA i Izrael ponownie uderzyły. Irańskie media: Nie żyje wysokiej rangi urzędnik",
-        "Dokładna liczba ofiar nalotów nie jest dotąd znana . Wiadomo, że wśród nich są wysocy rangą przedstawiciele reżimu w Teheranie, w tym co najmniej trzech członków Najwyższej Rady Bezpieczeństwa Narodowego, głównego organu bezpieczeństwa.",
-        "Część innych, którzy według \"Wall Street Journal\" mieli być wśród celów bombardowań, zamieściła wpisy w mediach społecznościowych zapowiadające zemstę i dalszą walkę . Chodzi m.in. o szefa MSZ Abbasa Aragcziego, przewodniczącego parlamentu Mohammeda Ghalibafa i sekretarza Rady Mohsen Rezaji."
+        "- Wczoraj rozpoczęliśmy zmasowane ataki na Islamską Republikę Iranu. Celem jest rozmontowanie zagrożenia, jakie stwarza ten terrorystyczny, fanatyczny reżim - powiedział Donald Trump o działaniach USA i Izraela na Bliskim Wschodzie. W nocy z piątku na sobotę amerykańskie i izraelskie siły przeprowadziły atak na Iran, w którym - według relacji irańskich mediów - zginęło co najmniej 60 osób.",
+        "- Użyliśmy ogromnej liczby samolotów, rakiet, dronów, sił powietrznych na niespotykaną wcześniej skalę. Mamy najwspanialszą broń na świecie. Jesteśmy najwspanialszym producentem broni na świecie . Mamy najlepszą technologię. na świecie i mamy najwspanialsze wojsko na świecie. Od 47 lat ten krwiożerczy reżim irański jest największym państwowym sponsorem terroryzmu. To trwa od wielu lat - stwierdził amerykański prezydent.",
+        "Donald Trump podczas konferencji przystąpił do wymieniania wrogich działań władz Iranu wobec USA od czasu rewolucji islamskiej. - Od 47 lat ich głównym celem są Stany Zjednoczone - stwierdził Donald Trump.",
+        "- Pod moim przywództwem Ameryka w końcu walczy, odpowiada . Inni prezydenci powinni to byli zrobić, (w odwecie -red.) za te ataki z 47 lat. Ale my teraz walczymy, walczymy po to, aby zwyciężyć. Tak jak to zrobiliśmy w Wenezueli, tak jak to robimy tutaj. Odnieśliśmy ogromny sukces - powiedział amerykański prezydent."
       ]
     },
     {
-      "id": "swiat-2-01ffd1",
+      "id": "swiat-3-98cfd0",
+      "entity_tag": "Wydarzenia Globalne",
+      "sector": "Geopolityka & Świat",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
+      "key_metrics": [],
+      "title": "Będzie wniosek o impeachment Trumpa. \"Nie mamy wyboru\"",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:45",
+      "source": "PolsatNews Świat",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/bedzie-wniosek-o-impeachment-trumpa-nie-mamy-wyboru/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/ih/ihft1k1xv12q6ut7vxuj3uvtccg5x7ru.jpg",
+      "image_source": "Fot. / Źródło: PolsatNews Świat",
+      "lead_story": false,
+      "summary_points": [
+        "Nadszedł czas, by wszcząć procedurę impeachmentu wobec Trumpa - poinformowała Angela Gonzales-Torres, deputowana do Izby Reprezentantów z ramienia Partii Demokratycznej.",
+        "Torres zapowiedziała złożenie wniosku o wszczęcie procedury, a jego wsparcie zadeklarował republikanin Ro Khanna.",
+        "Kongresmeni chcą także wyzerowania funduszy na wszczynanie nowych wojen."
+      ],
+      "extended_paragraphs": [
+        "Nadszedł czas, by wszcząć procedurę impeachmentu wobec Trumpa - poinformowała Angela Gonzales-Torres, deputowana do Izby Reprezentantów z ramienia Partii Demokratycznej. Torres zapowiedziała złożenie wniosku o wszczęcie procedury, a jego wsparcie zadeklarował republikanin Ro Khanna. Kongresmeni chcą także wyzerowania funduszy na wszczynanie nowych wojen.",
+        "\"Nadszedł czas, by wszcząć procedurę impeachmentu wobec Trumpa\" - poinformowała Angela Gonzales-Torres, deputowana do Izby Reprezentantów z ramienia Partii Demokratycznej. Torres zapowiedziała złożenie wniosku o wszczęcie procedury, a jego wsparcie zadeklarował republikanin Ro Khanna. Kongresmeni chcą także \"wyzerowania funduszy na wszczynanie nowych wojen\".",
+        "Republikański deputowany do Izby Reprezentantów Ro Khanna zapowiedział wsparcie prac nad wnioskiem o wszczęcie procedury impeachmentu Donalda Trumpa .",
+        "\"Trump wznowił nielegalną wojnę w Iranie. A do tego jeszcze Kuba. Nie mamy wyboru. Współpracuję z deputowaną Angelą Gonzales-Torres, która przedstawi wniosek o postawienie w stan oskarżenia 3 stycznia \" - przekazał Ro Kahnna za pośrednictwem mediów społecznościowych.",
+        "Gonzales-Torres, deputowana demokratów z Los Angeles, deklaruje, że jej zespół wyrabia nadgodziny, by przedstawić wniosek o impeachment jak najszybciej."
+      ]
+    },
+    {
+      "id": "swiat-4-01ffd1",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
@@ -1746,118 +1778,87 @@
       "original_title": "What we know about US and Israel's latest strikes on Iran",
       "is_foreign": true,
       "lang": "EN",
-      "time": "07:20",
+      "time": "14:05",
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
         "Stany Zjednoczone twierdzą, że zrzuciły na Iran „Matkę Wszystkich Bomb”, uznawaną za ich najpotężniejszą amunicję niejądrową.",
-        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia: Izraelski system obrony powietrznej Żelaznej Kopuły przechwytuje rakiety balistyczne wystrzelone z Iranu nad północnym Izraelem Stany Zjednoczone i Izrael rozpoczęły serię ataków na Iran, ponownie rozpalając kosztowną wojnę, która w zeszłym roku wywarła ogromny wpływ na gospodarkę światową.",
-        "W stolicy Teheranie i w całym kraju słyszano eksplozje, gdy prezydent USA Donald Trump potwierdził „atak rakietowy, powietrzny i dronowy” na Iran, podczas gdy Izraelskie Siły Obronne (IDF) podały, że celami byli „dowódcy wojskowi, miejsca wystrzeliwania rakiet oraz systemy obrony powietrznej w środkowym i zachodnim Iranie”."
+        "Stany Zjednoczone i Izrael rozpoczęły serię ataków na Iran, wznawiając wojnę rozpoczętą w lutym ubiegłego roku, a Teheran odpowiedział atakiem na kraje na całym Bliskim Wschodzie.",
+        "Celem ataków były irańskie obiekty wojskowe oraz Najwyższy Przywódca Mojtaba Chamenei, którego stan pozostaje nieznany."
       ],
       "extended_paragraphs": [
         "Stany Zjednoczone twierdzą, że zrzuciły na Iran „Matkę Wszystkich Bomb”, uznawaną za ich najpotężniejszą amunicję niejądrową.",
-        "Źródło zdjęcia, EPA/Shutterstock Tytuł zdjęcia: Izraelski system obrony powietrznej Żelaznej Kopuły przechwytuje rakiety balistyczne wystrzelone z Iranu nad północnym Izraelem",
-        "Stany Zjednoczone i Izrael rozpoczęły serię ataków na Iran, ponownie rozpalając kosztowną wojnę, która w zeszłym roku wywarła ogromny wpływ na gospodarkę światową.",
-        "W stolicy Teheranie i w całym kraju słyszano eksplozje, gdy prezydent USA Donald Trump potwierdził „atak rakietowy, powietrzny i dronowy” na Iran, podczas gdy Izraelskie Siły Obronne (IDF) podały, że celami byli „dowódcy wojskowi, miejsca wystrzeliwania rakiet oraz systemy obrony powietrznej w środkowym i zachodnim Iranie”.",
-        "Irańscy przywódcy zapowiedzieli „miażdżącą” reakcję. W całym Izraelu słychać było syreny alarmowe, a w innych częściach Bliskiego Wschodu, w tym w Jordanii i Dubaju, zgłaszano eksplozje i groźby rakietowe."
+        "Stany Zjednoczone i Izrael rozpoczęły serię ataków na Iran, wznawiając wojnę rozpoczętą w lutym ubiegłego roku, a Teheran odpowiedział atakiem na kraje na całym Bliskim Wschodzie.",
+        "Celem ataków były irańskie obiekty wojskowe oraz Najwyższy Przywódca Mojtaba Chamenei, którego stan pozostaje nieznany.",
+        "Prezydent USA Donald Trump powiedział, że Iran planuje zamordowanie amerykańskich urzędników i jest zaangażowany w „szybki rozwój broni chemicznej”.",
+        "Przywódcy irańscy zapowiedzieli „miażdżącą” reakcję. W całym Izraelu zawyły syreny alarmowe, a w innych częściach Bliskiego Wschodu, w tym w Jordanii i Dubaju, odnotowano eksplozje i groźby rakietowe."
       ]
     },
     {
-      "id": "swiat-3-d4065b",
+      "id": "swiat-5-54c0de",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "USA i Izrael ponownie uderzyły. Irańskie media: Nie żyje wysokiej rangi urzędnik",
+      "title": "\"Awanturnicze działania\". Rosja reaguje na atak na Iran",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "06:14",
+      "time": "14:38",
       "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/ponowne-ataki-na-iran-panstwowe-media-nie-zyje-wysokiej-rangi-urzednik/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/mq/mqyj4e13veui2aobxwyjhc4951nq49r1.png",
+      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/awanturnicze-dzialania-rosja-reaguje-na-atak-na-iran/",
+      "image_url": "https://ipla.pluscdn.pl/dituel/cp/m9/m9en4osovonfv227s3u822c4y22utin4.jpg",
       "image_source": "Fot. / Źródło: PolsatNews Świat",
       "lead_story": false,
       "summary_points": [
-        "Nie żyje Said Dżalili, były szef i członek Najwyższej Rady Bezpieczeństwa Narodowego - poinformowały irańskie media państwowe.",
-        "To pierwszy wysokiej rangi urzędnik, który został zabity od wznowienia walk na dużą skalę.",
-        "Według agencji Tasnim Said Dżalili zginął razem z żoną i dzieckiem."
+        "Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran.",
+        "Działania krajów na Bliskim Wschodzie ocenione zostały przez Moskwę mianem awanturniczych.",
+        "\"Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu\" - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran."
       ],
       "extended_paragraphs": [
-        "Nie żyje Said Dżalili, były szef i członek Najwyższej Rady Bezpieczeństwa Narodowego - poinformowały irańskie media państwowe. To pierwszy wysokiej rangi urzędnik, który został zabity od wznowienia walk na dużą skalę.",
-        "Według agencji Tasnim Said Dżalili zginął razem z żoną i dzieckiem. Zabity to jedna z czołowych figur reżimu w Teheranie , przedstawiciel Najwyższego Przywódcy Iranu w głównym organie odpowiadającym za bezpieczeństwo kraju. W przeszłości był głównym negocjatorem w rozmowach dotyczących programu nuklearnego .",
-        "Dżalili to pierwszy wysoki rangą przedstawiciel reżimu, którego śmierć została potwierdzona . Nadal nie jest znany stan najwyższego przywódcy Modżtaby Chameneiego, który był celem izraelskiego ataku.",
-        "Jak powiedział izraelski dziennikarz portalu Axios Barak Ravid, usłyszał od źródeł w Tel Awiwie, że jeśli Chamenei znajdował się w budynku, który zbombardowano, na pewno zginął, bo gmach został całkowicie zniszczony .",
-        "Z dotychczasowych informacji przekazywanych przez irańskie władze i media państwowe, w wyniku amerykańsko-izraelskich nalotów zginęło co najmniej 10 osób , choć liczba prawdopodobnie wzrośnie. Najwięcej potwierdzonych ofiar jest w Bandar Abbas, mieście położonym nad cieśniną Ormuz."
+        "Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran. Działania krajów na Bliskim Wschodzie ocenione zostały przez Moskwę mianem awanturniczych.",
+        "\"Stany Zjednoczone, jak to miało miejsce wielokrotnie wcześniej, cynicznie wykorzystywały negocjacje do ukrywania przygotowań do ataków wojskowych na Islamską Republikę Iranu\" - oceniło rosyjskie MSZ w komunikacie wydanym po ataku USA i Izraela na Iran. Działania krajów na Bliskim Wschodzie ocenione zostały przez Moskwę mianem \"awanturniczych\".",
+        "Rosyjskie ministerstwo spraw zagranicznych wydało komunikat, w którym potępiło amerykańsko-izraelski atak na Iran , do którego doszło w nocy z 1 na 2 stycznia. Jak wskazano, był to \"niesprowokowany akt agresji\".",
+        "\"Wyrażamy kondolencje z powodu śmierci kilku prominentnych postaci wojskowo-politycznych oraz pokojowych obywateli Iranu , w tym dzieci\" - czytamy w oświadczeniu.",
+        "Rosyjskie MSZ wskazuje, że narracja USA i Izraela argumentująca atak koniecznością wyeliminowania irańskiego zagrożenia nuklearnego jest fałszywa i \"raczej nikogo nie wprowadzi w błąd\". Jak zasugerowano, jednym z prawdziwych celów działań jest \" zniszczenie państwa, którego (USA i Izrael) nie lubią \"."
       ]
     },
     {
-      "id": "swiat-5-3de969",
+      "id": "swiat-6-3c14bd",
       "entity_tag": "Wydarzenia Globalne",
       "sector": "Geopolityka & Świat",
       "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "sentiment": "negative",
+      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Kolejne państwa Zatoki Perskiej pod ostrzałem. Iran odpowiada na ataki",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "04:31",
-      "source": "PolsatNews Świat",
-      "source_url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/kolejne-panstwa-zatoki-perskiej-pod-ostrzalem-iran-odpowiada-na-ataki/",
-      "image_url": "https://ipla.pluscdn.pl/dituel/cp/s3/s3o2wm1te29tgbkyt5v1ev642e7yavhq.jpg",
-      "image_source": "Fot. / Źródło: PolsatNews Świat",
-      "lead_story": false,
-      "summary_points": [
-        "Władze Arabii Saudyjskiej, Zjednoczonych Emiratów Arabskich, Kuwejtu i Jordanii poinformowały w sobotę o atakach rakietowych na terytorium ich krajów.",
-        "Wcześniej irański Korpus Strażników Rewolucji Islamskiej poinformował, że w ramach odwetu przystępuje do uderzeń na Izrael oraz amerykańskie bazy w regionie.",
-        "Ministerstwo obrony Arabii Saudyjskiej poinformowało w sobotę, że \"przechwyciło i zniszczyło pięć rakiet balistycznych wystrzelonych z Iranu w kierunku prowincji Al-Chardż\"."
-      ],
-      "extended_paragraphs": [
-        "Władze Arabii Saudyjskiej, Zjednoczonych Emiratów Arabskich, Kuwejtu i Jordanii poinformowały w sobotę o atakach rakietowych na terytorium ich krajów. Wcześniej irański Korpus Strażników Rewolucji Islamskiej poinformował, że w ramach odwetu przystępuje do uderzeń na Izrael oraz amerykańskie bazy w regionie.",
-        "Ministerstwo obrony Arabii Saudyjskiej poinformowało w sobotę, że \"przechwyciło i zniszczyło pięć rakiet balistycznych wystrzelonych z Iranu w kierunku prowincji Al-Chardż\".",
-        "O \"agresji\" Iranu i działaniach obrony powietrznej poinformowało natomiast ministerstwo obrony Kuwejtu , nie podając jednak szczegółów. W całym kraju uruchomione zostały syreny.",
-        "\"Kuwejckie siły obrony powietrznej odpowiadają obecnie na groźby użycia rakiet będące skutkiem okrutnej agresji ze strony Iranu\" - poinformowała armia.",
-        "Tymczasem ambasada USA w Jordanii poleciła pracownikom natychmiastowe schronienie się w obliczu doniesień o rakietach i dronach w przestrzeni powietrznej kraju."
-      ]
-    },
-    {
-      "id": "swiat-6-4547d0",
-      "entity_tag": "Wydarzenia Globalne",
-      "sector": "Geopolityka & Świat",
-      "market_impact": "LOW",
-      "sentiment": "neutral",
-      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
-      "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
-      "key_metrics": [],
-      "title": "Obejrzyj: Chwilowe ataki uderzyły w Iran, wyrzucając chmury dymu w niebo",
-      "original_title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "title": "Czym jest „Matka Wszystkich Bomb” i jak potężna jest ta amerykańska broń?",
+      "original_title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
       "is_foreign": true,
       "lang": "EN",
-      "time": "06:53",
+      "time": "14:34",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
       "image_source": "Fot. / Źródło: BBC World",
       "lead_story": false,
       "summary_points": [
-        "W piątkowy wieczór Stany Zjednoczone i Izrael przeprowadziły ataki rakietowe i dronowe na Iran.",
-        "Obejrzyj: Moment uderzenia uderzył w Iran, wyrzucając kłęby dymu w niebo.",
-        "Zamknij Stany Zjednoczone i Izrael przeprowadziły w piątkowy wieczór ataki rakietowe i dronowe na Iran, wznawiając działania wojenne w trwającej prawie rok wojnie."
+        "Stany Zjednoczone twierdzą, że uderzyły w irańską wyspę perską, używając bomby uważanej za jedną z najpotężniejszych broni niejądrowych w ich arsenale.",
+        "Podpis pod rysunkiem, Obejrzyj: US Centcom udostępnia materiał filmowy przedstawiający zrzucanie „Matki wszystkich bomb” na irańską wyspę W ramach ostatniej fali ataków na Iran Stany Zjednoczone rozmieściły broń zwaną Matką Wszystkich Bomb (lub Moab).",
+        "Bomba – uważana za jedną z najpotężniejszych amunicji niejądrowych w arsenale wojskowym USA – została użyta na odległej irańskiej wyspie Farsi w Zatoce Perskiej podczas strajków w ten weekend, ponownie rozpalając wojnę, która rozpoczęła się w lutym ubiegłego roku."
       ],
       "extended_paragraphs": [
-        "W piątkowy wieczór Stany Zjednoczone i Izrael przeprowadziły ataki rakietowe i dronowe na Iran.",
-        "Obejrzyj: Moment uderzenia uderzył w Iran, wyrzucając kłęby dymu w niebo. Zamknij Stany Zjednoczone i Izrael przeprowadziły w piątkowy wieczór ataki rakietowe i dronowe na Iran, wznawiając działania wojenne w trwającej prawie rok wojnie.",
-        "Stany Zjednoczone oświadczyły, że obrały za cel miejsca startu i zrzuciły w pierwszej godzinie ataku tak zwaną Matkę Wszystkich Bomb, uznawaną za najpotężniejszą amunicję niejądrową.",
-        "Trudno jest zweryfikować szczegóły na miejscu, więc rozmiar zniszczeń jest nadal niejasny."
+        "Stany Zjednoczone twierdzą, że uderzyły w irańską wyspę perską, używając bomby uważanej za jedną z najpotężniejszych broni niejądrowych w ich arsenale.",
+        "Podpis pod rysunkiem, Obejrzyj: US Centcom udostępnia materiał filmowy przedstawiający zrzucanie „Matki wszystkich bomb” na irańską wyspę",
+        "W ramach ostatniej fali ataków na Iran Stany Zjednoczone rozmieściły broń zwaną Matką Wszystkich Bomb (lub Moab).",
+        "Bomba – uważana za jedną z najpotężniejszych amunicji niejądrowych w arsenale wojskowym USA – została użyta na odległej irańskiej wyspie Farsi w Zatoce Perskiej podczas strajków w ten weekend, ponownie rozpalając wojnę, która rozpoczęła się w lutym ubiegłego roku.",
+        "Znany pod skrótem swojej oficjalnej nazwy, GBU-43 Massive Ordnance Air Blast, był używany niezwykle oszczędnie w innych konfliktach – i nigdy wcześniej w Iranie."
       ]
     },
     {
@@ -1869,8 +1870,8 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst geopolityczny: Czynnik z kategorii „Geopolityka & Świat” (Wydarzenia Globalne) wpływający na globalny apetyt na ryzyko (Risk-On / Risk-Off), surowce i łańcuchy dostaw.",
       "key_metrics": [],
-      "title": "Kuba twierdzi, że drony będące celem amerykańskich ataków miały służyć „defensywnie”.",
-      "original_title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Kuba twierdzi, że drony będące celem amerykańskich ataków miały służyć do celów obronnych",
+      "original_title": "Cuba says drones targeted in US strikes were for defensive use",
       "is_foreign": true,
       "lang": "EN",
       "time": "18:18",
@@ -1881,117 +1882,85 @@
       "lead_story": false,
       "summary_points": [
         "Szef kompleksu wojskowego powiedział, że mieści się w nim do 30 dronów powietrznych i 50 morskich, z których żaden nie był przeznaczony do użytku ofensywnego.",
-        "Kuba broniła swojego programu dotyczącego dronów, twierdząc, że drony powietrzne i morskie wyprodukowane na terenie obiektu wojskowego zbombardowanego przez USA były przeznaczone wyłącznie do celów „obronnych”.",
-        "W piątek podczas wizyty dla mediów po kompleksie wojskowo-przemysłowym Granma w Hawanie kapitan Lazaro Hernandez Gomez powiedział, że w tym miejscu znajdowało się do 30 dronów powietrznych i 50 dronów morskich, co „w żaden sposób nie może być obraźliwe”."
+        "Kuba stwierdziła, że ​​drony powietrzne i morskie wyprodukowane na terenie obiektu wojskowego zbombardowanego przez USA były przeznaczone wyłącznie do celów „obronnych”.",
+        "Kapitan Lazaro Hernandez Gomez powiedział w piątek, że kompleks wojskowo-przemysłowy Granma w Hawanie mieścił do 30 dronów powietrznych i 50 dronów morskich, które „w żaden sposób nie mogły być ofensywne”."
       ],
       "extended_paragraphs": [
         "Szef kompleksu wojskowego powiedział, że mieści się w nim do 30 dronów powietrznych i 50 morskich, z których żaden nie był przeznaczony do użytku ofensywnego.",
-        "Kuba broniła swojego programu dotyczącego dronów, twierdząc, że drony powietrzne i morskie wyprodukowane na terenie obiektu wojskowego zbombardowanego przez USA były przeznaczone wyłącznie do celów „obronnych”.",
-        "W piątek podczas wizyty dla mediów po kompleksie wojskowo-przemysłowym Granma w Hawanie kapitan Lazaro Hernandez Gomez powiedział, że w tym miejscu znajdowało się do 30 dronów powietrznych i 50 dronów morskich, co „w żaden sposób nie może być obraźliwe”.",
-        "Prezydent USA Donald Trump powiedział, że zarządził strajk, ponieważ miejsce to było wykorzystywane do opracowywania „broni ofensywnej”. Prezydent Kuby Miguel Díaz-Canel nazwał to „całkowicie oszczerstwem i kłamstwem” i zaprzeczył, jakoby Hawana nabyła lub opracowała jakąkolwiek broń skierowaną przeciwko USA",
-        "Tymczasem urzędnicy wywiadu USA opublikowali dokumenty szczegółowo opisujące krajowy program dronów i ostrzegające przed potencjalnym zagrożeniem dla interesów USA."
+        "Kuba stwierdziła, że ​​drony powietrzne i morskie wyprodukowane na terenie obiektu wojskowego zbombardowanego przez USA były przeznaczone wyłącznie do celów „obronnych”.",
+        "Kapitan Lazaro Hernandez Gomez powiedział w piątek, że kompleks wojskowo-przemysłowy Granma w Hawanie mieścił do 30 dronów powietrznych i 50 dronów morskich, które „w żaden sposób nie mogły być ofensywne”.",
+        "Prezydent USA Donald Trump powiedział, że zarządził strajk, ponieważ miejsce to było wykorzystywane do opracowywania „broni ofensywnej”. Prezydent Kuby Miguel Díaz-Canel nazwał to „całkowicie oszczerstwem i kłamstwem” i zaprzeczył nabywaniu lub opracowywaniu jakiejkolwiek broni skierowanej przeciwko USA.",
+        "Urzędnicy wywiadu USA opublikowali dokumenty szczegółowo opisujące krajowy program dronów i ostrzegające przed potencjalnym zagrożeniem dla interesów USA."
       ]
     }
   ],
   "sport": [
     {
-      "id": "sport-1-6e7cf6",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "HIGH",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako HIGH.",
-      "key_metrics": [],
-      "title": "Nikt w historii w tym wieku tego nie dokonał. Kapitalny wyczyn Polaka",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:00",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/biathlon/1290060/nikt-w-historii-w-tym-wieku-tego-nie-dokonal-kapitalny-wyczyn-polaka",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b2b9aecd9be40_00528438.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": true,
-      "summary_points": [
-        "- Byłem świadomy, o co walczę, ale jestem na etapie zdobywania doświadczenia - mówi w rozmowie z WP Grzegorz Galica, który został liderem Pucharu Świata do lat 23.",
-        "Nadzieja polskiego biathlonu w takich słowach podsumowała własne cele.",
-        "Skomentuj - Byłem świadomy, o co walczę, ale jestem na etapie zdobywania doświadczenia - mówi w rozmowie z WP Grzegorz Galica, który został liderem Pucharu Świata do lat 23."
-      ],
-      "extended_paragraphs": [
-        "- Byłem świadomy, o co walczę, ale jestem na etapie zdobywania doświadczenia - mówi w rozmowie z WP Grzegorz Galica, który został liderem Pucharu Świata do lat 23. Nadzieja polskiego biathlonu w takich słowach podsumowała własne cele.",
-        "Skomentuj - Byłem świadomy, o co walczę, ale jestem na etapie zdobywania doświadczenia - mówi w rozmowie z WP Grzegorz Galica, który został liderem Pucharu Świata do lat 23. Nadzieja polskiego biathlonu w takich słowach podsumowała własne cele.",
-        "Został mistrzem świata juniorów, pokonując w wielkim stylu starszych rywali. Jako 18-latek zadebiutował w Pucharze Świata i od razu wywalczył punkty. W stawce gigantów i dużo bardziej doświadczonych zawodników to spore osiągnięcie. Polak pokazał, że stać go na wiele.",
-        "Ten sezon Grzegorza Galicy rozpoczął nieco pechowo. Po wyrównaniu rekordu życiowego i zajęciu 23. miejsca w inauguracyjnym biegu indywidualnym rozchorował się. Powrócił do Hochfilzen, gdzie walczył o odbudowę formy po przerwie od treningów.",
-        "Tuż przed świętami, na zakończenie premierowej części sezonu, osiągnął sukces. Zakwalifikował się do elitarnego biegu masowego, w którym wywalczył znakomite 15. miejsce. W historii nikt w jego wieku nie był tak wysoko podczas rywalizacji ze startu wspólnego."
-      ]
-    },
-    {
-      "id": "sport-7-860e3c",
+      "id": "sport-1-b7e817",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "MEDIUM",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
       "key_metrics": [],
-      "title": "Tłumy na trybunach, wielkie ambicje. Poznań chce wrócić na siatkarskie salony",
+      "title": "26 lat od wybuchu Małyszomanii. Tutaj zobaczysz wszystkie skarby naszego mistrza!",
       "original_title": "",
       "is_foreign": false,
       "lang": "PL",
-      "time": "06:47",
+      "time": "14:37",
       "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/siatkowka/1291915/tlumy-na-trybunach-wielkie-ambicje-poznan-chce-wrocic-na-siatkarskie-salony",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6a61fd0c19ca29_44080526.jpg",
+      "source_url": "https://sportowefakty.wp.pl/skoki-narciarskie/wideo/52398/26-lat-od-wybuchu-malyszomanii-tutaj-zobaczysz-wszystkie-skarby-naszego-mistrza",
+      "image_url": "https://i.wpimg.pl/1280x/sportowefakty.wp.pl/images/sportowefakty1200.png",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": true,
+      "summary_points": [
+        "To był Turniej Czterech Skoczni, który zmienił polski sport.",
+        "Najpierw w Oberstdorfie Adam Małysz był czwarty, potem w Nowy Rok 2001 po czteroletniej przerwie wrócił na podium Pucharu Świata, a od Innsbrucku już się nie zatrzymywał.",
+        "Po Ga-Pa wygrał aż osiem z dziesięciu kolejnych konkursów, wygrał Turniej, przyciągnął przed telewizory miliony, już na finał TCS w Bischofshofen ruszyły z Polski setki samochodów."
+      ],
+      "extended_paragraphs": [
+        "To był Turniej Czterech Skoczni, który zmienił polski sport. Najpierw w Oberstdorfie Adam Małysz był czwarty, potem w Nowy Rok 2001 po czteroletniej przerwie wrócił na podium Pucharu Świata, a od Innsbrucku już się nie zatrzymywał. Po Ga-Pa wygrał aż osiem z dziesięciu kolejnych konkursów, wygrał Turniej, przyciągnął przed telewizory miliony, już na finał TCS w Bischofshofen ruszyły z Polski setki samochodów. Na koniec sezonu Małysz sięgnął po pierwszą Kryształową Kulę. A to był tylko początek.",
+        "Narodził się fenomen, którego w naszym kraju nie było nigdy przedtem i zapewne nigdy później nie będzie. Małyszomania!",
+        "Pamiątki z tego czasu można teraz oglądać w jednym, wyjątkowym miejscu. Oryginalne medale olimpijskie, Kryształowe Kule, narty i samochód rajdowy - w Beskidzkim Centrum Narciarstwa im. Adama Małysza w Wiśle są eksponaty z różnych etapów kariery skoczka. W naszym materiale zaglądamy do tego niezwykłego miejsca, a sam Małysz opowiada, co ono dla niego znaczy. Centrum otwarto 14 lipca 2026 roku.",
+        "Zwiedzając, można obejrzeć narty, na których skakał Małysz. Wolno je nawet podnieść, by sprawdzić, ile ważą. Przy tej okazji wraca opowieść o wymaganiach, z jakimi mierzyli się zawodnicy. Jak słyszymy, w szczytowym okresie kariery Małysz miał wyliczony dzienny limit 1500 kalorii, a jednocześnie odbywał cztery ciężkie treningi dziennie. Stąd wzięła się słynna bułka z bananem - posiłek, który mieścił się w jego planie żywieniowym.",
+        "Wśród eksponatów kryje się również historia złotych nart. Pojawił się pomysł, by Małysz wystąpił na nich podczas igrzysk w 2002 roku, ale skoczek się na to nie zdecydował."
+      ]
+    },
+    {
+      "id": "sport-3-d4ed90",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "MEDIUM",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako MEDIUM.",
+      "key_metrics": [],
+      "title": "Espanyol – Barcelona: zgarnij 500 zł za Bet Builder! Promocja STS z kodem SFBB",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:33",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/bukmacherzy/1291924/espanyol-barcelona-zgarnij-500-zl-za-bet-builder-promocja-sts-z-kodem-sfbb",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/697a60aa91ca75_99132108.jpg",
       "image_source": "Fot. / Źródło: SportoweFakty",
       "lead_story": false,
       "summary_points": [
-        "Takiego zainteresowania dawno nie było.",
-        "Nowy siatkarski projekt w Poznaniu błyskawicznie zdobywa kibiców.",
-        "Na mecze Fortu Poznań przychodzą komplety publiczności, a bilety na ostatnie tegoroczne spotkanie rozeszły się w nieco ponad sześć minut."
+        "Barcelona jest w znakomitej formie, ale Espanyol również ostatnio nie przegrywa.",
+        "STS przygotował specjalną promocję, w której za trafiony Bet Builder można otrzymać 500 zł bonusu.",
+        "Derby Katalonii rozpoczną się 2 stycznia o godzinie 21:00."
       ],
       "extended_paragraphs": [
-        "Takiego zainteresowania dawno nie było. Nowy siatkarski projekt w Poznaniu błyskawicznie zdobywa kibiców. Na mecze Fortu Poznań przychodzą komplety publiczności, a bilety na ostatnie tegoroczne spotkanie rozeszły się w nieco ponad sześć minut.",
-        "Skomentuj Takiego zainteresowania dawno nie było. Nowy siatkarski projekt w Poznaniu błyskawicznie zdobywa kibiców. Na mecze Fortu Poznań przychodzą komplety publiczności, a bilety na ostatnie tegoroczne spotkanie rozeszły się w nieco ponad sześć minut.",
-        "Po ponad dekadzie Poznań ponownie ma męską drużynę występującą w 1. lidze. Fort przejął licencję od Astry Nowa Sól i już w pierwszej części sezonu wypracował sobie mocną pozycję. Za zespołem znajdowały się wprawdzie kolejne porażki, ale przed drugą połową rozgrywek zajmował ósme miejsce i tracił tylko dwa punkty do czwartej lokaty.",
-        "Klub przyciąga uwagę nie tylko wynikami. Spotkania w hali na Morasku, mogącej pomieścić blisko tysiąc osób, oglądają komplety publiczności. Bilety na ostatni tegoroczny mecz z Leonardo PZL Avią Świdnik, zakończony przegraną 0:3, sprzedały się w nieco ponad sześć minut. Kibice Fortu Poznań szybko wypełnili halę.",
-        "- 19 września rozegraliśmy pierwsze spotkanie we własnej hali i zainteresowanie ze strony kibiców było czymś, co nas najbardziej zaskoczyło. Spodziewaliśmy się, że zapełnimy halę na Morasku (tam mieści się kampus Uniwersytetu im. Adama Mickiewicza — PAP) raczej w trakcie sezonu, może gdzieś przed play off. Zakładaliśmy, by najpierw pokazać, co my tak naprawdę organizujemy, jak chcemy, by te wydarzenia wyglądały. Ludzie szybko powiedzieli \"sprawdzam\", wypełnili halę po brzegi i tak jest przy każdym kolejnym meczu. A zmienia się jedynie to, jak szybko wyprzedajemy bilety – powiedział PAP wiceprezes Fortu Jakub Matyka."
+        "Barcelona jest w znakomitej formie, ale Espanyol również ostatnio nie przegrywa. STS przygotował specjalną promocję, w której za trafiony Bet Builder można otrzymać 500 zł bonusu. Derby Katalonii rozpoczną się 2 stycznia o godzinie 21:00.",
+        "Skomentuj TOP RANKING BUKMACHERÓW Bonus 760 zł Sprawdź Bonus 255 zł Sprawdź Bonus 100 zł Sprawdź Bonus 960 zł Sprawdź Bonus 300 zł Sprawdź Sprawdź ranking Ranking przygotowany przez Betliga, w oparciu o analizę ofert bukmacherskich wybranych podmiotów",
+        "Barcelona Hansiego Flicka wygrała 12 kolejnych spotkań we wszystkich rozgrywkach i triumfowała w 17 z 18 ligowych meczów. Espanyol nie zamierza jednak łatwo oddać punktów. Gospodarze są niepokonani od siedmiu kolejek, dlatego sobotnie derby zapowiadają się interesująco.",
+        "Z tej okazji STS uruchomił promocję dla nowych użytkowników. Nagrodą jest 500 zł bonusu za prawidłowe wytypowanie zdarzeń w zakładzie Bet Builder. Trzeba jednak pamiętać, że liczy się pierwszy kupon zawarty po rejestracji konta.",
+        "3. Postaw pierwszy zakład z wykorzystaniem Bet Buildera na mecz Espanyol – Barcelona. Kupon musi zawierać minimum 3 zdarzenia, mieć kurs co najmniej 2.00 i stawkę minimum 2 zł. Dozwolone są zakłady SOLO i AKO z oferty przedmeczowej."
       ]
     },
     {
-      "id": "sport-2-434047",
-      "entity_tag": "Piłka Nożna",
-      "sector": "Sport Międzynarodowy",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Moyes „zna DNA Evertonu” – ale czy uda mu się powstrzymać upadek drużyny?",
-      "original_title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "23:51",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Piątkowa porażka z Leeds United sprawia, że ​​Everton jest bez zwycięstwa od dziewięciu meczów, a fani dają upust swojej wściekłości – czy menedżer David Moyes może odwrócić sytuację?",
-        "David Moyes na początku tygodnia ostrzegł fanów, aby „uważali, czego sobie życzysz”, po tym jak wyrazili frustrację z powodu słabej formy Evertonu.",
-        "Pewne jest, że żaden z nich nie życzył sobie takiego występu, jaki miał miejsce w piątek na Elland Road."
-      ],
-      "extended_paragraphs": [
-        "Piątkowa porażka z Leeds United sprawia, że ​​Everton jest bez zwycięstwa od dziewięciu meczów, a fani dają upust swojej wściekłości – czy menedżer David Moyes może odwrócić sytuację?",
-        "David Moyes na początku tygodnia ostrzegł fanów, aby „uważali, czego sobie życzysz”, po tym jak wyrazili frustrację z powodu słabej formy Evertonu. Pewne jest, że żaden z nich nie życzył sobie takiego występu, jaki miał miejsce w piątek na Elland Road.",
-        "Everton przegrywał 3:0, a mogło być więcej, zanim w 73. minucie oddał pierwszy celny strzał, gdy Leeds odpoczęło w drugiej połowie, a gol Charly’ego Alcaraza w końcówce tylko dodał blasku porażce.",
-        "Oznacza to, że The Toffees nie zwyciężyli w ostatnich dziewięciu meczach w Premier League – ich ostatnia dłuższa passa bez zwycięstwa miała miejsce trzy lata temu, 13 meczów między grudniem 2023 r. a kwietniem 2024 r., kiedy zajęli 15. miejsce.",
-        "„Bardzo niepokojące” – powiedział w Sky Sports były pomocnik Premier League Jamie Redknapp. „Musisz biegać, gonić, pokazywać cechy – dzisiaj tego nie pokazali."
-      ]
-    },
-    {
-      "id": "sport-3-eec2b3",
+      "id": "sport-2-4f4f72",
       "entity_tag": "Sport & Biznes",
       "sector": "Wydarzenia Sportowe",
       "market_impact": "LOW",
@@ -1999,31 +1968,95 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Cały świat spojrzy na Polskę. To będzie wyjątkowy rok",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "07:00",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/siatkowka/1289768/caly-swiat-spojrzy-na-polske-to-bedzie-wyjatkowy-rok",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6a9fee87186170_60828470.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
+      "title": "Kto zabłysnął w przełomowym dniu, a kto był zardzewiały? Oceny Brighton vs Man Utd",
+      "original_title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "14:28",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ce11/live/f2c9ad50-06b4-11f2-857b-116d6e26972c.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Najważniejsza siatkarska impreza 2027 roku odbędzie się w Polsce.",
-        "Od 9 do 26 września Biało-Czerwoni powalczą o czwarty tytuł mistrzów świata.",
-        "Wcześniej czekają nas m.in. Liga Narodów i mundial siatkarek."
+        "Brighton utrzymuje swój udział w Lidze Mistrzów kosztem Manchesteru United na stadionie Amex – oto jak ocenili.",
+        "Główny reporter piłkarski na stadionie Amex Opublikowano 13 minut temu Manchester United ponownie przegrał z Brighton.",
+        "Kto przypieczętował swój setny występ w Brighton bramką i jak poradzili sobie pozostali?"
       ],
       "extended_paragraphs": [
-        "Najważniejsza siatkarska impreza 2027 roku odbędzie się w Polsce. Od 9 do 26 września Biało-Czerwoni powalczą o czwarty tytuł mistrzów świata. Wcześniej czekają nas m.in. Liga Narodów i mundial siatkarek.",
-        "Skomentuj Najważniejsza siatkarska impreza 2027 roku odbędzie się w Polsce. Od 9 do 26 września Biało-Czerwoni powalczą o czwarty tytuł mistrzów świata. Wcześniej czekają nas m.in. Liga Narodów i mundial siatkarek.",
-        "Reprezentacja Polski pod wodzą Nikoli Grbicia zakończyła sezon 2026 z dwoma złotymi medalami - Ligi Narodów i mistrzostw Europy. W tym roku Serb stanie przed szansą zdobycia pierwszego mistrzostwa świata w roli selekcjonera Biało-Czerwonych. Wcześniej poznamy jednak najważniejsze rozstrzygnięcia w rozgrywkach klubowych.",
-        "Już 23 i 24 stycznia w Tauron Arenie Kraków odbędzie się turniej finałowy Tauron Pucharu Polski siatkarzy . Trofeum bronić będzie Bogdanka LUK Lublin. Dwa tygodnie później (6-7 lutego) cztery kobiece zespoły powalczą o krajowy puchar w Elblągu.",
-        "Wiosną poznamy również mistrzów Polski i triumfatorów europejskich pucharów. Ramowy kalendarz przewiduje zakończenie rozgrywek ligowych kobiet 2 maja, a mężczyzn 16 maja. Na 1 i 2 maja zaplanowano Final Four Ligi Mistrzyń , natomiast 15 i 16 maja turniej finałowy Ligi Mistrzów odbędzie się w Mediolanie."
+        "Brighton utrzymuje swój udział w Lidze Mistrzów kosztem Manchesteru United na stadionie Amex – oto jak ocenili.",
+        "Główny reporter piłkarski na stadionie Amex Opublikowano 13 minut temu Manchester United ponownie przegrał z Brighton.",
+        "Kto przypieczętował swój setny występ w Brighton bramką i jak poradzili sobie pozostali? Oto jak oceniłem graczy, a Wasze oceny znajdują się poniżej.",
+        "Opublikowano 21 sierpnia 2026 Brighton Bart Verbruggen: Doskonała interwencja jedną ręką, która uniemożliwia Rashfordowi, a następnie jeszcze lepsza interwencja całą piłką, która odbiła strzał napastnika od słupka. 8",
+        "Ferdi Kadioglu: Długie rzuty są przydatną bronią do ataku, a strzał z dużej odległości stworzył drugą bramkę Brighton. 7"
       ]
     },
     {
-      "id": "sport-4-c15e3b",
+      "id": "sport-4-c56f86",
+      "entity_tag": "Piłka Nożna",
+      "sector": "Sport Międzynarodowy",
+      "market_impact": "LOW",
+      "sentiment": "positive",
+      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Benitez mianowany menadżerem Ipswich",
+      "original_title": "Benitez appointed as Ipswich boss",
+      "is_foreign": true,
+      "lang": "EN",
+      "time": "12:48",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
+      "image_source": "Fot. / Źródło: BBC Sport",
+      "lead_story": false,
+      "summary_points": [
+        "Rafael Benitez zostaje nowym menedżerem Ipswich Town z umową obowiązującą do lata 2029 roku.",
+        "Rafael Benitez został nowym menedżerem Ipswich Town na mocy umowy ważnej do lata 2029 roku.",
+        "Benitez, który w 2005 roku poprowadził Liverpool do zwycięstwa w Lidze Mistrzów, zastępuje Gary'ego O'Neila, który został zwolniony po porażce 4:0 z Brighton 20 grudnia."
+      ],
+      "extended_paragraphs": [
+        "Rafael Benitez zostaje nowym menedżerem Ipswich Town z umową obowiązującą do lata 2029 roku.",
+        "Rafael Benitez został nowym menedżerem Ipswich Town na mocy umowy ważnej do lata 2029 roku.",
+        "Benitez, który w 2005 roku poprowadził Liverpool do zwycięstwa w Lidze Mistrzów, zastępuje Gary'ego O'Neila, który został zwolniony po porażce 4:0 z Brighton 20 grudnia.",
+        "66-latek, który grał także w Realu Madryt, Newcastle United i Interze Mediolan, od lata pozostaje bez pracy po zwolnieniu z greckiego Panathinaikosu.",
+        "Ipswich znajduje się na dnie tabeli Premier League i o godzinie 15:00 GMT zmierzy się z mistrzem Arsenalem na stadionie Emirates."
+      ]
+    },
+    {
+      "id": "sport-5-49e3c9",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Zdjęcie ze szpitala psychiatrycznego. Szokujące wyznanie transpłciowej zawodniczki",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:30",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/dart/1291981/zdjecie-ze-szpitala-psychiatrycznego-szokujace-wyznanie-transplciowej-zawodniczk",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b39085482e338_29702791.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym.",
+        "Nie ujawniła powodu hospitalizacji, ale zapewniła, że skupia się na powrocie do zdrowia.",
+        "Skomentuj Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym."
+      ],
+      "extended_paragraphs": [
+        "Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym. Nie ujawniła powodu hospitalizacji, ale zapewniła, że skupia się na powrocie do zdrowia.",
+        "Skomentuj Holenderska darterka Noa-Lynn van Leuven poinformowała, że początek 2027 r. spędza na szpitalnym oddziale psychiatrycznym. Nie ujawniła powodu hospitalizacji, ale zapewniła, że skupia się na powrocie do zdrowia.",
+        "\" Moje życie wygląda obecnie nieco inaczej, niż wyobrażałam sobie na początku zeszłego roku . W mediach społecznościowych często dzielimy się najlepszymi chwilami, sukcesami i tym, z czego jesteśmy dumni. Jednak druga strona życia również zasługuje na dostrzeżenie\" - napisała na Instagramie Noa-Lynn van Leuven .",
+        "\" Pierwsze dni 2027 roku spędzam na oddziale psychiatrycznym - nigdy nie przypuszczałam, że podzielę się czymś takim publicznie, a tym bardziej, że tego doświadczę \" - dodała 31-letnia darterka.",
+        "Do przejmującego wpisu van Leuven dodała kilka zdjęć podsumowujących 2026 rok. Wśród nich znalazło się ujęcie ze szpitalnego pokoju. Holenderka podkreśliła, że mimo pobytu w szpitalu nadal przeżywała chwile radości. Zwróciła też uwagę na znaczenie współczucia oraz większej wyrozumiałości wobec siebie i innych osób."
+      ]
+    },
+    {
+      "id": "sport-6-39cf4b",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
@@ -2031,123 +2064,91 @@
       "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "Mojej rodzinie grożono śmiercią – Calvert-Lewin",
-      "original_title": "My family received death threats - Calvert-Lewin",
+      "title": "Żołnierze z bronią boczną – poznajcie tajną broń Anglii",
+      "original_title": "The sidearm men - meet England's secret weapons",
       "is_foreign": true,
       "lang": "EN",
-      "time": "23:00",
+      "time": "06:41",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fef4/live/627d4020-0607-11f2-9482-1fe8b740ebf2.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Napastnik Leeds United Dominic Calvert-Lewin twierdzi, że jego rodzinie grożono śmiercią, gdy opuszczał Everton w 2025 roku.",
-        "Napastnik Leeds United Dominic Calvert-Lewin powiedział, że zdobycie bramki przeciwko byłemu klubowi Evertonowi to „więcej niż tylko piłka nożna” po tym, jak ujawnił, że jego rodzinie grożono śmiercią, gdy opuścił Toffees w 2025 roku.",
-        "Calvert-Lewin jest w tym sezonie w doskonałej formie i strzelił swojego 12."
+        "Jak specjaliści od broni bocznej Saurabh Ambatkar i Aalim Ansari po raz pierwszy pomagają Anglii podczas tournée testowego.",
+        "Korespondent krykieta w Cape Town Opublikowano 8 godzin temu Jeśli pałkarze Anglii zdołają dojść do siebie po kapitulacji w drugim teście przeciwko Republice Południowej Afryki w decydującym meczu w Kapsztadzie, być może będą musieli podziękować niektórym członkom personelu zaplecza.",
+        "Po raz pierwszy podczas tournée testowego Anglia podróżuje ze specjalistycznymi bocznymi obrońcami – trenerami, którzy mogą ćwiczyć pałkarzy długo po tym, jak meloniki się zmęczą."
       ],
       "extended_paragraphs": [
-        "Napastnik Leeds United Dominic Calvert-Lewin twierdzi, że jego rodzinie grożono śmiercią, gdy opuszczał Everton w 2025 roku.",
-        "Napastnik Leeds United Dominic Calvert-Lewin powiedział, że zdobycie bramki przeciwko byłemu klubowi Evertonowi to „więcej niż tylko piłka nożna” po tym, jak ujawnił, że jego rodzinie grożono śmiercią, gdy opuścił Toffees w 2025 roku.",
-        "Calvert-Lewin jest w tym sezonie w doskonałej formie i strzelił swojego 12. gola w Premier League w tym sezonie, a Leeds z łatwością pokonało Everton 3:1.",
-        "Reprezentant Anglii strzelił 71 goli dla Evertonu, zanim przeniósł się na Elland Road na zasadzie wolnego transferu.",
-        "Zapytany, czy podobało mu się strzelanie gola swojemu byłemu klubowi, powiedział Sky Sports: „Tak”."
+        "Jak specjaliści od broni bocznej Saurabh Ambatkar i Aalim Ansari po raz pierwszy pomagają Anglii podczas tournée testowego.",
+        "Korespondent krykieta w Cape Town Opublikowano 8 godzin temu Jeśli pałkarze Anglii zdołają dojść do siebie po kapitulacji w drugim teście przeciwko Republice Południowej Afryki w decydującym meczu w Kapsztadzie, być może będą musieli podziękować niektórym członkom personelu zaplecza.",
+        "Po raz pierwszy podczas tournée testowego Anglia podróżuje ze specjalistycznymi bocznymi obrońcami – trenerami, którzy mogą ćwiczyć pałkarzy długo po tym, jak meloniki się zmęczą.",
+        "Saurabh Ambatkar i Aalim Ansari zostali zwerbowani z indyjskiej drużyny Premier League Kolkata Knight Riders i będą częścią wszystkich zagranicznych tournee po Anglii, w zależności od ich zobowiązań franczyzowych.",
+        "Broń boczna stała się wszechobecnym narzędziem na treningach wszystkich profesjonalnych drużyn krykieta."
       ]
     },
     {
-      "id": "sport-5-bcc2b7",
-      "entity_tag": "Sport Światowy",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "negative",
-      "sentiment_rationale": "Czynniki ryzyka, presja podażowa lub słabsze odczyty w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport Światowy o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Koniec wielkiej ery w NBA. Curry stracił wielkiego partnera",
-      "original_title": "",
-      "is_foreign": false,
-      "lang": "PL",
-      "time": "06:57",
-      "source": "SportoweFakty",
-      "source_url": "https://sportowefakty.wp.pl/koszykowka/1291916/koniec-wielkiej-ery-w-nba-curry-stracil-wielkiego-partnera",
-      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b389f8de6e2b0_18493964.jpg",
-      "image_source": "Fot. / Źródło: SportoweFakty",
-      "lead_story": false,
-      "summary_points": [
-        "Golden State Warriors rozpoczęli nowy rozdział, ale już przekonują się, jak trudne będzie życie bez Draymonda Greena.",
-        "Podczas pierwszego treningu po głośnym transferze nie brakowało emocji.",
-        "Stephen Curry i Steve Kerr nie ukrywali, jak wiele stracili."
-      ],
-      "extended_paragraphs": [
-        "Golden State Warriors rozpoczęli nowy rozdział, ale już przekonują się, jak trudne będzie życie bez Draymonda Greena. Podczas pierwszego treningu po głośnym transferze nie brakowało emocji. Stephen Curry i Steve Kerr nie ukrywali, jak wiele stracili.",
-        "Skomentuj Golden State Warriors rozpoczęli nowy rozdział, ale już przekonują się, jak trudne będzie życie bez Draymonda Greena. Podczas pierwszego treningu po głośnym transferze nie brakowało emocji. Stephen Curry i Steve Kerr nie ukrywali, jak wiele stracili.",
-        "Władze Golden State Warriors zdecydowały się na jeden z najgłośniejszych ruchów tego sezonu NBA. Draymond Green , Moses Moody, Kristaps Porzingis oraz wybór w pierwszej rundzie draftu w 2032 roku trafili do Washington Wizards. W przeciwnym kierunku powędrował Anthony Davis , dziesięciokrotny uczestnik Meczu Gwiazd.",
-        "Golden State liczy, że doświadczony środkowy pomoże Stephenowi Curry'emu ponownie powalczyć o mistrzostwo. Cena za jego pozyskanie była jednak wysoka. Klub rozstał się z człowiekiem, który przez 15 lat współtworzył jego największe sukcesy.",
-        "Steve Kerr nie ukrywa, że znalezienie następcy Greena będzie praktycznie niemożliwe. – Nie sądzę, żeby można było zastąpić jego obecność, przywództwo i opiekę nad młodymi zawodnikami – podkreślił szkoleniowiec, cytowany przez Yahoo Sports."
-      ]
-    },
-    {
-      "id": "sport-6-bb08db",
-      "entity_tag": "Sport & Biznes",
-      "sector": "Wydarzenia Sportowe",
-      "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
-      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
-      "key_metrics": [],
-      "title": "Littler zmierzy się z Humphriesem w półfinale Titanica",
-      "original_title": "Littler to face Humphries in titanic semi-final tie",
-      "is_foreign": true,
-      "lang": "EN",
-      "time": "00:03",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
-      "image_source": "Fot. / Źródło: BBC Sport",
-      "lead_story": false,
-      "summary_points": [
-        "Luke Littler pokonuje Roba Crossa i organizuje wielki półfinał z Luke’em Humphriesem na Mistrzostwach Świata w Darts, a w drugim meczu Ross Smith zmierzy się z Ryanem Joyce’em.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia Luke Littler zmierzy się z Luke’em Humphriesem o miejsce w finale Mistrzostw Świata w Darts Luke Littler i Luke Humphries zmierzą się w gigantycznym półfinale Mistrzostw Świata w Darts po tym, jak obaj wygrali swoje ćwierćfinały w piątkowy wieczór.",
-        "Humphries odniósł wygodne zwycięstwo 5:1 nad Andrew Gildingiem w Alexandra Palace, po czym Littler stawił czoła wielkiemu wyzwaniu rzuconemu przez Roba Crossa i wygrał wysokiej jakości pojedynek 5:3."
-      ],
-      "extended_paragraphs": [
-        "Luke Littler pokonuje Roba Crossa i organizuje wielki półfinał z Luke’em Humphriesem na Mistrzostwach Świata w Darts, a w drugim meczu Ross Smith zmierzy się z Ryanem Joyce’em.",
-        "Źródło zdjęcia, Press Association Tytuł zdjęcia Luke Littler zmierzy się z Luke’em Humphriesem o miejsce w finale Mistrzostw Świata w Darts",
-        "Luke Littler i Luke Humphries zmierzą się w gigantycznym półfinale Mistrzostw Świata w Darts po tym, jak obaj wygrali swoje ćwierćfinały w piątkowy wieczór.",
-        "Humphries odniósł wygodne zwycięstwo 5:1 nad Andrew Gildingiem w Alexandra Palace, po czym Littler stawił czoła wielkiemu wyzwaniu rzuconemu przez Roba Crossa i wygrał wysokiej jakości pojedynek 5:3.",
-        "Oznacza to czterdzieste spotkanie dwóch najlepszych graczy na świecie, ponieważ Littler chce dołączyć do Phila Taylora jako drugi zawodnik, który zdobył trzy tytuły mistrza świata z rzędu."
-      ]
-    },
-    {
-      "id": "sport-8-a1ff09",
+      "id": "sport-7-36aa32",
       "entity_tag": "Piłka Nożna",
       "sector": "Sport Międzynarodowy",
       "market_impact": "LOW",
-      "sentiment": "positive",
-      "sentiment_rationale": "Przewaga czynników wzrostowych i pozytywnych danych w komunikacie.",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
       "investor_takeaway": "Kontekst rynkowy (Sport Międzynarodowy): Kluczowa informacja z obszaru Piłka Nożna o wpływie sklasyfikowanym jako LOW.",
       "key_metrics": [],
-      "title": "„Jestem marzycielem” – Awans Fabregasa z nastolatka Arsenalu do ekscytującego trenera",
-      "original_title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "title": "Sześć goli i wielkie emocje. Manchester United znów na kolanach",
+      "original_title": "",
+      "is_foreign": false,
+      "lang": "PL",
+      "time": "14:28",
+      "source": "SportoweFakty",
+      "source_url": "https://sportowefakty.wp.pl/pilka-nozna/1291983/szesc-goli-i-wielkie-emocje-manchester-united-znow-na-kolanach",
+      "image_url": "https://i.wpimg.pl/1280x/sf-administracja.wphcdn.cloud/storage2/featured_original/6b3905da6c4955_71472354.jpg",
+      "image_source": "Fot. / Źródło: SportoweFakty",
+      "lead_story": false,
+      "summary_points": [
+        "Manchester United rozpoczął 2027 rok od porażki.",
+        "Choć podopieczni Mauricio Pochettino dwukrotnie odrabiali straty w wyjazdowym spotkaniu z Brighton & Hove Albion, ostatecznie przegrali 2:4.",
+        "Kibice obejrzeli aż pięć bramek po przerwie."
+      ],
+      "extended_paragraphs": [
+        "Manchester United rozpoczął 2027 rok od porażki. Choć podopieczni Mauricio Pochettino dwukrotnie odrabiali straty w wyjazdowym spotkaniu z Brighton & Hove Albion, ostatecznie przegrali 2:4. Kibice obejrzeli aż pięć bramek po przerwie.",
+        "Skomentuj Manchester United rozpoczął 2027 rok od porażki. Choć podopieczni Mauricio Pochettino dwukrotnie odrabiali straty w wyjazdowym spotkaniu z Brighton & Hove Albion, ostatecznie przegrali 2:4. Kibice obejrzeli aż pięć bramek po przerwie.",
+        "Po fatalnych pierwszych miesiącach sezonu w Manchesterze United pojawiły się wreszcie powody do optymizmu. Czerwone Diabły zakończyły 2026 rok zwycięstwami nad Nottingham Forest i Sunderlandem (oba po 2:0), dzięki którym wydostały się ze strefy spadkowej. W sobotę czekało je jednak znacznie trudniejsze zadanie.",
+        "O tym, dlaczego Brighton and Hove Albion jest jedną z największych rewelacji obecnego sezonu Premier League, goście przekonali się już w dziewiątej minucie.",
+        "Gospodarze przeprowadzili efektowną akcję na przedpolu bramki rywali. Chema Andres popisał się świetnym prostopadłym podaniem między nogami jednego z obrońców, a Maxim De Cuyper uderzył z kilku metrów. Piłka odbiła się jeszcze od poprzeczki i wpadła do siatki."
+      ]
+    },
+    {
+      "id": "sport-8-fd71be",
+      "entity_tag": "Sport & Biznes",
+      "sector": "Wydarzenia Sportowe",
+      "market_impact": "LOW",
+      "sentiment": "neutral",
+      "sentiment_rationale": "Informacja o charakterze równoważnym lub sprawozdawczym.",
+      "investor_takeaway": "Kontekst rynkowy (Wydarzenia Sportowe): Kluczowa informacja z obszaru Sport & Biznes o wpływie sklasyfikowanym jako LOW.",
+      "key_metrics": [],
+      "title": "Raducanu helps GB win on her return from injury",
+      "original_title": "Raducanu helps GB win on her return from injury",
       "is_foreign": true,
       "lang": "EN",
-      "time": "06:33",
+      "time": "06:59",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+      "source_url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8c41/live/a444c110-06a0-11f2-857b-116d6e26972c.jpg",
       "image_source": "Fot. / Źródło: BBC Sport",
       "lead_story": false,
       "summary_points": [
-        "Cesc Fabregas miał 16 lat, kiedy dołączył do Arsenalu na początku błyskotliwej kariery piłkarskiej.",
-        "Obecnie jest jednym z najlepszych młodych trenerów w Europie.",
-        "Reporter piłkarski Opublikowano 47 minut temu Cesc Fabregas, zdobywca Pucharu Świata, torujący sobie drogę jako jeden z najbardziej ekscytujących młodych menedżerów w piłce nożnej, nigdy nie bał się wyjść poza swoją strefę komfortu."
+        "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+        "Emma Raducanu returned to action after almost seven months out injured with a 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney.",
+        "A stress fracture in her lower right leg meant the 24-year-old Briton had not played since losing the Queens final to Donna Vekic in June."
       ],
       "extended_paragraphs": [
-        "Cesc Fabregas miał 16 lat, kiedy dołączył do Arsenalu na początku błyskotliwej kariery piłkarskiej. Obecnie jest jednym z najlepszych młodych trenerów w Europie.",
-        "Reporter piłkarski Opublikowano 47 minut temu Cesc Fabregas, zdobywca Pucharu Świata, torujący sobie drogę jako jeden z najbardziej ekscytujących młodych menedżerów w piłce nożnej, nigdy nie bał się wyjść poza swoją strefę komfortu.",
-        "Hiszpan opuścił słynną akademię La Masia w Barcelonie, a jego koledzy z drużyny, w tym Lionel Messi i Gerard Pique, w wieku 16 lat, przenieśli się do Arsenalu, gdzie rozegrał ponad 300 meczów, zdobył Puchar Anglii i był kapitanem Kanonierów.",
-        "Pomocnik powrócił na trzy sezony na Camp Nou, po czym spędził błyskotliwe chwile w drużynie Chelsea, czołowej rywalki Kanonierów, z którą zdobył dwa tytuły mistrzowskie.",
-        "Znany ze swojej piłkarskiej inteligencji Fabregas pozostaje trzecim najlepszym asystą w historii Premier League z dorobkiem 111 bramek – za Ryanem Giggsem 162 i Kevinem de Bruyne’em ze 119 – a zakończył z 50 golami w 350 występach."
+        "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+        "Emma Raducanu returned to action after almost seven months out injured with a 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney.",
+        "A stress fracture in her lower right leg meant the 24-year-old Briton had not played since losing the Queens final to Donna Vekic in June.",
+        "But she gave Great Britain a perfect start to the mixed team event before Wimbledon semi-finalist Arthur Fery beat Geoffrey Blancaneaux - a late replacement for the ill Arthur Fils - 6-0 6-0.",
+        "Olivia Nicholls and Neal Skupski then defeated Manuel Guinard and Leolia Jeanjean in the doubles 6-1 6-4 to give GB a 3-0 clean sweep."
       ]
     }
   ],
